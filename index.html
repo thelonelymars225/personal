@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Model Radar</title>
+  <meta name="description" content="AI model announcements, releases and rumors from the last 90 days.">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='none' stroke='%2322c55e' stroke-width='3'/><circle cx='16' cy='16' r='4' fill='%2322c55e'/></svg>">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <div class="brand">
+        <h1>Model Radar</h1>
+        <p class="sub" id="range">Loading…</p>
+      </div>
+      <p class="updated" id="updated"></p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <nav class="tabs" role="tablist">
+      <button role="tab" data-tab="models" aria-selected="true">Models <span id="count-models"></span></button>
+      <button role="tab" data-tab="news" aria-selected="false">News <span id="count-news"></span></button>
+    </nav>
+
+    <section class="controls">
+      <input id="q" type="search" placeholder="Search models, companies, headlines…" autocomplete="off">
+      <div class="seg" id="status" aria-label="Status">
+        <button data-v="all" class="on">All</button>
+        <button data-v="released">Released</button>
+        <button data-v="announced">Announced</button>
+        <button data-v="rumored">Rumored</button>
+      </div>
+      <select id="company" aria-label="Company"><option value="">All companies</option></select>
+      <div class="seg" id="window" aria-label="Time window">
+        <button data-v="7">7d</button>
+        <button data-v="30">30d</button>
+        <button data-v="90" class="on">90d</button>
+      </div>
+    </section>
+
+    <section id="models" class="grid"></section>
+    <section id="news" class="news" hidden></section>
+    <p id="empty" class="empty" hidden></p>
+  </main>
+
+  <footer class="wrap foot">
+    Auto-updated every 6 hours from public news feeds. AI-extracted, so double-check the sources, especially for rumors.
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
