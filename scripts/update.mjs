@@ -2,14 +2,18 @@
 // and keeps data/models.json + data/news.json to a rolling 90-day window.
 // Usage: node scripts/update.mjs [--no-llm]
 import { readFile, writeFile } from "node:fs/promises";
+import { extract } from "./extract.mjs";
 
 const WINDOW_DAYS = 90;
 const DAY = 86400000;
 const NOW = Date.now();
 const CUTOFF = NOW - WINDOW_DAYS * DAY;
-const NO_LLM = process.argv.includes("--no-llm");
-const TOKEN = process.env.GITHUB_TOKEN;
-const LLM_MODEL = process.env.LLM_MODEL || "openai/gpt-4.1-mini";
+// Optional AI extraction via any OpenAI-compatible API. Defaults to Google Gemini's free tier.
+// Without a key, the rule-based extractor in extract.mjs is used.
+const TOKEN = process.env.LLM_API_KEY || "";
+const LLM_BASE = process.env.LLM_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai";
+const LLM_MODEL = process.env.LLM_MODEL || "gemini-2.5-flash";
+const NO_LLM = process.argv.includes("--no-llm") || !TOKEN;
 const BATCH_SIZE = 30;
 const MAX_BATCHES = 25;
 
@@ -150,7 +154,7 @@ async function callLLM(batch, known) {
   const user =
     `KNOWN MODELS: ${known.models.join("; ") || "none"}\nKNOWN COMPANIES: ${known.companies.join("; ") || "none"}\n\nITEMS:\n` +
     batch.map((it, i) => `${i}. [${it.date.slice(0, 10)}] (${it.source}) ${it.title}${it.snippet ? " — " + it.snippet : ""}`).join("\n");
-  const res = await fetch("https://models.github.ai/inference/chat/completions", {
+  const res = await fetch(`${LLM_BASE}/chat/completions`, {
     method: "POST",
     headers: { Authorization: `Bearer ${TOKEN}`, "Content-Type": "application/json" },
     body: JSON.stringify({
@@ -163,7 +167,8 @@ async function callLLM(batch, known) {
   });
   if (!res.ok) throw new Error(`LLM HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
   const data = await res.json();
-  const parsed = JSON.parse(data.choices[0].message.content);
+  const content = data.choices[0].message.content.replace(/^```(?:json)?\s*|\s*```$/g, "");
+  const parsed = JSON.parse(content);
   if (!Array.isArray(parsed.items)) throw new Error("LLM reply missing items[]");
   return parsed.items;
 }
@@ -271,7 +276,17 @@ if (!NO_LLM && TOKEN) {
     await new Promise((r) => setTimeout(r, 5000)); // stay under per-minute limits
   }
 } else {
-  console.log(NO_LLM ? "skipping LLM (--no-llm)" : "skipping LLM (no GITHUB_TOKEN)");
+  // Rule-based extraction. Cheap and deterministic, so it re-runs over every
+  // unprocessed item each time (and an AI key added later can still process them).
+  console.log("no LLM key: using rule-based extraction");
+  for (const item of todo) {
+    const k = normUrl(item.url);
+    const r = extract(item);
+    if (!r.relevant) { newsByUrl.delete(k); continue; }
+    const ids = r.models.map((c) => mergeModel(c, item)).filter(Boolean);
+    for (const name of r.mentions) if (modelMap.has(slug(name))) ids.push(slug(name));
+    newsByUrl.set(k, { ...item, tags: r.tags, models: [...new Set(ids)] });
+  }
 }
 
 // ---------- prune to window & write ----------
