@@ -184,8 +184,8 @@ async function callLLM(batch, known) {
     system: SYSTEM,
     messages: [{ role: "user", content: user }],
     output_config: { effort: "low", format: betaZodOutputFormat(Result) },
-    betas: ["server-side-fallback-2026-07-01"],
-    fallbacks: "default", // if the model declines, the API retries on a fallback model
+    // Server-side refusal fallback isn't available for Haiku; use it on other models.
+    ...(LLM_MODEL.includes("haiku") ? {} : { betas: ["server-side-fallback-2026-07-01"], fallbacks: "default" }),
   });
   if (res.stop_reason === "refusal") throw new Error("model declined this batch");
   if (!res.parsed_output) throw new Error(`no parsed output (stop_reason=${res.stop_reason})`);
