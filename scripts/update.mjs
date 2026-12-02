@@ -148,6 +148,7 @@ For each numbered item decide:
   confidence: for rumored only "low"|"medium"|"high", else null,
   summary: one short factual sentence,
   specs: params, context, modalities, open_weights - ONLY values explicitly stated in the item, otherwise null.
+  benchmarks: benchmark results for this model that the item states with an actual number (e.g. name "SWE-bench Verified", score "82.1%"). Empty if none. Never estimate.
 Reuse names/companies from the KNOWN lists when they refer to the same thing. Never invent facts.
 Return one entry per numbered item.`;
 
@@ -168,6 +169,7 @@ const Result = z.object({
         modalities: z.array(z.string()).nullable(),
         open_weights: z.boolean().nullable(),
       }),
+      benchmarks: z.array(z.object({ name: z.string(), score: z.string() })),
     })),
   })),
 });
@@ -238,6 +240,13 @@ function mergeModel(c, item, by) {
   for (const k of Object.keys(m.specs)) {
     const v = c.specs?.[k];
     if (m.specs[k] == null && v != null && v !== "" && !(Array.isArray(v) && !v.length)) m.specs[k] = v;
+  }
+  for (const b of c.benchmarks || []) {
+    if (!b?.name || !b?.score) continue;
+    m.benchmarks ??= [];
+    const old = m.benchmarks.find((x) => x.name.toLowerCase() === b.name.toLowerCase());
+    if (old) Object.assign(old, { score: b.score, url: item.url, date: day });
+    else if (m.benchmarks.length < 8) m.benchmarks.push({ name: b.name, score: b.score, url: item.url, date: day });
   }
   if (!m.sources.some((s) => normUrl(s.url) === normUrl(item.url))) m.sources.push(source);
   m.sources.sort((a, b) => b.date.localeCompare(a.date));
