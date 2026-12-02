@@ -30,7 +30,8 @@ const newsDoc = await readJson(NEWS_FILE, { updated: null, items: [] });
 const state = await readJson(STATE_FILE, { processed: {} });
 
 // First run (or empty data): look back the full window to backfill.
-const backfill = modelsDoc.models.length === 0;
+// Also backfill the first time Claude runs, so it sees the full 90 days, not just what the rules kept.
+const backfill = modelsDoc.models.length === 0 || (!NO_LLM && !modelsDoc.models.some((m) => m.by === "claude"));
 const lookbackDays = backfill ? WINDOW_DAYS : 3;
 console.log(`backfill=${backfill} lookback=${lookbackDays}d llm=${!NO_LLM}`);
 
