@@ -1,19 +1,19 @@
-// Fetches AI news feeds, extracts model announcements/rumors with GitHub Models,
-// and keeps data/models.json + data/news.json to a rolling 90-day window.
+// Fetches AI news feeds, extracts model announcements/rumors with Claude
+// (or rule-based matching when no ANTHROPIC_API_KEY is set), and keeps
+// data/models.json + data/news.json to a rolling 90-day window.
 // Usage: node scripts/update.mjs [--no-llm]
 import { readFile, writeFile } from "node:fs/promises";
+import Anthropic from "@anthropic-ai/sdk";
+import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
+import { z } from "zod";
 import { extract } from "./extract.mjs";
 
 const WINDOW_DAYS = 90;
 const DAY = 86400000;
 const NOW = Date.now();
 const CUTOFF = NOW - WINDOW_DAYS * DAY;
-// Optional AI extraction via any OpenAI-compatible API. Defaults to Google Gemini's free tier.
-// Without a key, the rule-based extractor in extract.mjs is used.
-const TOKEN = process.env.LLM_API_KEY || "";
-const LLM_BASE = process.env.LLM_BASE_URL || "https://generativelanguage.googleapis.com/v1beta/openai";
-const LLM_MODEL = process.env.LLM_MODEL || "gemini-2.5-flash";
-const NO_LLM = process.argv.includes("--no-llm") || !TOKEN;
+const LLM_MODEL = process.env.LLM_MODEL || "claude-opus-5-5";
+const NO_LLM = process.argv.includes("--no-llm") || !process.env.ANTHROPIC_API_KEY;
 const BATCH_SIZE = 30;
 const MAX_BATCHES = 25;
 
@@ -146,31 +146,58 @@ For each numbered item decide:
   status: "released" (publicly usable now), "announced" (officially announced, not yet available), or "rumored" (leak, report, unconfirmed),
   confidence: for rumored only "low"|"medium"|"high", else null,
   summary: one short factual sentence,
-  specs: {params, context, modalities (array), open_weights (bool)} - ONLY values explicitly stated in the item, otherwise null.
+  specs: params, context, modalities, open_weights - ONLY values explicitly stated in the item, otherwise null.
 Reuse names/companies from the KNOWN lists when they refer to the same thing. Never invent facts.
-Reply with JSON: {"items":[{"i":0,"relevant":true,"tags":[],"models":[]}]}`;
+Return one entry per numbered item.`;
+
+const Result = z.object({
+  items: z.array(z.object({
+    i: z.number().int(),
+    relevant: z.boolean(),
+    tags: z.array(z.enum(["release", "announcement", "rumor", "leak", "benchmark", "open-weights", "update"])),
+    models: z.array(z.object({
+      name: z.string(),
+      company: z.string(),
+      status: z.enum(["released", "announced", "rumored"]),
+      confidence: z.enum(["low", "medium", "high"]).nullable(),
+      summary: z.string(),
+      specs: z.object({
+        params: z.string().nullable(),
+        context: z.string().nullable(),
+        modalities: z.array(z.string()).nullable(),
+        open_weights: z.boolean().nullable(),
+      }),
+    })),
+  })),
+});
+
+const client = NO_LLM ? null : new Anthropic(); // reads ANTHROPIC_API_KEY
 
 async function callLLM(batch, known) {
   const user =
     `KNOWN MODELS: ${known.models.join("; ") || "none"}\nKNOWN COMPANIES: ${known.companies.join("; ") || "none"}\n\nITEMS:\n` +
     batch.map((it, i) => `${i}. [${it.date.slice(0, 10)}] (${it.source}) ${it.title}${it.snippet ? " — " + it.snippet : ""}`).join("\n");
-  const res = await fetch(`${LLM_BASE}/chat/completions`, {
-    method: "POST",
-    headers: { Authorization: `Bearer ${TOKEN}`, "Content-Type": "application/json" },
-    body: JSON.stringify({
-      model: LLM_MODEL,
-      temperature: 0,
-      response_format: { type: "json_object" },
-      messages: [{ role: "system", content: SYSTEM }, { role: "user", content: user }],
-    }),
-    signal: AbortSignal.timeout(90000),
+  const res = await client.beta.messages.parse({
+    model: LLM_MODEL,
+    max_tokens: 16000,
+    system: SYSTEM,
+    messages: [{ role: "user", content: user }],
+    output_config: { effort: "low", format: betaZodOutputFormat(Result) },
+    betas: ["server-side-fallback-2026-07-01"],
+    fallbacks: "default", // if the model declines, the API retries on a fallback model
   });
-  if (!res.ok) throw new Error(`LLM HTTP ${res.status}: ${(await res.text()).slice(0, 300)}`);
-  const data = await res.json();
-  const content = data.choices[0].message.content.replace(/^```(?:json)?\s*|\s*```$/g, "");
-  const parsed = JSON.parse(content);
-  if (!Array.isArray(parsed.items)) throw new Error("LLM reply missing items[]");
-  return parsed.items;
+  if (res.stop_reason === "refusal") throw new Error("model declined this batch");
+  if (!res.parsed_output) throw new Error(`no parsed output (stop_reason=${res.stop_reason})`);
+  return res.parsed_output.items;
+}
+
+function applyRules(item) {
+  const k = normUrl(item.url);
+  const r = extract(item);
+  if (!r.relevant) { newsByUrl.delete(k); return; }
+  const ids = r.models.map((c) => mergeModel(c, item)).filter(Boolean);
+  for (const name of r.mentions) if (modelMap.has(slug(name))) ids.push(slug(name));
+  newsByUrl.set(k, { ...item, tags: r.tags, models: [...new Set(ids)] });
 }
 
 // ---------- merge ----------
@@ -248,7 +275,7 @@ for (const it of todo) {
 }
 
 let llmOk = 0, llmFail = 0;
-if (!NO_LLM && TOKEN) {
+if (!NO_LLM) {
   for (let b = 0; b < MAX_BATCHES && b * BATCH_SIZE < todo.length; b++) {
     const batch = todo.slice(b * BATCH_SIZE, (b + 1) * BATCH_SIZE);
     const known = {
@@ -271,23 +298,17 @@ if (!NO_LLM && TOKEN) {
     } catch (e) {
       llmFail++;
       console.warn(`batch ${b + 1}: ${e.message}`);
-      if (/HTTP (401|403|429)/.test(e.message)) break; // auth or rate limit: retry next run
+      // Bad key, no credit or rate limited: stop and retry next run.
+      if (e instanceof Anthropic.AuthenticationError || e instanceof Anthropic.PermissionDeniedError ||
+          e instanceof Anthropic.RateLimitError || e instanceof Anthropic.BadRequestError) break;
     }
-    await new Promise((r) => setTimeout(r, 5000)); // stay under per-minute limits
-  }
-} else {
-  // Rule-based extraction. Cheap and deterministic, so it re-runs over every
-  // unprocessed item each time (and an AI key added later can still process them).
-  console.log("no LLM key: using rule-based extraction");
-  for (const item of todo) {
-    const k = normUrl(item.url);
-    const r = extract(item);
-    if (!r.relevant) { newsByUrl.delete(k); continue; }
-    const ids = r.models.map((c) => mergeModel(c, item)).filter(Boolean);
-    for (const name of r.mentions) if (modelMap.has(slug(name))) ids.push(slug(name));
-    newsByUrl.set(k, { ...item, tags: r.tags, models: [...new Set(ids)] });
   }
 }
+// Anything Claude didn't get to (no key, errors, or over the per-run cap)
+// still gets rule-based extraction so the site keeps updating.
+const leftover = todo.filter((it) => !state.processed[normUrl(it.url)]);
+if (leftover.length) console.log(`rule-based extraction for ${leftover.length} items`);
+for (const item of leftover) applyRules(item);
 
 // ---------- prune to window & write ----------
 const cutoffDay = new Date(CUTOFF).toISOString().slice(0, 10);
@@ -305,4 +326,3 @@ await writeFile(MODELS_FILE, JSON.stringify({ updated: stamp, models }, null, 2)
 await writeFile(NEWS_FILE, JSON.stringify({ updated: stamp, items: news }, null, 2) + "\n");
 await writeFile(STATE_FILE, JSON.stringify(state) + "\n");
 console.log(`wrote ${models.length} models, ${news.length} news items (llm batches ok=${llmOk} fail=${llmFail})`);
-if (!NO_LLM && TOKEN && llmFail > 0 && llmOk === 0) process.exitCode = 0; // fail-soft: still deploy feed data

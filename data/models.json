@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:02:39.077Z",
+  "updated": "2026-12-02T00:07:54.618Z",
   "models": [
     {
       "id": "nemotron-4",
@@ -34,6 +34,126 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaGItYy1IcFg1c29RWFVkMjRpeHU0TXptbEVjSDdQMEk2d3VMaWpJd09iQ1BTR3hRM2h0WXZmNndwemkwOUVDSjJPUnJOQUcyVE1jY1I3aTlxUlBHdmptVVVrR3FJb2dvX0IzLVVZQkhPdlYwdTJ5TmkydjhISmwyVGNrRzU0alFrT3pQM2hXakZJUFk3SVhZVzJqaEt1cUJuREpIQnFNbTZhdw?oc=5",
           "source": "Superpower Daily",
           "date": "2026-12-01"
+        },
+        {
+          "title": "Nvidia previews Nemotron 4 open models, with Super due in early 2027 - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQYjZVM04xRDkyT3VrNnhyc2VNYTYyZGdqZ2hqQWNFSC1GTUlfY0VNeWNXVEhCS2dJLVhfUjFPMmpla0RNZ1BXQXdUZ0dVV2FSdm8tZk1OYnVQLWhyeUlrQjYzNWMyMnlhLUtmanlmc0NOTTBGLTZ0cGlzVlQwR0o4SnV2aDdSWVRVd1RjTXc1TjhQZw?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-23",
+      "last_seen": "2026-12-01",
+      "summary": "Google Nears Release of Flagship Gemini 4 AI Model",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "sources": [
+        {
+          "title": "Jefferies officially declares Google \"leading in the model race\": Gemini 4 Neon launched, cloud revenue doubles quarter-over-quarter, and a $400 price target is set to match. - 富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOWnFwR3VjRkNaVVM3R3ktMlN2cDA2VjkyRXZyd29XVF8wSmJyX3ZsYk5NdS1oY29TU19jczFMZk9YdFU2dmtIRkdqM3pBenBiT1JIVVR2a09wblNrOTdMLVplYnk2ajk5bjByVkVrY2lrUUlCdG1kVzZUeS01d25CSWRFcWJHaUVCYXF2a096VWd3aDV1UDBpSHJ1X0JTME1MNkh5eFRSOWQtdmZ0R2tJT1pR?oc=5",
+          "source": "富途牛牛",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Jefferies Officially Declares Google the Leader in the \"Model Race\": Gemini 4 Neon Launched, Cloud Revenue Doubles in a Single Quarter, and $400 Price Target Maintained - Moomoo",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOUjlBdFlBVUZGdFg3VWVoYUY2em0yalFPUjFVd0o5TjMyZ0FsUVFfekFfd3k4Ykw4TWdwOW05SmU2a21CVGJHSEY1QkpJdzd5ZlhhQUZnbkMyLW1nQ0pVUWtqcERYS0ZCWXZEM1VBOU53b2plR3Y5bFJMR3ZBS2hHRHg0Z3lxVEltQVc2azdicFlCQmNKNFlvbkpuSWFlWDhBbTlUUjdWWjJUMVNYR2c?oc=5",
+          "source": "Moomoo",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Quarterly Cloud Revenue Doubles as Gemini 4 Neon Launches; Google Shares Target $400 as Jefferies Ranks It First in the AI Model Race - www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQa2ZUX1lxNENoUE9fVWd4UlJsS0lld2hPdmtEMWk2ZnEtSnhzSFctUlgzcXBtODBkSTV6YzZ6TnBuYWt3VzFMUW9fMEtsSldZVFRGWnZRWWxLU3FYYk9FaVZTREdXdngtd0Z5aG5nT3dsb0E2RW4zc0M1azEwUU5CVw?oc=5",
+          "source": "www.tmgm.com",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Jefferies Says Google Leads the AI Model Race as Gemini 4 Neon Launches and Quarterly Cloud Revenue Doubles—Shares Target $400! - www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9TMTd6bFNGc0RFQW9hMXNCdUQ2aUtab01KVUZSeHpYeE1mREN5QVZkTzVoaWVDOFRRWUF1a05wVnRXUDlmdHN1eERVdjZCcTRiTk5IdXI4eC1ib0d3azdJV28tT0VBbXJ1cURDWjJkaDBseTNiR1pQSGlqN3c?oc=5",
+          "source": "www.tmgm.com",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "$400 Target for Google Shares: Jefferies Ranks Google Top in AI Model Race With Gemini 4 Neon Launch and Doubling of Quarterly Cloud Revenue! - www.tmgm.com",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1HWVcxLV9pNmR3Z2ZpQ19tMlg5VG9Yc2pZOC1UNkg5Z3ZBcENEVXRBcDJBVWhpX0gxajFjQlc3MHdzWnpyNXIwd04zdkxHV3BXdzZqeURWNGNCWEVJTkpTeXZCOGJwaGNqUTRoVWNkRk1tRmwtRmQ4eDRSU19zdw?oc=5",
+          "source": "www.tmgm.com",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Gemini 4 Release Date: Argon Leaves Antigravity - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TQkM4aGt5cldEWEQxZ2RiU0J2NDJLZjJISzFnQlZvdWVXMDBoUFlFbDA3SVFLRXlHNHo5cTU4SmpTcEY4R2tXeGtORUlRMmlrN2pOWENxMjBBUzhDemVQR01R?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Google's Unannounced Gemini 4 Oxygen Model Leaks in Arena With Big Visual Upgrades - Nokiapoweruser",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZm5NZEpyUlU0UFpaQVVTbG9jWVMzdGl4dFRwRExreTVFdUlLRTRUWmREakpFUmZWRGtSTHBoWUJsQWF1TlRDc0VmZjNqVXcxaXVwV20tT3dPei1NRHVKNzNTREhKT2ZCUEZaOVNVcGo5N0NUejlFREYwRFpuVFFaSQ?oc=5",
+          "source": "Nokiapoweruser",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Google’s Gemini 4 Neon extends its rapid run of model releases - The Rundown AI",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RTFd1OFVNYVZzUGJVeUlMUWJ6V3Y0VHl6VzU2djJJQm1LVXJGUFI5Z2licUF1blRIQUhqV0hmam5uSHRxc3Z5T294UXEwRnFSaFF2RVJTTHRnemNFVjZNNW15WlpaZVhfM0hF?oc=5",
+          "source": "The Rundown AI",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Gemini 4 Neon reportedly goes live in Google AI Studio after days of leaks - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Rml1MTh4OGhhWDVBcDktcXRMN21DalVFNGxZc18tYUNqQzQwNFAtaWt4VkY0MnVHZDJMbGVBSHM2ZW9ZOXAwSXF6NXRBSUNWY2M3N0VCMUU3V0NnMk95YThOcHJvZWE4MlE?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Google ships Gemini 4 Neon, its fourth new Gemini model in a month - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVVxNGhXMHpDTzgtNmc4dHRVdHhncWMzb0xLeVh1bXByRmhhZjl2LW5iN0l0TGpRY3lxMW9sVXdfYVJsQ0VvcU1oTk43U2x6VE9Wc3I5cVA0NzhpLWpOY3lGdzE3TS10cjQ1Y3JBblhCMENjSDFqX3lpRFZnenVaSWo5TW8xbEpnQWxwMmswVnNJY0ZK?oc=5",
+          "source": "The Decoder",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Introducing Gemini 4 Neon - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemJ2dmlaaUw0Vm9IWnV2N3JiaXg4a3BNcVVqZjEtNnlVTnExYzk0d2tzcEZ4SGhqY1MyQ0c5LVpYN2ZKdGJ6d1FTMmhWZ0J0VVJkcGhqOHk1eHB1SFA3M3NLNEdRZEhhbnNzekhRb2E1RnRVSjJFQmNRWC05ckI1NjlybWpvVzJUeWdwaURROFhOcmoySS03UllmRWJJMUk?oc=5",
+          "source": "blog.google",
+          "date": "2026-11-18"
+        },
+        {
+          "title": "Introducing Gemini 4 Neon",
+          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
+          "source": "Google DeepMind",
+          "date": "2026-11-18"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-5",
+      "name": "GPT-6.5",
+      "company": "OpenAI",
+      "status": "rumored",
+      "confidence": "low",
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-01",
+      "summary": "GPT-6.5 Nova coming soon? What Tibo's reset could signal",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "sources": [
+        {
+          "title": "GPT-6.5 Nova coming soon? What Tibo's reset could signal - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTS12Z0RCOTc5alFGS2VPSmtHcnFnWk94SnRTZXJRbjhyV0UtUFIwM25jTFZFMlJBSWNuckROVWlLZGQ5c2JtUHl6eVdJb0JmbWdLaXNMcDdtVWEwQ29sMng4ODlJRFZDTDJnaGNVMjlMam9qd2lBSmV4QXZVSV9pbVIxRXUwZw?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-01"
         }
       ]
     },
@@ -62,67 +182,13 @@
       ]
     },
     {
-      "id": "glm-5-5",
-      "name": "GLM-5.5",
-      "company": "Zhipu AI",
-      "status": "rumored",
-      "confidence": "medium",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "summary": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA)",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "sources": [
-        {
-          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWRVOF9yWlloWV9LRVlrYkhlTHNXaDJsZ3ZPZFlOOEdHbnZHR1I5am5keGZJY2pjZFEzWWJya1JBejVpTWFNbkFOUURqcjdiM0hkX3N0R0c1YVpNcDV0VDBSNEJUVHhuYVU0UHQxQlJpaTBXdnBfY0RZVWdyLXRPelpHUHNQUGRSVTN5aV9URl9hODJYbHV1dFZTV000bDVIZGRXZ0hnM2YwRVFLcWFYaFdTb1RfMUszWkVLUUlFNjFvUXYwY1liZlgyWFFVOUN6VkgyZWR4dWU4cTcwQ0NfXzlkQXkydw?oc=5",
-          "source": "TradingView",
-          "date": "2026-11-26"
-        }
-      ]
-    },
-    {
-      "id": "gemini-5",
-      "name": "Gemini 5",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-25",
-      "last_seen": "2026-11-25",
-      "summary": "Google Gemini 5 Release Date: What We Know So Far",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "sources": [
-        {
-          "title": "Google Gemini 5 Release Date: What We Know So Far - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
-          "source": "Fello AI",
-          "date": "2026-11-25"
-        }
-      ]
-    },
-    {
       "id": "gpt-6",
       "name": "GPT-6",
       "company": "OpenAI",
       "status": "released",
       "confidence": null,
       "first_seen": "2026-09-03",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-11-30",
       "summary": "Safety overview: GPT-6 Astra",
       "specs": {
         "params": null,
@@ -131,6 +197,12 @@
         "open_weights": null
       },
       "sources": [
+        {
+          "title": "OpenAI Launches GPT-6 Astra: A Major Leap in Computer Control and Cybersecurity - آي-فون إسلام",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZktIcXVsbzNJbVEyTVAzYlZwV1lPZXB4Y25yQVJLOEFiWFEzbW1hTlFhbXpYWmREOGR5UEJfMGFIOG1wMGxHbENTM19NWlRQM05uQXB3d2xqa1oxNnNQNVRKcVF5WE9qTkhwOUZGM09ZcFlvVV8yVEhCTThLcjd3amQ2OEhPMGNPSEdzb2VYeHF5S2ZxbmVXNEl6TjVYOXdLMElvS2JwTGEwX3ZZRDB3SkhWdWx2ZFRVSWpiVWU3UkhYYWo0cEFjcQ?oc=5",
+          "source": "آي-فون إسلام",
+          "date": "2026-11-30"
+        },
         {
           "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
           "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
@@ -196,12 +268,84 @@
           "url": "https://openai.com/index/practical-guide-building-gpt-6",
           "source": "OpenAI",
           "date": "2026-10-02"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3-7-flash",
+      "name": "Gemini 3.7 Flash",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-11-30",
+      "summary": "Google Launches Gemini 3.7 Flash: Super-Fast Coding and Half the Price - آي-فون إسلام",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "sources": [
+        {
+          "title": "Google Launches Gemini 3.7 Flash: Super-Fast Coding and Half the Price - آي-فون إسلام",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTVoWExpWFNWOG9GLWJyc1hzNnFiX3hpNGU3OGhLbDI4djlHaWdjYTNESF9tV0c0YllGbFJ0ajdRbXdtTkFwVU5aNEJNZ3FwMU5KWUFTZnRSUXp6d1pGTXlELVlBTzk2ZElFNjJuUVZKZWtPYk04RnVlZnFZR1lnUlg0aUFaNVZYbzJSUzU1ZkpTaGhRVzRJNXhJeVFDb1pkNVlmSE1DNVJvOGlRYmthd0U0eHlyYlNxQ1pBNg?oc=5",
+          "source": "آي-فون إسلام",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    {
+      "id": "glm-5-5",
+      "name": "GLM-5.5",
+      "company": "Zhipu AI",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-11-26",
+      "summary": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA)",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "sources": [
+        {
+          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
+          "source": "Seeking Alpha",
+          "date": "2026-11-26"
         },
         {
-          "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-          "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-          "source": "OpenAI",
-          "date": "2026-09-28"
+          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWRVOF9yWlloWV9LRVlrYkhlTHNXaDJsZ3ZPZFlOOEdHbnZHR1I5am5keGZJY2pjZFEzWWJya1JBejVpTWFNbkFOUURqcjdiM0hkX3N0R0c1YVpNcDV0VDBSNEJUVHhuYVU0UHQxQlJpaTBXdnBfY0RZVWdyLXRPelpHUHNQUGRSVTN5aV9URl9hODJYbHV1dFZTV000bDVIZGRXZ0hnM2YwRVFLcWFYaFdTb1RfMUszWkVLUUlFNjFvUXYwY1liZlgyWFFVOUN6VkgyZWR4dWU4cTcwQ0NfXzlkQXkydw?oc=5",
+          "source": "TradingView",
+          "date": "2026-11-26"
+        }
+      ]
+    },
+    {
+      "id": "gemini-5",
+      "name": "Gemini 5",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-25",
+      "last_seen": "2026-11-25",
+      "summary": "Google Gemini 5 Release Date: What We Know So Far",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "sources": [
+        {
+          "title": "Google Gemini 5 Release Date: What We Know So Far - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFByR0hiYkpFcWsyUDd0dEhidzlxSVRvRjFEYWgyWUZIM1lrWnZMTzdrVUFrNTZ4TDc0QnZfbGU1RzhRcGs?oc=5",
+          "source": "Fello AI",
+          "date": "2026-11-25"
         }
       ]
     },
@@ -250,96 +394,6 @@
           "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPZFdKOG5tbVJQbG43cVFoU24zS2JzMF9hVlh6MFBRZDJ1bzQ4QnAtdFVlQ0pZNHVIOVdPaXUxaUVQeDltTEU4QnNLcGpLdmNhdkR6R3A4a0xRaFBUYU05NTlMUjVtMnJqdU5qS2NzcUlQZGViSVZDZExyUE91YTJEVHB2b3dtWGhiWmN2VFBzV3ZEUm5QcjdqTFpkdDZfTXhQaWpoYg?oc=5",
           "source": "Crypto Briefing",
           "date": "2026-11-20"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4",
-      "name": "Gemini 4",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-11-19",
-      "summary": "Google Nears Release of Flagship Gemini 4 AI Model",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "sources": [
-        {
-          "title": "Google’s Gemini 4 Neon extends its rapid run of model releases - The Rundown AI",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1RTFd1OFVNYVZzUGJVeUlMUWJ6V3Y0VHl6VzU2djJJQm1LVXJGUFI5Z2licUF1blRIQUhqV0hmam5uSHRxc3Z5T294UXEwRnFSaFF2RVJTTHRnemNFVjZNNW15WlpaZVhfM0hF?oc=5",
-          "source": "The Rundown AI",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "Gemini 4 Neon reportedly goes live in Google AI Studio after days of leaks - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB0Rml1MTh4OGhhWDVBcDktcXRMN21DalVFNGxZc18tYUNqQzQwNFAtaWt4VkY0MnVHZDJMbGVBSHM2ZW9ZOXAwSXF6NXRBSUNWY2M3N0VCMUU3V0NnMk95YThOcHJvZWE4MlE?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-11-18"
-        },
-        {
-          "title": "Google ships Gemini 4 Neon, its fourth new Gemini model in a month - The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPdVVxNGhXMHpDTzgtNmc4dHRVdHhncWMzb0xLeVh1bXByRmhhZjl2LW5iN0l0TGpRY3lxMW9sVXdfYVJsQ0VvcU1oTk43U2x6VE9Wc3I5cVA0NzhpLWpOY3lGdzE3TS10cjQ1Y3JBblhCMENjSDFqX3lpRFZnenVaSWo5TW8xbEpnQWxwMmswVnNJY0ZK?oc=5",
-          "source": "The Decoder",
-          "date": "2026-11-18"
-        },
-        {
-          "title": "Introducing Gemini 4 Neon - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNemJ2dmlaaUw0Vm9IWnV2N3JiaXg4a3BNcVVqZjEtNnlVTnExYzk0d2tzcEZ4SGhqY1MyQ0c5LVpYN2ZKdGJ6d1FTMmhWZ0J0VVJkcGhqOHk1eHB1SFA3M3NLNEdRZEhhbnNzekhRb2E1RnRVSjJFQmNRWC05ckI1NjlybWpvVzJUeWdwaURROFhOcmoySS03UllmRWJJMUk?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-18"
-        },
-        {
-          "title": "Introducing Gemini 4 Neon",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-neon/",
-          "source": "Google DeepMind",
-          "date": "2026-11-18"
-        },
-        {
-          "title": "Google unveils Gemini 4 Hydrogen, its new AI model built for speed - Mashable",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rSnBnR3JraDZDTEZpRUVKcG5uRmk0NFk4b2l6UTJid0VBY0E4NDk5M3h0U2hkbXNtcTVvdVdIeTNBQ29GV2pnSTVYRzRIUXNYTnNjaGRfNG9ETlVTN1NnU1NLdVBkNGZTaEQ4SDBqUjZJcGRr?oc=5",
-          "source": "Mashable",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnlqelBIT1ZXblFBa25zdHlXalhPR2Z2b2xLZ2lmeEtFbUFXS3Mya3FtU0tyeGJrOXpHVEJOdFpDVUZSUTVOUHA0WjRiakw2a2hIRzc3ZHBfM3pDT3dKTDdfMExNQ2FnU1NWSHI3UGpXX2lVSEUxeVYwb2FfNE5vRGJnMjhWSzU5WkFrdmtOdW5Fb0lja1dFN3JUMkQ5R01JRXhNUA?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Google releases Gemini 4 Hydrogen, a lower-cost model said to outscore Argon - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUENUR2xQX0UtblEyaW1hS3hGaEFTMnVadmo0MlZVVGd3NS1idGpGZGx4V3hCUHhfMGhtMzhOWHZCTGxIa3NXMHBNUG5TOWNPRlNfbWpabVVsREh5NVN3MklYWjZTbmZ3WWczQmZOUmtTSlhnMkluV1JTNGJjOWZfSkgwcldPNTVicGt3c0l3bXQ4NGpaMEVEMzc2WWF1anJNcDV0VEtlc2JCQXBJeXdvSTdn?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWJnSDNidWM0SVJfeVVCbDJXelYxX0pRejVJakk1dEVTSzAzd1BoODdSU3FkeG5tZ2xhVnE2M2ZOMmVGUzFEMFIzNzNJOW15WWRfNXBDM3pUZGxXQmo5SmQwcW5OVG91eDZNSjBTNlY2QVdpOXE1MDl6TldJSVFJSGpxc1ZtZzJZaHpreS1xeVVsN0FrZklFS1JOOA?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen",
-          "url": "https://blog.google/products-and-platforms/products/search/gemini-4-hydrogen-search-upgrade/",
-          "source": "Google AI Blog",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Introducing Gemini 4 Hydrogen",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/",
-          "source": "Google DeepMind",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Gemini 4 Carbon is now available - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFFDTTNsamEzRWp6RmVZemczQjAwQTlCMGhneldpY0gwUnpsS1JQY3o4NnZiSDd3bm56ZkZfM1lEZ1Y1WFN1MUNoTjV3cGNMOHdPc1NfcEhtbVNyMVlTdVpFYjlEZjczN29BUzdOdl9rUDhkNVZHY3ZIUjd1b0lOSEVhN3dMcWgxaVprSDAySnpIZWItVjhRcUg4c3NhbjBmRmh1dw?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-10"
         }
       ]
     },
