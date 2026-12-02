@@ -135,14 +135,17 @@ button.chip { cursor: pointer; color: var(--ink); }
 .chip.release { color: var(--released); background: var(--released-bg); }
 .chip.announcement { color: var(--announced); background: var(--announced-bg); }
 
-/* ---------- benchmarks ---------- */
-.bench-intro { color: var(--muted); max-width: 62ch; margin: 22px 4px 0; }
-.bench-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 12px; }
-.bench a { display: flex; flex-direction: column; gap: 6px; height: 100%; text-decoration: none; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 18px; }
-.bench a:hover { border-color: var(--accent); }
-.bench h3 { font: 700 19px/1.2 var(--display); margin: 0; letter-spacing: -.01em; }
-.bench p { margin: 0; font-size: 15px; color: var(--muted); flex: 1; }
-.bench .go { font-size: 14px; font-weight: 600; color: var(--accent); }
+/* ---------- benchmark meters ---------- */
+.meters { display: flex; flex-wrap: wrap; gap: 6px 18px; margin-top: 10px; }
+.meter { display: grid; grid-template-columns: auto auto; justify-content: start; column-gap: 6px; row-gap: 3px; min-width: 96px; }
+.meter-label { font-size: 13px; color: var(--muted); }
+.meter-value { font-size: 13px; font-weight: 600; }
+.meter-track { grid-column: 1 / -1; height: 4px; border-radius: 2px; background: var(--sunken); overflow: hidden; }
+.meter-track span { display: block; height: 100%; border-radius: 2px; background: var(--accent); }
+.scores li { display: block; }
+.scores b { margin-left: 4px; }
+.scores .src { margin-top: 1px; }
+.credit { font-size: 13px; color: var(--muted); margin: 10px 0 0; }
 
 .empty { text-align: center; color: var(--muted); padding: 56px 0; }
 .foot { color: var(--muted); font-size: 14px; padding-top: 40px; padding-bottom: 40px; max-width: 1040px; }

@@ -30,6 +30,17 @@ jobs:
         if: github.event_name != 'push'
         run: npm ci
 
+      - name: Download benchmark scores from Epoch AI
+        if: github.event_name != 'push'
+        run: |
+          mkdir -p "$RUNNER_TEMP/epoch"
+          if curl -fsSL --retry 2 -o "$RUNNER_TEMP/epoch.zip" https://epoch.ai/data/benchmark_data.zip \
+             && unzip -q -o "$RUNNER_TEMP/epoch.zip" -d "$RUNNER_TEMP/epoch"; then
+            echo "EPOCH_DIR=$RUNNER_TEMP/epoch" >> "$GITHUB_ENV"
+          else
+            echo "::warning::Epoch AI download failed; keeping previous scores"
+          fi
+
       - name: Fetch news and extract models
         if: github.event_name != 'push'
         env:

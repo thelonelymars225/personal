@@ -40,7 +40,6 @@
       <nav class="tabs" role="tablist">
         <button role="tab" data-tab="models" aria-selected="true">Models <span id="count-models"></span></button>
         <button role="tab" data-tab="news" aria-selected="false">News <span id="count-news"></span></button>
-        <button role="tab" data-tab="benchmarks" aria-selected="false">Benchmarks</button>
       </nav>
       <div class="controls" id="controls">
         <input id="q" type="search" placeholder="Search a model or company" autocomplete="off" aria-label="Search">
@@ -58,6 +57,7 @@
         </div>
         <select id="sort" aria-label="Sort models">
           <option value="new">Newest first</option>
+          <option value="score">Best scores</option>
           <option value="coverage">Most covered</option>
           <option value="name">A to Z</option>
         </select>
@@ -68,12 +68,11 @@
   <main class="wrap">
     <section id="models"></section>
     <section id="news" hidden></section>
-    <section id="benchmarks" hidden></section>
     <p id="empty" class="empty" hidden></p>
   </main>
 
   <footer class="wrap foot">
-    Updates itself every 6 hours from public news feeds. An AI reads the headlines, so check the linked sources before trusting a detail, most of all for rumors.
+    Updates itself every 6 hours from public news feeds. An AI reads the headlines, so check the linked sources before trusting a detail, most of all for rumors. Benchmark scores come from <a href="https://epoch.ai/benchmarks">Epoch AI</a> (CC BY 4.0).
   </footer>
 
   <script src="app.js"></script>

@@ -7,6 +7,7 @@ import Anthropic from "@anthropic-ai/sdk";
 import { betaZodOutputFormat } from "@anthropic-ai/sdk/helpers/beta/zod";
 import { z } from "zod";
 import { extract } from "./extract.mjs";
+import { loadEpochScores } from "./epoch.mjs";
 
 const WINDOW_DAYS = 90;
 const DAY = 86400000;
@@ -325,6 +326,23 @@ if (llmOk > 0) for (const [id, m] of modelMap) if (m.by !== "claude") modelMap.d
 const leftover = llmOk > 0 ? [] : todo.filter((it) => !state.processed[normUrl(it.url)]);
 if (leftover.length) console.log(`rule-based extraction for ${leftover.length} items`);
 for (const item of leftover) applyRules(item);
+
+// ---------- benchmark scores (Epoch AI) ----------
+// Recomputed every run so scores follow Epoch's updates. If the download
+// failed, models keep the scores from the previous run.
+if (process.env.EPOCH_DIR) {
+  try {
+    const epoch = await loadEpochScores(process.env.EPOCH_DIR);
+    let matched = 0;
+    for (const m of modelMap.values()) {
+      const s = epoch.get(m.id) || epoch.get(`${m.id}-0`); // e.g. "Mistral Large 4" is "mistral-large-4.0" there
+      if (s) { m.scores = s; matched++; } else delete m.scores;
+    }
+    console.log(`epoch scores: ${matched} models matched`);
+  } catch (e) {
+    console.warn(`epoch scores skipped: ${e.message}`);
+  }
+}
 
 // ---------- prune to window & write ----------
 const cutoffDay = new Date(CUTOFF).toISOString().slice(0, 10);

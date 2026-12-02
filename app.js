@@ -1,28 +1,27 @@
 const DAY = 86400000;
 const WINDOW = 90;
 
-// Leaderboards worth checking when a new model lands. `match` links scores found in the news to them.
-const BENCHMARKS = [
-  { group: "Overall", name: "LMArena", url: "https://lmarena.ai/leaderboard", match: /\b(lm)?arena\b|\belo\b/i,
-    what: "People compare two anonymous models side by side and vote. The ranking shows which models people prefer in practice." },
-  { group: "Overall", name: "Artificial Analysis", url: "https://artificialanalysis.ai/leaderboards/models", match: /artificial analysis|intelligence index/i,
-    what: "One table for quality, speed and price across most models. Good for a quick comparison of a new release." },
-  { group: "Overall", name: "LiveBench", url: "https://livebench.ai/", match: /livebench/i,
-    what: "Questions are replaced regularly, so models can't score well by having seen the answers in training." },
-  { group: "Coding", name: "SWE-bench", url: "https://www.swebench.com/", match: /swe-?bench/i,
-    what: "The model has to fix real issues from open-source GitHub projects. The standard coding benchmark." },
-  { group: "Coding", name: "Terminal-Bench", url: "https://www.tbench.ai/", match: /terminal-?bench/i,
-    what: "Tasks done in a command line, start to finish: building, debugging, setting up systems." },
-  { group: "Coding", name: "Aider Polyglot", url: "https://aider.chat/docs/leaderboards/", match: /aider|polyglot/i,
-    what: "Hard coding exercises in six programming languages, testing whether a model can edit code correctly." },
-  { group: "Reasoning", name: "ARC-AGI", url: "https://arcprize.org/leaderboard", match: /arc-?agi/i,
-    what: "Visual puzzles that are easy for people and need reasoning the model can't memorise. Also shows cost per task." },
-  { group: "Reasoning", name: "Humanity's Last Exam", url: "https://lastexam.ai/", match: /humanity'?s last exam|\bHLE\b/i,
-    what: "Thousands of expert-written questions across many fields, built to be hard for current models." },
-  { group: "Reasoning", name: "FrontierMath", url: "https://epoch.ai/frontiermath", match: /frontier ?math/i,
-    what: "Original research-level maths problems that take specialists hours or days to solve." },
-  { group: "Agents", name: "METR time horizons", url: "https://metr.org/time-horizons/", match: /\bMETR\b|time horizon/i,
-    what: "How long a task a model can finish on its own, measured by how long the task takes a skilled person." },
+// The four benchmarks shown on each card. Scores come from Epoch AI's public data.
+const MAIN = [
+  { key: "gpqa", name: "GPQA Diamond", area: "Science", url: "https://epoch.ai/benchmarks/gpqa-diamond",
+    what: "PhD-level science questions in biology, chemistry and physics." },
+  { key: "arc2", name: "ARC-AGI-2", area: "Reasoning", url: "https://arcprize.org/leaderboard",
+    what: "Visual puzzles that are easy for people and can't be memorised." },
+  { key: "fmath", name: "FrontierMath", area: "Math", url: "https://epoch.ai/frontiermath",
+    what: "Research-level math problems that take experts hours to solve (tiers 1 to 3)." },
+  { key: "cursor", name: "CursorBench", area: "Coding", url: "https://cursor.com/cursorbench",
+    what: "Real coding tasks from developers using the Cursor editor." },
+];
+
+// Leaderboard links for other scores the news mentions.
+const LEADERBOARDS = [
+  { url: "https://www.swebench.com/", match: /swe-?bench/i },
+  { url: "https://www.tbench.ai/", match: /terminal-?bench/i },
+  { url: "https://lastexam.ai/", match: /humanity'?s last exam|\bHLE\b/i },
+  { url: "https://lmarena.ai/leaderboard", match: /\b(lm)?arena\b/i },
+  { url: "https://livebench.ai/", match: /livebench/i },
+  { url: "https://metr.org/time-horizons/", match: /\bMETR\b|time horizon/i },
+  ...MAIN.map((b) => ({ url: b.url, match: new RegExp(b.name.replace("-", "-?"), "i") })),
 ];
 
 const state = { tab: "models", q: "", status: "all", company: "", days: WINDOW, sort: "new", open: new Set() };
@@ -63,8 +62,7 @@ async function load() {
   const companies = [...new Set(MODELS.map((x) => x.company).filter((x) => x && x !== "Unknown"))].sort((a, b) => a.localeCompare(b));
   $("#company").insertAdjacentHTML("beforeend", companies.map((x) => `<option>${esc(x)}</option>`).join(""));
   const hash = location.hash.slice(1);
-  if (["news", "benchmarks"].includes(hash)) state.tab = hash;
-  renderBenchmarks();
+  if (hash === "news") state.tab = hash;
   render();
   const sc = $("#chart-scroll");
   sc.scrollLeft = sc.scrollWidth;
@@ -79,7 +77,8 @@ const passes = (m, ignoreStatus) =>
 
 function visibleModels() {
   const list = MODELS.filter((m) => passes(m));
-  if (state.sort === "coverage") list.sort((a, b) => b.sources.length - a.sources.length);
+  if (state.sort === "score") list.sort((a, b) => avgScore(b) - avgScore(a) || b.last_seen.localeCompare(a.last_seen));
+  else if (state.sort === "coverage") list.sort((a, b) => b.sources.length - a.sources.length);
   else if (state.sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
   else list.sort((a, b) => b.last_seen.localeCompare(a.last_seen));
   return list;
@@ -122,14 +121,39 @@ function fact(label, v) {
   return `<dt>${label}</dt><dd>${v == null || v === "" ? '<span class="unknown">Not reported</span>' : esc(v)}</dd>`;
 }
 
-function scoreList(m) {
-  if (!m.benchmarks?.length) return "";
-  return `<h3>Benchmark scores reported</h3><ul class="scores">${m.benchmarks.map((b) => {
-    const known = BENCHMARKS.find((k) => k.match.test(b.name));
-    const name = known ? `<a href="${esc(known.url)}" target="_blank" rel="noopener noreferrer">${esc(b.name)}</a>` : esc(b.name);
-    const src = b.url ? ` <a class="src" style="display:inline" href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener noreferrer">source</a>` : "";
-    return `<li>${name}: <b>${esc(b.score)}</b>${src}</li>`;
-  }).join("")}</ul>`;
+const pct = (x) => `${(x * 100).toFixed(x >= 0.995 ? 0 : 1)}%`;
+const avgScore = (m) => {
+  const v = MAIN.map((b) => m.scores?.[b.key]?.score).filter((x) => x != null);
+  return v.length ? v.reduce((a, b) => a + b, 0) / v.length : -1;
+};
+
+// Compact meters shown in the row itself, only for benchmarks the model has a score on.
+function meters(m) {
+  const have = MAIN.filter((b) => m.scores?.[b.key]);
+  if (!have.length) return "";
+  return `<span class="meters">${have.map((b) => {
+    const v = m.scores[b.key].score;
+    return `<span class="meter" title="${esc(b.name)}: ${esc(b.what)}"><span class="meter-label">${esc(b.area)}</span><span class="meter-value">${pct(v)}</span><span class="meter-track"><span style="width:${Math.min(100, v * 100).toFixed(1)}%"></span></span></span>`;
+  }).join("")}</span>`;
+}
+
+function scoreDetails(m) {
+  const main = MAIN.filter((b) => m.scores?.[b.key]);
+  const extra = m.benchmarks || [];
+  if (!main.length && !extra.length) return "";
+  const mainRows = main.map((b) => {
+    const s = m.scores[b.key];
+    const effort = s.effort && s.effort !== "unknown" ? `, ${s.effort} effort` : "";
+    return `<li><a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">${esc(b.name)}</a> <b>${pct(s.score)}</b><span class="src">${esc(b.what)} Best run${esc(effort)}.</span></li>`;
+  });
+  const extraRows = extra.map((b) => {
+    const lb = LEADERBOARDS.find((k) => k.match.test(b.name));
+    const name = lb ? `<a href="${esc(lb.url)}" target="_blank" rel="noopener noreferrer">${esc(b.name)}</a>` : esc(b.name);
+    const src = b.url ? `<a href="${esc(safeUrl(b.url))}" target="_blank" rel="noopener noreferrer">the article</a>` : "the news";
+    return `<li>${name} <b>${esc(b.score)}</b><span class="src">As reported in ${src}.</span></li>`;
+  });
+  return `<h3>Benchmark scores</h3><ul class="scores">${[...mainRows, ...extraRows].join("")}</ul>
+    ${main.length ? `<p class="credit">Scores from <a href="https://epoch.ai/benchmarks" target="_blank" rel="noopener noreferrer">Epoch AI</a>, CC BY 4.0.</p>` : ""}`;
 }
 
 function modelRow(m) {
@@ -141,7 +165,7 @@ function modelRow(m) {
     <button class="model-head" aria-expanded="${open}" data-id="${esc(m.id)}">
       <i class="mark ${esc(m.status)}"></i>
       <span><span class="name">${esc(m.name)}</span><span class="company">${esc(company)}</span></span>
-      <span class="summary">${esc(m.summary)}</span>
+      <span class="summary">${esc(m.summary)}${meters(m)}</span>
       <span class="when"><span class="status ${esc(m.status)}">${esc(status)}</span>${fmtDay(m.last_seen)}</span>
     </button>
     <div class="model-body">
@@ -152,7 +176,7 @@ function modelRow(m) {
           ${fact("Works with", s.modalities)}${fact("Open weights", s.open_weights)}
           <dt>First seen</dt><dd>${fmtDay(m.first_seen)}</dd>
         </dl>
-        ${scoreList(m)}
+        ${scoreDetails(m)}
       </div>
       <div>
         <h3>${m.sources.length} source${m.sources.length === 1 ? "" : "s"}</h3>
@@ -189,15 +213,6 @@ function newsRow(n) {
   </div>`;
 }
 
-// ---------- benchmarks ----------
-function renderBenchmarks() {
-  $("#benchmarks").innerHTML =
-    `<p class="bench-intro">Ten leaderboards that people check when a new model comes out. Each one opens the live ranking on the benchmark's own site.</p>` +
-    grouped(BENCHMARKS, (b) => b.group, (b) => `<div class="bench"><a href="${esc(b.url)}" target="_blank" rel="noopener noreferrer">
-      <h3>${esc(b.name)}</h3><p>${esc(b.what)}</p><span class="go">Open the leaderboard</span></a></div>`)
-      .replaceAll('class="list"', 'class="bench-grid"');
-}
-
 function render() {
   const models = visibleModels();
   const news = visibleNews();
@@ -212,14 +227,12 @@ function render() {
   renderTimeline();
 
   const tab = state.tab;
-  $("#controls").hidden = tab === "benchmarks";
   $("#sort").hidden = tab !== "models";
-  $("#benchmarks").hidden = tab !== "benchmarks";
   $("#models").hidden = tab !== "models" || !models.length;
   $("#news").hidden = tab !== "news" || !news.length;
   if (tab === "models") $("#models").innerHTML = grouped(models, (m) => (state.sort === "new" ? ageGroup(m.last_seen) : ""), modelRow);
   if (tab === "news") $("#news").innerHTML = grouped(news, (n) => fmtDay(n.date), newsRow);
-  const count = tab === "models" ? models.length : tab === "news" ? news.length : 1;
+  const count = tab === "models" ? models.length : news.length;
   $("#empty").hidden = count > 0;
   $("#empty").textContent = MODELS.length || NEWS.length
     ? "Nothing matches. Clear the search or widen the filters."
