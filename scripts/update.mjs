@@ -195,7 +195,7 @@ function applyRules(item) {
   const k = normUrl(item.url);
   const r = extract(item);
   if (!r.relevant) { newsByUrl.delete(k); return; }
-  const ids = r.models.map((c) => mergeModel(c, item)).filter(Boolean);
+  const ids = r.models.map((c) => mergeModel(c, item, "rules")).filter(Boolean);
   for (const name of r.mentions) if (modelMap.has(slug(name))) ids.push(slug(name));
   newsByUrl.set(k, { ...item, tags: r.tags, models: [...new Set(ids)] });
 }
@@ -204,19 +204,23 @@ function applyRules(item) {
 const RANK = { rumored: 0, announced: 1, released: 2 };
 const modelMap = new Map(modelsDoc.models.map((m) => [m.id, m]));
 
-function mergeModel(c, item) {
+// `by` records who created the entry. Rule-based entries are replaced, not
+// merged into, once Claude reports on the same model (their status may be wrong).
+function mergeModel(c, item, by) {
   if (!c?.name || !(c.status in RANK)) return;
   const id = slug(c.name);
   if (!id) return;
   const day = item.date.slice(0, 10);
   const source = { title: item.title, url: item.url, source: item.source, date: day };
   let m = modelMap.get(id);
+  if (m && m.by !== "claude" && by === "claude") m = null;
   if (!m) {
     m = {
       id, name: c.name, company: c.company || "Unknown", status: c.status,
       confidence: c.status === "rumored" ? c.confidence || "low" : null,
       first_seen: day, last_seen: day, summary: c.summary || "",
       specs: { params: null, context: null, modalities: null, open_weights: null },
+      by,
       sources: [],
     };
     modelMap.set(id, m);
@@ -290,7 +294,7 @@ if (!NO_LLM) {
         const k = normUrl(item.url);
         state.processed[k] = item.date;
         if (!r.relevant) { newsByUrl.delete(k); continue; }
-        const ids = (r.models || []).map((c) => mergeModel(c, item)).filter(Boolean);
+        const ids = (r.models || []).map((c) => mergeModel(c, item, "claude")).filter(Boolean);
         newsByUrl.set(k, { ...item, tags: r.tags || [], models: [...new Set(ids)] });
       }
       llmOk++;
@@ -306,7 +310,9 @@ if (!NO_LLM) {
 }
 // Anything Claude didn't get to (no key, errors, or over the per-run cap)
 // still gets rule-based extraction so the site keeps updating.
-const leftover = todo.filter((it) => !state.processed[normUrl(it.url)]);
+// Once Claude is working, drop entries that only the rules produced.
+if (llmOk > 0) for (const [id, m] of modelMap) if (m.by !== "claude") modelMap.delete(id);
+const leftover = llmOk > 0 ? [] : todo.filter((it) => !state.processed[normUrl(it.url)]);
 if (leftover.length) console.log(`rule-based extraction for ${leftover.length} items`);
 for (const item of leftover) applyRules(item);
 

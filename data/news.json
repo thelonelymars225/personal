@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:07:54.618Z",
+  "updated": "2026-12-02T00:10:34.947Z",
   "items": [
     {
       "title": "Nemotron 4 vs Qwen 4 Max: The Missing Price, Compared - OrcaRouter",
@@ -245,6 +245,17 @@
       ]
     },
     {
+      "title": "Step 5 vs Grok 4.8: Why the Callable Grok Still Loses - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMFRsU1hnMkIzSmdQNkplQ1g5MmJJeXZidk1wSllWMVgxckhzTzFPcUVNVzVOSGRYejgxdEUydkNXeTBfaEtwbGZHdVNDS1phVVRBY0Y2WE5RTXFJSGc?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-01T07:15:07.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMFRsU1hnMkIzSmdQNkplQ1g5MmJJeXZidk1wSllWMVgxckhzTzFPcUVNVzVOSGRYejgxdEUydkNXeTBfaEtwbGZHdVNDS1phVVRBY0Y2WE5RTXFJSGc?oc=5\" target=\"_blank\">",
+      "tags": [],
+      "models": [
+        "grok-4-8"
+      ]
+    },
+    {
       "title": "Gemini 4 Hydrogen: How to enable automatic model selection and choose Low, Medium, or High thinking levels. - Vietnam.vn",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMF8zSldyZDl3d1NhLTgzTUhYN2RLOXhQSUNlSkdOY0hJNTlZcnRXWDNEOTBXSWt6WUw2SmMzZFR3V2RlZzhvdW1ZLThva2dmYnV1T192ZkJUVW5femJBbC1ZU1pHOW5BNVRmNTB2bFMwTndxQmp2N2pBX3FUN2xpUTVuUUZjZjFlVnFHZGgtWWFNTzBSN1VNTzVlU3pEMFV2dGlEQm1lSUZjQ3RJNlg1NnhR?oc=5",
       "source": "Vietnam.vn",
@@ -466,6 +477,17 @@
       ]
     },
     {
+      "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8 - NextBigFuture.com",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXRpU0VNcno2OHNyb19sWjNaUXlSSi1wX2xEU1R3VnZ1a2xJM0NvM3pNandPeGQyaE81aGt0LWxVMW9WSGRXbTJtT0tkLXJGdmt3RS1wUTJzZzN0T0laYlJjeldKODJibnBOSVJDOXZRYWN6NmZ2T1pIa2xNV2NNYlVha21ZM1VUaVVLNUFyaXRJVjRiOVdOVnFIRVp3dw?oc=5",
+      "source": "NextBigFuture.com",
+      "date": "2026-11-30T10:30:32.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNTXRpU0VNcno2OHNyb19sWjNaUXlSSi1wX2xEU1R3VnZ1a2xJM0NvM3pNandPeGQyaE81aGt0LWxVMW9WSGRXbTJtT0tkLXJGdmt3RS1wUTJzZzN0T0laYlJjeldKODJibnBOSVJDOX",
+      "tags": [],
+      "models": [
+        "grok-4-8"
+      ]
+    },
+    {
       "title": "Belfort's Bel-0 runs Llama 3.1 on encrypted prompts at 2 tokens a second - MLQ.ai",
       "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQaFlCOXBteEdSTWdsaUNvZWg5TzlnX3IxT3NkYUMxalZrdGhKZlgzTVFaV1YxMEVHcF9DaGZNUklxUlB1cHY1ZEFLZDJXLVRXRHBZMGZVZXJlWjllT1FhTDEtYU9UQlpzYXdoTlVoX2NRSnR6Vy1TaTYwa1FRX3I2UTVYeEp2emFQeTVxbEQzTVUtOVByYlE?oc=5",
       "source": "MLQ.ai",
@@ -579,6 +601,15 @@
       "models": [
         "gpt-6-2"
       ]
+    },
+    {
+      "title": "Verre-26B-A3B vs Qwen 3.6 35B A3B: Which One Fits You - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBnb0VQMVExTG1kQXpnaTVKVVZfM1hJVnVlUl9vSUdQTkQxVkt2VS0zSl9oUDVtRy1rdld6bVI5QTJ2Z0JBWkNVRldjS0xfdFB5anA4cTZ6R2QzdVd0NGtvS1RFOTdqZ25mczhiakNoNHVBeUc3RXZCZEstZEQ?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-11-29T22:40:38.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifEFVX3lxTFBnb0VQMVExTG1kQXpnaTVKVVZfM1hJVnVlUl9vSUdQTkQxVkt2VS0zSl9oUDVtRy1rdld6bVI5QTJ2Z0JBWkNVRldjS0xfdFB5anA4cTZ6R2QzdVd0NGtvS1RFOTdqZ25mczhiakNoNH",
+      "tags": [],
+      "models": []
     },
     {
       "title": "Best Free AI for Coding in 2026: DeepSeek V4 Pro, Qwen 3.6 & Kimi K2.6 Tested - Fello AI",
