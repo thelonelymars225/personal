@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-02T00:40:51.154Z",
+  "updated": "2026-12-02T00:55:48.921Z",
   "items": [
+    {
+      "title": "Amazon Releases Open Model Ergo, Matches Top Chinese Models On Some Benchmarks - OfficeChai",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2NzejVGX0REeV9kdkE4ZHVySENmMVhQOUZZeVhUNDBDWUk4QnR3M1FQOWhoZ1U1VDQ2QWJZZ1g3OGlpZVJzLWRjU3VseThINDlJYVB1bHR1MlU1dFc3aVUwZUtMNnd3M2J3N2xCM1JmcThERzZoVlM5SUdJY3JlYk96Nm1LWC1NUGt4Q2VGem84NEZaRkIwNU5QZHN6c2dDbExkbjdVbw?oc=5",
+      "source": "OfficeChai",
+      "date": "2026-12-02T00:48:37.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2NzejVGX0REeV9kdkE4ZHVySENmMVhQOUZZeVhUNDBDWUk4QnR3M1FQOWhoZ1U1VDQ2QWJZZ1g3OGlpZVJzLWRjU3VseThINDlJYVB1bHR1MlU1dFc3aVUwZUtMNnd3M2J3N2xCM1",
+      "tags": [
+        "release",
+        "open-weights",
+        "benchmark"
+      ],
+      "models": [
+        "ergo"
+      ]
+    },
     {
       "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXcza3QwZmYxUEQ5MEY4RU5RWHc3YWNGY3k3QkxPbTIzcFRSX0JrX0hKdUVYYWtHbUIxOUpVc3lnNC1Jd1R6MUNGc3lsSk1HM3MxVmdmSU5CMzVhZ0FNNTUyQW80by1uWklhUXA3TlhwM2hnRmlMckRaeWlJZk4ySm9zempDRnM5bWlkanFLaHJwd3N5czd2Tk1KUi1ZNFc4eG5NaFh3QVJYSTdVTWx3?oc=5",
@@ -2181,6 +2196,20 @@
         "update"
       ],
       "models": []
+    },
+    {
+      "title": "Inside Its Own Tool, Gemini 4 Neon Jumped to 39% While GPT-6.2 Sol Fell to 8.3% - Towards Data Science",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYldxaVQ1c2JLam4zSnl2dkh1U1hxWDF6Mkx0NURIZWJDNUxPQmZKMndBTnpYNUNoRlRzTmxwN2NXUUF5NXluUGl0ckxNM2c2U2pNTFVIMTF2SElHSjRnTEZYbFJSZExDYkFOUmlIT0hIOC12QkZ6T3Bua01JdzFKSl9Qa0Mza0xPLTg5MzBMd19ob0dQZ0JSbGp4Yw?oc=5",
+      "source": "Towards Data Science",
+      "date": "2026-11-30T13:14:31.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxQYldxaVQ1c2JLam4zSnl2dkh1U1hxWDF6Mkx0NURIZWJDNUxPQmZKMndBTnpYNUNoRlRzTmxwN2NXUUF5NXluUGl0ckxNM2c2U2pNTFVIMTF2SElHSjRnTEZYbFJSZExDYkFOUmlIT0",
+      "tags": [
+        "benchmark"
+      ],
+      "models": [
+        "gemini-4-neon",
+        "gpt-6-2-sol"
+      ]
     },
     {
       "title": "Reflection AI open-sources a cyber-misuse probe for Beam and asks NIST for open-model rules - MLQ.ai",

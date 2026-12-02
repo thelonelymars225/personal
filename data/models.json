@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T00:40:51.154Z",
+  "updated": "2026-12-02T00:55:48.921Z",
   "models": [
     {
       "id": "ergo",
@@ -34,6 +34,12 @@
           "title": "Amazon is back in the LLM race with open-weights Ergo - The Register",
           "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaXcza3QwZmYxUEQ5MEY4RU5RWHc3YWNGY3k3QkxPbTIzcFRSX0JrX0hKdUVYYWtHbUIxOUpVc3lnNC1Jd1R6MUNGc3lsSk1HM3MxVmdmSU5CMzVhZ0FNNTUyQW80by1uWklhUXA3TlhwM2hnRmlMckRaeWlJZk4ySm9zempDRnM5bWlkanFLaHJwd3N5czd2Tk1KUi1ZNFc4eG5NaFh3QVJYSTdVTWx3?oc=5",
           "source": "The Register",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Amazon Releases Open Model Ergo, Matches Top Chinese Models On Some Benchmarks - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2NzejVGX0REeV9kdkE4ZHVySENmMVhQOUZZeVhUNDBDWUk4QnR3M1FQOWhoZ1U1VDQ2QWJZZ1g3OGlpZVJzLWRjU3VseThINDlJYVB1bHR1MlU1dFc3aVUwZUtMNnd3M2J3N2xCM1JmcThERzZoVlM5SUdJY3JlYk96Nm1LWC1NUGt4Q2VGem84NEZaRkIwNU5QZHN6c2dDbExkbjdVbw?oc=5",
+          "source": "OfficeChai",
           "date": "2026-12-02"
         },
         {
@@ -82,12 +88,6 @@
           "title": "AWS launches Ergo, a 1.1T open-weights model built to take on Kimi and DeepSeek - The New Stack",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFA0b2piWHBySndHX0Fxd0NEZ2lYbUdrQzhxckViNVJYZ2M3UlY1TDU0eFdNM0Y4Qlh0TUtDUVBCcE5jTGZqTTQ2aVQ4THZGN0U?oc=5",
           "source": "The New Stack",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Amazon Ergo: A fast, cost-effective open-weights model",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
-          "source": "Hacker News",
           "date": "2026-12-01"
         }
       ]
@@ -181,7 +181,25 @@
           "source": "Google AI Blog",
           "date": "2026-11-12"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9678030303030303,
+          "effort": "xhigh"
+        },
+        "arc2": {
+          "score": 0.925,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.8807017543859649,
+          "effort": "xhigh"
+        },
+        "cursor": {
+          "score": 0.614,
+          "effort": "xhigh"
+        }
+      }
     },
     {
       "id": "claude-opus-5-5",
@@ -248,7 +266,25 @@
           "source": "VentureBeat",
           "date": "2026-09-22"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9059343434343434,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9333333333333333,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.9122807017543859,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.5810000000000001,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "grok-4-8",
@@ -406,7 +442,25 @@
           "source": "Hacker News",
           "date": "2026-11-09"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9387626262626263,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9375,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.9508771929824561,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.613,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "gemini-4-carbon",
@@ -497,7 +551,25 @@
           "source": "Crypto Briefing",
           "date": "2026-10-28"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9652777777777778,
+          "effort": "high"
+        },
+        "arc2": {
+          "score": 0.9416666666666668,
+          "effort": "medium"
+        },
+        "fmath": {
+          "score": 0.9052631578947369,
+          "effort": "high"
+        },
+        "cursor": {
+          "score": 0.615,
+          "effort": "high"
+        }
+      }
     },
     {
       "id": "claude-mythos-5-2",
@@ -746,7 +818,21 @@
           "source": "Semafor",
           "date": "2026-09-04"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9577020202020202,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9500000000000001,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9368421052631579,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "grok-4-7",
@@ -837,7 +923,25 @@
           "source": "Tbreak UAE",
           "date": "2026-09-22"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.92739898989899,
+          "effort": "xhigh"
+        },
+        "arc2": {
+          "score": 0.6138888888888888,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.5298245614035088,
+          "effort": "xhigh"
+        },
+        "cursor": {
+          "score": 0.48600000000000004,
+          "effort": "xhigh"
+        }
+      }
     },
     {
       "id": "gemini-4-argon",
@@ -928,7 +1032,25 @@
           "source": "Business Insider",
           "date": "2026-10-13"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9640151515151515,
+          "effort": "high"
+        },
+        "arc2": {
+          "score": 0.9125,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.8596491228070176,
+          "effort": "high"
+        },
+        "cursor": {
+          "score": 0.5650000000000001,
+          "effort": "high"
+        }
+      }
     },
     {
       "id": "claude-next",
@@ -1087,7 +1209,21 @@
           "source": "Help Net Security",
           "date": "2026-09-03"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9539141414141414,
+          "effort": "high"
+        },
+        "arc2": {
+          "score": 0.8916666666666667,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.6842105263157895,
+          "effort": "high"
+        }
+      }
     },
     {
       "id": "qwen4-max",
@@ -1178,7 +1314,17 @@
           "source": "Yahoo Finance",
           "date": "2026-11-16"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9400252525252525,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.7859649122807018,
+          "effort": "xhigh"
+        }
+      }
     },
     {
       "id": "gemini-4-neon",
@@ -1258,18 +1404,36 @@
           "date": "2026-11-30"
         },
         {
+          "title": "Inside Its Own Tool, Gemini 4 Neon Jumped to 39% While GPT-6.2 Sol Fell to 8.3% - Towards Data Science",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYldxaVQ1c2JLam4zSnl2dkh1U1hxWDF6Mkx0NURIZWJDNUxPQmZKMndBTnpYNUNoRlRzTmxwN2NXUUF5NXluUGl0ckxNM2c2U2pNTFVIMTF2SElHSjRnTEZYbFJSZExDYkFOUmlIT0hIOC12QkZ6T3Bua01JdzFKSl9Qa0Mza0xPLTg5MzBMd19ob0dQZ0JSbGp4Yw?oc=5",
+          "source": "Towards Data Science",
+          "date": "2026-11-30"
+        },
+        {
           "title": "Gemini 4 Neon and Opus 5.5 jailbreak, a viral X prompt and no proof - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM?oc=5",
           "source": "Pasquale Pillitteri",
           "date": "2026-11-29"
-        },
-        {
-          "title": "See what 5 builders are making with Gemini 4 Neon - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPTkViODd2SnZMN05iTFpjM0hDbDhWal9IRDRMWFc2dm5vdTluRVNCSHJUQlVxUW9QREo3ZWhfc0hrRGZVQUFBT0JBYkYxZVdxUkVNUk5RNzBJLVVSOFVzVUtuaXlkRjZzQWY1dHVKcHloM1J3T0lsenlJMnZJM0JVTW1QXzNrY2Q2bm5OZzJENWxVM0Z1Ymw4NnRYZw?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-24"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9627525252525253,
+          "effort": "xhigh"
+        },
+        "arc2": {
+          "score": 0.9375,
+          "effort": "medium"
+        },
+        "fmath": {
+          "score": 0.9122807017543859,
+          "effort": "xhigh"
+        },
+        "cursor": {
+          "score": 0.654,
+          "effort": "xhigh"
+        }
+      }
     },
     {
       "id": "clairic",
@@ -2240,7 +2404,17 @@
           "source": "Fello AI",
           "date": "2026-11-29"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9090909090909091,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.45263157894736844,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "orcacyber-flash-1-0",
@@ -2356,7 +2530,21 @@
           "source": "FourWeekMBA",
           "date": "2026-11-30"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9103535353535354,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.7208,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.8,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "qwen-audio-3-1-live",
@@ -2466,7 +2654,21 @@
           "source": "آي-فون إسلام",
           "date": "2026-11-30"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9065656565656566,
+          "effort": "low"
+        },
+        "arc2": {
+          "score": 0.85,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.8526315789473684,
+          "effort": "xhigh"
+        }
+      }
     },
     {
       "id": "gemini-3-7-flash",
@@ -2491,7 +2693,21 @@
           "source": "آي-فون إسلام",
           "date": "2026-11-30"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9482323232323232,
+          "effort": "high"
+        },
+        "arc2": {
+          "score": 0.8458333333333333,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.7157894736842105,
+          "effort": "high"
+        }
+      }
     },
     {
       "id": "grok-4-20",
@@ -2516,7 +2732,13 @@
           "source": "BASENOR - Tesla Accessories",
           "date": "2026-11-30"
         }
-      ]
+      ],
+      "scores": {
+        "arc2": {
+          "score": 0.6514,
+          "effort": null
+        }
+      }
     },
     {
       "id": "aurora",
@@ -2567,6 +2789,81 @@
           "date": "2026-11-30"
         }
       ]
+    },
+    {
+      "id": "gpt-6-2-sol",
+      "name": "GPT-6.2 Sol",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-11-30",
+      "summary": "OpenAI launched GPT-6.2 Sol to negative reception from power users.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Inside Its Own Tool, Gemini 4 Neon Jumped to 39% While GPT-6.2 Sol Fell to 8.3% - Towards Data Science",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQYldxaVQ1c2JLam4zSnl2dkh1U1hxWDF6Mkx0NURIZWJDNUxPQmZKMndBTnpYNUNoRlRzTmxwN2NXUUF5NXluUGl0ckxNM2c2U2pNTFVIMTF2SElHSjRnTEZYbFJSZExDYkFOUmlIT0hIOC12QkZ6T3Bua01JdzFKSl9Qa0Mza0xPLTg5MzBMd19ob0dQZ0JSbGp4Yw?oc=5",
+          "source": "Towards Data Science",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AI models shipped this week: GPT-6.2, GLM-5.4, ERNIE 5.5 and GigaChat 4 - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkpaRklYaklTRG56aF9pY1NnTzhDelU2a2lpR0o3MWVvejVFOERXUVJpd3p3cmlCQWVBZVpPOHR4dTFFUmdhYi1CcHRRTWxfcmwwSzVXbENWcERxTWQtclI3RkZSZUNjNEF4dVN0eGhiaG9ZcUFEQ0tRc19kcDNEOE1fUjNqQ0pCZlVXS2RGdw?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Latest AI may think less as suspicions emerge of GPT-6.2 performance decline - 디지털투데이",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFdncHNOQnhnQXhzel9Jc3c4SnhrV3l4TTFVRmVGMTN0aGFRX3BwRnNacVZkaGdqSmlUdEdhMmFBQ1VfTlltNEx3X3I5emU1LTQyQS1IeEptY0FWaDRlT0d5Y0FJQ25pcUQ4Vnpubk9jRTBScGhoX1h4WnVJVzN6eUpFWXNoN0tiNEYzM1RHZ2tMa1ZndUlCbHpud0FQVV81V1JUNGZlWm9Fb29MeExIQTJR?oc=5",
+          "source": "디지털투데이",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+          "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+          "source": "Hacker News",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "'Essentially unusable': OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM0p5RXctRUhTQzMxTEdQYnJxaVozUkFlQmJOSEJrQjVfeEdrdDJBcExkcmhEUGpoZTN0dXo3dVhxajVwWlpWdVAyRzNDUTBEdi1rekFrT0l3VlgxMFVic1c1ZG9fTVpaVEh0UzAtOUdGRmtVSDdHdHpHRzRiWGY3QUVndjItemljNG8wZVJrNWo3azFrWTVHQmtWczhTcDdGblJmbjhiOFEyS0pULWNQSG9MVkNLVzhJTjBFaUtGaE16UFA0d1c2YzMtX3Z4Tkdm?oc=5",
+          "source": "VentureBeat",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "OpenAI upgrades ChatGPT and Codex with new GPT-6.2 Astra and Sol models - 9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmtXTWpWb3ZFOENEcGNqb3BrWHI3alUyNFJCS0FrNE16cEVLSl9oQmVWTVJLdXJKLTc3RlUyUnJFSmpDcjJjTmdsZ19sUDYxSU1LSnluNGM1NUVZY3dvSF90ZU5QRDQxWWd5THp4ajQ5OGdhVjljSFZnOXd5a0h1R09XdThlS2NlTkM2T2EtYmQ3aXhNWW9pMVhxZnVxLU80SlppcnB3?oc=5",
+          "source": "9to5Mac",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+          "source": "OpenAI",
+          "date": "2026-11-17"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9621212121212122,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.8583333333333333,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.9263157894736842,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "gemini-decision",
@@ -2696,7 +2993,21 @@
           "source": "Technology Org",
           "date": "2026-10-19"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8983585858585859,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.7291666666666666,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.6736842105263158,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "kimi-k3-1-pro",
@@ -2793,61 +3104,6 @@
           "url": "https://research.meta.ai/blog/muse-spark-open",
           "source": "Hacker News",
           "date": "2026-10-15"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6-2-sol",
-      "name": "GPT-6.2 Sol",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-11-29",
-      "summary": "OpenAI launched GPT-6.2 Sol to negative reception from power users.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "AI models shipped this week: GPT-6.2, GLM-5.4, ERNIE 5.5 and GigaChat 4 - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkpaRklYaklTRG56aF9pY1NnTzhDelU2a2lpR0o3MWVvejVFOERXUVJpd3p3cmlCQWVBZVpPOHR4dTFFUmdhYi1CcHRRTWxfcmwwSzVXbENWcERxTWQtclI3RkZSZUNjNEF4dVN0eGhiaG9ZcUFEQ0tRc19kcDNEOE1fUjNqQ0pCZlVXS2RGdw?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Latest AI may think less as suspicions emerge of GPT-6.2 performance decline - 디지털투데이",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdFdncHNOQnhnQXhzel9Jc3c4SnhrV3l4TTFVRmVGMTN0aGFRX3BwRnNacVZkaGdqSmlUdEdhMmFBQ1VfTlltNEx3X3I5emU1LTQyQS1IeEptY0FWaDRlT0d5Y0FJQ25pcUQ4Vnpubk9jRTBScGhoX1h4WnVJVzN6eUpFWXNoN0tiNEYzM1RHZ2tMa1ZndUlCbHpud0FQVV81V1JUNGZlWm9Fb29MeExIQTJR?oc=5",
-          "source": "디지털투데이",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-          "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-          "source": "Hacker News",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "'Essentially unusable': OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users - VentureBeat",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM0p5RXctRUhTQzMxTEdQYnJxaVozUkFlQmJOSEJrQjVfeEdrdDJBcExkcmhEUGpoZTN0dXo3dVhxajVwWlpWdVAyRzNDUTBEdi1rekFrT0l3VlgxMFVic1c1ZG9fTVpaVEh0UzAtOUdGRmtVSDdHdHpHRzRiWGY3QUVndjItemljNG8wZVJrNWo3azFrWTVHQmtWczhTcDdGblJmbjhiOFEyS0pULWNQSG9MVkNLVzhJTjBFaUtGaE16UFA0d1c2YzMtX3Z4Tkdm?oc=5",
-          "source": "VentureBeat",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "OpenAI upgrades ChatGPT and Codex with new GPT-6.2 Astra and Sol models - 9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmtXTWpWb3ZFOENEcGNqb3BrWHI3alUyNFJCS0FrNE16cEVLSl9oQmVWTVJLdXJKLTc3RlUyUnJFSmpDcjJjTmdsZ19sUDYxSU1LSnluNGM1NUVZY3dvSF90ZU5QRDQxWWd5THp4ajQ5OGdhVjljSFZnOXd5a0h1R09XdThlS2NlTkM2T2EtYmQ3aXhNWW9pMVhxZnVxLU80SlppcnB3?oc=5",
-          "source": "9to5Mac",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Introducing GPT-6.2 Astra and Sol",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-          "source": "OpenAI",
-          "date": "2026-11-17"
         }
       ]
     },
@@ -3156,7 +3412,21 @@
           "source": "OpenAI",
           "date": "2026-11-17"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9684343434343434,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9583333333333335,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.9263157894736842,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "glm-5-5",
@@ -3336,7 +3606,17 @@
           "source": "Crypto Briefing",
           "date": "2026-11-20"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9267676767676768,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.7473684210526316,
+          "effort": "xhigh"
+        }
+      }
     },
     {
       "id": "genie-4",
@@ -3553,7 +3833,17 @@
           "source": "Fortune",
           "date": "2026-10-29"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8806818181818182,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.5859649122807018,
+          "effort": "high"
+        }
+      }
     },
     {
       "id": "botpsy",
@@ -3946,7 +4236,17 @@
           "source": "TestingCatalog AI News",
           "date": "2026-10-20"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9431818181818182,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9087719298245615,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "deepseek-v4-1",
@@ -4041,7 +4341,25 @@
           "source": "Reuters",
           "date": "2026-09-28"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9558080808080808,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.8388888888888889,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.887719298245614,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.544,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "voxtral-3",
@@ -4509,7 +4827,25 @@
           "source": "SiliconANGLE",
           "date": "2026-10-07"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8964646464646465,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.6125,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.7508771929824561,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.484,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "mimo-v2-6-pro",
@@ -4660,7 +4996,17 @@
           "source": "National Institute of Standards and Technology (.gov)",
           "date": "2026-09-17"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9090909090909091,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.6877192982456141,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "gpt-6-1-astra",
@@ -4722,7 +5068,21 @@
           "source": "OpenAI",
           "date": "2026-09-29"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9539141414141414,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9416666666666668,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9368421052631579,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "gemini-4-pro",
@@ -4979,7 +5339,21 @@
           "source": "OpenAI",
           "date": "2026-09-22"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9431818181818182,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.8958333333333335,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.8982456140350877,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "gpt-6-luna",
@@ -5010,7 +5384,21 @@
           "source": "OpenAI",
           "date": "2026-09-22"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9046717171717171,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.5930555555555556,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.7894736842105263,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "mimo-v2-6-flash",
