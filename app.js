@@ -24,6 +24,33 @@ const LEADERBOARDS = [
   ...MAIN.map((b) => ({ url: b.url, match: new RegExp(b.name.replace("-", "-?"), "i") })),
 ];
 
+// Each company gets a color for its row stripe, name and score bars.
+// Fixed colors for the big labs; everyone else gets one picked from their name.
+const COMPANY_COLORS = [
+  [/anthropic/i, "#d97757"],
+  [/google|deepmind/i, "#4c8df6"],
+  [/openai/i, "#3ec9a0"],
+  [/\bxai\b/i, "var(--ink)"],
+  [/\bmeta\b/i, "#29b6f6"],
+  [/deepseek/i, "#7c83ff"],
+  [/alibaba|qwen/i, "#ff8a3d"],
+  [/mistral/i, "#f2b33d"],
+  [/nvidia/i, "#8cc63f"],
+  [/microsoft/i, "#a77bf3"],
+  [/amazon|aws/i, "#ec6aa0"],
+  [/moonshot|kimi/i, "#d36ee8"],
+  [/zhipu|z\.ai/i, "#2ec4c4"],
+  [/minimax/i, "#f2617a"],
+];
+function companyColor(name) {
+  if (!name || name === "Unknown") return "var(--muted)";
+  const hit = COMPANY_COLORS.find(([re]) => re.test(name));
+  if (hit) return hit[1];
+  let h = 0;
+  for (const ch of name) h = (h * 31 + ch.charCodeAt(0)) % 360;
+  return `hsl(${h} 60% 58%)`;
+}
+
 const state = { tab: "models", q: "", status: "all", company: "", days: WINDOW, sort: "new", open: new Set() };
 let MODELS = [], NEWS = [], BY_ID = {};
 
@@ -130,7 +157,7 @@ const avgScore = (m) => {
 // Compact meters shown in the row itself, only for benchmarks the model has a score on.
 function meters(m) {
   const have = MAIN.filter((b) => m.scores?.[b.key]);
-  if (!have.length) return "";
+  if (!have.length) return `<span class="no-scores">No benchmark scores yet</span>`;
   return `<span class="meters">${have.map((b) => {
     const v = m.scores[b.key].score;
     return `<span class="meter" title="${esc(b.name)}: ${esc(b.what)}"><span class="meter-label">${esc(b.area)}</span><span class="meter-value">${pct(v)}</span><span class="meter-track"><span style="width:${Math.min(100, v * 100).toFixed(1)}%"></span></span></span>`;
@@ -160,13 +187,13 @@ function modelRow(m) {
   const s = m.specs || {};
   const open = state.open.has(m.id);
   const company = m.company && m.company !== "Unknown" ? m.company : "";
-  const status = m.status === "rumored" && m.confidence ? `Rumored, ${m.confidence} confidence` : cap(m.status);
-  return `<article class="model${open ? " open" : ""}" id="m-${esc(m.id)}">
+  const status = m.status === "rumored" && m.confidence ? `Rumored, ${m.confidence}` : cap(m.status);
+  const title = m.status === "rumored" && m.confidence ? ` title="Rumored, ${esc(m.confidence)} confidence"` : "";
+  return `<article class="model${open ? " open" : ""}" id="m-${esc(m.id)}" style="--co: ${companyColor(m.company)}">
     <button class="model-head" aria-expanded="${open}" data-id="${esc(m.id)}">
-      <i class="mark ${esc(m.status)}"></i>
-      <span><span class="name">${esc(m.name)}</span><span class="company">${esc(company)}</span></span>
+      <span><span class="name">${esc(m.name)}</span>${company ? `<span class="company">${esc(company)}</span>` : ""}</span>
       <span class="summary">${esc(m.summary)}${meters(m)}</span>
-      <span class="when"><span class="status ${esc(m.status)}">${esc(status)}</span>${fmtDay(m.last_seen)}</span>
+      <span class="when"><span class="status ${esc(m.status)}"${title}>${esc(status)}</span>${fmtDay(m.last_seen)}</span>
     </button>
     <div class="model-body">
       <div>
