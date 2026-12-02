@@ -99,12 +99,9 @@ function visibleNews() {
 function renderTimeline() {
   const start = today() - (WINDOW - 1) * DAY;
   const idx = (m) => Math.min(WINDOW - 1, Math.max(0, Math.round((Date.parse(m.first_seen) - start) / DAY)));
-  let bin = 1, cols;
-  for (; bin <= 6; bin++) {
-    cols = Array.from({ length: Math.ceil(WINDOW / bin) }, () => []);
-    for (const m of MODELS) cols[Math.floor(idx(m) / bin)].push(m);
-    if (Math.max(...cols.map((c) => c.length)) <= 10) break;
-  }
+  // One column per week, ending today. Marks wrap into rows inside each week.
+  const cols = Array.from({ length: Math.ceil((WINDOW + 1) / 7) }, () => []);
+  for (const m of MODELS) cols[Math.floor((idx(m) + 1) / 7)].push(m);
   const order = { released: 0, announced: 1, rumored: 2 };
   $("#columns").innerHTML = cols.map((c) => `<div class="col">${c
     .sort((a, b) => order[a.status] - order[b.status])

@@ -56,9 +56,9 @@ h1 { font: 700 clamp(34px, 6vw, 52px)/1 var(--display); letter-spacing: -.03em; 
 .chart { padding-bottom: 8px; }
 .chart-scroll { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; overflow-x: auto; }
 .chart-inner { min-width: 700px; padding: 20px 20px 10px; }
-.columns { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; align-items: end; gap: 2px; min-height: 96px; border-bottom: 1px solid var(--line); padding-bottom: 6px; }
-.col { display: flex; flex-direction: column-reverse; align-items: center; gap: 3px; }
-.dot { width: 100%; max-width: 13px; aspect-ratio: 1; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
+.columns { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; align-items: end; gap: 12px; min-height: 70px; border-bottom: 1px solid var(--line); padding-bottom: 8px; }
+.col { display: flex; flex-wrap: wrap-reverse; align-content: flex-start; gap: 4px; }
+.dot { width: 11px; height: 11px; flex: none; padding: 0; border: 0; background: none; cursor: pointer; display: grid; place-items: center; }
 .dot i, .mark { display: block; width: 100%; aspect-ratio: 1; border-radius: 50%; }
 .dot.released i, .mark.released { background: var(--released); }
 .dot.announced i, .mark.announced { border: 2.5px solid var(--announced); }
