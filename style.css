@@ -130,9 +130,11 @@ main { padding-top: 8px; min-height: 50vh; }
 .row a.title { font-weight: 500; }
 .row .src { display: inline; margin-left: 8px; }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
-.chip { font-size: 13px; padding: 2px 10px; border-radius: 999px; background: var(--sunken); color: var(--muted); border: 0; }
-button.chip { cursor: pointer; color: var(--ink); }
-.chip.rumor, .chip.leak, .chip.release, .chip.announcement { background: transparent; border: 1px solid currentColor; padding: 1px 9px; }
+.chip { font-size: 13px; padding: 1px 9px; border-radius: 999px; background: transparent; color: var(--muted); border: 1px solid var(--line); }
+button.chip { cursor: pointer; color: var(--ink); display: inline-flex; align-items: center; gap: 6px; }
+button.chip:hover { border-color: var(--co, var(--muted)); }
+.chip.model::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--co); }
+.chip.rumor, .chip.leak, .chip.release, .chip.announcement { border-color: currentColor; }
 .chip.rumor, .chip.leak { color: var(--rumored); }
 .chip.release { color: var(--released); }
 .chip.announcement { color: var(--announced); }

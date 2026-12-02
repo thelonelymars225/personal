@@ -231,7 +231,7 @@ const ageGroup = (day) => {
 // ---------- news ----------
 function newsRow(n) {
   const chips = [
-    ...(n.models || []).filter((id) => BY_ID[id]).map((id) => `<button class="chip" data-id="${esc(id)}">${esc(BY_ID[id].name)}</button>`),
+    ...(n.models || []).filter((id) => BY_ID[id]).map((id) => `<button class="chip model" data-id="${esc(id)}" style="--co: ${companyColor(BY_ID[id].company)}">${esc(BY_ID[id].name)}</button>`),
     ...(n.tags || []).map((t) => `<span class="chip ${esc(t)}">${esc(cap(t).replace("-", " "))}</span>`),
   ];
   return `<div class="row">
