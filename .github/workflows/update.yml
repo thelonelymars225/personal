@@ -54,6 +54,8 @@ jobs:
         run: |
           mkdir _site
           cp index.html style.css app.js _site/
+          # Version the CSS/JS links so browsers never mix an old script with a new page.
+          sed -i "s/style\.css\"/style.css?v=${GITHUB_SHA::7}\"/; s/app\.js\"/app.js?v=${GITHUB_SHA::7}\"/" _site/index.html
           mkdir _site/data
           cp data/models.json data/news.json _site/data/
 
