@@ -1,6 +1,159 @@
 {
-  "updated": "2026-12-06T00:12:16.246Z",
+  "updated": "2026-12-06T07:44:14.091Z",
   "items": [
+    {
+      "title": "Google DeepMind Releases Open CellGemma Model to Simulate Drug Responses and Harden AI Pipelines + Video - Howl.Link",
+      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaa0Mzay1wUGl4VjBESGRUNmZuZHgzT3llWlBrMUpwVjRtNEVUUktraUxnMHpIMVNnWWlR?oc=5",
+      "source": "Howl.Link",
+      "date": "2026-12-06T06:53:01.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaa0Mzay1wUGl4VjBESGRUNmZuZHgzT3llWlBrMUpwVjRtNEVUUktraUxnMHpIMVNnWWlR?oc=5\" target=\"_blank\">Google DeepMind Releases Open CellGemma Model t",
+      "tags": [
+        "release",
+        "open-weights"
+      ],
+      "models": [
+        "cellgemma"
+      ]
+    },
+    {
+      "title": "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks - theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalNhS3o2TkVOVld4R1VFR3hkZ1VHVXhCdkJubUROLXJUNEw5XzYwV1hlam96SGJ0VWlON3VMY1N1OVR2a0pJRElIQWJrbjhTR1RfckFWWWVvQXhESS1OUkc4cVZJc0RURFhZZTU2UUlGWDZfWjVGQUtZbEs2dGNLN2VnWXBzcW9GTmc?oc=5",
+      "source": "theopenpress.in",
+      "date": "2026-12-06T06:07:07.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxQalNhS3o2TkVOVld4R1VFR3hkZ1VHVXhCdkJubUROLXJUNEw5XzYwV1hlam96SGJ0VWlON3VMY1N1OVR2a0pJRElIQWJrbjhTR1RfckFWWWVvQXhESS1OUkc4cVZJc0RURFhZZTU2UU",
+      "tags": [
+        "update"
+      ],
+      "models": [
+        "gemini-4-neon"
+      ]
+    },
+    {
+      "title": "Gemini 4 Neon Wins 9-Model Debug Test at 10 of 15 - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEZNYmlGd0Z4amVjT2U1bGtPTTNTVWJUMFhnNW5KdWhvOGZEWm9MVnY5Y2FnLVJlWkdzaHZkQ0IwOVdrUmZ4TmwwYU1rRzFhQVlCT3ctRnE0ZWU5UlVySG80RXV4MUttdEtRZVAzMGl4azlDNk05ZWVzTmo2T191bEdBeGJicTRa?oc=5",
+      "source": "shattered.io",
+      "date": "2026-12-06T05:13:30.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEZNYmlGd0Z4amVjT2U1bGtPTTNTVWJUMFhnNW5KdWhvOGZEWm9MVnY5Y2FnLVJlWkdzaHZkQ0IwOVdrUmZ4TmwwYU1rRzFhQVlCT3ctRnE0ZWU5UlVySG80RXV4MUttdEtRZVAzMG",
+      "tags": [
+        "benchmark"
+      ],
+      "models": [
+        "gemini-4-neon"
+      ]
+    },
+    {
+      "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+      "source": "OpenTools",
+      "date": "2026-12-06T05:09:55.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTG",
+      "tags": [
+        "update"
+      ],
+      "models": [
+        "fable-5-2",
+        "claude-opus-5-5",
+        "claude-sonnet-5-5",
+        "claude-haiku-5-5"
+      ]
+    },
+    {
+      "title": "GPT-6 models explained: Astra vs Sol vs Terra vs Luna, API pricing, and the December deadlines - OpenTools",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2eWpWdW1QQzhFMXNEcG9XZ1hEQlY4d3RFSjRtNUowTEprMDkzQXp5aVhjQThtdFJUbElFVFZ6T29BU09RMWpNUF9PaTRRdl9kcUQ1YUdHdFEyYU1ldzNsc0xOdHRBb0JjTjJMblVTNTY3VnN2VGNmZg?oc=5",
+      "source": "OpenTools",
+      "date": "2026-12-06T04:57:07.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTFB2eWpWdW1QQzhFMXNEcG9XZ1hEQlY4d3RFSjRtNUowTEprMDkzQXp5aVhjQThtdFJUbElFVFZ6T29BU09RMWpNUF9PaTRRdl9kcUQ1YUdHdFEyYU1ldzNsc0xOdHRBb0JjTjJMblVTNT",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-astra",
+        "gpt-6-sol",
+        "gpt-6-1-terra",
+        "gpt-6-luna"
+      ]
+    },
+    {
+      "title": "Amazon Releases Chronos-3 Open Forecasting Model - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObXFsWlp4NTNBbFc3dkwwU2NCYUV3WHI0dFJIVzREbERGYzRyUWFMU3plWjF4QjRTUkU5U3ppcTByekV6R1VZNWRVSi1JQmJoOEFueWw4S3E1akgwYWRUemdObDFZajZ6V0VCX1JGcjZLQlF2dVNXeWhNQzhoS3NGRGY1WE1rNmtFUFBGR0RJNkJFdw?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-12-06T04:45:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxObXFsWlp4NTNBbFc3dkwwU2NCYUV3WHI0dFJIVzREbERGYzRyUWFMU3plWjF4QjRTUkU5U3ppcTByekV6R1VZNWRVSi1JQmJoOEFueWw4S3E1akgwYWRUemdObDFZajZ6V0VCX1JGcj",
+      "tags": [
+        "release",
+        "open-weights"
+      ],
+      "models": [
+        "chronos-3"
+      ]
+    },
+    {
+      "title": "Gemini 4 Carbon vs Argon vs Neon vs Hydrogen: which model to use after Google's December 1 price change - OpenTools",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ04zQ1FrUl9rdHkzUXFNcXJ6cDhkZHFfOU83TTFhMFZMTlR1YTBRbnIyazNQZDJUVHpNMURfcE1HWjVfWi02Tmx4UXBTUV9CV1ppUUJxWUdzOW1pX1hPcTdlbE5Vb0Z3ZUc2dndYYkE5WXA5anFBYWNSeGFWUWFQQmI5bw?oc=5",
+      "source": "OpenTools",
+      "date": "2026-12-06T04:01:30.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ04zQ1FrUl9rdHkzUXFNcXJ6cDhkZHFfOU83TTFhMFZMTlR1YTBRbnIyazNQZDJUVHpNMURfcE1HWjVfWi02Tmx4UXBTUV9CV1ppUUJxWUdzOW1pX1hPcTdlbE5Vb0Z3ZUc2dndYYk",
+      "tags": [
+        "update"
+      ],
+      "models": [
+        "gemini-4-carbon",
+        "gemini-4-neon",
+        "gemini-4-hydrogen"
+      ]
+    },
+    {
+      "title": "Google CEO Sundar Pichai reports Gemini 4 Neon crosses 100 trillion tokens - TechGig",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNajRRUWN6N3hDR0J2NGE2c25QTnR4V1lpTm83WlRUcXZoekpPbHZydTYweUhMODBOQmIxWmVIdlNPNUJnR0JyT25fUEgzWlE0QTBTMmpqMFEyRzFMN05hakxtSjVTNnp5QnNpMkR2MWRkTGJZcGcyVW0tT0dLU1pCbnZ1c0pLdTZmV0VIN3JfdlhXdWNta1MzUWJ0S0NlTmxsSjlTckNkT2dNdElzRVVPN1RyOXQ1X0dWMUE4eFBEX3dCaFVGLWszZzZVLVV1Zk1oa3FGVTZnVkhVcWpaS3J2cWNwZ284WTDSAbcBQVVfeXFMTzlnMkk2eU9KYWs1cDVoeE9yTmZ3V1QzRktQZFY1TnhlTFB5Ql9JeEhfajBCRkgxR01RLUJvSXFSd0xYcDl3SHhQZnd6WmpqYm1TaEtoc1NzeU1xMlNGb0Y1aE9nNTh4aTRhNGtndmF1bEo3eUVnd05hOUI1WnlwYXdOa3hIMFZrMzN1UExCMmlZbndDRkM4RmxmNGZNMzhBc1RYUmhqUzlldV9Vc3d3ck40VnZNVWtv?oc=5",
+      "source": "TechGig",
+      "date": "2026-12-06T03:02:27.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxNajRRUWN6N3hDR0J2NGE2c25QTnR4V1lpTm83WlRUcXZoekpPbHZydTYweUhMODBOQmIxWmVIdlNPNUJnR0JyT25fUEgzWlE0QTBTMmpqMFEyRzFMN05hakxtSjVTNnp5QnNpMkR2MW",
+      "tags": [
+        "update"
+      ],
+      "models": [
+        "gemini-4-neon"
+      ]
+    },
+    {
+      "title": "Gemini 4 Neon Milestone: Musk Calls Pichai's 100 Trillion Token Feat Super Impressive - theopenpress.in",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFhMaklpSHlvYUIxblJwcWdpelhEZmN2NzJxUUo3TmZPc0NsaHVjcVRlNmhEMkxMdDVfSFY2NUI5c2N0WWZpYlZRZUlSaVBJX0V2YmV5Qndld1lDRk4xbFFoemgyUVVNUjJ3NTJ1NG9Yc3NjY25CLXNsMVBacC1hcXFXaUdZcm1URmkteFYwVXg4UjE5Y0NTMGdYcXYwaXc?oc=5",
+      "source": "theopenpress.in",
+      "date": "2026-12-06T01:59:16.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFhMaklpSHlvYUIxblJwcWdpelhEZmN2NzJxUUo3TmZPc0NsaHVjcVRlNmhEMkxMdDVfSFY2NUI5c2N0WWZpYlZRZUlSaVBJX0V2YmV5Qndld1lDRk4xbFFoemgyUVVNUjJ3NTJ1NG",
+      "tags": [
+        "update"
+      ],
+      "models": [
+        "gemini-4-neon"
+      ]
+    },
+    {
+      "title": "Epic CEO Praises Google Gemini 4 Neon for Advanced Reasoning - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yak00S2RqV2o5YVJCQ0VnaVp3SUdobHFRRlRaWUxoWnp5QkM4aEpDV2llMEI5Q2dKSjFyb1RORVF4SzVpUEt2d3k3eXp6SURMNEg2MGQyVGd3dnI2Wk9CbQ?oc=5",
+      "source": "cwibc.co.id",
+      "date": "2026-12-06T01:04:47.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yak00S2RqV2o5YVJCQ0VnaVp3SUdobHFRRlRaWUxoWnp5QkM4aEpDV2llMEI5Q2dKSjFyb1RORVF4SzVpUEt2d3k3eXp6SURMNEg2MGQyVGd3dnI2Wk9CbQ?oc=5\" target=\"_blan",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gemini-4-neon"
+      ]
+    },
+    {
+      "title": "Epic CEO Praises Gemini 4 Neon for Mathematical Reasoning - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kUEpXWlpnMmFINjgxdGNEVzI3S2tIeDIxMjdrTkNPZXBHWFlNY0xPRGNjTFZIRjBNYmotTkx3M1NjRlVuaGhGWVZ1T0RPNFdXVFNVVW4xbUJMV0Jja3dVc1Q1ajBvUDg?oc=5",
+      "source": "Demokratis.co.id",
+      "date": "2026-12-06T00:57:37.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kUEpXWlpnMmFINjgxdGNEVzI3S2tIeDIxMjdrTkNPZXBHWFlNY0xPRGNjTFZIRjBNYmotTkx3M1NjRlVuaGhGWVZ1T0RPNFdXVFNVVW4xbUJMV0Jja3dVc1Q1ajBvUDg?oc=5\" targ",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gemini-4-neon"
+      ]
+    },
     {
       "title": "Alibaba is testing Wan 4.0 video model under \"Black Falcon\" - TestingCatalog AI News",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZHE1QXIweWcwbExGMG1pR0lXTVdLaUlSVjJPWGttb3plSFluU1BhUDh2V1ZCUDFqb0l0YmpwMkRITlNUaHVENDlUTF9MYkViU2RQaWVuX18weHlmSkZVQnlNYWRHLWlWSy1nWlJTbGpoUHRMQThRd2hleWY1V0xtcGxRc1kyYVV1b2RQRXBENm9IaXM?oc=5",
@@ -40,6 +193,19 @@
       ],
       "models": [
         "gemini-omni-pro"
+      ]
+    },
+    {
+      "title": "What Is Gemini 4 Neon? Google’s Middle Model, Explained - FourWeekMBA",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0JaNkNOVEZfVEh2MXZic252VEVVZGV4TGZzOFFFLWpnT3lsUEFib29mVU9wNUs1OTNYWmtiTVNfWkxMbEJFSFNPNHJPOXZtMThRc3BrM1JzenVCTkc2cElPcERHVk92cklkY0ItTmFHY204QjZQOFNSSmppQVhSQ0ZaQUJueDQ?oc=5",
+      "source": "FourWeekMBA",
+      "date": "2026-12-05T16:13:18.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOY0JaNkNOVEZfVEh2MXZic252VEVVZGV4TGZzOFFFLWpnT3lsUEFib29mVU9wNUs1OTNYWmtiTVNfWkxMbEJFSFNPNHJPOXZtMThRc3BrM1JzenVCTkc2cElPcERHVk92cklkY0ItTm",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gemini-4-neon"
       ]
     },
     {
@@ -310,6 +476,17 @@
       "models": [
         "deepseek-v4-flash"
       ]
+    },
+    {
+      "title": "OpenAI Claims AI Model Disproved Four Dimensional Poincare Conjecture - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95SG9KdmdqQXZ6NS1SRlE3WlVPaUdPZ2NDQ3ZxTDdkNjJJbVdULWJJRmlTdG9vMHlpN1hsNjVzVUNLek9lVTZvaHRKN3l0bkNudDd5SHd0eG54WE9mNHkyeEJaRHhzZzdMSEhkWG1qTWVFRnR2eUZ0eQ?oc=5",
+      "source": "Demokratis.co.id",
+      "date": "2026-12-05T08:49:36.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE95SG9KdmdqQXZ6NS1SRlE3WlVPaUdPZ2NDQ3ZxTDdkNjJJbVdULWJJRmlTdG9vMHlpN1hsNjVzVUNLek9lVTZvaHRKN3l0bkNudDd5SHd0eG54WE9mNHkyeEJaRHhzZzdMSEhkWG1qTW",
+      "tags": [
+        "announcement"
+      ],
+      "models": []
     },
     {
       "title": "Sundar Pichai says Gemini usage has hit 'all time highs' as Gemini 4 Neon crosses 100 trillion... - Moneycontrol.com",
@@ -1132,6 +1309,20 @@
       ]
     },
     {
+      "title": "Qwen4 opens up: Alibaba releases model with open weights - heise online",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
+      "source": "heise online",
+      "date": "2026-12-04T13:13:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnak",
+      "tags": [
+        "release",
+        "open-weights"
+      ],
+      "models": [
+        "qwen4"
+      ]
+    },
+    {
       "title": "Mistral’s Crash-Test AI Needs Data Carmakers Won’t Share - Business Model Analyst",
       "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPY1E3WG5ydUdhOW9lM2NpNlZFNC16aHR6MDltSlRId081S2lleVdqbkNKNExDMUktZ1ZNSHpWYjJJbzROQ202UmJXMG5oeXA4emZ4djVERU52U19tTVp0dkJEVmhWM284VXBZZnZGZVE0MGt3V2RjeWVvM1FCQjF6RGp4eFlXdw?oc=5",
       "source": "Business Model Analyst",
@@ -1412,6 +1603,20 @@
       ],
       "models": [
         "qwen4-35b-a3b"
+      ]
+    },
+    {
+      "title": "Ai2 Molmo 3 Reads Images in 3D: 8B and 4B Models - shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdHFtZElZWUttNm13TU1LWW9MQ0NhNThUV1ZJLWVTbGo2OGJ3bjZrT3pYcUVZQ3VYckFMNzNMYmdPVVI2YzZpY19ETWFGdXd3M3JTazc1U1pZQm03ZlEwRS1yNm12bWtqcDRza3R4MDBIWkxQWldFRlRVSlR2QQ?oc=5",
+      "source": "shattered.io",
+      "date": "2026-12-04T08:00:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdHFtZElZWUttNm13TU1LWW9MQ0NhNThUV1ZJLWVTbGo2OGJ3bjZrT3pYcUVZQ3VYckFMNzNMYmdPVVI2YzZpY19ETWFGdXd3M3JTazc1U1pZQm03ZlEwRS1yNm12bWtqcDRza3R4MD",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "molmo-3-8b",
+        "molmo-3-4b"
       ]
     },
     {
@@ -3000,6 +3205,20 @@
       "models": [
         "gemini-4-live",
         "gemini-4-live-translate"
+      ]
+    },
+    {
+      "title": "Amazon Joins Frontier AI Race With Surprise Launch Of Free Open Weight Model Ergo - Mena FN",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2ZwLUFHRG53QUJsQ2xpWXNudV9oeGxSV2NKb0RHUEF3Q1Q2cXVXLWdBVzRQWWViYzdESWJUVU5HUjc0S1NVdGdFdlhUNDhYMTRoZmlZTExmWTRRZGFsZlV1WnVDN0dXMXJUUjFDdWMzXzU5Y0NuT2NEdVlPQUJwNUZCSHM5b3I3N3JycXlqWlBNUmdKci1JSDAzX2M2VndWZ2h5bFJ6cWM0Sk9RUi1LUQ?oc=5",
+      "source": "Mena FN",
+      "date": "2026-12-03T09:21:39.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2ZwLUFHRG53QUJsQ2xpWXNudV9oeGxSV2NKb0RHUEF3Q1Q2cXVXLWdBVzRQWWViYzdESWJUVU5HUjc0S1NVdGdFdlhUNDhYMTRoZmlZTExmWTRRZGFsZlV1WnVDN0dXMXJUUjFDdW",
+      "tags": [
+        "release",
+        "open-weights"
+      ],
+      "models": [
+        "ergo"
       ]
     },
     {
@@ -5142,221 +5361,6 @@
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOc2lpZTd4VmZOSzZnaWF5WFpnS3Zkb1dxZXBRTWRhWXBLYnYyTllWWXJVNktCSWpBQTFYVnFBT0ZBU0hDTEVuSV85cXNhYW1NaGp1TzRYZzdwSTBBdGNGeTE1NGhzWWxaTTZKZ29CNE",
       "tags": [
         "benchmark",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "'Yes, this is a real Google Sheet': Google's Gemini 4 Neon swarm turned one photo into 100,000 cells - TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzlRemN2Wm5mWjlvYmQwZ2VhVkdwdjFNU2dYOXYxTklUMWxDZ2JXc1NEd1lUWUZvWjZOQmlOTDZvM01FWmlkWVNpSGtWZ2U1T0xVYVJKYnRHRFlBYWJMbXJXalg1YWVkUUFPZGYxR3h5NVJYeVRJS3NROVoxVDFwRHVUY1lPYVktd003Qi1PUnFFTkt3Q0ZsQ1FYNThYV3dxZE1BZEZoTlhLTlhpbEZFY3Z0WmNoRks2eU5KWnc2WXR5YW8?oc=5",
-      "source": "TechRadar",
-      "date": "2026-12-02T00:15:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTzlRemN2Wm5mWjlvYmQwZ2VhVkdwdjFNU2dYOXYxTklUMWxDZ2JXc1NEd1lUWUZvWjZOQmlOTDZvM01FWmlkWVNpSGtWZ2U1T0xVYVJKYnRHRFlBYWJMbXJXalg1YWVkUUFPZGYxR3",
-      "tags": [
-        "announcement"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Amazon Releases Open-Weight Ergo Model for Autonomous Business Tasks - PYMNTS.com",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR21hOENQRWpidEdSR3k2SW1OMTVQbDRXNXlnaGhCTkwzXzZhV1A3SjVXYVZla18wb0xZWFpLZ2NWUTJEaHZ6Q1hqR254MjVndktySk90SGN6dlM3b29DLW44N1Bjekp1NEpGSlBYT3ZnUXJidENaeUJpVGVMbTVNMnZDTlo4V29RQXh3cVloaEhmNlp2aF9DQmxwcVk5bVU0TWZGcUpobkRJMUgtXzdyeENBclREVUI1RXBUejliT2Vub3JH?oc=5",
-      "source": "PYMNTS.com",
-      "date": "2026-12-02T00:13:37.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxQR21hOENQRWpidEdSR3k2SW1OMTVQbDRXNXlnaGhCTkwzXzZhV1A3SjVXYVZla18wb0xZWFpLZ2NWUTJEaHZ6Q1hqR254MjVndktySk90SGN6dlM3b29DLW44N1Bjekp1NEpGSlBYT3",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Is Gemini 4 Live Available? Google's Dec 2026 Voice Launch - explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBERFdNbFc5cW1kX0IyakNleTZtUzRWRUlaQ0J3SkQ1dm40aU1KQzRXZk94SGdGUFMydU9YUzZfMkZEbjNWam9sdHdQYUhuTFladU5lSTRWVE5PQm9YOHAta216WngxNUJBRUQzSUxrUWt0TEJ2Wl9YRENVbDB0NXM?oc=5",
-      "source": "explainx.ai",
-      "date": "2026-12-02T00:00:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBERFdNbFc5cW1kX0IyakNleTZtUzRWRUlaQ0J3SkQ1dm40aU1KQzRXZk94SGdGUFMydU9YUzZfMkZEbjNWam9sdHdQYUhuTFladU5lSTRWVE5PQm9YOHAta216WngxNUJBRUQzSUxrUW",
-      "tags": [
-        "announcement"
-      ],
-      "models": [
-        "gemini-4-live"
-      ]
-    },
-    {
-      "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
-      "source": "explainx.ai",
-      "date": "2026-12-02T00:00:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTz",
-      "tags": [
-        "announcement"
-      ],
-      "models": [
-        "gemini-4"
-      ]
-    },
-    {
-      "title": "GLM-5.4 Mistral Cloud: EU API Pricing Dec 2 - explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQ1ljRzBmdU13cURxV0w5LXhxRGY5d3JpQ09ncWh3NXNGWDNub2JpS1RQTnNjZHlYTi16RmNvdFZ1MDVQdmtHa1FfWE5EdWd4Z1RfOXZ6SHRPbFJsVDRjb19zZ19IM3J3dnp0d0VydVVTbVN6cEpuTHBadw?oc=5",
-      "source": "explainx.ai",
-      "date": "2026-12-02T00:00:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQ1ljRzBmdU13cURxV0w5LXhxRGY5d3JpQ09ncWh3NXNGWDNub2JpS1RQTnNjZHlYTi16RmNvdFZ1MDVQdmtHa1FfWE5EdWd4Z1RfOXZ6SHRPbFJsVDRjb19zZ19IM3J3dnp0d0VydV",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "glm-5-4"
-      ]
-    },
-    {
-      "title": "OpenAI's latest models compromised a network simulation without human help or a built-in flaw - The Register",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVkzaWhDdHpSdjB1UXBsUU5iRlhrTnRiMDdkMHMxOUVjcTZQOTlNZTdOR053LUk2OEtmdDNSanI3UFJzclI2ZzZ6WnVZME1OcFkyYnlqMUhISTlRbVNCR21rbE96cW5sY2xrRUIzN2xzMTRGNlRZZ3pLNmZRQ0xiWmhjWmlZM2xHNEMtZFd3UUVtdjl1OFJtU3NBcmNLeXdyRm9ScF9yUk11MUcxaXhrTzNxa3Ffa0t1MldpbFk4NXVXQ2F5ejRYa1E2TEd2NHJkZ1ZNdWJKZHBiWnE0R0N0dW5B?oc=5",
-      "source": "The Register",
-      "date": "2026-12-01T23:38:28.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxQZVkzaWhDdHpSdjB1UXBsUU5iRlhrTnRiMDdkMHMxOUVjcTZQOTlNZTdOR053LUk2OEtmdDNSanI3UFJzclI2ZzZ6WnVZME1OcFkyYnlqMUhISTlRbVNCR21rbE96cW5sY2xrRUIzN2",
-      "tags": [
-        "benchmark"
-      ],
-      "models": []
-    },
-    {
-      "title": "NASA releases open AI model for spaceflight biology and cancer research - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFhWVDBTb1JiaG5GTWZncVNreTllcFk5Rm9pbzRrZTZ0aFpXNF9iLTd1T3I0VVlLZi1Hb3l1aThzN204dVJLbVRsVHNobXA2TkdoekdSTGlFRmpZQ04yUVlCS0FuakFrTTc0R3pNUHRnSjlBSXk5Q3lfd0VlejFuVFlvNTZ0VXVFNFFGVkd2bkYzSlRQMzVwNW5EYkRfR1dUTkI2M0xfMnI?oc=5",
-      "source": "Superpower Daily",
-      "date": "2026-12-01T23:22:13.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUFhWVDBTb1JiaG5GTWZncVNreTllcFk5Rm9pbzRrZTZ0aFpXNF9iLTd1T3I0VVlLZi1Hb3l1aThzN204dVJLbVRsVHNobXA2TkdoekdSTGlFRmpZQ04yUVlCS0FuakFrTTc0R3pNUH",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": []
-    },
-    {
-      "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters - Mashable",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxORnNwUTRQR2NQMFdmUUVxZzFiY3ZUdU54ZmFjdWJaakZ2NTVzSGtxYURyQnVkVFhpUlBkT2pzMFM4SFd4WFVKdVZwMER6MHRXd1pxUjJWSHdlZ0xuVkhocnFEZmRaTWVWS0lORGI1RTNnc1ppcklOUlpEU3dSS1hBXw?oc=5",
-      "source": "Mashable",
-      "date": "2026-12-01T23:08:06.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxORnNwUTRQR2NQMFdmUUVxZzFiY3ZUdU54ZmFjdWJaakZ2NTVzSGtxYURyQnVkVFhpUlBkT2pzMFM4SFd4WFVKdVZwMER6MHRXd1pxUjJWSHdlZ0xuVkhocnFEZmRaTWVWS0lORGI1RT",
-      "tags": [
-        "announcement",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Amazon’s Ergo AI model scores 74.2% on DeepSWE, leading US open-weights rivals - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBFck8yVGhheEgzd1FvdkJEUnNNSHRjaHpSc2FvRnlnMUpYVEdnUzRQRTNBdEtLZTJtSEJzUHZLNjd5RkJ1Qlc5Sl9HQkhLOS13eVBZYU9ZZXdmam9RV01VMExKem01aEMwS21zc2RuMk9qLTVZ?oc=5",
-      "source": "Crypto Briefing",
-      "date": "2026-12-01T23:05:12.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBFck8yVGhheEgzd1FvdkJEUnNNSHRjaHpSc2FvRnlnMUpYVEdnUzRQRTNBdEtLZTJtSEJzUHZLNjd5RkJ1Qlc5Sl9HQkhLOS13eVBZYU9ZZXdmam9RV01VMExKem01aEMwS21zc2RuMk",
-      "tags": [
-        "benchmark",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Nemotron 4 vs Qwen 4 Max: The Missing Price, Compared - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3U245RzIzYko4ci1rdmlqeEVsWGJxZWNwY0oyVUtUNWdVNnRnc3gzWlRjZ3NnUWh0UHQxQTZsOE44SDdPdDZjOWl1OG9nZW9PV3NhNEp5bXhCeDZmVUY1UmFNU3o1Zw?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-01T22:46:22.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3U245RzIzYko4ci1rdmlqeEVsWGJxZWNwY0oyVUtUNWdVNnRnc3gzWlRjZ3NnUWh0UHQxQTZsOE44SDdPdDZjOWl1OG9nZW9PV3NhNEp5bXhCeDZmVUY1UmFNU3o1Zw?oc=5\" targe",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "nemotron-4",
-        "qwen4-max"
-      ]
-    },
-    {
-      "title": "Amazon releases Ergo, a 1.1-trillion-parameter open-weights model that anyone can download and build into products - Dealroom",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeF9MSUQ5czA4VnR0dmtCRWxFNTUzT1NzZElST3pnT0VsRDVmTVFOQW1YX2Z2eUxVUDhWLUlpNk5YVzUzYW9KMTFTQzNMX3pKbGVvUnBXbU4xZFpsblJMNElPTHI4MndrYnlKc21KdG5IVW9MTi1lcUpWV280N3MzcklodU5KcGdPNWNOYTRXY1hUSWFqMlJaV2JIc2hZa3FCTTBmZWlndVRSSFRCYThLUkV1ck9vRTlGRjN5R1I2aEptaVQ3TVdITHJVcU9qd2ZsWGphYnBvYVp6VjJHa21LMg?oc=5",
-      "source": "Dealroom",
-      "date": "2026-12-01T22:29:41.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPeF9MSUQ5czA4VnR0dmtCRWxFNTUzT1NzZElST3pnT0VsRDVmTVFOQW1YX2Z2eUxVUDhWLUlpNk5YVzUzYW9KMTFTQzNMX3pKbGVvUnBXbU4xZFpsblJMNElPTHI4MndrYnlKc21KdG",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Amazon announces Amazon Ergo, its very own open-weight AI model with 1.1 trillion parameters - Mashable SEA",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWhuZ1RnOXpnSmp2TWJPZUZqT25YZEM3M1lJT2pZQ0xPeGw1OFAtbkR3bVVmWWZCeHdPdDJKeE96b0Q5VmtEN0xPdWNkNGktZFQ4dWxpZ1ZfUVBXRUx5VzMzVWNPNnFJTUJxaHBFbVlKbjZkMDRsb2ZzaXI4SXNJeEhFUm9HVG52X19QMUNrQUdPYmhxcGJXcjZxcEF2X0pFdE1FR19MeFJPVFlPUUdfU2FCT2RZdldQd1dEWm5oeEJQNy1J?oc=5",
-      "source": "Mashable SEA",
-      "date": "2026-12-01T22:29:32.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPQWhuZ1RnOXpnSmp2TWJPZUZqT25YZEM3M1lJT2pZQ0xPeGw1OFAtbkR3bVVmWWZCeHdPdDJKeE96b0Q5VmtEN0xPdWNkNGktZFQ4dWxpZ1ZfUVBXRUx5VzMzVWNPNnFJTUJxaHBFbV",
-      "tags": [
-        "announcement",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Amazon releases Ergo, its first open-weight AI model with over 1T parameters - Neowin",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2xWbE5mX09xUm1UdUdEbU5BbEsySXdtUEJyX3FvazVGQWxUWW5JR2Y0TEs0dFZkaFZHWnZyWEI3YXRyNUFxSldWVVBLblRoNGFfWERIRFdRQ2Q3S1FzYVpRX3g5MDZ0anNYTFVpbjNsc1hzaXdCYy1lTDBJRk9fMjJMdjFGamU1aElscGpRd3lVR1pCMDJQZENjTDA5NUEtS1Z5dFBEYw?oc=5",
-      "source": "Neowin",
-      "date": "2026-12-01T22:22:02.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxOZ2xWbE5mX09xUm1UdUdEbU5BbEsySXdtUEJyX3FvazVGQWxUWW5JR2Y0TEs0dFZkaFZHWnZyWEI3YXRyNUFxSldWVVBLblRoNGFfWERIRFdRQ2Q3S1FzYVpRX3g5MDZ0anNYTFVpbj",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Amazon Launches Ergo Open Weight AI Model at reInvent - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jZUlYenZEOVRKZDg5VlpJM3pKV09YVWVrN0VwSERkanZXV04zaURVSWFFLS1DM2w3Rl8waTNIQjVpN3dwcXdQaTJnZ0ZPRDlrTUQwWlNNdHlGemNSemx4VzNPMHNpY1dN?oc=5",
-      "source": "Demokratis.co.id",
-      "date": "2026-12-01T22:19:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5jZUlYenZEOVRKZDg5VlpJM3pKV09YVWVrN0VwSERkanZXV04zaURVSWFFLS1DM2w3Rl8waTNIQjVpN3dwcXdQaTJnZ0ZPRDlrTUQwWlNNdHlGemNSemx4VzNPMHNpY1dN?oc=5\" tar",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Sovereign Compute and Hybrid Mamba-MoE Weights: Inside Soket AI’s 7M IndiaAI Round and EKA-1 Release + Video - Howl.Link",
-      "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GXzBROWZLWGlLcTZ5eEowSHh2VEsyZkVhN2t2S2dEN1RZQThGd2xZalNBelJiRmYtWUJv?oc=5",
-      "source": "Howl.Link",
-      "date": "2026-12-01T22:11:26.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GXzBROWZLWGlLcTZ5eEowSHh2VEsyZkVhN2t2S2dEN1RZQThGd2xZalNBelJiRmYtWUJv?oc=5\" target=\"_blank\">Sovereign Compute and Hybrid Mamba-MoE Weights:",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "eka-1"
-      ]
-    },
-    {
-      "title": "Amazon Ergo Puts Fast Affordable Open Weights Into Everyday Agentic Coding - TechEBlog -",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmZuY21mMGFjTkVXMFdKYVZZN1BLZEduT0p4TVVLRGtmclo3ZndESGQwZDd2ZWFYSlNVYUpLS0k5UXpMNW9mTkdMOUVKSURKeEZjZG5QRnViOHViOGxjSEdoNnBTSnVyNWdQOEVZOEZjZkJiU1gybEY4MXFGang1S0RmRXFPUHZYenJHZWd3?oc=5",
-      "source": "TechEBlog -",
-      "date": "2026-12-01T22:06:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQMmZuY21mMGFjTkVXMFdKYVZZN1BLZEduT0p4TVVLRGtmclo3ZndESGQwZDd2ZWFYSlNVYUpLS0k5UXpMNW9mTkdMOUVKSURKeEZjZG5QRnViOHViOGxjSEdoNnBTSnVyNWdQOEVZOE",
-      "tags": [
-        "release",
         "open-weights"
       ],
       "models": [

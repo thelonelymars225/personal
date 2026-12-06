@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T00:12:16.246Z",
+  "updated": "2026-12-06T07:44:14.091Z",
   "models": [
     {
       "id": "wan-4-0",
@@ -31,6 +31,949 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rQXFxNFRYOXljb2ZFV25la1RNc1lJZ2pkc2dPcTdxeW0xVDZlemh3bE9PTXpaalhPQ3c4b0dkZWpzeTY4bFBRMWx6aW8zbnltdDlFWl9QQVBhZ2RvSVA1ZmVCQ1NCaXRxSlNFeFJoSU51RGxDZGUwQUlTSQ?oc=5",
           "source": "Crypto Briefing",
           "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-neon",
+      "name": "Gemini 4 Neon",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-06",
+      "summary": "Gemini 4 Neon reportedly went live in Google AI Studio after leaks.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Epic CEO Praises Gemini 4 Neon for Mathematical Reasoning - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kUEpXWlpnMmFINjgxdGNEVzI3S2tIeDIxMjdrTkNPZXBHWFlNY0xPRGNjTFZIRjBNYmotTkx3M1NjRlVuaGhGWVZ1T0RPNFdXVFNVVW4xbUJMV0Jja3dVc1Q1ajBvUDg?oc=5",
+          "source": "Demokratis.co.id",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Epic CEO Praises Google Gemini 4 Neon for Advanced Reasoning - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yak00S2RqV2o5YVJCQ0VnaVp3SUdobHFRRlRaWUxoWnp5QkM4aEpDV2llMEI5Q2dKSjFyb1RORVF4SzVpUEt2d3k3eXp6SURMNEg2MGQyVGd3dnI2Wk9CbQ?oc=5",
+          "source": "cwibc.co.id",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Gemini 4 Neon Milestone: Musk Calls Pichai's 100 Trillion Token Feat Super Impressive - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNWFhMaklpSHlvYUIxblJwcWdpelhEZmN2NzJxUUo3TmZPc0NsaHVjcVRlNmhEMkxMdDVfSFY2NUI5c2N0WWZpYlZRZUlSaVBJX0V2YmV5Qndld1lDRk4xbFFoemgyUVVNUjJ3NTJ1NG9Yc3NjY25CLXNsMVBacC1hcXFXaUdZcm1URmkteFYwVXg4UjE5Y0NTMGdYcXYwaXc?oc=5",
+          "source": "theopenpress.in",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Google CEO Sundar Pichai reports Gemini 4 Neon crosses 100 trillion tokens - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNajRRUWN6N3hDR0J2NGE2c25QTnR4V1lpTm83WlRUcXZoekpPbHZydTYweUhMODBOQmIxWmVIdlNPNUJnR0JyT25fUEgzWlE0QTBTMmpqMFEyRzFMN05hakxtSjVTNnp5QnNpMkR2MWRkTGJZcGcyVW0tT0dLU1pCbnZ1c0pLdTZmV0VIN3JfdlhXdWNta1MzUWJ0S0NlTmxsSjlTckNkT2dNdElzRVVPN1RyOXQ1X0dWMUE4eFBEX3dCaFVGLWszZzZVLVV1Zk1oa3FGVTZnVkhVcWpaS3J2cWNwZ284WTDSAbcBQVVfeXFMTzlnMkk2eU9KYWs1cDVoeE9yTmZ3V1QzRktQZFY1TnhlTFB5Ql9JeEhfajBCRkgxR01RLUJvSXFSd0xYcDl3SHhQZnd6WmpqYm1TaEtoc1NzeU1xMlNGb0Y1aE9nNTh4aTRhNGtndmF1bEo3eUVnd05hOUI1WnlwYXdOa3hIMFZrMzN1UExCMmlZbndDRkM4RmxmNGZNMzhBc1RYUmhqUzlldV9Vc3d3ck40VnZNVWtv?oc=5",
+          "source": "TechGig",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Gemini 4 Carbon vs Argon vs Neon vs Hydrogen: which model to use after Google's December 1 price change - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ04zQ1FrUl9rdHkzUXFNcXJ6cDhkZHFfOU83TTFhMFZMTlR1YTBRbnIyazNQZDJUVHpNMURfcE1HWjVfWi02Tmx4UXBTUV9CV1ppUUJxWUdzOW1pX1hPcTdlbE5Vb0Z3ZUc2dndYYkE5WXA5anFBYWNSeGFWUWFQQmI5bw?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Gemini 4 Neon Wins 9-Model Debug Test at 10 of 15 - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEZNYmlGd0Z4amVjT2U1bGtPTTNTVWJUMFhnNW5KdWhvOGZEWm9MVnY5Y2FnLVJlWkdzaHZkQ0IwOVdrUmZ4TmwwYU1rRzFhQVlCT3ctRnE0ZWU5UlVySG80RXV4MUttdEtRZVAzMGl4azlDNk05ZWVzTmo2T191bEdBeGJicTRa?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Gemini 4 Neon: Google Says AI Model Crossed 100 Trillion Tokens in Two Weeks - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQalNhS3o2TkVOVld4R1VFR3hkZ1VHVXhCdkJubUROLXJUNEw5XzYwV1hlam96SGJ0VWlON3VMY1N1OVR2a0pJRElIQWJrbjhTR1RfckFWWWVvQXhESS1OUkc4cVZJc0RURFhZZTU2UUlGWDZfWjVGQUtZbEs2dGNLN2VnWXBzcW9GTmc?oc=5",
+          "source": "theopenpress.in",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Gemini 4 Neon rolls into Google Search, but Hydrogen keeps the keys - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZNzhNY1c1NWR2dHBmSkg5Wl9UenFPUloySUhYejA4VTNEc1pDTmdPSjNpZmlsWTBSb2FvQmJ3QUsyTmxn?oc=5",
+          "source": "Digg",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Sundar Pichai says Gemini usage has hit 'all time highs' as Gemini 4 Neon crosses 100 trillion... - Moneycontrol.com",
+          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUjFvd0NmR2tCUm54MGk3T1ZJN01SS25aYUhlMmJrZW9nUWNOSXVQelJtNXB5TTZnaVhsRFN5UGRhMG9BTmg3Z0ZTbGZzNWF0UkxMbERLdThmOFVhVGlEcmVCckxFMUx3S0VOMjFWVmRGSmdWYXZpWnZVaWhLUzlmVjdBdWtBTGFQNVR5N25BVGM3OTh1RDRTR2F3NVI5VXNzVXp6R3YtcVZSN0g5clV3cWN6Z29jSDNSWkx3d2had3ZKcVdZU1hkR1k2cVhTNWt5b2tGOWpEVDVMQVotT3o4V1RScUt0cUpTcXRBUFgydDBaR2PSAfgBQVVfeXFMTVpvNV8yMm4tQ1V5Mm5HZWxHU1lMd3V2U3BocEVkOEtYbVo5d1Z0QW1KeFhtbExpV1dYa3VRWmRmV2REaGpsRnQ0QjhIa0gxWmN6MEQ2RWRKb3RRUHZGQlBlTktIWndKMExMTTZpaDNHc2FQN3lUU3dGZWZoREd4TUpzZ184VWZmWU5Sb3o2djhEWlBuQW5zUUNLa2tHVFZwakkxcXAzalR3S3Z3RjZ5RjdyQzZlOHUxUURZcW9RZlRtaWxwZW1KSzJFcFpadHhhVGVNaW90dWdHaThIOHZPZWxSVG5tcTExUzhJTnBEb182Y3o4RFp6d28?oc=5",
+          "source": "Moneycontrol.com",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Gemini Usage Hits All-Time High, Gemini 4 Neon Crosses 100 Trillion Tokens, Says Pichai - شبكة تواصل الإخبارية",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZng3SlMxTURqS3IyRzYwZHBla24wc0tFb0N4RHBqSzFQRXBUeFBza1EwX3RvMjNkbnBJUlJ0M3B0QXBWczVHSlV1OF9ib1dDeUJ3?oc=5",
+          "source": "شبكة تواصل الإخبارية",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Gemini 4 Neon in Google Search, Who Can Use It - Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUhtWXp1Z2NoRHpOb3IweWlIZnV0SERlZ1B6NlNlT0dkOEFDVmFQY05rdmVfU1ptWnpSdHVVOTBxTHhkVFgzcmhvTVhmV2FUdThkcm1Maks5RXJrYUdnVEM3UFpmUkY4VWViTkdXSWliU0dwSFY4SzFOSXpldERXck9sR0V4dw?oc=5",
+          "source": "Meteora Web",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
+          "source": "Wccftech",
+          "date": "2026-12-05"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9627525252525253,
+          "effort": "xhigh"
+        },
+        "arc2": {
+          "score": 0.9375,
+          "effort": "medium"
+        },
+        "fmath": {
+          "score": 0.9122807017543859,
+          "effort": "xhigh"
+        },
+        "cursor": {
+          "score": 0.654,
+          "effort": "xhigh"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "9-model debug test",
+          "score": "10 of 15",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPeEZNYmlGd0Z4amVjT2U1bGtPTTNTVWJUMFhnNW5KdWhvOGZEWm9MVnY5Y2FnLVJlWkdzaHZkQ0IwOVdrUmZ4TmwwYU1rRzFhQVlCT3ctRnE0ZWU5UlVySG80RXV4MUttdEtRZVAzMGl4azlDNk05ZWVzTmo2T191bEdBeGJicTRa?oc=5",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "cellgemma",
+      "name": "CellGemma",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-01",
+      "last_seen": "2026-12-06",
+      "summary": "CellGemma released with open weights on Hugging Face.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google DeepMind Releases Open CellGemma Model to Simulate Drug Responses and Harden AI Pipelines + Video - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBaa0Mzay1wUGl4VjBESGRUNmZuZHgzT3llWlBrMUpwVjRtNEVUUktraUxnMHpIMVNnWWlR?oc=5",
+          "source": "Howl.Link",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Google releases CellGemma to give cancer research a virtual first pass - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VVDYzczA0c3EyMEkxZUdsM2RYeG5ocV9Ua09BMHQ3YXhoTHFUZWpjSnhPZkF1SzdfWTlWMk93czhjZw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "CellGemma Explained: Open Weights on Hugging Face - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkFvM28yYVhyc3FCeXRwZWFFcHM0QUQ0d195Z3FxQmxEa29EWWtlTHNUejFrem1nRU9vZHFCV09HSmVrclI0WnljY245VUxzdDF3aDhEemQ3ZnNZX2NzMUN0OWRhd2tKX3EyVXFXNERPWEtBbnRkQzNLMVM3RkoyclU5Y00tRThHcy11Tg?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Google DeepMind Releases CellGemma for Drug Screening - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3F2OVVjbDN0cHRWLU5vZzhRcXN5UlFnRU9iNGtJVFpHTU1ZWWFWSzluZktIMHdZMWZsSGV5c3o4VGQ3QzV6S184VW1JMmlwRUNpeHVFS2xoWmMxbmx2RE1OWHZ3cWMyZWF6LXYtdkg0d3QtU2hUVWp2U1FhRkxhVHNUVUdHc1NWMW9Ed0ZBU2E?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Google DeepMind releases open CellGemma to predict how cells react to drugs - Cryptopolitan",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHNwWFhJbjd0U0FZWG5VbFkydDltN19Wb01pa0JubmUteHA4dXJCSnRZLUE2NmR2VFBYMUdKZjg5dzBsVVIzOWw3QkJJMmNCelBUaVlaVTg5UURWaWJzRlViLVpVNjdYVHphQVNHNkJUN3gyNmlIdGdRb3ZIcWZnSjgyQVBzc3JBcDE3LWF4NWNGTUxVel9jMWVETmU3b3I2dXFoUjA5bnlEUQ?oc=5",
+          "source": "Cryptopolitan",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Google DeepMind releases CellGemma to predict cell responses - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaUNzN0UxSUR3ZDlFYTJEV2ZiaDY0T29YUGZxal9LZXpWa3YycXptaWVqWXBhc0o4VkcweWk0WVd5ZE4wSkM1MVVaSURPSHc5eTNuMXhVOWsyZjV5ZXA2M3pJSGYtUF9rME5OQ1dpV0lvdkswM1YxdzBhRlZjN3dwZzlzdUg5aDZNRUE2cDA1WFg4TzFVaG5z?oc=5",
+          "source": "TestingCatalog AI News",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-carbon",
+      "name": "Gemini 4 Carbon",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-10",
+      "last_seen": "2026-12-06",
+      "summary": "Google DeepMind introduces Gemini 4 Carbon as its next frontier model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Gemini 4 Carbon vs Argon vs Neon vs Hydrogen: which model to use after Google's December 1 price change - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ04zQ1FrUl9rdHkzUXFNcXJ6cDhkZHFfOU83TTFhMFZMTlR1YTBRbnIyazNQZDJUVHpNMURfcE1HWjVfWi02Tmx4UXBTUV9CV1ppUUJxWUdzOW1pX1hPcTdlbE5Vb0Z3ZUc2dndYYkE5WXA5anFBYWNSeGFWUWFQQmI5bw?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "MiniMax M4 vs Gemini 4 Carbon: $0.80 vs $4.00 per Million Tokens - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qX0d5X1hhQ2tZbmY5TlQxMUswa2tJYVNad21jMkMyR1VNWks4RmJBUHdBNUZ1b0RPWEdpS0pzdHhiZ1Q4dWdTV2dfV1FFamM1aDhIU3A5UUtSLXY2YXlyQURJdmQ5Q2Jaa1VSag?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "What Gemini 4 Neon Can Build — and Where Hydrogen and Carbon Fit｜Latent Space - finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZG5vcEpHRVpkeHBpdlpORWthdXNHaWY1UDBwWXgwZ0t6b0EzblVCakRuTVVOMk9rMUoxYkFVYVlObjltNGtwVndVRGFicVZiSGd4bzg5aWpFZHEzdVc4?oc=5",
+          "source": "finance.biggo.com",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Benchmark of 90+ LLMs in Finance: Claude Fable 5.2 & Gemini 4 Carbon - AIMultiple",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XcXN4ZHFIekduam1tOUEweEd1aEhjUjFwODlORmVWdTVOVXAwUjY1UTAtNldYZ1Y2clFtbE0wbXBid1JOMV9JN3Fn?oc=5",
+          "source": "AIMultiple",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Google’s Gemini 4 Carbon model claims proof of Hadwiger’s covering conjecture in 3D - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE1tc0JrY3lWVFBMMTROU0hqcE9qTjJ3U0FObjRPRGdKOHJWVHk1OFJvUUJoVHJtNV8zdko0Nk1oZ1RKdGlCSUFtSlZYRFYwTlpTN2RVNzh3OEhBQW1Ha0tyV1F2UWhaRXZiTGNDNk81cFdGYW1OdmRkaG03MlphNQ?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Google’s Gemini 4 Carbon Linked to Claimed 3D Math Proof - www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMzRvVkFaZmZkN0hwRkNZdHptV3hsMjhrU1FzdjZzNzhmWkVlUW0xdW5FX2taWjY5ajZTM05jVnJoTGpJRVdQbjhLQ0NRWjlOaXl0TGJaVHM3R0U?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Gemini 4 Carbon is now available - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFFDTTNsamEzRWp6RmVZemczQjAwQTlCMGhneldpY0gwUnpsS1JQY3o4NnZiSDd3bm56ZkZfM1lEZ1Y1WFN1MUNoTjV3cGNMOHdPc1NfcEhtbVNyMVlTdVpFYjlEZjczN29BUzdOdl9rUDhkNVZHY3ZIUjd1b0lOSEVhN3dMcWgxaVprSDAySnpIZWItVjhRcUg4c3NhbjBmRmh1dw?oc=5",
+          "source": "blog.google",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Google Unleashes Gemini 4 Carbon, Its Most Powerful AI Model - SQ Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPanR6WXRKN1RURHZJT1pVYjVwMjB0ejNhSWJERDV1UGpTYmNiem53T0NHVFh2OTcwUEpETjZ5ZDBCU0JCRF9FaTlTRTVzams4QndBaGRrd3M3eFdCYS1kVHVKQVB5bm5H?oc=5",
+          "source": "SQ Magazine",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Gemini 4 Carbon is now available for developers. - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFN1RnYyNFNkSFlxekV2ajRVckpYRXZsNmN2eDZkNFNZTk1mOUh3TnJVZlVsQnV4dEp2TUlkQ04tQ1duLWE4R0V4UWswUkdURnVmRk5mbDdvRjVVWGgtblh2Ti0zTk5KSU9pbUpEdEV6Y0p6WnRWbGE3cmxseEU1MDFGWmpHOU5QT1VPdko4UnRDeUdfSmExRg?oc=5",
+          "source": "blog.google",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+          "source": "Google DeepMind",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Gemini 4 Carbon is now available",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
+          "source": "Hacker News",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Google reveals new Gemini 4 Carbon AI model, narrowly beating Claude Opus 5.5 — frontier AI model is also the least likely to hallucinate, benchmarks claim - Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTWhTVENnM3JSMkhHSWh6bDNNcVh4Nk9PRXJsUkJKSG9rLTRmNTB4ZWRydEctZnJFWWJvVWpKOU40VkhhWkdVTTdXZHU3WmxCRmd4czZ2WDF5OE5NNXJvY0FIVl80S1BNWXh0SFBDNFpBT1FXWldXaTQ3NWM5aGN0VmR2Q3VKRWE4bHctVW9OODFxbGwtaDZ5ZFY3a21wZ1oxaHJpRDJrUW12Ykd0VkMzcy1MZmJoeFlRaHdscHhaak91SkhncnY1Z0tOVFRGWWFBMVlKSWM4TzQ1NjVMdzU4bjI2ajJ6YWY4c2tLZnZOa2ZkSmd4eWNUc2ZtQUxfZ2k0dk92eDEyLTJHU0tMRG9kVWhTOUZIYnJBLVZkZ0dyaWdWeUNVczF2SDhWWmZSSXZaMUNobE9xcmQ3cTJZdFZN?oc=5",
+          "source": "Tom's Hardware",
+          "date": "2026-11-03"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9652777777777778,
+          "effort": "high"
+        },
+        "arc2": {
+          "score": 0.9416666666666668,
+          "effort": "medium"
+        },
+        "fmath": {
+          "score": 0.9052631578947369,
+          "effort": "high"
+        },
+        "cursor": {
+          "score": 0.615,
+          "effort": "high"
+        }
+      }
+    },
+    {
+      "id": "gpt-6-astra",
+      "name": "GPT-6 Astra",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-03",
+      "last_seen": "2026-12-06",
+      "summary": "OpenAI published a safety overview for GPT-6 Astra.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6 models explained: Astra vs Sol vs Terra vs Luna, API pricing, and the December deadlines - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2eWpWdW1QQzhFMXNEcG9XZ1hEQlY4d3RFSjRtNUowTEprMDkzQXp5aVhjQThtdFJUbElFVFZ6T29BU09RMWpNUF9PaTRRdl9kcUQ1YUdHdFEyYU1ldzNsc0xOdHRBb0JjTjJMblVTNTY3VnN2VGNmZg?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "OpenAI Astra Comes to Grok Build: 1 Deal, 0 Terms Public - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2NtM09pQzVBdHNDY2RtWW5wSmh4WDZKM0JZeGQyWkswNVpHQ1BmNWx6MzNfbmtrY2VIQ25JWlJpdnhlb3UySGoxTjdzWVBSVy13R2JCX1JlV09MT09HQUNzb0VDTmw2QXZ3LWFWRzM0Y3YzcEtZQThpdTdvbTNfeFE5cTlfVEJF?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "OpenAI reverses Cursor cutoff, GPT-6 Astra arrives in Grok Build - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTBEeF9XYWM3UXlYYXpDZEFPRTJ2eWhJTmJxS01GcFhGZUw1THkxVnFZY1pjNi1fMG1kaVF2a0ZCdzJ5TWx4ODFQZXBLelBGWk8ybGYybl9kTjFVSWFoUklsTnQ4VlBPZnNSYVVSTGZKR1I3X19XV3ZHdWp5SUN3c2RHUzRHbHc0VWViSU5zM0s5TUo5?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "GPT-6 Astra launches as OpenAI declares AGI era - Tbreak UAE",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56WEFHbGU0OEFKT2M0ZnJ1LTBNVjZUNnBvdWJHRUVrR1RGSGpQVHphZHpwbUZDWDdDS3JMVTdIWGl3N1E3X2txX3BBY0t3MzNFLXdlbjlGQU43S3ZhbjRraGVXcw?oc=5",
+          "source": "Tbreak UAE",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GPT-6 Astra sabotages AI safety efforts",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+          "source": "Hacker News",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "OpenAI Launches GPT-6 Astra: A Major Leap in Computer Control and Cybersecurity - آي-فون إسلام",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZktIcXVsbzNJbVEyTVAzYlZwV1lPZXB4Y25yQVJLOEFiWFEzbW1hTlFhbXpYWmREOGR5UEJfMGFIOG1wMGxHbENTM19NWlRQM05uQXB3d2xqa1oxNnNQNVRKcVF5WE9qTkhwOUZGM09ZcFlvVV8yVEhCTThLcjd3amQ2OEhPMGNPSEdzb2VYeHF5S2ZxbmVXNEl6TjVYOXdLMElvS2JwTGEwX3ZZRDB3SkhWdWx2ZFRVSWpiVWU3UkhYYWo0cEFjcQ?oc=5",
+          "source": "آي-فون إسلام",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
+          "url": "https://openai.com/business/customer-stories/hebbia",
+          "source": "OpenAI",
+          "date": "2026-11-20"
+        },
+        {
+          "title": "Retell uses OpenAI models to help power 100M monthly calls",
+          "url": "https://openai.com/index/retell-ai",
+          "source": "OpenAI",
+          "date": "2026-10-27"
+        },
+        {
+          "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
+          "url": "https://openai.com/index/basis-tax-workbook-with-astra",
+          "source": "OpenAI",
+          "date": "2026-09-28"
+        },
+        {
+          "title": "Hex turns complex analysis into visual reports with GPT‑6 Astra",
+          "url": "https://openai.com/index/hex-gpt-6-astra",
+          "source": "OpenAI",
+          "date": "2026-09-16"
+        },
+        {
+          "title": "Perplexity trusts GPT-6 Astra with end-to-end systems",
+          "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
+          "source": "OpenAI",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "Cognition helps Devin test its own work with GPT‑6 Astra",
+          "url": "https://openai.com/index/cognition-devin-testing-with-astra",
+          "source": "OpenAI",
+          "date": "2026-09-11"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9577020202020202,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9500000000000001,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9368421052631579,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "gemini-4-hydrogen",
+      "name": "Gemini 4 Hydrogen",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-12",
+      "last_seen": "2026-12-06",
+      "summary": "Gemini 4 Hydrogen becomes the default model in Google AI Mode.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Gemini 4 Carbon vs Argon vs Neon vs Hydrogen: which model to use after Google's December 1 price change - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOQ04zQ1FrUl9rdHkzUXFNcXJ6cDhkZHFfOU83TTFhMFZMTlR1YTBRbnIyazNQZDJUVHpNMURfcE1HWjVfWi02Tmx4UXBTUV9CV1ppUUJxWUdzOW1pX1hPcTdlbE5Vb0Z3ZUc2dndYYkE5WXA5anFBYWNSeGFWUWFQQmI5bw?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "What Gemini 4 Neon Can Build — and Where Hydrogen and Carbon Fit｜Latent Space - finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZG5vcEpHRVpkeHBpdlpORWthdXNHaWY1UDBwWXgwZ0t6b0EzblVCakRuTVVOMk9rMUoxYkFVYVlObjltNGtwVndVRGFicVZiSGd4bzg5aWpFZHEzdVc4?oc=5",
+          "source": "finance.biggo.com",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Gemini 4 Hydrogen: How to enable automatic model selection and choose Low, Medium, or High thinking levels. - Vietnam.vn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMF8zSldyZDl3d1NhLTgzTUhYN2RLOXhQSUNlSkdOY0hJNTlZcnRXWDNEOTBXSWt6WUw2SmMzZFR3V2RlZzhvdW1ZLThva2dmYnV1T192ZkJUVW5femJBbC1ZU1pHOW5BNVRmNTB2bFMwTndxQmp2N2pBX3FUN2xpUTVuUUZjZjFlVnFHZGgtWWFNTzBSN1VNTzVlU3pEMFV2dGlEQm1lSUZjQ3RJNlg1NnhR?oc=5",
+          "source": "Vietnam.vn",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "See what 6 builders are making with Gemini 4 Hydrogen - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFMzU1NOanNrRW1LV3JoRjdpMlU2UHVFNkhaNHVHWGJZeWFrd2RoX0VvSXlJWGpsb0thOHg4dTlUblk4X0pESGxQVmQ0Y002ekZIRkRBZVhyUnRObGpTcEZkdjQxeFhmWmlib1pBX1hCMi1NRVo3Rjg0bVh2N2p0eTMxakdlTkpMZ0Jqa1lsZ3h6ODdLMWpQdkNpVzNfMnV1?oc=5",
+          "source": "blog.google",
+          "date": "2026-11-23"
+        },
+        {
+          "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics - Google for Developers Blog",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01dDBZQUpzcHZreTMtTDUxTGhmTkhWVFBMdkNFMFByWTh4aWZ5MXpxMlFqc0JQZVVVdTRURUljaUtZZ0tPYTRUUnFIa0d6ak8tR3FlRndPVGo4TEJOZ0t0Y01LVlJkS3VxUDZpUU1LLTg?oc=5",
+          "source": "Google for Developers Blog",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Gemini 4 Hydrogen: Google DeepMind’s Model for Agentic Work - AI Magazine",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEJXTnFYcmZHaE9MbDVCNzdwOUFaa1hnQWt2M2RWTFA1TVVKd0JlUkpRMnVGcWQ0MEpKV2RmX29zLVhNMlppRWxYbGNnWlQzQ2dCdFFZMVNQMElieHVGQnIyUG5lX2VLSHRDY0o5ZklqMXI2N1dMLXFCQlJpTjlYeGs1Q3BrdlBYZWItY3N3?oc=5",
+          "source": "AI Magazine",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Google unveils Gemini 4 Hydrogen, its new AI model built for speed - Mashable",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rSnBnR3JraDZDTEZpRUVKcG5uRmk0NFk4b2l6UTJid0VBY0E4NDk5M3h0U2hkbXNtcTVvdVdIeTNBQ29GV2pnSTVYRzRIUXNYTnNjaGRfNG9ETlVTN1NnU1NLdVBkNGZTaEQ4SDBqUjZJcGRr?oc=5",
+          "source": "Mashable",
+          "date": "2026-11-13"
+        },
+        {
+          "title": "Google Makes Gemini 4 Hydrogen The Default Model In AI Mode - Search Engine Journal",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaUZhYVRaYmRkWlY1UkJWV1pZV3phamYtSHpTY0pkT1JmNDRUc3RhanpPbEt6ZTJlZ29Zc3YzQXJRckhJWVNBX0xOYl9BeW9IYW1PTzR6Z0ozaHFiRUNYWTVnVVdXRzRXQmR1RU13Q0NwWC1YeDZGdXM1SjlJZkk3dEViZlhZeUVKenBmWA?oc=5",
+          "source": "Search Engine Journal",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnlqelBIT1ZXblFBa25zdHlXalhPR2Z2b2xLZ2lmeEtFbUFXS3Mya3FtU0tyeGJrOXpHVEJOdFpDVUZSUTVOUHA0WjRiakw2a2hIRzc3ZHBfM3pDT3dKTDdfMExNQ2FnU1NWSHI3UGpXX2lVSEUxeVYwb2FfNE5vRGJnMjhWSzU5WkFrdmtOdW5Fb0lja1dFN3JUMkQ5R01JRXhNUA?oc=5",
+          "source": "blog.google",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Google releases Gemini 4 Hydrogen, a lower-cost model said to outscore Argon - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUENUR2xQX0UtblEyaW1hS3hGaEFTMnVadmo0MlZVVGd3NS1idGpGZGx4V3hCUHhfMGhtMzhOWHZCTGxIa3NXMHBNUG5TOWNPRlNfbWpabVVsREh5NVN3MklYWjZTbmZ3WWczQmZOUmtTSlhnMkluV1JTNGJjOWZfSkgwcldPNTVicGt3c0l3bXQ4NGpaMEVEMzc2WWF1anJNcDV0VEtlc2JCQXBJeXdvSTdn?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWJnSDNidWM0SVJfeVVCbDJXelYxX0pRejVJakk1dEVTSzAzd1BoODdSU3FkeG5tZ2xhVnE2M2ZOMmVGUzFEMFIzNzNJOW15WWRfNXBDM3pUZGxXQmo5SmQwcW5OVG91eDZNSjBTNlY2QVdpOXE1MDl6TldJSVFJSGpxc1ZtZzJZaHpreS1xeVVsN0FrZklFS1JOOA?oc=5",
+          "source": "blog.google",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Google’s new Gemini model is better at understanding complicated questions - The Verge",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPckhVV29CQjZkQjY1bV9EdklMVjNBLTF1YzBJOVBGVUtnM3lfZk5veGZ5U084Mk5FNFRfcUtXWGlUV0FsZFJTM1k3dFhqZE5OMjNweTBOS0hGZ20yNWI3SW5lNk5ocURGbnVXZTB2QUVMYmJpTWhtRUhicGJEdkdObmtoQzRST25nbThtZjNLNTlIZE53SjlEUE5OdlViSjkw?oc=5",
+          "source": "The Verge",
+          "date": "2026-11-12"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9678030303030303,
+          "effort": "xhigh"
+        },
+        "arc2": {
+          "score": 0.925,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.8807017543859649,
+          "effort": "xhigh"
+        },
+        "cursor": {
+          "score": 0.614,
+          "effort": "xhigh"
+        }
+      }
+    },
+    {
+      "id": "gpt-6-sol",
+      "name": "GPT-6 Sol",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-06",
+      "summary": "OpenAI launched GPT-6 Sol with lower cost and fewer mistakes.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6 models explained: Astra vs Sol vs Terra vs Luna, API pricing, and the December deadlines - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2eWpWdW1QQzhFMXNEcG9XZ1hEQlY4d3RFSjRtNUowTEprMDkzQXp5aVhjQThtdFJUbElFVFZ6T29BU09RMWpNUF9PaTRRdl9kcUQ1YUdHdFEyYU1ldzNsc0xOdHRBb0JjTjJMblVTNTY3VnN2VGNmZg?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+          "source": "OpenAI",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbkJzRWtNeU8tQkl1WUZlc19BYWctaC1iak9JWFozN1Q4Y1dPOFVHS3R0MDlLUi1vUmNTVk50Q2gxYmYtbWxxQUZ3Y0FEUDFPTXoyV0l5MHo0a2RLems0QXRabHgwNnNYc2h2LWRyT0RCa2p3MzYyNg?oc=5",
+          "source": "TechCrunch",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Introducing GPT-6 Sol and Luna",
+          "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+          "source": "OpenAI",
+          "date": "2026-09-22"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9431818181818182,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.8958333333333335,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.8982456140350877,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-06",
+      "summary": "OpenAI launched GPT-6 Luna with lower cost.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6 models explained: Astra vs Sol vs Terra vs Luna, API pricing, and the December deadlines - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2eWpWdW1QQzhFMXNEcG9XZ1hEQlY4d3RFSjRtNUowTEprMDkzQXp5aVhjQThtdFJUbElFVFZ6T29BU09RMWpNUF9PaTRRdl9kcUQ1YUdHdFEyYU1ldzNsc0xOdHRBb0JjTjJMblVTNTY3VnN2VGNmZg?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Introducing GPT-6 Sol and Luna - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
+          "source": "OpenAI",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbkJzRWtNeU8tQkl1WUZlc19BYWctaC1iak9JWFozN1Q4Y1dPOFVHS3R0MDlLUi1vUmNTVk50Q2gxYmYtbWxxQUZ3Y0FEUDFPTXoyV0l5MHo0a2RLems0QXRabHgwNnNYc2h2LWRyT0RCa2p3MzYyNg?oc=5",
+          "source": "TechCrunch",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Introducing GPT-6 Sol and Luna",
+          "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
+          "source": "OpenAI",
+          "date": "2026-09-22"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9046717171717171,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.5930555555555556,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.7894736842105263,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-06",
+      "summary": "Anthropic released Claude Opus 5.5.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Anthropic Launches Mythos 5.2 And Opus 5.5 On AWS GovCloud - Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkdUUVpYcE41UU5uM2JTeTVzSmNLQkFaQ1hVRThuSENlcG9yTmhYYTJlanUyODE4OF9MQzVkVTZlV2VTRnJOajZsQ3B0anpXRnFtaHhlOTFfR2FtOGw1b3RkcE1PMG80MWRMWWhaOEp6cDVXMG9iSjFXd2hwcUZSeGR5SlJCN1ZZY2pmWU1wQ29vaC1Wc2c?oc=5",
+          "source": "Dataconomy",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Gemini 4 Neon and Opus 5.5 jailbreak, a viral X prompt and no proof - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
+          "source": "Cointribune",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
+          "source": "ForkLog",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-10-25"
+        },
+        {
+          "title": "Claude Opus 5.5 and Claude Sonnet 5.5 are now available in Google Antigravity - Google Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYlRVVVRvR21CSnQ3QUFkSkZBcWZhSmk4UTEzZmJlbU1PZ0k5cWFUTjg3TDBkdkdpdzJ6bU9TUGREdjQxZ2dxTllMODNMYTdlUVNJbDZ5bmFUMHNGNzhFby1MQ3ZNbUp0UVJLX3N5aHJmaDlKS1YteVIya1V3ZFBmOGxHWGNuWTFoQ1FjVTZTVHI2bTRvUU04ek44SmUyLUdjZEhTdk02WTlDOF9UUFVMRlkya2dPSDk4RUdn?oc=5",
+          "source": "Google Cloud",
+          "date": "2026-10-20"
+        },
+        {
+          "title": "Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTJMZ1lvVFRqajJaWF9udFJqNTktMWJMeE4xemx4S1R1S2xXT21uNnVBV2JJMkY0WXJ4YjZsdFBUbUpjWG1iYjZQRFFzWkhleDdkTTl3eGNOOGJhTW1IRmhucjZaX1hQbnZyWjhDdmVfUEt4RU5pTDBIV1lKb3ZyYmN4Nm9qLU1aaTZZLW1sVWhGY0dkb0trUDM3TE1pNnI0Mm9KZk5YQm1wT2Q2NnFLcURRZDAyVGtMaWdjX1h3?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Anthropic releases Claude Opus 5.5, beating Fable 5.1 on key agentic benchmarks at 60% cheaper API price - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcml5V2NScmlDMmg0VXdZR3AyXzJlTHlzRnJ5S05mMHNxQ2ZjSmwwV2tVcWx5RXE4V3JJWWh3MXlKdXdlNno4MVAwaGdXcVVJYm9TNGx5bWgxZjM1dm1VR0ppRGNsRTVZc1UwVkJuRmIwLTFoYnJkUE9sU0taS3Z2dVd6X1VwMEc3SVlJNDhyWWtSMGdlRC01VGQ0bngtWDhLY2ZzSUU3SWFJcnNSRldWdnVHejRKdV9GOEhOUzNiUFFHQmd4Mko0ZjctT0k0STJzVm93?oc=5",
+          "source": "VentureBeat",
+          "date": "2026-09-22"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9059343434343434,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9333333333333333,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.9122807017543859,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.5810000000000001,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "gpt-6-1-terra",
+      "name": "GPT-6.1 Terra",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-20",
+      "last_seen": "2026-12-06",
+      "summary": "OpenAI upgrades ChatGPT and Codex with the new GPT-6.1 Terra model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6 models explained: Astra vs Sol vs Terra vs Luna, API pricing, and the December deadlines - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB2eWpWdW1QQzhFMXNEcG9XZ1hEQlY4d3RFSjRtNUowTEprMDkzQXp5aVhjQThtdFJUbElFVFZ6T29BU09RMWpNUF9PaTRRdl9kcUQ1YUdHdFEyYU1ldzNsc0xOdHRBb0JjTjJMblVTNTY3VnN2VGNmZg?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "OpenAI upgrades ChatGPT and Codex with new GPT-6.1 Terra model - 9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDNDOXFwYlZrb2tIeUVMR0NkTkdmaG01WUw1VldPMmR5LUZUREVObVZwVWkwMElnZ2MwV0RPS1VsbVRWU3phdmtGeEM0NEdramlacmhQUFAyZTBuNm5RMzRITE5CbldCd0g1RDhPMWFrU3J4R1ZqbDJBd2pXdVMwSG5Mb1ZWQmNBRTNOYXBqbXJkSmFaa1dTZlB3?oc=5",
+          "source": "9to5Mac",
+          "date": "2026-10-26"
+        },
+        {
+          "title": "Introducing GPT-6.1 Terra",
+          "url": "https://openai.com/index/introducing-gpt-6-1-terra",
+          "source": "OpenAI",
+          "date": "2026-10-26"
+        },
+        {
+          "title": "OpenAI prepares GPT-6.1 Terra for the upcoming release - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmNBekFBQ1ZsakdqM3RLeXBya1hnMndWNGNWS2JJX0JWeEZmZURIM0JNUHRrQkd6bUg3MUpxOWJwUmN5SkxVdDdmOGFTdENiV0ExMHFvRThKeENjM1ZEUGo5UnRIMUlnZFdra1lkckljQVZ6NnpobWlhM2VsRTNpQi13?oc=5",
+          "source": "TestingCatalog AI News",
+          "date": "2026-10-20"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9431818181818182,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9087719298245615,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "claude-sonnet-5-5",
+      "name": "Claude Sonnet 5.5",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-28",
+      "last_seen": "2026-12-06",
+      "summary": "Anthropic debuts Claude Sonnet 5.5, running 30% faster than the previous generation.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Claude Opus 5.5 and Claude Sonnet 5.5 are now available in Google Antigravity - Google Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYlRVVVRvR21CSnQ3QUFkSkZBcWZhSmk4UTEzZmJlbU1PZ0k5cWFUTjg3TDBkdkdpdzJ6bU9TUGREdjQxZ2dxTllMODNMYTdlUVNJbDZ5bmFUMHNGNzhFby1MQ3ZNbUp0UVJLX3N5aHJmaDlKS1YteVIya1V3ZFBmOGxHWGNuWTFoQ1FjVTZTVHI2bTRvUU04ek44SmUyLUdjZEhTdk02WTlDOF9UUFVMRlkya2dPSDk4RUdn?oc=5",
+          "source": "Google Cloud",
+          "date": "2026-10-20"
+        },
+        {
+          "title": "Anthropic releases Claude Haiku 5.5 small model and halves Sonnet 5.5 cache read prices - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0pNOFU1Vk9OTXVjSnhQY1hqUWtIWGZSbWYtTUFTRTRhcE9qYUlaNklFbkdfaXBvVFllbnhFUHNSZVFvazFEMkdSOVYyR2toa3RuNC1tMjR2WWNSSHVmZGhxay1kbnlqZU50cUxxSDlMbjdFV1Q0NG1oMWZNVEQ5SW1Xcnp6a2R6UW1kQkUxU1E1UFAtRnRMTzhieFo4bUprNERRckpneXJ4ZUY0bklRUm9xSmtPNWJMV3g5bnY5WUk5QQ?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "Anthropic debuts Claude Sonnet 5.5 running 30% faster than the previous-generation AI model - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEZHRldHN1lwUzlvZDdRV25iQTBKT1BKWEc4LVVrRzIzUHJJTC1XWTBtbi0wQzhzbTVucTlDYkF6aHdtYmtsdDZZSHZjZThtampicFZVNTRBSkJXcmR2aGxCU3JESUZjSkRSWGRxMXRRYlBPVk1zemNMYXRYWElaMThyV3Jia24xNHNvalNQZkRDU2huRWpNUzZSTnFSZlJCVC1Ma0N4cEt5bEgxTFB1TmlPZ1RkUWN1eHNvVUxzT00wWTRMemc?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-09-28"
+        },
+        {
+          "title": "Anthropic rolls out second Claude 5.5 model as it builds toward IPO - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUm1rcklHNVRzQnFIS2t3RnNGNDBwU25RUzJIcnFNN0FIbDNOU3VTNEhVVGprOEhNOVZISGVlWHo1NkFZX3doLUNkOU16cmlMdWotdnljUUowc19DcXJXbzFjRTI1QVFKNGtJSWNBMGdUSExIVlB3NmpVZWQ2TnBFNFpjckY1NEhOOS1BMWw1MktacnlrbFpBMDd5X2tZb0xpbVRxRlREYlRGWWE4elFr?oc=5",
+          "source": "Reuters",
+          "date": "2026-09-28"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9558080808080808,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.8388888888888889,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.887719298245614,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.544,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-12-06",
+      "summary": "Anthropic launched its third Claude 5.5 model ahead of a planned IPO.",
+      "specs": {
+        "params": null,
+        "context": "1M",
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Anthropic launches third Claude 5.5 model, expanding AI lineup before planned IPO - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbENadk1Lcm1iLUZOd0hYSmRZLWJHLTd0YjAwTExuMVozWW9McllnVWJuTHdPY3ZfRWJwVGdzMmpVaHhvODVVMkFMd0U0ejdyRjQxcEJMVzRqcTJqbWVaLXI5QnM1ckRSYmZVYjlBR2NqRTZaaW42QjFZMC00ZmxKOF9Fal9EODV2dEZnb1BPUDBlSFJrRDVtWkNLTWhacE04b3dyemlvckZTR3JmR0xONmxGb19hNU1tWFJMcVlJajNYUQ?oc=5",
+          "source": "Reuters",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "Introducing Claude Haiku 5.5 - Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MUNId0d0TmJZUzNMVGwtcU5ZX0ZGYnlwZFVlRUxaM2tndlktanQwR3Z5OWJvMVRhWlNsVkhlWEpzY3pMY0M5Wl9DWkptZmlMYUtleA?oc=5",
+          "source": "Anthropic",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "Anthropic Releases Claude Haiku 5.5: A Small Model With 1M Context Priced at $0.10 per Million Input Tokens - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ004TDgwUFlDTU9VcE12Rl9IZDRVR0VNREdxdWQ0dTNnRlpQbmNVa25uZGhDN2FNTklfVENRZFN6cmpFWU1jdEwtV2VMcDV2Y2lCMDFLbXQwSThrRHRQaTdjZDEzQm03Rnhhc1BybEt2VEVUT0t2UUZmZ1MyMEVEX09ZV01UMXhxNFVldnBacWlGd3ZwUXlRaklsb0ttNlFnRm9zbExWM0Z5Qld4TnV2OHduaDZ4NWVsR3VONDZ0eDhXT25MejRuQk1oTF84RVItT0JvOTlHazhBdFlUeGRz0gHfAUFVX3lxTE1DTThMODBQWUNNT1VwTXZGX0hkNFVHRU1ER3F1ZDR1M2dGWlBuY1Vrbm5kaEM3YU1OSV9UQ1FkU3pyakVZTWN0TC1XZUxwNXZjaUIwMUttdDBJOGtEdFBpN2NkMTNCbTdGeGFzUHJsS3ZURVRPS3ZRRmZnUzIwRURfT1lXTVQxeHE0VWV2cFpxaUZ3dnBReVFqSWxvS202UWdGb3NsTFYzRnlCV3hOdXY4d25oNng1ZWxHdU40NnR4OFdPbkx6NG5CTWhMXzhFUi1PQm85OUdrOEF0WVR4ZHM?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "Anthropic releases Claude Haiku 5.5 small model and halves Sonnet 5.5 cache read prices - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0pNOFU1Vk9OTXVjSnhQY1hqUWtIWGZSbWYtTUFTRTRhcE9qYUlaNklFbkdfaXBvVFllbnhFUHNSZVFvazFEMkdSOVYyR2toa3RuNC1tMjR2WWNSSHVmZGhxay1kbnlqZU50cUxxSDlMbjdFV1Q0NG1oMWZNVEQ5SW1Xcnp6a2R6UW1kQkUxU1E1UFAtRnRMTzhieFo4bUprNERRckpneXJ4ZUY0bklRUm9xSmtPNWJMV3g5bnY5WUk5QQ?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-10-07"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8964646464646465,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.6125,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.7508771929824561,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.484,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "chronos-3",
+      "name": "Chronos-3",
+      "company": "Amazon",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "summary": "Amazon has released Chronos-3, an open forecasting model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Amazon Releases Chronos-3 Open Forecasting Model - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObXFsWlp4NTNBbFc3dkwwU2NCYUV3WHI0dFJIVzREbERGYzRyUWFMU3plWjF4QjRTUkU5U3ppcTByekV6R1VZNWRVSi1JQmJoOEFueWw4S3E1akgwYWRUemdObDFZajZ6V0VCX1JGcjZLQlF2dVNXeWhNQzhoS3NGRGY1WE1rNmtFUFBGR0RJNkJFdw?oc=5",
+          "source": "Wisevoter",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "fable-5-2",
+      "name": "Fable 5.2",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "summary": "Compared with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 on prices and cost per task.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
         }
       ]
     },
@@ -252,6 +1195,12 @@
           "date": "2026-12-03"
         },
         {
+          "title": "Amazon Joins Frontier AI Race With Surprise Launch Of Free Open Weight Model Ergo - Mena FN",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNZ2ZwLUFHRG53QUJsQ2xpWXNudV9oeGxSV2NKb0RHUEF3Q1Q2cXVXLWdBVzRQWWViYzdESWJUVU5HUjc0S1NVdGdFdlhUNDhYMTRoZmlZTExmWTRRZGFsZlV1WnVDN0dXMXJUUjFDdWMzXzU5Y0NuT2NEdVlPQUJwNUZCSHM5b3I3N3JycXlqWlBNUmdKci1JSDAzX2M2VndWZ2h5bFJ6cWM0Sk9RUi1LUQ?oc=5",
+          "source": "Mena FN",
+          "date": "2026-12-03"
+        },
+        {
           "title": "Amazon Releases Open-Weight Ergo Model for Autonomous Business Tasks - PYMNTS.com",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQR21hOENQRWpidEdSR3k2SW1OMTVQbDRXNXlnaGhCTkwzXzZhV1A3SjVXYVZla18wb0xZWFpLZ2NWUTJEaHZ6Q1hqR254MjVndktySk90SGN6dlM3b29DLW44N1Bjekp1NEpGSlBYT3ZnUXJidENaeUJpVGVMbTVNMnZDTlo4V29RQXh3cVloaEhmNlp2aF9DQmxwcVk5bVU0TWZGcUpobkRJMUgtXzdyeENBclREVUI1RXBUejliT2Vub3JH?oc=5",
           "source": "PYMNTS.com",
@@ -274,12 +1223,6 @@
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa2NzejVGX0REeV9kdkE4ZHVySENmMVhQOUZZeVhUNDBDWUk4QnR3M1FQOWhoZ1U1VDQ2QWJZZ1g3OGlpZVJzLWRjU3VseThINDlJYVB1bHR1MlU1dFc3aVUwZUtMNnd3M2J3N2xCM1JmcThERzZoVlM5SUdJY3JlYk96Nm1LWC1NUGt4Q2VGem84NEZaRkIwNU5QZHN6c2dDbExkbjdVbw?oc=5",
           "source": "OfficeChai",
           "date": "2026-12-02"
-        },
-        {
-          "title": "Amazon Ergo rolls out in Kiro as an open-weights model for coding agents - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE41d1pSTjBDUjVkdERNeFBSZTdDLUpmSzNWcnVoS1ZsTmxHUE9UYUE0N1ZKS0lGVGthcWlkWGJvT3RpYldtNjlmYWRoaUJXUzRlUllQM3UzQWVTVjBkSEhhcFd2ellMS3Vjenlabi0yRjdJdU5zeWc?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-02"
         }
       ],
       "benchmarks": [
@@ -298,115 +1241,6 @@
         "fmath": {
           "score": 0.6982456140350877,
           "effort": null
-        }
-      }
-    },
-    {
-      "id": "gemini-4-neon",
-      "name": "Gemini 4 Neon",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
-      "summary": "Gemini 4 Neon reportedly went live in Google AI Studio after leaks.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Gemini 4 Neon rolls into Google Search, but Hydrogen keeps the keys - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZNzhNY1c1NWR2dHBmSkg5Wl9UenFPUloySUhYejA4VTNEc1pDTmdPSjNpZmlsWTBSb2FvQmJ3QUsyTmxn?oc=5",
-          "source": "Digg",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Sundar Pichai says Gemini usage has hit 'all time highs' as Gemini 4 Neon crosses 100 trillion... - Moneycontrol.com",
-          "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUjFvd0NmR2tCUm54MGk3T1ZJN01SS25aYUhlMmJrZW9nUWNOSXVQelJtNXB5TTZnaVhsRFN5UGRhMG9BTmg3Z0ZTbGZzNWF0UkxMbERLdThmOFVhVGlEcmVCckxFMUx3S0VOMjFWVmRGSmdWYXZpWnZVaWhLUzlmVjdBdWtBTGFQNVR5N25BVGM3OTh1RDRTR2F3NVI5VXNzVXp6R3YtcVZSN0g5clV3cWN6Z29jSDNSWkx3d2had3ZKcVdZU1hkR1k2cVhTNWt5b2tGOWpEVDVMQVotT3o4V1RScUt0cUpTcXRBUFgydDBaR2PSAfgBQVVfeXFMTVpvNV8yMm4tQ1V5Mm5HZWxHU1lMd3V2U3BocEVkOEtYbVo5d1Z0QW1KeFhtbExpV1dYa3VRWmRmV2REaGpsRnQ0QjhIa0gxWmN6MEQ2RWRKb3RRUHZGQlBlTktIWndKMExMTTZpaDNHc2FQN3lUU3dGZWZoREd4TUpzZ184VWZmWU5Sb3o2djhEWlBuQW5zUUNLa2tHVFZwakkxcXAzalR3S3Z3RjZ5RjdyQzZlOHUxUURZcW9RZlRtaWxwZW1KSzJFcFpadHhhVGVNaW90dWdHaThIOHZPZWxSVG5tcTExUzhJTnBEb182Y3o4RFp6d28?oc=5",
-          "source": "Moneycontrol.com",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Gemini Usage Hits All-Time High, Gemini 4 Neon Crosses 100 Trillion Tokens, Says Pichai - شبكة تواصل الإخبارية",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZng3SlMxTURqS3IyRzYwZHBla24wc0tFb0N4RHBqSzFQRXBUeFBza1EwX3RvMjNkbnBJUlJ0M3B0QXBWczVHSlV1OF9ib1dDeUJ3?oc=5",
-          "source": "شبكة تواصل الإخبارية",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Gemini 4 Neon in Google Search, Who Can Use It - Meteora Web",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUhtWXp1Z2NoRHpOb3IweWlIZnV0SERlZ1B6NlNlT0dkOEFDVmFQY05rdmVfU1ptWnpSdHVVOTBxTHhkVFgzcmhvTVhmV2FUdThkcm1Maks5RXJrYUdnVEM3UFpmUkY4VWViTkdXSWliU0dwSFY4SzFOSXpldERXck9sR0V4dw?oc=5",
-          "source": "Meteora Web",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up - Wccftech",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
-          "source": "Wccftech",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Google adds Gemini 4 Neon to Search AI Mode for paid tiers - AI Weekly",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0Rka3hCOHUxWk15aEllNy1OMXFjVG9HNWRBZU5KUWF2ak1qd2JtVV92NWZGU1V3VTZYV1IwUGdHZHB6anJmN2lwdV9JU1ZqbzFFQkJNTnBPcHRuYnRhc3RHYWI5SFpEM2doY0hBTWJjQm0xTS1EUlFaQXlpQ0l1QTlIVk1DZUMtSkdSX1Vn?oc=5",
-          "source": "AI Weekly",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Gemini usage hits all-time high, 'Neon' model crosses 100 trillion tokens - Inshorts",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1QydW82YU42eExlR2FEbHoyVVR5NlNNWm5uUFZUMVRFaWg0ZzMwU3gyNE5kdk5JQjRlS295Qmt4d0lzd004ampkRHg0aklRb3NmV1NXdTE1MWZYZy1pdFBxQUMzcUtHcEF0bUxuVldtbjFHb0g0NkFTblBPcUZ6dVdfVEpDWm9ORE1Eb01nY2RlOUlnTGZDSmVzbVFfLUdwVlJKYkJmVEFHZllfWFJaY1cxdHdIbm8?oc=5",
-          "source": "Inshorts",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "You can now switch Google Search’s AI Mode to Gemini 4 Neon - Chrome Unboxed",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQlpzS3JFRGNXM0c2Sm91azd5WFhPNWQ5LUFlOVlpdjVkNElFekFrdmZrcG5OX0trX21zYTd3TXBJVEFocWhCOWtrYkNwSFlSOGtIdmtUZWNiNWxjVV91aVdKR1l3RHNaY1ozcVJ3aTNLZm5vcGJCTVo3ajJwTGw2dlZXZjE4MlZuV2FKc2JR?oc=5",
-          "source": "Chrome Unboxed",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
-          "source": "VentureBeat",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Gemini 4 Neon Now On Google AI Mode For Subscribers - Search Engine Roundtable",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4V2lta3NDZ0FzMjBkd0FzSEVmSG94dXdQYThfMVoyM0tadjZIZjVUOVJCc1lOTG5LaThGeFBwM2J3RFZkMmpNajhyT2FVN0pKMTNraU1RWWN0Q2NzTFA5STVHQ2ozMVA4elVTcFRaeXk1UlB0UDlZ?oc=5",
-          "source": "Search Engine Roundtable",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google Rolls Out “Gemini 4 Neon” AI Mode - jetstream.blog",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBEb256TEU2TnVIM1QyXzc2Qm5OMDdTMXRCdFpVUkNEVGdfbkdrbC1vbTllNWhxMExPNWhYYXhhMXROUlJZSUVTQU9aWjFwaVZadEhfZmRhNDZGS0Y2dUwtUk5TcjQzRHFPdlRTMldfcGk?oc=5",
-          "source": "jetstream.blog",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google's Gemini 4 Neon passes 1.1 trillion tokens on Perplexity - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOY0tsS2pEbTZ5WFk4WjV4NFlDcWE2cW5jM2p3eUFfWmRac1ZTbEU5YXBGTDF6ejVfb2ZzY3NiMVVGc2pMTk9WTDJUdUgtLWpleWxIN25lSXkwMDZuYmppVHNLWjhDal9EM2cxY3JkWWVrUlZuYzNQcDZjbzlvWkdMUEt4c3l6ZlQ2NEE?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-04"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9627525252525253,
-          "effort": "xhigh"
-        },
-        "arc2": {
-          "score": 0.9375,
-          "effort": "medium"
-        },
-        "fmath": {
-          "score": 0.9122807017543859,
-          "effort": "xhigh"
-        },
-        "cursor": {
-          "score": 0.654,
-          "effort": "xhigh"
         }
       }
     },
@@ -974,6 +1808,12 @@
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0NtRF8zR24yTzA1UU5zbjdvZjlkZWFadndsQTlTd2hHZUtHdHFCVEhFSjMteDd4RG1jSW5DdkVRdERnNUNIVWxBbVc2MXIyOG0tUjJFRGtZRFNQMWdHc1pwSjA5T21qbExMRXNiWEtJTWlaWm00N2kwYTNPdHZtVC03azhXYnFlY2ZCaG9EdmRQRU9zUTlrN1VWREI4eTkzMnEwci1pdmFmX2Y3QVZWTw?oc=5",
           "source": "Superpower Daily",
           "date": "2026-12-04"
+        },
+        {
+          "title": "Qwen4 opens up: Alibaba releases model with open weights - heise online",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
+          "source": "heise online",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -1408,61 +2248,6 @@
           "title": "Sovereign Compute and Hybrid Mamba-MoE Weights: Inside Soket AI’s 7M IndiaAI Round and EKA-1 Release + Video - Howl.Link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1GXzBROWZLWGlLcTZ5eEowSHh2VEsyZkVhN2t2S2dEN1RZQThGd2xZalNBelJiRmYtWUJv?oc=5",
           "source": "Howl.Link",
-          "date": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "id": "cellgemma",
-      "name": "CellGemma",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-01",
-      "last_seen": "2026-12-05",
-      "summary": "CellGemma released with open weights on Hugging Face.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Google releases CellGemma to give cancer research a virtual first pass - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VVDYzczA0c3EyMEkxZUdsM2RYeG5ocV9Ua09BMHQ3YXhoTHFUZWpjSnhPZkF1SzdfWTlWMk93czhjZw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Google DeepMind Releases CellGemma, an Open Model for Cell Drug Response - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQMkJnX0YwNnRzcnhKRDFDcG5za3UzMDhPb2poeG85V2ZKYWtKLUtnalctSFMzTUJ2c1lsQm0xQ05oZUMzRTBYUWxBQUgxQjFRZ1l6OV9jYVpINnpmNXN3cEtaSUFtakR5V2dicEgxN0o1T3RpM3puUEF2NGFGc2RTaFJ5US02ajIyYXNaSmdYNkNDUEhzVGfSAZYBQVVfeXFMUDJCZ19GMDZ0c3J4SkQxQ3Buc2t1MzA4T29qaHhvOVdmSmFrSi1LZ2pXLUhTM01CdnNZbEJtMUNOaGVDM0UwWFFsQUFIMUIxUWdZejlfY2FaSDZ6ZjVzd3BLWklBbWpEeVdnYnBIMTdKNU90aTN6blBBdjRhRnNkU2hSeVEtNmoyMmFzWkpnWDZDQ1BIc1Rn?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "CellGemma Explained: Open Weights on Hugging Face - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxORkFvM28yYVhyc3FCeXRwZWFFcHM0QUQ0d195Z3FxQmxEa29EWWtlTHNUejFrem1nRU9vZHFCV09HSmVrclI0WnljY245VUxzdDF3aDhEemQ3ZnNZX2NzMUN0OWRhd2tKX3EyVXFXNERPWEtBbnRkQzNLMVM3RkoyclU5Y00tRThHcy11Tg?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Google DeepMind Releases CellGemma for Drug Screening - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPM3F2OVVjbDN0cHRWLU5vZzhRcXN5UlFnRU9iNGtJVFpHTU1ZWWFWSzluZktIMHdZMWZsSGV5c3o4VGQ3QzV6S184VW1JMmlwRUNpeHVFS2xoWmMxbmx2RE1OWHZ3cWMyZWF6LXYtdkg0d3QtU2hUVWp2U1FhRkxhVHNUVUdHc1NWMW9Ed0ZBU2E?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Google DeepMind releases open CellGemma to predict how cells react to drugs - Cryptopolitan",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOZHNwWFhJbjd0U0FZWG5VbFkydDltN19Wb01pa0JubmUteHA4dXJCSnRZLUE2NmR2VFBYMUdKZjg5dzBsVVIzOWw3QkJJMmNCelBUaVlaVTg5UURWaWJzRlViLVpVNjdYVHphQVNHNkJUN3gyNmlIdGdRb3ZIcWZnSjgyQVBzc3JBcDE3LWF4NWNGTUxVel9jMWVETmU3b3I2dXFoUjA5bnlEUQ?oc=5",
-          "source": "Cryptopolitan",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Google DeepMind releases CellGemma to predict cell responses - TestingCatalog AI News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNaUNzN0UxSUR3ZDlFYTJEV2ZiaDY0T29YUGZxal9LZXpWa3YycXptaWVqWXBhc0o4VkcweWk0WVd5ZE4wSkM1MVVaSURPSHc5eTNuMXhVOWsyZjV5ZXA2M3pJSGYtUF9rME5OQ1dpV0lvdkswM1YxdzBhRlZjN3dwZzlzdUg5aDZNRUE2cDA1WFg4TzFVaG5z?oc=5",
-          "source": "TestingCatalog AI News",
           "date": "2026-12-01"
         }
       ]
@@ -2183,6 +2968,12 @@
           "title": "Molmo 3: Open Weights Now, Training Data Still Missing - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5jMjBYb1phbVJQam5sX0lfUGhPY0VqWkNnU3dMWXFTUmY3bWFUNlp6Uy1MemxuN1AyYlVaYzh1azFrZktwNll6NjNqcHhSV2x1MjEyaWRHcHB0M3ZyT2xmREEzVjRnallWWTAzZ053XzZkbzFsLUVz?oc=5",
           "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Ai2 Molmo 3 Reads Images in 3D: 8B and 4B Models - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdHFtZElZWUttNm13TU1LWW9MQ0NhNThUV1ZJLWVTbGo2OGJ3bjZrT3pYcUVZQ3VYckFMNzNMYmdPVVI2YzZpY19ETWFGdXd3M3JTazc1U1pZQm03ZlEwRS1yNm12bWtqcDRza3R4MDBIWkxQWldFRlRVSlR2QQ?oc=5",
+          "source": "shattered.io",
           "date": "2026-12-04"
         },
         {
@@ -3435,16 +4226,16 @@
       }
     },
     {
-      "id": "gemini-4-carbon",
-      "name": "Gemini 4 Carbon",
-      "company": "Google",
+      "id": "molmo-3-4b",
+      "name": "Molmo 3 4B",
+      "company": "Ai2",
       "status": "released",
       "confidence": null,
-      "first_seen": "2026-10-10",
-      "last_seen": "2026-12-03",
-      "summary": "Google DeepMind introduces Gemini 4 Carbon as its next frontier model.",
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "summary": "Ai2 released Molmo 3 4B, a smaller Molmo 3 model that reads images in 3D.",
       "specs": {
-        "params": null,
+        "params": "4B",
         "context": null,
         "modalities": null,
         "open_weights": null
@@ -3452,201 +4243,12 @@
       "by": "claude",
       "sources": [
         {
-          "title": "MiniMax M4 vs Gemini 4 Carbon: $0.80 vs $4.00 per Million Tokens - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1qX0d5X1hhQ2tZbmY5TlQxMUswa2tJYVNad21jMkMyR1VNWks4RmJBUHdBNUZ1b0RPWEdpS0pzdHhiZ1Q4dWdTV2dfV1FFamM1aDhIU3A5UUtSLXY2YXlyQURJdmQ5Q2Jaa1VSag?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "What Gemini 4 Neon Can Build — and Where Hydrogen and Carbon Fit｜Latent Space - finance.biggo.com",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZG5vcEpHRVpkeHBpdlpORWthdXNHaWY1UDBwWXgwZ0t6b0EzblVCakRuTVVOMk9rMUoxYkFVYVlObjltNGtwVndVRGFicVZiSGd4bzg5aWpFZHEzdVc4?oc=5",
-          "source": "finance.biggo.com",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Benchmark of 90+ LLMs in Finance: Claude Fable 5.2 & Gemini 4 Carbon - AIMultiple",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XcXN4ZHFIekduam1tOUEweEd1aEhjUjFwODlORmVWdTVOVXAwUjY1UTAtNldYZ1Y2clFtbE0wbXBid1JOMV9JN3Fn?oc=5",
-          "source": "AIMultiple",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Google’s Gemini 4 Carbon model claims proof of Hadwiger’s covering conjecture in 3D - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNcE1tc0JrY3lWVFBMMTROU0hqcE9qTjJ3U0FObjRPRGdKOHJWVHk1OFJvUUJoVHJtNV8zdko0Nk1oZ1RKdGlCSUFtSlZYRFYwTlpTN2RVNzh3OEhBQW1Ha0tyV1F2UWhaRXZiTGNDNk81cFdGYW1OdmRkaG03MlphNQ?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Google’s Gemini 4 Carbon Linked to Claimed 3D Math Proof - www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBNMzRvVkFaZmZkN0hwRkNZdHptV3hsMjhrU1FzdjZzNzhmWkVlUW0xdW5FX2taWjY5ajZTM05jVnJoTGpJRVdQbjhLQ0NRWjlOaXl0TGJaVHM3R0U?oc=5",
-          "source": "www.tokenpost.com",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Gemini 4 Carbon is now available - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcFFDTTNsamEzRWp6RmVZemczQjAwQTlCMGhneldpY0gwUnpsS1JQY3o4NnZiSDd3bm56ZkZfM1lEZ1Y1WFN1MUNoTjV3cGNMOHdPc1NfcEhtbVNyMVlTdVpFYjlEZjczN29BUzdOdl9rUDhkNVZHY3ZIUjd1b0lOSEVhN3dMcWgxaVprSDAySnpIZWItVjhRcUg4c3NhbjBmRmh1dw?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Google Unleashes Gemini 4 Carbon, Its Most Powerful AI Model - SQ Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBPanR6WXRKN1RURHZJT1pVYjVwMjB0ejNhSWJERDV1UGpTYmNiem53T0NHVFh2OTcwUEpETjZ5ZDBCU0JCRF9FaTlTRTVzams4QndBaGRrd3M3eFdCYS1kVHVKQVB5bm5H?oc=5",
-          "source": "SQ Magazine",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Gemini 4 Carbon is now available for developers. - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNaFN1RnYyNFNkSFlxekV2ajRVckpYRXZsNmN2eDZkNFNZTk1mOUh3TnJVZlVsQnV4dEp2TUlkQ04tQ1duLWE4R0V4UWswUkdURnVmRk5mbDdvRjVVWGgtblh2Ti0zTk5KSU9pbUpEdEV6Y0p6WnRWbGE3cmxseEU1MDFGWmpHOU5QT1VPdko4UnRDeUdfSmExRg?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Gemini 4 Carbon is now available",
-          "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-          "source": "Google DeepMind",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Gemini 4 Carbon is now available",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-          "source": "Hacker News",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Google reveals new Gemini 4 Carbon AI model, narrowly beating Claude Opus 5.5 — frontier AI model is also the least likely to hallucinate, benchmarks claim - Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOTWhTVENnM3JSMkhHSWh6bDNNcVh4Nk9PRXJsUkJKSG9rLTRmNTB4ZWRydEctZnJFWWJvVWpKOU40VkhhWkdVTTdXZHU3WmxCRmd4czZ2WDF5OE5NNXJvY0FIVl80S1BNWXh0SFBDNFpBT1FXWldXaTQ3NWM5aGN0VmR2Q3VKRWE4bHctVW9OODFxbGwtaDZ5ZFY3a21wZ1oxaHJpRDJrUW12Ykd0VkMzcy1MZmJoeFlRaHdscHhaak91SkhncnY1Z0tOVFRGWWFBMVlKSWM4TzQ1NjVMdzU4bjI2ajJ6YWY4c2tLZnZOa2ZkSmd4eWNUc2ZtQUxfZ2k0dk92eDEyLTJHU0tMRG9kVWhTOUZIYnJBLVZkZ0dyaWdWeUNVczF2SDhWWmZSSXZaMUNobE9xcmQ3cTJZdFZN?oc=5",
-          "source": "Tom's Hardware",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "Google's Gemini 4 Carbon Leads Benchmarks for Finding, Exploiting, and Patching Vulnerabilities - The Hacker News",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50ck5wcllHV21sMDZLVEJiWkp2OGlqbTVxcmRMRlJSRkFydUxodGlHalJDYl81WE00aUJsbnVRZFdQSmRrOUg4Rnh3NWdMNWowWGotNmZ2MzB6dm5tZzRYQnpqaFc4VG1oblhmSUVIYXRPR0hXUklz?oc=5",
-          "source": "The Hacker News",
-          "date": "2026-10-29"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9652777777777778,
-          "effort": "high"
-        },
-        "arc2": {
-          "score": 0.9416666666666668,
-          "effort": "medium"
-        },
-        "fmath": {
-          "score": 0.9052631578947369,
-          "effort": "high"
-        },
-        "cursor": {
-          "score": 0.615,
-          "effort": "high"
-        }
-      }
-    },
-    {
-      "id": "gpt-6-astra",
-      "name": "GPT-6 Astra",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-03",
-      "last_seen": "2026-12-03",
-      "summary": "OpenAI published a safety overview for GPT-6 Astra.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI Astra Comes to Grok Build: 1 Deal, 0 Terms Public - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOU2NtM09pQzVBdHNDY2RtWW5wSmh4WDZKM0JZeGQyWkswNVpHQ1BmNWx6MzNfbmtrY2VIQ25JWlJpdnhlb3UySGoxTjdzWVBSVy13R2JCX1JlV09MT09HQUNzb0VDTmw2QXZ3LWFWRzM0Y3YzcEtZQThpdTdvbTNfeFE5cTlfVEJF?oc=5",
+          "title": "Ai2 Molmo 3 Reads Images in 3D: 8B and 4B Models - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5wdHFtZElZWUttNm13TU1LWW9MQ0NhNThUV1ZJLWVTbGo2OGJ3bjZrT3pYcUVZQ3VYckFMNzNMYmdPVVI2YzZpY19ETWFGdXd3M3JTazc1U1pZQm03ZlEwRS1yNm12bWtqcDRza3R4MDBIWkxQWldFRlRVSlR2QQ?oc=5",
           "source": "shattered.io",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "OpenAI reverses Cursor cutoff, GPT-6 Astra arrives in Grok Build - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTBEeF9XYWM3UXlYYXpDZEFPRTJ2eWhJTmJxS01GcFhGZUw1THkxVnFZY1pjNi1fMG1kaVF2a0ZCdzJ5TWx4ODFQZXBLelBGWk8ybGYybl9kTjFVSWFoUklsTnQ4VlBPZnNSYVVSTGZKR1I3X19XV3ZHdWp5SUN3c2RHUzRHbHc0VWViSU5zM0s5TUo5?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "GPT-6 Astra launches as OpenAI declares AGI era - Tbreak UAE",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE56WEFHbGU0OEFKT2M0ZnJ1LTBNVjZUNnBvdWJHRUVrR1RGSGpQVHphZHpwbUZDWDdDS3JMVTdIWGl3N1E3X2txX3BBY0t3MzNFLXdlbjlGQU43S3ZhbjRraGVXcw?oc=5",
-          "source": "Tbreak UAE",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "GPT-6 Astra sabotages AI safety efforts",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
-          "source": "Hacker News",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "OpenAI Launches GPT-6 Astra: A Major Leap in Computer Control and Cybersecurity - آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZktIcXVsbzNJbVEyTVAzYlZwV1lPZXB4Y25yQVJLOEFiWFEzbW1hTlFhbXpYWmREOGR5UEJfMGFIOG1wMGxHbENTM19NWlRQM05uQXB3d2xqa1oxNnNQNVRKcVF5WE9qTkhwOUZGM09ZcFlvVV8yVEhCTThLcjd3amQ2OEhPMGNPSEdzb2VYeHF5S2ZxbmVXNEl6TjVYOXdLMElvS2JwTGEwX3ZZRDB3SkhWdWx2ZFRVSWpiVWU3UkhYYWo0cEFjcQ?oc=5",
-          "source": "آي-فون إسلام",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Hebbia sees improvements in financial research with GPT-6 Astra",
-          "url": "https://openai.com/business/customer-stories/hebbia",
-          "source": "OpenAI",
-          "date": "2026-11-20"
-        },
-        {
-          "title": "Retell uses OpenAI models to help power 100M monthly calls",
-          "url": "https://openai.com/index/retell-ai",
-          "source": "OpenAI",
-          "date": "2026-10-27"
-        },
-        {
-          "title": "Basis completes a tax workbook 2x faster with GPT-6 Astra",
-          "url": "https://openai.com/index/basis-tax-workbook-with-astra",
-          "source": "OpenAI",
-          "date": "2026-09-28"
-        },
-        {
-          "title": "Hex turns complex analysis into visual reports with GPT‑6 Astra",
-          "url": "https://openai.com/index/hex-gpt-6-astra",
-          "source": "OpenAI",
-          "date": "2026-09-16"
-        },
-        {
-          "title": "Perplexity trusts GPT-6 Astra with end-to-end systems",
-          "url": "https://openai.com/index/perplexity-improving-accuracy-with-astra",
-          "source": "OpenAI",
-          "date": "2026-09-14"
-        },
-        {
-          "title": "Cognition helps Devin test its own work with GPT‑6 Astra",
-          "url": "https://openai.com/index/cognition-devin-testing-with-astra",
-          "source": "OpenAI",
-          "date": "2026-09-11"
-        },
-        {
-          "title": "GPT-6 Astra: The next generation in intelligence for work",
-          "url": "https://openai.com/index/gpt-6-astra-next-generation-work",
-          "source": "OpenAI",
-          "date": "2026-09-09"
+          "date": "2026-12-04"
         }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9577020202020202,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.9500000000000001,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.9368421052631579,
-          "effort": "max"
-        }
-      }
+      ]
     },
     {
       "id": "visionpsy2",
@@ -3903,115 +4505,6 @@
           "date": "2026-10-25"
         }
       ]
-    },
-    {
-      "id": "gemini-4-hydrogen",
-      "name": "Gemini 4 Hydrogen",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-12",
-      "last_seen": "2026-12-02",
-      "summary": "Gemini 4 Hydrogen becomes the default model in Google AI Mode.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "What Gemini 4 Neon Can Build — and Where Hydrogen and Carbon Fit｜Latent Space - finance.biggo.com",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAwZG5vcEpHRVpkeHBpdlpORWthdXNHaWY1UDBwWXgwZ0t6b0EzblVCakRuTVVOMk9rMUoxYkFVYVlObjltNGtwVndVRGFicVZiSGd4bzg5aWpFZHEzdVc4?oc=5",
-          "source": "finance.biggo.com",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Gemini 4 Hydrogen: How to enable automatic model selection and choose Low, Medium, or High thinking levels. - Vietnam.vn",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMF8zSldyZDl3d1NhLTgzTUhYN2RLOXhQSUNlSkdOY0hJNTlZcnRXWDNEOTBXSWt6WUw2SmMzZFR3V2RlZzhvdW1ZLThva2dmYnV1T192ZkJUVW5femJBbC1ZU1pHOW5BNVRmNTB2bFMwTndxQmp2N2pBX3FUN2xpUTVuUUZjZjFlVnFHZGgtWWFNTzBSN1VNTzVlU3pEMFV2dGlEQm1lSUZjQ3RJNlg1NnhR?oc=5",
-          "source": "Vietnam.vn",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "See what 6 builders are making with Gemini 4 Hydrogen - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNOFMzU1NOanNrRW1LV3JoRjdpMlU2UHVFNkhaNHVHWGJZeWFrd2RoX0VvSXlJWGpsb0thOHg4dTlUblk4X0pESGxQVmQ0Y002ekZIRkRBZVhyUnRObGpTcEZkdjQxeFhmWmlib1pBX1hCMi1NRVo3Rjg0bVh2N2p0eTMxakdlTkpMZ0Jqa1lsZ3h6ODdLMWpQdkNpVzNfMnV1?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-23"
-        },
-        {
-          "title": "Gemini 4 Hydrogen: a faster model for general purpose robotics - Google for Developers Blog",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE01dDBZQUpzcHZreTMtTDUxTGhmTkhWVFBMdkNFMFByWTh4aWZ5MXpxMlFqc0JQZVVVdTRURUljaUtZZ0tPYTRUUnFIa0d6ak8tR3FlRndPVGo4TEJOZ0t0Y01LVlJkS3VxUDZpUU1LLTg?oc=5",
-          "source": "Google for Developers Blog",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Gemini 4 Hydrogen: Google DeepMind’s Model for Agentic Work - AI Magazine",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNEJXTnFYcmZHaE9MbDVCNzdwOUFaa1hnQWt2M2RWTFA1TVVKd0JlUkpRMnVGcWQ0MEpKV2RmX29zLVhNMlppRWxYbGNnWlQzQ2dCdFFZMVNQMElieHVGQnIyUG5lX2VLSHRDY0o5ZklqMXI2N1dMLXFCQlJpTjlYeGs1Q3BrdlBYZWItY3N3?oc=5",
-          "source": "AI Magazine",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Google unveils Gemini 4 Hydrogen, its new AI model built for speed - Mashable",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5rSnBnR3JraDZDTEZpRUVKcG5uRmk0NFk4b2l6UTJid0VBY0E4NDk5M3h0U2hkbXNtcTVvdVdIeTNBQ29GV2pnSTVYRzRIUXNYTnNjaGRfNG9ETlVTN1NnU1NLdVBkNGZTaEQ4SDBqUjZJcGRr?oc=5",
-          "source": "Mashable",
-          "date": "2026-11-13"
-        },
-        {
-          "title": "Google Makes Gemini 4 Hydrogen The Default Model In AI Mode - Search Engine Journal",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaUZhYVRaYmRkWlY1UkJWV1pZV3phamYtSHpTY0pkT1JmNDRUc3RhanpPbEt6ZTJlZ29Zc3YzQXJRckhJWVNBX0xOYl9BeW9IYW1PTzR6Z0ozaHFiRUNYWTVnVVdXRzRXQmR1RU13Q0NwWC1YeDZGdXM1SjlJZkk3dEViZlhZeUVKenBmWA?oc=5",
-          "source": "Search Engine Journal",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Introducing Gemini 4 Hydrogen for Agentic Workflows - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNbnlqelBIT1ZXblFBa25zdHlXalhPR2Z2b2xLZ2lmeEtFbUFXS3Mya3FtU0tyeGJrOXpHVEJOdFpDVUZSUTVOUHA0WjRiakw2a2hIRzc3ZHBfM3pDT3dKTDdfMExNQ2FnU1NWSHI3UGpXX2lVSEUxeVYwb2FfNE5vRGJnMjhWSzU5WkFrdmtOdW5Fb0lja1dFN3JUMkQ5R01JRXhNUA?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Google releases Gemini 4 Hydrogen, a lower-cost model said to outscore Argon - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUENUR2xQX0UtblEyaW1hS3hGaEFTMnVadmo0MlZVVGd3NS1idGpGZGx4V3hCUHhfMGhtMzhOWHZCTGxIa3NXMHBNUG5TOWNPRlNfbWpabVVsREh5NVN3MklYWjZTbmZ3WWczQmZOUmtTSlhnMkluV1JTNGJjOWZfSkgwcldPNTVicGt3c0l3bXQ4NGpaMEVEMzc2WWF1anJNcDV0VEtlc2JCQXBJeXdvSTdn?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Gemini 4 Hydrogen: everyday coding and agentic workflows for developers - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNWJnSDNidWM0SVJfeVVCbDJXelYxX0pRejVJakk1dEVTSzAzd1BoODdSU3FkeG5tZ2xhVnE2M2ZOMmVGUzFEMFIzNzNJOW15WWRfNXBDM3pUZGxXQmo5SmQwcW5OVG91eDZNSjBTNlY2QVdpOXE1MDl6TldJSVFJSGpxc1ZtZzJZaHpreS1xeVVsN0FrZklFS1JOOA?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Google’s new Gemini model is better at understanding complicated questions - The Verge",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPckhVV29CQjZkQjY1bV9EdklMVjNBLTF1YzBJOVBGVUtnM3lfZk5veGZ5U084Mk5FNFRfcUtXWGlUV0FsZFJTM1k3dFhqZE5OMjNweTBOS0hGZ20yNWI3SW5lNk5ocURGbnVXZTB2QUVMYmJpTWhtRUhicGJEdkdObmtoQzRST25nbThtZjNLNTlIZE53SjlEUE5OdlViSjkw?oc=5",
-          "source": "The Verge",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Google Search gets a major upgrade with Gemini 4 Hydrogen - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcEx3ZWpIeklDNURpS0RHX3B0RWZ5andjREM4R2FqVUdUSGNQTTNXUkhwb1haZmlreVA0bE9IX1pMQldlUVQ2Y3JPckYwaFIwSEFHcTNjS2hMNzFvNV9lWTdoQ2c4c1UzZUVnLTY1WWFwcjR5bUEwWWdtdTBuZ2t1bGxyQzJMeGpiaF9IbjRlVXJtVmtHTXJZ?oc=5",
-          "source": "blog.google",
-          "date": "2026-11-12"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9678030303030303,
-          "effort": "xhigh"
-        },
-        "arc2": {
-          "score": 0.925,
-          "effort": "xhigh"
-        },
-        "fmath": {
-          "score": 0.8807017543859649,
-          "effort": "xhigh"
-        },
-        "cursor": {
-          "score": 0.614,
-          "effort": "xhigh"
-        }
-      }
     },
     {
       "id": "claude-next",
@@ -4703,193 +5196,6 @@
           "date": "2026-11-30"
         }
       ]
-    },
-    {
-      "id": "gpt-6-sol",
-      "name": "GPT-6 Sol",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-02",
-      "summary": "OpenAI launched GPT-6 Sol with lower cost and fewer mistakes.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Introducing GPT-6 Sol and Luna - OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
-          "source": "OpenAI",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbkJzRWtNeU8tQkl1WUZlc19BYWctaC1iak9JWFozN1Q4Y1dPOFVHS3R0MDlLUi1vUmNTVk50Q2gxYmYtbWxxQUZ3Y0FEUDFPTXoyV0l5MHo0a2RLems0QXRabHgwNnNYc2h2LWRyT0RCa2p3MzYyNg?oc=5",
-          "source": "TechCrunch",
-          "date": "2026-09-22"
-        },
-        {
-          "title": "Introducing GPT-6 Sol and Luna",
-          "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-          "source": "OpenAI",
-          "date": "2026-09-22"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9431818181818182,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.8958333333333335,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.8982456140350877,
-          "effort": "max"
-        }
-      }
-    },
-    {
-      "id": "gpt-6-luna",
-      "name": "GPT-6 Luna",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-02",
-      "summary": "OpenAI launched GPT-6 Luna with lower cost.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Introducing GPT-6 Sol and Luna - OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB4SldKWWgzNDExSThTZW9MRTQ5WHE3VFRZMl9oSjIzaVhuZEZaY1ZSUTFxZTJFaFpUanlncTQySUg5SlRGVnNkQXZ0S3IxLWJScXNkLXY2Z3Jzbk5WR0UwSFp0NmUxN3c?oc=5",
-          "source": "OpenAI",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "OpenAI launches GPT-6 Sol and Luna, boasting lower cost and fewer mistakes - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QbkJzRWtNeU8tQkl1WUZlc19BYWctaC1iak9JWFozN1Q4Y1dPOFVHS3R0MDlLUi1vUmNTVk50Q2gxYmYtbWxxQUZ3Y0FEUDFPTXoyV0l5MHo0a2RLems0QXRabHgwNnNYc2h2LWRyT0RCa2p3MzYyNg?oc=5",
-          "source": "TechCrunch",
-          "date": "2026-09-22"
-        },
-        {
-          "title": "Introducing GPT-6 Sol and Luna",
-          "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna",
-          "source": "OpenAI",
-          "date": "2026-09-22"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9046717171717171,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.5930555555555556,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.7894736842105263,
-          "effort": "max"
-        }
-      }
-    },
-    {
-      "id": "claude-opus-5-5",
-      "name": "Claude Opus 5.5",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-01",
-      "summary": "Anthropic released Claude Opus 5.5.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Anthropic Launches Mythos 5.2 And Opus 5.5 On AWS GovCloud - Dataconomy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkdUUVpYcE41UU5uM2JTeTVzSmNLQkFaQ1hVRThuSENlcG9yTmhYYTJlanUyODE4OF9MQzVkVTZlV2VTRnJOajZsQ3B0anpXRnFtaHhlOTFfR2FtOGw1b3RkcE1PMG80MWRMWWhaOEp6cDVXMG9iSjFXd2hwcUZSeGR5SlJCN1ZZY2pmWU1wQ29vaC1Wc2c?oc=5",
-          "source": "Dataconomy",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Gemini 4 Neon and Opus 5.5 jailbreak, a viral X prompt and no proof - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
-          "source": "Cointribune",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
-          "source": "ForkLog",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-10-25"
-        },
-        {
-          "title": "Claude Opus 5.5 and Claude Sonnet 5.5 are now available in Google Antigravity - Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYlRVVVRvR21CSnQ3QUFkSkZBcWZhSmk4UTEzZmJlbU1PZ0k5cWFUTjg3TDBkdkdpdzJ6bU9TUGREdjQxZ2dxTllMODNMYTdlUVNJbDZ5bmFUMHNGNzhFby1MQ3ZNbUp0UVJLX3N5aHJmaDlKS1YteVIya1V3ZFBmOGxHWGNuWTFoQ1FjVTZTVHI2bTRvUU04ek44SmUyLUdjZEhTdk02WTlDOF9UUFVMRlkya2dPSDk4RUdn?oc=5",
-          "source": "Google Cloud",
-          "date": "2026-10-20"
-        },
-        {
-          "title": "Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTJMZ1lvVFRqajJaWF9udFJqNTktMWJMeE4xemx4S1R1S2xXT21uNnVBV2JJMkY0WXJ4YjZsdFBUbUpjWG1iYjZQRFFzWkhleDdkTTl3eGNOOGJhTW1IRmhucjZaX1hQbnZyWjhDdmVfUEt4RU5pTDBIV1lKb3ZyYmN4Nm9qLU1aaTZZLW1sVWhGY0dkb0trUDM3TE1pNnI0Mm9KZk5YQm1wT2Q2NnFLcURRZDAyVGtMaWdjX1h3?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-09-22"
-        },
-        {
-          "title": "Anthropic releases Claude Opus 5.5, beating Fable 5.1 on key agentic benchmarks at 60% cheaper API price - VentureBeat",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcml5V2NScmlDMmg0VXdZR3AyXzJlTHlzRnJ5S05mMHNxQ2ZjSmwwV2tVcWx5RXE4V3JJWWh3MXlKdXdlNno4MVAwaGdXcVVJYm9TNGx5bWgxZjM1dm1VR0ppRGNsRTVZc1UwVkJuRmIwLTFoYnJkUE9sU0taS3Z2dVd6X1VwMEc3SVlJNDhyWWtSMGdlRC01VGQ0bngtWDhLY2ZzSUU3SWFJcnNSRldWdnVHejRKdV9GOEhOUzNiUFFHQmd4Mko0ZjctT0k0STJzVm93?oc=5",
-          "source": "VentureBeat",
-          "date": "2026-09-22"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9059343434343434,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.9333333333333333,
-          "effort": "high"
-        },
-        "fmath": {
-          "score": 0.9122807017543859,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.5810000000000001,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "clairic",
@@ -6857,53 +7163,6 @@
       ]
     },
     {
-      "id": "gpt-6-1-terra",
-      "name": "GPT-6.1 Terra",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-20",
-      "last_seen": "2026-10-26",
-      "summary": "OpenAI upgrades ChatGPT and Codex with the new GPT-6.1 Terra model.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI upgrades ChatGPT and Codex with new GPT-6.1 Terra model - 9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPcDNDOXFwYlZrb2tIeUVMR0NkTkdmaG01WUw1VldPMmR5LUZUREVObVZwVWkwMElnZ2MwV0RPS1VsbVRWU3phdmtGeEM0NEdramlacmhQUFAyZTBuNm5RMzRITE5CbldCd0g1RDhPMWFrU3J4R1ZqbDJBd2pXdVMwSG5Mb1ZWQmNBRTNOYXBqbXJkSmFaa1dTZlB3?oc=5",
-          "source": "9to5Mac",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "Introducing GPT-6.1 Terra",
-          "url": "https://openai.com/index/introducing-gpt-6-1-terra",
-          "source": "OpenAI",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "OpenAI prepares GPT-6.1 Terra for the upcoming release - TestingCatalog AI News",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOUmNBekFBQ1ZsakdqM3RLeXBya1hnMndWNGNWS2JJX0JWeEZmZURIM0JNUHRrQkd6bUg3MUpxOWJwUmN5SkxVdDdmOGFTdENiV0ExMHFvRThKeENjM1ZEUGo5UnRIMUlnZFdra1lkckljQVZ6NnpobWlhM2VsRTNpQi13?oc=5",
-          "source": "TestingCatalog AI News",
-          "date": "2026-10-20"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9431818181818182,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.9087719298245615,
-          "effort": "max"
-        }
-      }
-    },
-    {
       "id": "hurston-1",
       "name": "Hurston-1",
       "company": "Unknown",
@@ -6929,67 +7188,6 @@
           "date": "2026-10-25"
         }
       ]
-    },
-    {
-      "id": "claude-sonnet-5-5",
-      "name": "Claude Sonnet 5.5",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-28",
-      "last_seen": "2026-10-20",
-      "summary": "Anthropic debuts Claude Sonnet 5.5, running 30% faster than the previous generation.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Claude Opus 5.5 and Claude Sonnet 5.5 are now available in Google Antigravity - Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYlRVVVRvR21CSnQ3QUFkSkZBcWZhSmk4UTEzZmJlbU1PZ0k5cWFUTjg3TDBkdkdpdzJ6bU9TUGREdjQxZ2dxTllMODNMYTdlUVNJbDZ5bmFUMHNGNzhFby1MQ3ZNbUp0UVJLX3N5aHJmaDlKS1YteVIya1V3ZFBmOGxHWGNuWTFoQ1FjVTZTVHI2bTRvUU04ek44SmUyLUdjZEhTdk02WTlDOF9UUFVMRlkya2dPSDk4RUdn?oc=5",
-          "source": "Google Cloud",
-          "date": "2026-10-20"
-        },
-        {
-          "title": "Anthropic releases Claude Haiku 5.5 small model and halves Sonnet 5.5 cache read prices - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0pNOFU1Vk9OTXVjSnhQY1hqUWtIWGZSbWYtTUFTRTRhcE9qYUlaNklFbkdfaXBvVFllbnhFUHNSZVFvazFEMkdSOVYyR2toa3RuNC1tMjR2WWNSSHVmZGhxay1kbnlqZU50cUxxSDlMbjdFV1Q0NG1oMWZNVEQ5SW1Xcnp6a2R6UW1kQkUxU1E1UFAtRnRMTzhieFo4bUprNERRckpneXJ4ZUY0bklRUm9xSmtPNWJMV3g5bnY5WUk5QQ?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "Anthropic debuts Claude Sonnet 5.5 running 30% faster than the previous-generation AI model - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQOEZHRldHN1lwUzlvZDdRV25iQTBKT1BKWEc4LVVrRzIzUHJJTC1XWTBtbi0wQzhzbTVucTlDYkF6aHdtYmtsdDZZSHZjZThtampicFZVNTRBSkJXcmR2aGxCU3JESUZjSkRSWGRxMXRRYlBPVk1zemNMYXRYWElaMThyV3Jia24xNHNvalNQZkRDU2huRWpNUzZSTnFSZlJCVC1Ma0N4cEt5bEgxTFB1TmlPZ1RkUWN1eHNvVUxzT00wWTRMemc?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-09-28"
-        },
-        {
-          "title": "Anthropic rolls out second Claude 5.5 model as it builds toward IPO - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNUm1rcklHNVRzQnFIS2t3RnNGNDBwU25RUzJIcnFNN0FIbDNOU3VTNEhVVGprOEhNOVZISGVlWHo1NkFZX3doLUNkOU16cmlMdWotdnljUUowc19DcXJXbzFjRTI1QVFKNGtJSWNBMGdUSExIVlB3NmpVZWQ2TnBFNFpjckY1NEhOOS1BMWw1MktacnlrbFpBMDd5X2tZb0xpbVRxRlREYlRGWWE4elFr?oc=5",
-          "source": "Reuters",
-          "date": "2026-09-28"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9558080808080808,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.8388888888888889,
-          "effort": "xhigh"
-        },
-        "fmath": {
-          "score": 0.887719298245614,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.544,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "voxtral-3",
@@ -7345,67 +7543,6 @@
           "date": "2026-10-09"
         }
       ]
-    },
-    {
-      "id": "claude-haiku-5-5",
-      "name": "Claude Haiku 5.5",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-07",
-      "last_seen": "2026-10-07",
-      "summary": "Anthropic launched its third Claude 5.5 model ahead of a planned IPO.",
-      "specs": {
-        "params": null,
-        "context": "1M",
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Anthropic launches third Claude 5.5 model, expanding AI lineup before planned IPO - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbENadk1Lcm1iLUZOd0hYSmRZLWJHLTd0YjAwTExuMVozWW9McllnVWJuTHdPY3ZfRWJwVGdzMmpVaHhvODVVMkFMd0U0ejdyRjQxcEJMVzRqcTJqbWVaLXI5QnM1ckRSYmZVYjlBR2NqRTZaaW42QjFZMC00ZmxKOF9Fal9EODV2dEZnb1BPUDBlSFJrRDVtWkNLTWhacE04b3dyemlvckZTR3JmR0xONmxGb19hNU1tWFJMcVlJajNYUQ?oc=5",
-          "source": "Reuters",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "Introducing Claude Haiku 5.5 - Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MUNId0d0TmJZUzNMVGwtcU5ZX0ZGYnlwZFVlRUxaM2tndlktanQwR3Z5OWJvMVRhWlNsVkhlWEpzY3pMY0M5Wl9DWkptZmlMYUtleA?oc=5",
-          "source": "Anthropic",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "Anthropic Releases Claude Haiku 5.5: A Small Model With 1M Context Priced at $0.10 per Million Input Tokens - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ004TDgwUFlDTU9VcE12Rl9IZDRVR0VNREdxdWQ0dTNnRlpQbmNVa25uZGhDN2FNTklfVENRZFN6cmpFWU1jdEwtV2VMcDV2Y2lCMDFLbXQwSThrRHRQaTdjZDEzQm03Rnhhc1BybEt2VEVUT0t2UUZmZ1MyMEVEX09ZV01UMXhxNFVldnBacWlGd3ZwUXlRaklsb0ttNlFnRm9zbExWM0Z5Qld4TnV2OHduaDZ4NWVsR3VONDZ0eDhXT25MejRuQk1oTF84RVItT0JvOTlHazhBdFlUeGRz0gHfAUFVX3lxTE1DTThMODBQWUNNT1VwTXZGX0hkNFVHRU1ER3F1ZDR1M2dGWlBuY1Vrbm5kaEM3YU1OSV9UQ1FkU3pyakVZTWN0TC1XZUxwNXZjaUIwMUttdDBJOGtEdFBpN2NkMTNCbTdGeGFzUHJsS3ZURVRPS3ZRRmZnUzIwRURfT1lXTVQxeHE0VWV2cFpxaUZ3dnBReVFqSWxvS202UWdGb3NsTFYzRnlCV3hOdXY4d25oNng1ZWxHdU40NnR4OFdPbkx6NG5CTWhMXzhFUi1PQm85OUdrOEF0WVR4ZHM?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "Anthropic releases Claude Haiku 5.5 small model and halves Sonnet 5.5 cache read prices - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0pNOFU1Vk9OTXVjSnhQY1hqUWtIWGZSbWYtTUFTRTRhcE9qYUlaNklFbkdfaXBvVFllbnhFUHNSZVFvazFEMkdSOVYyR2toa3RuNC1tMjR2WWNSSHVmZGhxay1kbnlqZU50cUxxSDlMbjdFV1Q0NG1oMWZNVEQ5SW1Xcnp6a2R6UW1kQkUxU1E1UFAtRnRMTzhieFo4bUprNERRckpneXJ4ZUY0bklRUm9xSmtPNWJMV3g5bnY5WUk5QQ?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-10-07"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.8964646464646465,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.6125,
-          "effort": "xhigh"
-        },
-        "fmath": {
-          "score": 0.7508771929824561,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.484,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "mimo-v2-6-pro",
