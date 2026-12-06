@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-06T07:44:14.091Z",
+  "updated": "2026-12-06T20:39:22.212Z",
   "models": [
     {
       "id": "wan-4-0",
@@ -94,6 +94,18 @@
           "date": "2026-12-06"
         },
         {
+          "title": "Epic CEO Praises Google Gemini 4 Neon for Mathematical Reasoning - SuaraGarut.ID",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE45YjR0dmg2TTJtOE9OMEdyX3RYaW5vbnpzN3p0UXJPdllnUGc2ZkZKc3F1YkYtQ1NXdXZETnZPVEdQTWloLXpZZGtFNFpkb0pqeHVFem9KU25YTG14MEJ0VlZISQ?oc=5",
+          "source": "SuaraGarut.ID",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Epic CEO Tim Sweeney Praises Gemini 4 Neon’s Mathematical Reasoning - gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQZVFxalFSZ19QN3RBMWZDeVZBeWYzQ2lDS2k2QkFBSDVkZzExZW5MaVFWOThja0dueThaanNjVjFBR01Janh6dWZrS2JGRXhlWU9Pei1FbDlnOGdCdGZudXFfOVhMdFBBOTNXX21SUkRzRGtqYl91aWNjeFdBTWZrdjRMSmYwamFwR1pBX3dnaXNTWXppMUpERg?oc=5",
+          "source": "gadget.qoo10.co.id",
+          "date": "2026-12-06"
+        },
+        {
           "title": "Gemini 4 Neon rolls into Google Search, but Hydrogen keeps the keys - Digg",
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZNzhNY1c1NWR2dHBmSkg5Wl9UenFPUloySUhYejA4VTNEc1pDTmdPSjNpZmlsWTBSb2FvQmJ3QUsyTmxn?oc=5",
           "source": "Digg",
@@ -109,18 +121,6 @@
           "title": "Gemini Usage Hits All-Time High, Gemini 4 Neon Crosses 100 Trillion Tokens, Says Pichai - شبكة تواصل الإخبارية",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZng3SlMxTURqS3IyRzYwZHBla24wc0tFb0N4RHBqSzFQRXBUeFBza1EwX3RvMjNkbnBJUlJ0M3B0QXBWczVHSlV1OF9ib1dDeUJ3?oc=5",
           "source": "شبكة تواصل الإخبارية",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Gemini 4 Neon in Google Search, Who Can Use It - Meteora Web",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUhtWXp1Z2NoRHpOb3IweWlIZnV0SERlZ1B6NlNlT0dkOEFDVmFQY05rdmVfU1ptWnpSdHVVOTBxTHhkVFgzcmhvTVhmV2FUdThkcm1Maks5RXJrYUdnVEM3UFpmUkY4VWViTkdXSWliU0dwSFY4SzFOSXpldERXck9sR0V4dw?oc=5",
-          "source": "Meteora Web",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up - Wccftech",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
-          "source": "Wccftech",
           "date": "2026-12-05"
         }
       ],
@@ -937,7 +937,7 @@
       "last_seen": "2026-12-06",
       "summary": "Amazon has released Chronos-3, an open forecasting model.",
       "specs": {
-        "params": null,
+        "params": "1.5B",
         "context": null,
         "modalities": null,
         "open_weights": true
@@ -949,6 +949,18 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObXFsWlp4NTNBbFc3dkwwU2NCYUV3WHI0dFJIVzREbERGYzRyUWFMU3plWjF4QjRTUkU5U3ppcTByekV6R1VZNWRVSi1JQmJoOEFueWw4S3E1akgwYWRUemdObDFZajZ6V0VCX1JGcjZLQlF2dVNXeWhNQzhoS3NGRGY1WE1rNmtFUFBGR0RJNkJFdw?oc=5",
           "source": "Wisevoter",
           "date": "2026-12-06"
+        },
+        {
+          "title": "Amazon Releases Chronos-3, a 1.5B Time Series Model Steered by Text - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTU9sOG9Fb3RQSVZoUjEtV2lUMFNnSjZJWnJ6aXVRS0ZDOHBIMlJMTTFPcjhHelNLZHRySHNqdEtQdTd1cGd2RXVEWGVTb3pVZEZsVUdXb2gxWUhXYW9HZXpYOTg3T0hOenB1QXlkbU1xOUg0WXZ2VDhKQzZaWEI1SVZQb3RRdGRQNzBXU2gwTdIBjwFBVV95cUxNTU9sOG9Fb3RQSVZoUjEtV2lUMFNnSjZJWnJ6aXVRS0ZDOHBIMlJMTTFPcjhHelNLZHRySHNqdEtQdTd1cGd2RXVEWGVTb3pVZEZsVUdXb2gxWUhXYW9HZXpYOTg3T0hOenB1QXlkbU1xOUg0WXZ2VDhKQzZaWEI1SVZQb3RRdGRQNzBXU2gwTQ?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Amazon releases Chronos-3, a forecasting model steered by plain text - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNNC1mbTJIYTY2dVhsVEJ4R0FxVTllN1BiVHZ1LWF6VFNWQlhQWFRtMDR1Skhncl9Dd1FSZWIzMW5YdER0aklqdzJyeFA4TlBFOFpHQjVVUkJ6THRjdG5xMmZBd3hLV3VQcTdhc0NRNGJqeW1FbzZWOHA0WjBBNVRXSkhSRGtBZlhwbGdPY2piUWs1QQ?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-06"
         }
       ]
     },
@@ -958,7 +970,7 @@
       "company": "Anthropic",
       "status": "released",
       "confidence": null,
-      "first_seen": "2026-12-06",
+      "first_seen": "2026-12-05",
       "last_seen": "2026-12-06",
       "summary": "Compared with Claude Opus 5.5, Sonnet 5.5 and Haiku 5.5 on prices and cost per task.",
       "specs": {
@@ -973,6 +985,580 @@
           "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
           "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "No AI Model Could Turn A Profit On Andon Labs' \"Make Me A Million-Bench,\" Where Fable 5.2, GPT-6.2 Astra & Gemini 4 Neon Ran Real Businesses - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDJ0cFd4ZDRwY1VBOFZvUHdGVC1pb0RrMndfTVBwX2VOZXpXbGZhRWdnMVZyZ1FXTVRvTkNkWEFRLW14U2tISUItSFhWZ2xMQmNiSUVHOGNtZWJkdThvZ2FDQ0laNGQ0N1ByZGYyMUFNN3ItMGJyMVczT3Y4em9xLXlzb29RYVFySzdjQkIwdHJmbEhldmN5RFNWTWVDODVXWkIzaEdJN0RIYWdmSWJCdTBQZnZFOXhVdEdMS2FDUnJfV1V5WWV5LVhoRUowbEFJdVkxTWxWX1NzN2x4QmtlWWVPNFVmZ0xSdGh2LW1CWmdTZw?oc=5",
+          "source": "OfficeChai",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-live",
+      "name": "Gemini 4 Live",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-18",
+      "last_seen": "2026-12-06",
+      "summary": "Google introduced Gemini 4 Live, a live model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "voice"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google unveils Gemini 4 Live and Live Translate with faster AI and support for 70+ languages - EdexLive",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXZpVml4TlBKUnlSSk1wc0gyN0xCakNVT09YQlRTcFRBQ2UyOU41WnI2ZnNrTTdaZmVGNk1XQkYwWThwZnllUUF0Zk5mUjNXNDFrOFJKcDBJQ01kazZ6cm9hSDRPdU1waHZQckJ1NGllUE5YNWNxUktlRktEMlgzVFZVdXZzako5dkt6UjdLeUJVX3ZtNU9GTkdJc3U0TndhYUtpM09YRTY4bS1SU2fSAbsBQVVfeXFMT05uTVN6aVpPTFVaa3BMMlMxY1VHY3hLeXEtNm4tT3hBYUlLdDBDbEVJUFI4dEVWWjFmdUc3SVU1b25wSC1ER3licm1LUjNZZnhoSVpPT0NGbGF4SzhXaDNveDd6T3pXMkZ5Wjdya1E3WnNSWmFoNElaaFp3bWFlVVp6RTRYdE5UOWdGZnRSRmg1ZzVrdmU0QTc1OUo5MUV5M3dETWRHRnZUZGhGdDB0c19ERFo2ZlJTZFcxaw?oc=5",
+          "source": "EdexLive",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Gemini 4 Live replaces Gemini 3.8 Live at the same price. Here's how to migrate a voice agent, and when thinking costs more - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHhYYUJKSWJUdlJGdmw0TUN5LUlmNl9LTGQzVWZDUUVpRjdNbzVoMW5XVWZCRVV5U25JdzVYVm93bFlhVG5iODN6cDhjQk1mYkFQSVdHNHNHR01FeEVUOXVoSy1rRjFMSHdiVmJfb2ItXzlnbF8tZ1FMalNaZmZha0VBRQ?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Gemini 4 Live vs Gemini 4 Pro: One Has No Model Card - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfWjNGS0NhZzJpT1JYWnZhaDRYZVRHZGxBa29OSDZSYjFVOXdEZDhhMklfUFlydkFIdWFNMFFvejdWcHpWbXhrT1BtQ2g2Mm1RRTU2RXJKY0RVVmxQY3dhMDBaSWkwYXlEemRpcg?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Google Launches Gemini 4 Live With Faster Voice AI - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81MHhiaEhGdWczYU84VE9XTmNPa3BJZVc0QlU0WEFNNHA4RWxRSG9ZUlI5b2RaLVdJUkpibHotTnRkNjhxcGlrNi1xWEpkVWFKam1jRzU0ellSNkx2RndR?oc=5",
+          "source": "cwibc.co.id",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Google Speeds Up Gemini 4 Live Ahead of Smart Glasses Launch - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CM0Jqdmg2NmYtZm1kdk9kcGFTTHhRWE9FTk42UUZFMXc1cVpiMHd3MDVXZHI1dm9RQlNoVTdKUXpjbkRFWHZTNDRROWJxZjBSelNMNHhTUzllTTMwWVZnVGF6cVZTSWpWZ2JINA?oc=5",
+          "source": "Demokratis.co.id",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Google Unveils Gemini 4 Live, Cutting Time to First Audio to 0.39 Seconds - Wowtale",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1NFRMYkdRdFotOHpDU1JEM05IRmE4NWcweGV4U1FEUzBtcEczZjBVczlwejVrSHNDVklCSFpGdFBNZUZnXzZJUE5TVURtXzNNd2d3?oc=5",
+          "source": "Wowtale",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gemini 4 Live: Testing the 'Gemini 3.9' Version Claim - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzSGRWcVNITmlweE13ZDBIRDlpM0s1ZkNOaDZGQzdfTE9LRkZ3NlRBc3ROOVZNNHJtVDRoQXdYTWVzN015OUtBMkduS3FjVXBLWmw3cWs3U0RwdVBNUU5zeDFuZTFQMjdyYzM2Y3pmTjBPbFFqN0E?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Google Unveils Gemini 4 Live and Live Translate to Advance Real Time AI Communication - Bold News",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXZSYzlSU3YySFVxT0FpSHVpYTZ0RVV2ZW5Ba2tCVmM1eUVLNmdVLVBqZ0VlQldKMVZDeTNmTF90YkNrbF8yLWQtYXRZbU1YRHR0VF94cENRUW1IZlpMRFh4TDk2MWRjUWtCd085aDJxNkxoYUJQRU83V0JEeWI2UHoyZGt5V3BiZU8tZ01IR3B6SXl3YU9hSW1EMlF1cW5BWlRua2plSGc5MEotcDEtQVRrSQ?oc=5",
+          "source": "Bold News",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Google Gemini 4 Live Launch: AI Translation in 70+ Languages - jeevanutsahnews.in",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZVlocmNtYUVha1dmcFBPR2JPa2t0YnY2QmgxSXNuelBUTUZuSzZhTmI5STF0Z0JWTnJUTmdmaWhKeTNta1ZWWDBrZTVPeGp6d2o2QllHaFR6QnJneHI0YnlHWTY3QXhId3puc0MtbmFBR0JJcE8wWWRDdU5QVkFCVkttMjlweGxIQ2lzdUUxYjNJLWg1WHJFWFI0cFdPeVR3eWtB?oc=5",
+          "source": "jeevanutsahnews.in",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Google Launches Faster Gemini 4 Live AI Models - SuaraGarut.ID",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9hLWdCQlhXTmhyVVBkeHY3c0NkZG9CekxtYWU0anoyT1hhNnhTNW5iQWpOQmRiUklLamdSU3RtSGNMbTM0cUpLWllCWkxjWVhfcHhXVjJZM0xkOXQ1cDZPSmtR?oc=5",
+          "source": "SuaraGarut.ID",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "One Frame a Second: Gemini 4 Live's Proactive Video Meets the Android XR Glasses Camera - https://vr.org/",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbzhxQm1BeXFZOTI0TVJyOFhNQ1lYbkFpRDlEUWk4N0gySkVob2FaREpOMTM1UHZXbmtkYjVEYUowd0dyOTZBbDNmRk5ZSkpxWjdWWF8xenFOOUhkZmZLb011b2N4MFVMQlZfSGFHejNyWnFGMUg3ZDRwYlJ3b1YyeFVPSQ?oc=5",
+          "source": "https://vr.org/",
+          "date": "2026-12-04"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Voice response lag",
+          "score": "0.39 seconds",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zSXlqbi1mTXEtZi1ZWUl2S3BqVFlYRWZRbGh0bFlxWUJNRlZvTFNWSm1pbGdYdUp5YS0wX3gxUlpPNk1NOWVMRjdMd0duMXJ6dnY0SnlzYW5Kc2hpYjVPS2ktbUF3T2U1enozcndMWXV6Q0Z2OEE?oc=5",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "Voice reply time",
+          "score": "0.39 seconds",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHdLRGhkamFGY0J0RnlhaUlwUXBOY0xyRUM4dk9fM1FVNVVoWHYwTkZBbXllYnM3TUh3VG9WY0xXaHVKenY2UTBWbWZDWVhTaDgyVURnM0ZmMHAwWU5ORFpQNXRXa2NhenVXOTlVSFJtcEVLTjE3TldpWDljMnQzdDE1eTg1ZlhrWnpQeW1yckVidDg?oc=5",
+          "date": "2026-12-02"
+        },
+        {
+          "name": "latency",
+          "score": "0.39 seconds",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ3MxY2o3QWcxS2M1emZGcUMzc2tkUmE4QmRqU3FGTmJKeS1SdVI3OTRVVm82T0taRW83VXZfb0IyQS1FYnlEQ0N0X0tGV012YzFYQzk2VFdXeWxPU20tbjExX1R2Qk4taDVpaGd5SUlBRFdOVElBQW9GLTBOQVA4Mk1EaWhCYmM3RWV1Ujh1RUdhTWZVVTZYLUNrWU9SUG5Dbmd4T2dQUVM4RFV3Mkw2U3hOUWpnNXNmd080?oc=5",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "qwen4",
+      "name": "Qwen4",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-06",
+      "summary": "Alibaba released an open Qwen4 model with a million-token context.",
+      "specs": {
+        "params": null,
+        "context": "1M tokens",
+        "modalities": [
+          "multimodal"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "MiniMax M4 vs Qwen 4: 47 vs 43 and Half the Input Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Y0xnazFZeFlPc0E4ZDJKTUVoM25NOW9JUE5uLWhKZ1ZHM0FJNW5QSjY0MnowVW5IUEFad3k0NGwxQWRjY3o4dDdTN0RWMnF4VEd4WGdWRTNkTi13Tkc0dw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Alibaba Opens the Door to Qwen4 With a Powerful Million-Token AI Model - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVXZlTXd2blVWenBVUTQtai1ZTDFTaXhEZDdSLU1QWGJfRkEtWG13OVIwVUtzeFlYa09lZEZ6el9tcUV0LVJpUHNxUHFYTHFaeGx3bFQ5VzdkYWtxQU1FQ0NicGpuRmNwd0ZEcEJBTEpLdm8?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5",
+          "source": "Notebookcheck",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGEydFVLajhTTG9OSEhRZTBrMkNBN040QXlZU3Jqd1JVdHBPc3BwM3BmcTdFUG9pWkk4RW9iYWk2Z3Z4MjVwWTUtdWZRMmc2SzdzNlFBSmY3WjlmQzBMLTQtYlU3V2l0Y01aaXNUOUdreWQ4VHZkaWV6VFgxQlpnVDdJTXlWMmRpTFYwTElIYlVOMU9oemhnRGgxTnNGZ3RFSDFpZTc2SUVReElrQTdQMlptS2FVV1paSTd5RFNxdHhuMVNQUTZ2dkFENU1QWTdXZXlSYy05NkFHeUgyYVHSAeMBQVVfeXFMTTNpYW9zUC1SRUI0VWhPUXEwTDItLUFVcEVIRFNTNGxvZFF4OHVFNlBYX21GVktqUzkzN20yV0ZBZTJXN3hYQnpXRi1uZkpFWkx2TldScFVWNjZNTTZuaG1rRC1uUjQ4S2E4OE1KeUZSNXI5ZGFXcjlaTVVVM0VER08tNkVYZkFBeGZXMzd6X2lPT0M0SXB3YWVfMW9nNnoxaWJCaFdfd0NCQ0tka2xXeldOQWd6TzFHRFU4bk1tMGZZWXRPd3V5QmwzeXZ0XzlVdE9yT2RmNk10RHdzQWtNWVVuWW8?oc=5",
+          "source": "Wccftech",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Qwen4 multimodal AI model's architecture and launch details - The Cryptonomist",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUE5iZ1FOUnhrekJBZmFVRFZlemhDcTVWSWotajRUVmlCdGNEVjV3OURZRzF0NTFIazhzYkUyanBCUnV5VFV1ckI1ZVduZWY1WG00cnZjMnBiOUtqSmRYZGhvaml1R2FBS0hNOFUwOXI5Zw?oc=5",
+          "source": "The Cryptonomist",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Alibaba Releases Qwen4 Open Model With Million Token Context - SuaraGarut.ID",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ck1XeXVKQ2R3Ukx2bHZzZWt6bkIwaEVZLWpQY1BzdldYSHVuNmtkZU5QQkhraTF5bzFwS19IbklXLXg2SEM4WGFHRVF1aUI3Z0trZkxDR0wta1FFYWNQcnNVM3NuZnJMN3c?oc=5",
+          "source": "SuaraGarut.ID",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Alibaba Releases Its First Open-Weight Qwen4 Model - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUl6YWJmMlJ4LS1NbVB2Q0EtWWZXYTMwOFF1OFlSUnVmNHVEMTB4YmpGYzhjQ0pleEVrVWxOVGZPQWpQbG5pWUQzTFdlRndzNXpQMXVITFdZUTNUQkNwbk1KUXE5TXA2MXI3U0M5ZW5mb3BWeFVUTWRGRWVMU1FKLURCSTg1WXpGR1lhRw?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Alibaba's open-weight Qwen4 model is the smartest in its size class, but burns way more tokens - The New Stack",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvRS1jZnJKSXdGSzNqd0RhTTUwbHNMYy13UkRndGJmTUxqbkxjejV0ZnU5QnFGWGYzTXprd3dFMWhDZGdGVVVUNDJIN1dmbThEd2d1OTNIdFBWNXhRSk5F?oc=5",
+          "source": "The New Stack",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Alibaba releases open Qwen4 model with million-token context and local builds - Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0NtRF8zR24yTzA1UU5zbjdvZjlkZWFadndsQTlTd2hHZUtHdHFCVEhFSjMteDd4RG1jSW5DdkVRdERnNUNIVWxBbVc2MXIyOG0tUjJFRGtZRFNQMWdHc1pwSjA5T21qbExMRXNiWEtJTWlaWm00N2kwYTNPdHZtVC03azhXYnFlY2ZCaG9EdmRQRU9zUTlrN1VWREI4eTkzMnEwci1pdmFmX2Y3QVZWTw?oc=5",
+          "source": "Superpower Daily",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Qwen4 opens up: Alibaba releases model with open weights - heise online",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
+          "source": "heise online",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "amazon-ergo",
+      "name": "Amazon Ergo",
+      "company": "Amazon",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
+      "summary": "AWS launched Amazon Ergo, an open-weight reasoning model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "What Is Amazon Ergo? The Open-Weights AI Model Built for Coding - Decrypt",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPaktic0FobUYzMS13dzFuMnVmNzFPaktMYVo4MGttanJHQVN4ZmhvSmNIRXlYUUpFLThvYVNCcnVLaDBVaHpPdFNwUV9oa2tvQk52d01VNEVOTVR3cUhZZnhYV2NsVFNSM0FQLW9IZTE1OFZkdjlUSFBOdHJCQm96emdjN0gxUG5YYmZwamxBcnZ1TzRjTVE?oc=5",
+          "source": "Decrypt",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
+          "source": "VentureBeat",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Amazon Ergo Challenges Qwen Models in Enterprise AI Tests - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KT21RQV9wRlBncnJkS3VIeUI2X1FnNTJBQ21Ob2xMUXprbDBjSFotS3pMUGJJbTc2UG42RFNhalZ4Y2NFb1FNMi1QeHFGU05IbjgxSXgxZUtDTzNzNHpiLXNqZXVCZ3VmTkNlcEI3ZzJhQQ?oc=5",
+          "source": "Demokratis.co.id",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "VentureBeat Finds Amazon Ergo Matches Qwen at Lower Cost - SuaraGarut.ID",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42U0dmUld4SVI3VkcyS0xZVDh3cGtZeS1vN3lVV09vSWFEZkl5Sk1COEVMcWVmRC1kUVFWLUtvdi1DZE5FSzV5UEJJT0NReWlfM19ucXc4TzNFUGZ4b1JKUHkwNW1BY0UyNHc?oc=5",
+          "source": "SuaraGarut.ID",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "AWS Launches Open Weight Amazon Ergo Model for Coding, Agentic AI - GovCon Wire",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXB3d0NRNzZtZnY5WnRaR1dtVElXdjdyYWh5clZPcFdGUkJUWjZmV0tnSFZlejFORVBOTGc1cURKMFpjSllpejBMajNGNmtlYXdvMzRlN1JxQUpiaEJfSzQxM3EzMTA5cThXajJkam9Ta0dROWQxYUZiSG5UUWt0X3NGa2IxeVV3THhmOUdWMGNpdw?oc=5",
+          "source": "GovCon Wire",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "AWS launches Amazon Ergo open-weight reasoning model - IT Brief Australia",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXRSTmNNTjE4OVN0TjRqZ0U4cnhRVkpsZ1JLMVFpYklvSF9KdGVnLXgxWFdIUHFTbVAwWVE0RkxjczBtUDcxRjlFT0pkcnU5aWNTaGtPZnpwNXdKdXF1RmdLLVk4S05kN2dnNGcyS3hjY3BCZ1lKR3lValRoYjNkWjFjcjU0WWND?oc=5",
+          "source": "IT Brief Australia",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Amazon joins frontier AI race with surprise launch of free open weight model Ergo - Khaleej Times",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmlRT2hxSlhXQmc5YlBfOUIzZWk2UmxIUGNLM1NjQklfWUlDUUQ0d0JlRm9WYzRjVUNpYjdQbWJOY0JxTGVMVDhWSDhTdlJORVRQcUlCUENNRTVHMGhmdW5fZEVoSnlROWNsc2wyQ3lQUDFUWjBEWkRUTFN4WVJKTWRxNUxpRFVURVdMWFFSbXlwbknSAZsBQVVfeXFMTmtibzNVWnJDbVhCTklJcHphbGNaUklldzBNWU9Xd1dMd0NhQm1sMlYyNzBiQkxXcllBSHAtSUY5Y1pxLU52UWdQMjBZZTJPOWVSbXNuRFh0V2ZUMTdXNjRMZkVTNVlxUkNjZ2RxX01zaEZJMmludXBtcm5XakxTbl9qVkZjaU5JQzVGSkNXTHBHdDdXR2paemkyQkk?oc=5",
+          "source": "Khaleej Times",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Amazon Ergo: What Amazon's First Open-Weight AI Model Can Do, What It Costs and the License Catch - Around Prague",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmF5NnNYVzk4RjVPVzJiTV80cFdrOVFaQ2xXNHJzbzdtWGhFcldhNHVoRDZzZjhNc2U4dFg5MFNKLTY1X0lHQ05MaDNwSU1YR2d4dDRpWi04S3d3VTRyNWhaaGRjSGFpdENFOTRNcnVqMmhKcnQ1a1AxX1FPR3pFd1VzOGZmVXpHU3RSczZNU250QUZaeHBDQkY4cVpWQ3N5cFRzYks0eHVpUi1PNkdUSzVkbWNiU3drQnRVUQ?oc=5",
+          "source": "Around Prague",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "glm-5-4",
+      "name": "GLM-5.4",
+      "company": "Zhipu AI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-06",
+      "summary": "GLM-5.4 is a coding-focused model and Zhipu's first loop transformer.",
+      "specs": {
+        "params": null,
+        "context": "1M tokens",
+        "modalities": [
+          "text",
+          "image"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Mistral Cloud serves GLM-5.4 with two endpoints and only one is European - Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFYMVo5aVcycXdKU3FpVk52MF9pNnhLcDBKRTZLX3h1Q2NOenF2SjVsS3hidXd5VEx3U3Z4TWxZcmt2eDBsSDlXQ0JGX05vVjQtei16UVJIZy1GWE5tZm1BUmo2NTN0aFRDWkhvVEttSEpZWU5Ia1p3MThzaWlseHVxUEwwb3h1ZUxBRnU5cm9LNk9CbnJ1SGJUVWwxcEo1ampSeDZIOU9GX0Vt?oc=5",
+          "source": "Foro3D",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "GLM-5.4 vs Gemini 4 Pro: The Model That Isn't There - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tZkFOTUYtRFJQRDRTWWtmMTFHT0FiXzRkMF9hZ1ZvVVBqTmZkY0hNbTJySHRZcElYbHRGakV6NGQteWo3ZUplTHdyUEtzVE1nQWNCZ1dVZTlpbG1GbnpVVDhCVko?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GLM-5.4 vs Qwen 4 Max: Seven Cents and a Scoreboard - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11VzBvaG9LNjFCTnFQVDI2MklYaWpGek9nd3pIRXJBYmR5dWZFZTUyX0REemxfRWdOV0JlVTVmdHpIUFZ4azUxSkhoVS1IelI5VnZob1NpR01BcmxGZXFTZlRR?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GLM-5.4 vs Grok 4.5: The 200K Pricing Cliff Explained - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wbjl1MmtZWGl0eHJubXpxWW1yLXYxMDc1Z0dlTnlMb2ZXWVR3ZlVXVlVEN19naHFMYWJDWTFEWU1QRlN1RUs2NTc2ZUNHTlpIYXhNXzVKU3RkZFQ0MFdV?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GLM-5.4 on Mistral Cloud: EU Hosting on Its First Day - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1TTE1WkhaMG5pTFM5WFk5VG85Y0h6aVVocThPeVJGUTZqN183OWRPbE1hcXpNalpDaDlxcGdqbnNHSEt3aVZNcGxrYWJDNTdMZUlEemlpdVNXRmEtSlNHbU5USUJNR01jVXV6bA?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "SCX.ai lands Z.ai partnership to launch GLM-5.4 in Australia - ChannelLife Australia",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjNTS3VRTEdVRGVLZEIzRXBrcVQ1cjUtZzQwRFFOTE5hOEx4aEFDemowV2RJOU9YVU1EN0Z1a0lEOFNPM0R2Ml9nQ3F6ZFVTQTBXTDgyaEZocmlDNjBOTllfc1BvSktRVzFwckpLakxka1owekd6VFc4MUNWOUZldS13cTM3WEFqdUpLcmxiZUJuQ0hvYXRfMg?oc=5",
+          "source": "ChannelLife Australia",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "GLM-5.4 Mistral Cloud: EU API Pricing Dec 2 - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQ1ljRzBmdU13cURxV0w5LXhxRGY5d3JpQ09ncWh3NXNGWDNub2JpS1RQTnNjZHlYTi16RmNvdFZ1MDVQdmtHa1FfWE5EdWd4Z1RfOXZ6SHRPbFJsVDRjb19zZ19IM3J3dnp0d0VydVVTbVN6cEpuTHBadw?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+          "url": "https://mistral.ai/news/glm-5-4/",
+          "source": "Mistral",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Z.ai Opens GLM-5.4 API at $4.40 Output; Mistral Hosts It - FourWeekMBA",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGRWWHpnd1NmQjlJS0x6NTJJOFhOdFNlV2FlTERnZzBtRUhwcG9abE1SUmxKeUh1MHZ2d2ZULUx6LTBsMXU4OTRoVE1vZ2w2NTZ6NlY2b1FxZHJpTFlONk16UTROUm5IclNLa1BfR3Nqb0VEcWRKODN3ZmZTVmoyVW90Vk51VzlRZ2c?oc=5",
+          "source": "FourWeekMBA",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GLM-5.4 API arrives at $1.40, plus what the new models cost - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJhN0U0UUFtN3I0MHFhNnBPd0RMazFlTnJfdkZHWlZsNHFIMmRzQThqWmJMZmdGcktTaTAtM182enNhdHk3S3M1YnBuRHZrWVBjeGNnWVdKSjdEVDlFVmNSejEwTFRnM3l4M1dvNG4xY3lITFptOXZQYXB1ejdtTjJQR3U?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-02"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9053030303030303,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.6736842105263158,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "medgemma-2",
+      "name": "MedGemma 2",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-03",
+      "last_seen": "2026-12-06",
+      "summary": "Google released MedGemma 2, open health AI models built on Gemma 4.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google released MedGemma 2. Which size should you run, and what does the license let you build? - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9lSldyMEtibWpWamJsWHBwT1FlNGY5anhoMXh5NU80emd6ZkttMEdpbklBZVk0RmowZEpXMEk1WjNPSldHTFYzV1E2dk53b3ZFbUtBU0JFMHZvN3hoTjJsakE2ZTRYaV9XbFdJ?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTdIBgwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTQ?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Google releases MedGemma 2 open health AI models built on Gemma 4 - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckV3WG5kb0RjNEo3dDQ1MlFiYmdMa2Z2c1ZJaTdYM1lLWEFLRzFrbnE5N1lqX1VoNkJodDZHS2NRa1I0eUVkVjVKS2Rjc2tETVA3OUZ6ZmJqWmRGRERzSGp4TGZRY0YwOHVBd0dZR3ptVVliallFRzRieTdBNTZBaVlpcVhhQ1FCWUlERmQzdw?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Google Unveils MedGemma 2, Its Most Powerful Health AI - SQ Magazine",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dUN6R1dJcGhhLWNkbnhWVTF5bG95bUFfZG55N3VFcWZyUXFiODVMdDZwanIwM014NVV6ZFNGRXlNREdQYk5FMmpMd2xlVGpyeVdLcVdjVXprdFc5cU9OdnNyR1dBYTViS3BYQmF2Q3RpY3Nl?oc=5",
+          "source": "SQ Magazine",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Google releases MedGemma 2, an open healthcare AI that runs offline on phones - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44RHBtUDV5dGxDekxPZ1pMaEx3VEhKU0hDbHlhcGp2ZUJoMnNVU1VWMDUweG51bTl4NDh3UVVGNk85RERwYlFYdzQ0ODMzay1IZ0lyQWFfSWNJSEpRZ0xIR0lRWkMzQTUxQW9vbEVfNzh3UUVNUEE?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Introducing MedGemma 2: our most advanced open model for healthcare - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWTBtc0tYMVdyeU4zaVBES2oxQm82MTEzWE9rV2REWHRqQ3EzcmhRM1ZEWXJIcy0xTEdwc3pXUnB5aWNMZkhpSEVMT2xWOWhyUlhEeU5pSmZFMUVVZWpmcWF3VWVLWlQ3TFh0Q2wtZnpFQndYbXc?oc=5",
+          "source": "blog.google",
+          "date": "2026-12-03"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3-8-live",
+      "name": "Gemini 3.8 Live",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-15",
+      "last_seen": "2026-12-06",
+      "summary": "Google introduced Gemini 3.8 Live.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Gemini 4 Live replaces Gemini 3.8 Live at the same price. Here's how to migrate a voice agent, and when thinking costs more - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNdHhYYUJKSWJUdlJGdmw0TUN5LUlmNl9LTGQzVWZDUUVpRjdNbzVoMW5XVWZCRVV5U25JdzVYVm93bFlhVG5iODN6cDhjQk1mYkFQSVdHNHNHR01FeEVUOXVoSy1rRjFMSHdiVmJfb2ItXzlnbF8tZ1FMalNaZmZha0VBRQ?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Power your agents: Gemini 3.8 Live with Live Avatar is now generally available - Google Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT0ZVdHZ6VWNpUURySWpVcGF2Ym5SZzdTbzJaVlVzeU52UUlCX3ZsRjZ6cFlnNktHbjFmZjBUS01FREJlbXhZdzQtUk1uYzZFUE10emxSSGhtcmptQ0g2TXBSeVhVSWtaTnpOT2dwd183bHQ0TC1CVW5rUW93dGhvX01uLXZ6OHlCcHg3MjZjdENNLVRnWHU0Qlh0MEYybkJ1M1VxTzMtdFZHSFhLcEUtT3o2MlFjOUNDYVE?oc=5",
+          "source": "Google Cloud",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Introducing Gemini 3.8 Live with Live Avatar - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVR6bVg0OGpENG9SaWNDa3FnQWVxV2xwSjAxOXRXN09GcWxvbURoaTZVNkl0THIzX01rNnpEWkFuMGtpV2JPZXlJTmpLekZLeUF5Um5qWnlpaVYwNUZfOWdMcFlVd1dkeU1XVTItOEZ5eXRQRDJhWnlZMlVYbjFIV09kdTFEQUtTMU1HMFMxTVdENU5CajZqeTZwblBqd1JJc3Z2bi15amE?oc=5",
+          "source": "blog.google",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Introducing Gemini 3.8 Live with Live Avatar",
+          "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
+          "source": "Google DeepMind",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTNBTjVVXzE2ZXpJdkoxcHo2cTNVVG1pZEs0dXhMU0d4dnNzcU5iZWppYkJMeVpCeWZVQ3dKSzVzZXNoeTltY3RJaXJtckQ2LXZnWlpGQ1V4Yi1HZUdjdFdPMUFua18weUpTazgweFp5YnlVTjB2RVJiTnVFMllTUThtQVlrT3liYnd1dmhfUGxiRHZOb3pub1dGR3pXbk9UMnZzV1hZdF96UUVLcTdWanZVc2YtaGtkZXNzY1ZCQQ?oc=5",
+          "source": "blog.google",
+          "date": "2026-09-15"
+        },
+        {
+          "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
+          "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
+          "source": "Google DeepMind",
+          "date": "2026-09-15"
+        },
+        {
+          "title": "Gemini 3.8 Live and 3.8 Live Extended Thinking",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
+          "source": "Hacker News",
+          "date": "2026-09-15"
+        }
+      ]
+    },
+    {
+      "id": "pawn",
+      "name": "Pawn",
+      "company": "Unknown",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "summary": "Pawn is a 2 MB chess model that is reported to beat Stockfish at 2500 Elo.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Pawn, the 2 MB chess model that beats Stockfish at 2500 Elo - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdE5aV0t3NVk1b29FcWs0NW5iTFFSS3AtY3VOU09kTFEwRGxfLUt2SGtxV19Xc0pvc0VxYzJGWV9BNUw5ajhnQ2RFUjRwUlpKVVItOEd6eExiMmVKUEhhSkh6WUtXLXNpandTX0tKUWdYNERZOE95cDBBeXpGSjlkbEl0S19lZVNT?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "hy4",
+      "name": "Hy4",
+      "company": "Tencent",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "summary": "Tencent describes Hy4 as an open-weight model that, with HyProver, solved 65 unsolved math problems and released all 416 traces.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Tencent says open-weight Hy4 and HyProver solved 65 unsolved math problems, releases all 416 traces - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVhpVmFpSlJ3OF9pTXV5Q2s0TU1hcnlHdWZsYnJkcExyXzdQSHhaVDhWUV83dEJLb2t6bExaTWpUcVA1MVdSVnpCM2k0X0VrLWdGci1Oc3VzV0U0dHltVElHZzVNZlVoeDZNb2FNclZXOVBGaXNheGxMVk1TdFZCVHk4YXBsdHYyalJ3bWFORWt1NVFMS2Jpb0pQVjg4VnVVQ2NqMEZ1Y2c4eGhMSnFEWXR1MjVWOWpuSEh3?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    {
+      "id": "hyprover",
+      "name": "HyProver",
+      "company": "Tencent",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-06",
+      "summary": "Tencent describes HyProver as an open-weight model that, with Hy4, solved 65 unsolved math problems and released all 416 traces.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Tencent says open-weight Hy4 and HyProver solved 65 unsolved math problems, releases all 416 traces - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVhpVmFpSlJ3OF9pTXV5Q2s0TU1hcnlHdWZsYnJkcExyXzdQSHhaVDhWUV83dEJLb2t6bExaTWpUcVA1MVdSVnpCM2k0X0VrLWdGci1Oc3VzV0U0dHltVElHZzVNZlVoeDZNb2FNclZXOVBGaXNheGxMVk1TdFZCVHk4YXBsdHYyalJ3bWFORWt1NVFMS2Jpb0pQVjg4VnVVQ2NqMEZ1Y2c4eGhMSnFEWXR1MjVWOWpuSEh3?oc=5",
+          "source": "MLQ.ai",
           "date": "2026-12-06"
         }
       ]
@@ -1245,119 +1831,6 @@
       }
     },
     {
-      "id": "gemini-4-live",
-      "name": "Gemini 4 Live",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-18",
-      "last_seen": "2026-12-05",
-      "summary": "Google introduced Gemini 4 Live, a live model.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "voice"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Gemini 4 Live vs Gemini 4 Pro: One Has No Model Card - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfWjNGS0NhZzJpT1JYWnZhaDRYZVRHZGxBa29OSDZSYjFVOXdEZDhhMklfUFlydkFIdWFNMFFvejdWcHpWbXhrT1BtQ2g2Mm1RRTU2RXJKY0RVVmxQY3dhMDBaSWkwYXlEemRpcg?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Google Launches Gemini 4 Live With Faster Voice AI - cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE81MHhiaEhGdWczYU84VE9XTmNPa3BJZVc0QlU0WEFNNHA4RWxRSG9ZUlI5b2RaLVdJUkpibHotTnRkNjhxcGlrNi1xWEpkVWFKam1jRzU0ellSNkx2RndR?oc=5",
-          "source": "cwibc.co.id",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google Speeds Up Gemini 4 Live Ahead of Smart Glasses Launch - Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CM0Jqdmg2NmYtZm1kdk9kcGFTTHhRWE9FTk42UUZFMXc1cVpiMHd3MDVXZHI1dm9RQlNoVTdKUXpjbkRFWHZTNDRROWJxZjBSelNMNHhTUzllTTMwWVZnVGF6cVZTSWpWZ2JINA?oc=5",
-          "source": "Demokratis.co.id",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google Unveils Gemini 4 Live, Cutting Time to First Audio to 0.39 Seconds - Wowtale",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1NFRMYkdRdFotOHpDU1JEM05IRmE4NWcweGV4U1FEUzBtcEczZjBVczlwejVrSHNDVklCSFpGdFBNZUZnXzZJUE5TVURtXzNNd2d3?oc=5",
-          "source": "Wowtale",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Gemini 4 Live: Testing the 'Gemini 3.9' Version Claim - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAzSGRWcVNITmlweE13ZDBIRDlpM0s1ZkNOaDZGQzdfTE9LRkZ3NlRBc3ROOVZNNHJtVDRoQXdYTWVzN015OUtBMkduS3FjVXBLWmw3cWs3U0RwdVBNUU5zeDFuZTFQMjdyYzM2Y3pmTjBPbFFqN0E?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google Unveils Gemini 4 Live and Live Translate to Advance Real Time AI Communication - Bold News",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeXZSYzlSU3YySFVxT0FpSHVpYTZ0RVV2ZW5Ba2tCVmM1eUVLNmdVLVBqZ0VlQldKMVZDeTNmTF90YkNrbF8yLWQtYXRZbU1YRHR0VF94cENRUW1IZlpMRFh4TDk2MWRjUWtCd085aDJxNkxoYUJQRU83V0JEeWI2UHoyZGt5V3BiZU8tZ01IR3B6SXl3YU9hSW1EMlF1cW5BWlRua2plSGc5MEotcDEtQVRrSQ?oc=5",
-          "source": "Bold News",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google Gemini 4 Live Launch: AI Translation in 70+ Languages - jeevanutsahnews.in",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZVlocmNtYUVha1dmcFBPR2JPa2t0YnY2QmgxSXNuelBUTUZuSzZhTmI5STF0Z0JWTnJUTmdmaWhKeTNta1ZWWDBrZTVPeGp6d2o2QllHaFR6QnJneHI0YnlHWTY3QXhId3puc0MtbmFBR0JJcE8wWWRDdU5QVkFCVkttMjlweGxIQ2lzdUUxYjNJLWg1WHJFWFI0cFdPeVR3eWtB?oc=5",
-          "source": "jeevanutsahnews.in",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google launches Gemini 4 Live, live translate in 70+ languages - The American Bazaar",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaHd0cE1sWlIxRTA3aDZkWTRmRU4wRVBncDlRYVpWcXh3a2JBNmdLc2ktaE1Kc0lWNExqRWZXWl8wZkRnMVVNNklkdzJYRkpDMnFyQUFOeHdocGllMVdqRlAyNU9HUkphU3VwQUpoekVnNmRiUkQ4MDZnTXUwM1ZYUE9McXBtQm93QVNoSE1GbHhNOXBpVjNkMVFMbkVyQl80ZFJWbnBSclI?oc=5",
-          "source": "The American Bazaar",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Google launches Gemini 4 Live and Gemini 4 Live Translate - TestingCatalog AI News",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQeFFsYmxTUDhldWkxaTFta2pTejhsTTJKX0pRbnA5UGU2Xzd3X3BVZ1MtM21UYzZMSVNtS2NhRVBiN2Q1LWtHdEdYRlZFejY1MHFwaFFkUzhqOTBDWF8zT0tqY1lnVjZZQV85WTYwdFFIaW1seEFCTTZ3ck1PWXI1NzZMdUtFQk5aRTgtbUlmZkpLd0k?oc=5",
-          "source": "TestingCatalog AI News",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Google Launches Gemini 4 Live and Gemini 4 Live Translate - App Developer Magazine",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPRVEtY3k0WE9UX0pud2JYVmxsRUxLQ25FeFVKOFlUZXhMMUZjYVJsVWNGNTRJbndna3VNMFI0bjg3b1B0cHdHcW9JZ2RVVVR3NjZLOTZmSS14MXRneFdfUE1fN0s4MTlxZk1aM1V6OGRuTjQtSV91QWhjMVRsampLNzYySWkydnl1clpoeTZJVlhXb2tPMHc?oc=5",
-          "source": "App Developer Magazine",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Google launches Gemini 4 Live, Live Translate with support for over 70 languages - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0l2NWVEbUpfWkhZX1Z2eGJjUk14bl9TYkhEUjljUXhraFRvTklxaUtObDVqRVNzbmFGZXdLck9Nd3k0Z3BqZmtmZ21xbGVpWjRNUzZSLVlOOUNkbWMybWRDQXNQOHNXRE9GOEVCVmdfcTJJdkloeURkZE5yWFhwQVBKMVgxQ2hQcFl4VnpMb3p5R0dvUkJHZUhQWDFOSk9fWFNmSHZ2cHgzdVJ4akVDLXEtR3VGVkxWSHFhTXVQUnQ5dk14dEI0V1R3?oc=5",
-          "source": "ANI News",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "What is Gemini 4 Live, and do I have it? Google's faster voice AI is rolling out in the Gemini app now - Nacionale",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPT3Z2OFd6TkhBOW1DSVFZQy1Yb3FvNXMtMzRZOVdVVUV0UkZqaFlmYWkwdVZlbk1VNlhsVlFQTTNMVzF0YVptRmtLOVN1djN3N1ItN0FpZWNlLURadzFqU1R3Q0NWSXVOZWx3eWFpbllMcDJBTzdfNjRlWUF2XzRkNnVyNWlZN2tIdm1fdWlWb3ZPLWl3c0xBUUhLbDJKbUotc0hjTDVNem56M3lQREE?oc=5",
-          "source": "Nacionale",
-          "date": "2026-12-03"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Voice response lag",
-          "score": "0.39 seconds",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zSXlqbi1mTXEtZi1ZWUl2S3BqVFlYRWZRbGh0bFlxWUJNRlZvTFNWSm1pbGdYdUp5YS0wX3gxUlpPNk1NOWVMRjdMd0duMXJ6dnY0SnlzYW5Kc2hpYjVPS2ktbUF3T2U1enozcndMWXV6Q0Z2OEE?oc=5",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "Voice reply time",
-          "score": "0.39 seconds",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOHdLRGhkamFGY0J0RnlhaUlwUXBOY0xyRUM4dk9fM1FVNVVoWHYwTkZBbXllYnM3TUh3VG9WY0xXaHVKenY2UTBWbWZDWVhTaDgyVURnM0ZmMHAwWU5ORFpQNXRXa2NhenVXOTlVSFJtcEVLTjE3TldpWDljMnQzdDE1eTg1ZlhrWnpQeW1yckVidDg?oc=5",
-          "date": "2026-12-02"
-        },
-        {
-          "name": "latency",
-          "score": "0.39 seconds",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ3MxY2o3QWcxS2M1emZGcUMzc2tkUmE4QmRqU3FGTmJKeS1SdVI3OTRVVm82T0taRW83VXZfb0IyQS1FYnlEQ0N0X0tGV012YzFYQzk2VFdXeWxPU20tbjExX1R2Qk4taDVpaGd5SUlBRFdOVElBQW9GLTBOQVA4Mk1EaWhCYmM3RWV1Ujh1RUdhTWZVVTZYLUNrWU9SUG5Dbmd4T2dQUVM4RFV3Mkw2U3hOUWpnNXNmd080?oc=5",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
       "id": "crashtral",
       "name": "Crashtral",
       "company": "Mistral",
@@ -1383,6 +1856,12 @@
         {
           "title": "Mistral unveils Crashtral to predict frontal collisions - Brief IA",
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQd1REUHZzVHp6dFhBa29mMThydWROampRbkVLRF96RXdoVmptVjVZenFoaERqUnd5UXZnQl9IYlM2ZVVpQl95WlRFeklidC0wY1F5RF80cGdWS2llNFdsTnVGT0J3U05lNzRWU19kZnEzdkVjN2tvS3pKNE15SlBYc2NWdWN4djJja2VuSVllczMzUlU5YUE?oc=5",
+          "source": "Brief IA",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Mistral unveils Crashtral to predict frontal collisions - Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2VFVm1ubGQ4NWZ4WFAzb0FURHIydEZ3dHpYUGdzbGh2eVlWckY0eWduV0loYnNCaDl6SENCOFU3MnhrT2RDb2xzNzdoZmxkU1hxUHEzeFZEakZSREhDUGZ2Nm12QlIyVkVReXRrNzBXQXhwR1pFcURISXVpeXR3S05NRGphZEZuNDVqWjhnWEcxMFU?oc=5",
           "source": "Brief IA",
           "date": "2026-12-05"
         },
@@ -1439,12 +1918,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPYWJIX25vWG5jaExSa2lldWlhNzFGSkdOVldlaGlzT0dnX2hhcy1tajgwcFlQSkxhR3RrNU5uNVdKWUJseDZ6TUdlVGU5OVBwSHZtOTVJa3FFNFNVZEd2Rk5HX214Q0NPMlpRQmdRY3pEOS0wRlc0S19sc25nYmRsWFhsYTFwVWhxNzNBckh0Y2U1TEFwSG9GYTRMZTQxRXpTZkhfT0ZtTWU3dVA2Q1JJdE9NZVRYMkxwSXlPeEcyRUFYQQ?oc=5",
           "source": "Tech Times",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Mistral AI Releases Crashtral, a 1.5B Crash Simulation Foundation Model - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOdC1YSVl1SDNBbkgzU2dDbnVMZmxmdmpULW11NF82NmllQkp4RWlRNlBrWTlqV0NiWVM3cXV1T3dpekNHenJQbFItX3RMODhRUGxmTTl3Q2xFYmxUNXYwMFFDY0c2ZUNfQ25WUHdxZ1VYczdNa0xDUm9nMEtnTWxnQ3VtTmsweEwwblY0VEJXSnRmNXlyRVNj0gGXAUFVX3lxTE50LVhJWXVIM0FuSDNTZ0NudUxmbGZ2alQtbXU0XzY2aWVCSnhFaVE2UGtZOWpXQ2JZUzdxdXVPd2l6Q0d6clBsUi1fdEw4OFFQbGZNOXdDbEVibFQ1djAwUUNjRzZlQ19DblZQd3FnVVhzN01rTENSb2cwS2dNbGdDdW1OazB4TDBuVjRUQldKdGY1eXJFU2M?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -1483,6 +1956,12 @@
           "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half - The Decoder",
           "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIxdUFLOVNaa2NiNnRJWlgzbk5kVUVBY2dpQUw4cGk4aDNySjZzQjRCTDBsYTJEOU5fd0twanpKZjBqRDVfS21USFNzNmhPV3BPNFJuZVJiLUdjTVB3OHYtRWFqcFN4SVd6UUdCem91VU9nWlFMWV9qcE1KS3N6ZEZYY25faE9zemc5Mk94bi16dVN4SldTTy1hbHZUcFR6VEltNTdJY3FlR3duR29n?oc=5",
           "source": "The Decoder",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "MiniMax M4 vs Mistral Large 4: 21 Points, One Open Licence - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sdzBTSndfYkNmdUJKRWZPb0JhZ1VveW5LU216VHNWTjdUTEZldUZRbmR0Qy1IN2NFOFdULWdHR3V2blVLMUtHNExZQWIwUG1HcEFoOU5FSXJpY2tQZUlLZTlmR1d3RkltU21EdA?oc=5",
+          "source": "OrcaRouter",
           "date": "2026-12-05"
         },
         {
@@ -1531,12 +2010,6 @@
           "title": "[News] MiniMax 2.74T M4 Runs on Domestic Chips, DeepSeek Expands Huawei Ascend Support as U.S. Curbs Tighten - TrendForce",
           "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOVGwyTVJSdjFHTlBlYzdpUVBSb1RKLUlhazBxMnlUYXpEcDBTa1VodzJhT0dTVWl3NFVyT1FZbWlKOHpMeEtScTc1VU9hbll3eHdsWHdXeFJzaTJuTHhwVTdqQ3IwWC1uVURPNUctQThnbkJfV0FzVm1NNjZISkRjN2xpelBrNkVKMklXMEhaSzRETjlmdnB5UkQ0dzdyRzJ5NzVrVU9qeGc1SXk4ZmV1SXMyYnN6S1FpU21USnFySEIzRjAwcHN4UFVnNExjOTdoSF8za1dUSTFtVmphWGxRRTVkaw?oc=5",
           "source": "TrendForce",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "MiniMax Launches M4 AI Model for Long Tasks and Domestic Chips - Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FUjZQc0xZa3E1dkR0WTRDX3BFWm96N3ZNZHp0Nno5dGVROGNXWUxWWEs4bkpsMjNBMlljOG5JaHppczRZc3JHSGxVc19aNVlFSW1xZW8zNTNzMkZQZFowZEdweGU?oc=5",
-          "source": "Demokratis.co.id",
           "date": "2026-12-04"
         }
       ],
@@ -1603,6 +2076,12 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPaHBjVEYzRGRMRFVvSDJnTS0wUzlzZ2tZejZEMlppRTBzbXhldXpBLUxqc0pRdGhvZXY2UlpMS014WG81eFFWc0JkZGpxWUd2SS1aTTlKZWhtQnp2dElVYWdQUUhiNGRyM0VmWmxwMmFQSWtwSE1iY3VGU0NZUHJoYllfZmpTdW1WTWNONXJsMA?oc=5",
           "source": "The Defiant",
           "date": "2026-12-03"
+        },
+        {
+          "title": "Ai2 releases Molmo 3, an open model that reads images in 3D - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ0hOWDhWSW15LXFiVTBGa0N1UEY5SDR5TkIyRHRQNHdyQ1Z5Z2RzSWppdUE1RF9BekRFbVFtU3djeVZ6T3JMam9DR0NhaThRVGg4UEliVTVwTDFpS0hqWGxJc24wQzNYczR0QUJ2Y0NXcnJDeTRDZlhsRk11VWZrUnRR?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-03"
         }
       ]
     },
@@ -1635,6 +2114,12 @@
           "title": "The Magic That Is Alibaba’s Qwen4-35B-A3B LLM, A 57B Sparse Engine & 1M Context Window, With The Ability To Run Comfortably On Everyday Laptops - Wccftech",
           "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHpKWmdycjN4ckhOUi1McTgydTRUbnNUckd2N3hKcEZpWjdEQ3NPa3ZBN2pQVVVYUDlXczAtYnQwSEcxUWd1S3FTcExUM1pTb2s0M3pob0k5SWEyUXh2dHJFbkJLS0NCdHFKYTFqMzdtX29EczlGMHZKRXhDVkM5UkZPY0FHQdIBiwFBVV95cUxQU1ZpanQxUXlLU3JoUDRvcU9NTWc3Smh1Yk1YNVFhNnRRVFdReDNQNjVmb01RY3k2bXhVLUhwLXRDSWJiU0lsWHdVNS1wcTJQN3h3TFlqemZIb2pRUnJDRXZkUWEwZUpOV1lEMlE5TTNMT2dJSWQ2cFRkNm0weXRkck9lYjhLT0w1UXhF?oc=5",
           "source": "Wccftech",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Alibaba's Qwen4-35B-A3B Is the Cheapest Model on the DualEntry Accounting AI Benchmark, Matching Claude Sonnet 5.5 at 1/167th of the Cost - 01net",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPbjRsSkRSdVZQOUk0VUk1ZElPSUE3MEFvVDFlYzhmLXVic2d1emxXamlfSnRkcHBITEZUYlh1WGk0M1p5N2RNWFpxclhaTTVOV2RfdnoxbHg0UlpaN2ZXeHFlVkczQWlrclJ6WjFNMXJnc0s0ZlZPZ0RieUxMUUtqOTJNVjAzbVlURWJkRzJyM25zUk5uYWphb2ZYNmR6LU1kVWo5VkhuTk9rRUkxUU91Mmc1RkMxMFBnRElQVXoybE1mcUlQMnZXZFZsZlU2QmlfbFg5QlBMNFVtQ2tFSDVDOW1McjU0b2NmN0FFUGlB?oc=5",
+          "source": "01net",
           "date": "2026-12-05"
         },
         {
@@ -1690,12 +2175,6 @@
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iaWoxbjJrclVTT3N2blhtWFJnN2pLeXpLQzhqYm05MWwyZnFDUmlEOHRMV0E4NDR2OXlyalVrcFN0YUhNd0xHQkptY3dNSlcxQnAyWlpuUWR0SHB6NnA0Y3ZDMy0taExqNmc?oc=5",
           "source": "cwibc.co.id",
           "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba Releases Qwen4-35B-A3B With Million-Token Context - Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE4yNTBOUUExR3poWTczTWZncVFXRzhkYS1uaThXelFWNDU1WVNpRl9NVl95OUNMQTFDdlNDRldURnFJbVMxTGFCMlFoeV84eEl6aFBsSXM0NmxSdW1qVVg4dG10bkp5UnBUZWt3?oc=5",
-          "source": "Peradaban.id",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -1733,87 +2212,6 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObHZfS05KZUs0emcwWFZXMlFnYVl6b0lDTEtudGpteWo2SHZLX0xMYVVxMDN0bFhuUTRrMEIzbGJIQTFQNXhVWlNSR2dhZFVKbDY2WHNPYTkwYTBWYWVwazNCSVVyd29QbnF2X1V4YXljQUZ6UkRGRGxhTUo3a3JZVnpyamtkQ0JET3FkN2NlN0VueEstYy1wMA?oc=5",
           "source": "Startup Fortune",
           "date": "2026-09-27"
-        }
-      ]
-    },
-    {
-      "id": "qwen4",
-      "name": "Qwen4",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-05",
-      "summary": "Alibaba released an open Qwen4 model with a million-token context.",
-      "specs": {
-        "params": null,
-        "context": "1M tokens",
-        "modalities": [
-          "multimodal"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "MiniMax M4 vs Qwen 4: 47 vs 43 and Half the Input Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Y0xnazFZeFlPc0E4ZDJKTUVoM25NOW9JUE5uLWhKZ1ZHM0FJNW5QSjY0MnowVW5IUEFad3k0NGwxQWRjY3o4dDdTN0RWMnF4VEd4WGdWRTNkTi13Tkc0dw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Alibaba Opens the Door to Qwen4 With a Powerful Million-Token AI Model - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVXZlTXd2blVWenBVUTQtai1ZTDFTaXhEZDdSLU1QWGJfRkEtWG13OVIwVUtzeFlYa09lZEZ6el9tcUV0LVJpUHNxUHFYTHFaeGx3bFQ5VzdkYWtxQU1FQ0NicGpuRmNwd0ZEcEJBTEpLdm8?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5",
-          "source": "Notebookcheck",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead - Wccftech",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGEydFVLajhTTG9OSEhRZTBrMkNBN040QXlZU3Jqd1JVdHBPc3BwM3BmcTdFUG9pWkk4RW9iYWk2Z3Z4MjVwWTUtdWZRMmc2SzdzNlFBSmY3WjlmQzBMLTQtYlU3V2l0Y01aaXNUOUdreWQ4VHZkaWV6VFgxQlpnVDdJTXlWMmRpTFYwTElIYlVOMU9oemhnRGgxTnNGZ3RFSDFpZTc2SUVReElrQTdQMlptS2FVV1paSTd5RFNxdHhuMVNQUTZ2dkFENU1QWTdXZXlSYy05NkFHeUgyYVHSAeMBQVVfeXFMTTNpYW9zUC1SRUI0VWhPUXEwTDItLUFVcEVIRFNTNGxvZFF4OHVFNlBYX21GVktqUzkzN20yV0ZBZTJXN3hYQnpXRi1uZkpFWkx2TldScFVWNjZNTTZuaG1rRC1uUjQ4S2E4OE1KeUZSNXI5ZGFXcjlaTVVVM0VER08tNkVYZkFBeGZXMzd6X2lPT0M0SXB3YWVfMW9nNnoxaWJCaFdfd0NCQ0tka2xXeldOQWd6TzFHRFU4bk1tMGZZWXRPd3V5QmwzeXZ0XzlVdE9yT2RmNk10RHdzQWtNWVVuWW8?oc=5",
-          "source": "Wccftech",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Qwen4 multimodal AI model's architecture and launch details - The Cryptonomist",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUE5iZ1FOUnhrekJBZmFVRFZlemhDcTVWSWotajRUVmlCdGNEVjV3OURZRzF0NTFIazhzYkUyanBCUnV5VFV1ckI1ZVduZWY1WG00cnZjMnBiOUtqSmRYZGhvaml1R2FBS0hNOFUwOXI5Zw?oc=5",
-          "source": "The Cryptonomist",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba Releases Qwen4 Open Model With Million Token Context - SuaraGarut.ID",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ck1XeXVKQ2R3Ukx2bHZzZWt6bkIwaEVZLWpQY1BzdldYSHVuNmtkZU5QQkhraTF5bzFwS19IbklXLXg2SEM4WGFHRVF1aUI3Z0trZkxDR0wta1FFYWNQcnNVM3NuZnJMN3c?oc=5",
-          "source": "SuaraGarut.ID",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba Releases Its First Open-Weight Qwen4 Model - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUl6YWJmMlJ4LS1NbVB2Q0EtWWZXYTMwOFF1OFlSUnVmNHVEMTB4YmpGYzhjQ0pleEVrVWxOVGZPQWpQbG5pWUQzTFdlRndzNXpQMXVITFdZUTNUQkNwbk1KUXE5TXA2MXI3U0M5ZW5mb3BWeFVUTWRGRWVMU1FKLURCSTg1WXpGR1lhRw?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba's open-weight Qwen4 model is the smartest in its size class, but burns way more tokens - The New Stack",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBvRS1jZnJKSXdGSzNqd0RhTTUwbHNMYy13UkRndGJmTUxqbkxjejV0ZnU5QnFGWGYzTXprd3dFMWhDZGdGVVVUNDJIN1dmbThEd2d1OTNIdFBWNXhRSk5F?oc=5",
-          "source": "The New Stack",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba releases open Qwen4 model with million-token context and local builds - Superpower Daily",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0NtRF8zR24yTzA1UU5zbjdvZjlkZWFadndsQTlTd2hHZUtHdHFCVEhFSjMteDd4RG1jSW5DdkVRdERnNUNIVWxBbVc2MXIyOG0tUjJFRGtZRFNQMWdHc1pwSjA5T21qbExMRXNiWEtJTWlaWm00N2kwYTNPdHZtVC03azhXYnFlY2ZCaG9EdmRQRU9zUTlrN1VWREI4eTkzMnEwci1pdmFmX2Y3QVZWTw?oc=5",
-          "source": "Superpower Daily",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Qwen4 opens up: Alibaba releases model with open weights - heise online",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNakMxejRpNGVXVEI5TEMxQ3JUTC1IWC04cFBMTnRUTzFHN2Flcm5ZVXlTZE1pSThiSG1LcTRKYTUyYVNXSWFrN1JsN1FIU3IwZUFRMDBNSlo0MFFqZUoyUTNvUDN1R01BOVExeEhnakdOZS1XcURrRzJEbmxGUkJoejVVN3hjVzF5enRXeDJQd2ZxLVpMTmwzSUpnMDdBaG8?oc=5",
-          "source": "heise online",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -1960,6 +2358,12 @@
           "date": "2026-12-04"
         },
         {
+          "title": "Anthropic Launches Claude Fable 5.2 for Coding - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNlVuWVpIQnh4T2kzTVpKT0FvclJPMGQzRFluM2tuamkxbzFFamJOaE5FUDloTDAyMVVPakp6TDRVbFpDczV0c1U1VlNNWFFnVWZJQm5UY095SVlISjlkT0tpRGhhTl80X3RZRDFaOFF4YlNaQWdEdkdhWG01Y0U?oc=5",
+          "source": "Wisevoter",
+          "date": "2026-12-04"
+        },
+        {
           "title": "Benchmark of 90+ LLMs in Finance: Claude Fable 5.2 & Gemini 4 Carbon - AIMultiple",
           "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XcXN4ZHFIekduam1tOUEweEd1aEhjUjFwODlORmVWdTVOVXAwUjY1UTAtNldYZ1Y2clFtbE0wbXBid1JOMV9JN3Fn?oc=5",
           "source": "AIMultiple",
@@ -2000,12 +2404,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWGw3UFZ0ZUxYWk1VSm9nMXJUNkVIamQxQ1VsVlMtOElpV3ozckEwRWRlVkdrZUdDSkZwV1ZpODQtV1RYR2MxM0Z1UUo1LW9fSXBtZ3RJZ1RkT2hJRnJMQU5KRVZiQ3ZVSFBvM09sNG4taThSb3VKcjdiaEtGTWRDXw?oc=5",
           "source": "Mashable",
           "date": "2026-11-10"
-        },
-        {
-          "title": "Introducing Claude Fable 5.2 and Claude Mythos 5.2 - Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBvemRsWlN1U1g0NDQ5VUdhajBhZVVfd3J1eGRGV1lubnZQc3J6UVA1STMwdmlUM0k3a2c0SkN3VmdxYkplTnp4TWlheWV0NHlUUzFTYTU1b3Vmbmh1ZjVBakVlcw?oc=5",
-          "source": "Anthropic",
-          "date": "2026-11-09"
         }
       ],
       "scores": {
@@ -2656,7 +3054,7 @@
       "name": "Gemini 4 Cobalt",
       "company": "Google",
       "status": "rumored",
-      "confidence": "low",
+      "confidence": "medium",
       "first_seen": "2026-12-05",
       "last_seen": "2026-12-05",
       "summary": "A VS Code extension reportedly lists Gemini 4 Cobalt as a Pro model.",
@@ -2684,6 +3082,12 @@
           "title": "Gemini 4 Cobalt, Gemini 4 Gluon Apart From Krypton Spotted In Google's Code Indicating Possible Launches - OfficeChai",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVBoekZzTHJTMjJ1b0tabG1ITUtWTklfMWlSS29EdlM3Rm8wa0J3NXh3cTlvZzFiOWhCb0E2YmctUUlwV2ktSkVyMGhLZzVKa1RhZnhqcWM4WHgtX3NjaUUyVWpOa3FDVk90TF9wN2tsM3BhWHBnY2htYXRLUTdPdjEzazJXR0x1MFgzc0lvWFZlWS1tNUlFS1RhY3oyYTVZYTdHOGNRbTJYU2RHakhoMjlPZG52dF9XMGZMR09xWjlwdmdoelpMNA?oc=5",
           "source": "OfficeChai",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Gemini 4 Cobalt and Krypton reportedly appear in Pro-tier tests. Hold the launch party. - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hVDRTUmVralVESFJYblFrTHowbzN2TDZEN19EY1o4ZmI1SzlrQUg5c3pjVE9Oc1JiZEd2UG1hSzRFLXJH?oc=5",
+          "source": "Digg",
           "date": "2026-12-05"
         }
       ]
@@ -2856,16 +3260,109 @@
       ]
     },
     {
-      "id": "amazon-ergo",
-      "name": "Amazon Ergo",
-      "company": "Amazon",
+      "id": "gpt-6-2-astra",
+      "name": "GPT-6.2 Astra",
+      "company": "OpenAI",
       "status": "released",
       "confidence": null,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "summary": "AWS launched Amazon Ergo, an open-weight reasoning model.",
+      "first_seen": "2026-11-17",
+      "last_seen": "2026-12-05",
+      "summary": "OpenAI launched GPT-6.2 Astra to negative reception from power users.",
       "specs": {
         "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "No AI Model Could Turn A Profit On Andon Labs' \"Make Me A Million-Bench,\" Where Fable 5.2, GPT-6.2 Astra & Gemini 4 Neon Ran Real Businesses - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDJ0cFd4ZDRwY1VBOFZvUHdGVC1pb0RrMndfTVBwX2VOZXpXbGZhRWdnMVZyZ1FXTVRvTkNkWEFRLW14U2tISUItSFhWZ2xMQmNiSUVHOGNtZWJkdThvZ2FDQ0laNGQ0N1ByZGYyMUFNN3ItMGJyMVczT3Y4em9xLXlzb29RYVFySzdjQkIwdHJmbEhldmN5RFNWTWVDODVXWkIzaEdJN0RIYWdmSWJCdTBQZnZFOXhVdEdMS2FDUnJfV1V5WWV5LVhoRUowbEFJdVkxTWxWX1NzN2x4QmtlWWVPNFVmZ0xSdGh2LW1CWmdTZw?oc=5",
+          "source": "OfficeChai",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "OpenAI Astra: cyber capabilities, safeguards and release plans - Tbreak UAE",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8xam1hNzIxY2VrZHJvclc2am5aSS1CMFctMDl1bnRuVWRHSlo2aGNNdTFCSV9GYmMwSWxBZVZfOGdxdkZZM1JJdzdFQ3dPR3N4T2I5MkVRS3M0N3lQcGhyNklyTkhLZUtxZjQxeFlHb1A?oc=5",
+          "source": "Tbreak UAE",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "OpenAI GPT-6.2 Astra Cracks UK Hardest Cyber Test - TechJuice",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2FYMDlRUjByNHJCVk9VWURET3dUSW93UHZyTWotRVJ1Z1pnNlV2NjZEeUQxNVZ6bkJyWjluQmpLZjQxTXF6clBVU3Z1VW12azJIVTliV3FxMmNPaGVqOTlsTWRzUTZlTnBESVNlelhwdWJzX0lfS0ZTdjJpaHh6a1ZlVFljanFZaHlmdk9sbw?oc=5",
+          "source": "TechJuice",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GPT-6.2 Astra passes the UK AI Security Institute's toughest test in five hours - Mezha",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaExraWtxSnVycDB1Y2VKa0ZxU1p2aEVXaExXOVBFazdhdXQ4YkZ3QlRIekU1LWNzQzBibExaUEtjOHdXSFdkQWxHWEQxYW1oanRnamxQX2FwWlJOYm9IbEpVRjdLcGY1aGRLOEI5NnJ0Qm5kQ0w5bFVwdmsyUndnUnJqMW91M0s5d3B3QjRhbTQwZ2twaWRWazNn0gGaAUFVX3lxTE9oTGtpa3FKdXJwMHVjZUprRnFTWnZoRVdoTFc5UEVrN2F1dDhiRndCVEh6RTUtY3NDMGJsTFpQS2M4d1dIV2RBbEdYRDFhbWhqdGdqbFBfYXBaUk5ib0hsSlVGN0twZjVoZEs4Qjk2cnRCbmRDTDlsVXB2azJSd2dScmoxb3UzSzl3cHdCNGFtNDBna3BpZFZrM2c?oc=5",
+          "source": "Mezha",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
+          "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
+          "source": "Hacker News",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
+          "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
+          "source": "Hacker News",
+          "date": "2026-11-22"
+        },
+        {
+          "title": "'Essentially unusable': OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM0p5RXctRUhTQzMxTEdQYnJxaVozUkFlQmJOSEJrQjVfeEdrdDJBcExkcmhEUGpoZTN0dXo3dVhxajVwWlpWdVAyRzNDUTBEdi1rekFrT0l3VlgxMFVic1c1ZG9fTVpaVEh0UzAtOUdGRmtVSDdHdHpHRzRiWGY3QUVndjItemljNG8wZVJrNWo3azFrWTVHQmtWczhTcDdGblJmbjhiOFEyS0pULWNQSG9MVkNLVzhJTjBFaUtGaE16UFA0d1c2YzMtX3Z4Tkdm?oc=5",
+          "source": "VentureBeat",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "OpenAI Unveils New Astra AI Model After Scrapping Prior Release - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDZRbHhnZ2VCVnRmSk1mcDlBeDBocDdRV0xmX2JtT3BleW9JNExid3ZuVlpFXzRWVlFTaVRqb3pIWWJONi02cXlLREN3a3h2eUdIZ3VVLU52OGhiN2FoaEhYRnVVdFg4NnpsMHRTSW5nb0w1TlJUaFhKbVM2cEZLa2FDTksxd2R2ZGlfWXU4b09ibUtjWjZBczFUQUlrVTNFY1o4UTI2WVVWdUlST0Z5NlhHR3Q?oc=5",
+          "source": "Bloomberg.com",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "OpenAI upgrades ChatGPT and Codex with new GPT-6.2 Astra and Sol models - 9to5Mac",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmtXTWpWb3ZFOENEcGNqb3BrWHI3alUyNFJCS0FrNE16cEVLSl9oQmVWTVJLdXJKLTc3RlUyUnJFSmpDcjJjTmdsZ19sUDYxSU1LSnluNGM1NUVZY3dvSF90ZU5QRDQxWWd5THp4ajQ5OGdhVjljSFZnOXd5a0h1R09XdThlS2NlTkM2T2EtYmQ3aXhNWW9pMVhxZnVxLU80SlppcnB3?oc=5",
+          "source": "9to5Mac",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Introducing GPT-6.2 Astra and Sol",
+          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+          "source": "OpenAI",
+          "date": "2026-11-17"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9684343434343434,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9583333333333335,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.9263157894736842,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "mistral-large-4",
+      "name": "Mistral Large 4",
+      "company": "Mistral",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-06",
+      "last_seen": "2026-12-05",
+      "summary": "Mistral released Mistral Large 4 (Le Chonk), a 1.05T parameter multimodal MoE model.",
+      "specs": {
+        "params": "1.05T",
         "context": null,
         "modalities": null,
         "open_weights": true
@@ -2873,46 +3370,188 @@
       "by": "claude",
       "sources": [
         {
-          "title": "We tested 9 frontier AI models on real-world debugging: Gemini 4 Neon leads, Amazon Ergo undercuts Qwen by 6.5x, and every model missed the same trap - VentureBeat",
-          "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxQNlQ3ckhZRndYOGg4bkJQd2hXckpENXNIT3Q3Q2J1VWY5ZHlIU3ZtbDBjZlk1cDdZakJYWWxBTXgwVXY2aXhJS1RzY0ZrVE9KbjdsYUhpYXE0cWFya3BHZjVtZkxQNlIzQ21FbGZBd3NrU2t2Znp4aHZ4Y2NJNmd6Smh2cXJfcXNIRmlTaFV4UnNsN0dXTTVEcTRmSE1qNWE1WU5QNURYUUlRcU9SOVkxczg2WjVQTV9JcDYzMC1LeW0zQ0ZmM1YtVFVXYlBHcHNxci1ld1IzTS1ROTBjMFlJZ0Y4QTE2RWdpdzhJSzJqSkhHRzNBQ3c0MGlkWUlPZkdYeFE2VEg5c0RDYzVOX2c?oc=5",
-          "source": "VentureBeat",
+          "title": "MiniMax M4 vs Mistral Large 4: 21 Points, One Open Licence - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sdzBTSndfYkNmdUJKRWZPb0JhZ1VveW5LU216VHNWTjdUTEZldUZRbmR0Qy1IN2NFOFdULWdHR3V2blVLMUtHNExZQWIwUG1HcEFoOU5FSXJpY2tQZUlLZTlmR1d3RkltU21EdA?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Mistral Opens Large 4 Weights: 1T Params, 49B Active [2026] - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9RbEJPcVBjUnM5blRhamItR1JKMWZ5LUNIOGFVZHJ3RUJWVVQyYnRWSlZ2ZEJfUmY5emYwMU41aTU5T0o5ZGVEM0JnaFVPYlB5U19BQU8zMmJPdzRpYnZvMTNUS1E2RVhqX0g0TzlkV3ZrM3VGUmFZaV84UQ?oc=5",
+          "source": "shattered.io",
           "date": "2026-12-04"
         },
         {
-          "title": "Amazon Ergo Challenges Qwen Models in Enterprise AI Tests - Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5KT21RQV9wRlBncnJkS3VIeUI2X1FnNTJBQ21Ob2xMUXprbDBjSFotS3pMUGJJbTc2UG42RFNhalZ4Y2NFb1FNMi1QeHFGU05IbjgxSXgxZUtDTzNzNHpiLXNqZXVCZ3VmTkNlcEI3ZzJhQQ?oc=5",
-          "source": "Demokratis.co.id",
-          "date": "2026-12-04"
+          "title": "Mistral Large 4 Parameter Gap: 675B Official vs 1.05T Claim [2026] - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lNWNpMGpBdEVfUzYzdFZKaEZlSzZXLUZTWHBLTVdTbVlwWldvaUZYUnUwYXRYaERaem1yWUNMbk9yRkxsdFlxOG10YUxUSVdzSXFHb3EzV0c4LTJZa2JGZ1AwbVAwYmhsLW1xSHZ6aw?oc=5",
+          "source": "shattered.io",
+          "date": "2026-11-30"
         },
         {
-          "title": "VentureBeat Finds Amazon Ergo Matches Qwen at Lower Cost - SuaraGarut.ID",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42U0dmUld4SVI3VkcyS0xZVDh3cGtZeS1vN3lVV09vSWFEZkl5Sk1COEVMcWVmRC1kUVFWLUtvdi1DZE5FSzV5UEJJT0NReWlfM19ucXc4TzNFUGZ4b1JKUHkwNW1BY0UyNHc?oc=5",
-          "source": "SuaraGarut.ID",
-          "date": "2026-12-04"
+          "title": "Mistral Large 4: Europe’s answer to closed frontier AI models - IO+",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelV1aDlyY3hSUnM1X21ZZTBTQjluZ0NMWTVIQ1NiSV84b05WeVNSbktpUVk0TkFhS3RwNDBkN01Db0lOZ2F0MVZBUWt1V2hwdDlUWmp2WWRpb2dwNkhzc2xJRkN4eHJqdUJJY25CWWlzRFdHT2JvcXJTWjhkSUE5bjFZVkxubU9qeExqdEVTTQ?oc=5",
+          "source": "IO+",
+          "date": "2026-11-11"
         },
         {
-          "title": "AWS Launches Open Weight Amazon Ergo Model for Coding, Agentic AI - GovCon Wire",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOZXB3d0NRNzZtZnY5WnRaR1dtVElXdjdyYWh5clZPcFdGUkJUWjZmV0tnSFZlejFORVBOTGc1cURKMFpjSllpejBMajNGNmtlYXdvMzRlN1JxQUpiaEJfSzQxM3EzMTA5cThXajJkam9Ta0dROWQxYUZiSG5UUWt0X3NGa2IxeVV3THhmOUdWMGNpdw?oc=5",
-          "source": "GovCon Wire",
-          "date": "2026-12-04"
+          "title": "Mistral Large 4 Goes Open Weight at 1T Parameters - Technology Org",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2VhbzFSQTU1QlhoY28wc2N3Vy0xeXE1VG5QMEI1RUFLbkpaX0luLXVSNGJoaUx6Y2s0aHhGSlZXVUo5VFozRWFPMTR2bW1XRFFuRFd5NWVqdUpfX3dsWDNkbUNrT2lDb2lyM0NsWERfZUNFN0oyTjZTckYyTzNJZjZDVnFpcTZFYjV4NVU4djVHX0FDRHNJUQ?oc=5",
+          "source": "Technology Org",
+          "date": "2026-11-03"
         },
         {
-          "title": "AWS launches Amazon Ergo open-weight reasoning model - IT Brief Australia",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNZXRSTmNNTjE4OVN0TjRqZ0U4cnhRVkpsZ1JLMVFpYklvSF9KdGVnLXgxWFdIUHFTbVAwWVE0RkxjczBtUDcxRjlFT0pkcnU5aWNTaGtPZnpwNXdKdXF1RmdLLVk4S05kN2dnNGcyS3hjY3BCZ1lKR3lValRoYjNkWjFjcjU0WWND?oc=5",
-          "source": "IT Brief Australia",
-          "date": "2026-12-03"
+          "title": "Mistral AI makes the trained model parameters of Mistral Large 4 available - mspbusiness.com",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdDNmQTdPM3dmYmI5S1NuemF4eU0wemNpY0g5eDJoTWsxZ0hKOFZRenlOOFVlSmotZTU5UEtieV80eUZBbW9EUGJFMFdiUEpZa0dZNUJRRWJsb2VuX200SkhmVmN6NnJJd1hUVk93VW1IaWRRb041cndieFRPb1RoaFVzRmJ2TWRTSXlZX2J5VDdUb0dYVlhvMmdadFNnWk1FaXFQOEkzQjRfb1RWYk5VOTZPX2R3bHkwekUzdVBOUmJ0QWRCVy1SaVRB?oc=5",
+          "source": "mspbusiness.com",
+          "date": "2026-10-30"
         },
         {
-          "title": "Amazon joins frontier AI race with surprise launch of free open weight model Ergo - Khaleej Times",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmlRT2hxSlhXQmc5YlBfOUIzZWk2UmxIUGNLM1NjQklfWUlDUUQ0d0JlRm9WYzRjVUNpYjdQbWJOY0JxTGVMVDhWSDhTdlJORVRQcUlCUENNRTVHMGhmdW5fZEVoSnlROWNsc2wyQ3lQUDFUWjBEWkRUTFN4WVJKTWRxNUxpRFVURVdMWFFSbXlwbknSAZsBQVVfeXFMTmtibzNVWnJDbVhCTklJcHphbGNaUklldzBNWU9Xd1dMd0NhQm1sMlYyNzBiQkxXcllBSHAtSUY5Y1pxLU52UWdQMjBZZTJPOWVSbXNuRFh0V2ZUMTdXNjRMZkVTNVlxUkNjZ2RxX01zaEZJMmludXBtcm5XakxTbl9qVkZjaU5JQzVGSkNXTHBHdDdXR2paemkyQkk?oc=5",
-          "source": "Khaleej Times",
-          "date": "2026-12-03"
+          "title": "Mistral Large 4 drops from 38 to 25 on new Artificial Analysis index - ActuIA",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFIyUDJ4WXM2ckYyR0dZUDNNMUhtRGw1UTZwa1dlRlU0Uk5RR3BlQTVTMXpGNTQwQWViZ1ZqcjIyMFRIZTZJczg3RVFPVkpFckV1emJhVlZhOUx3MURZMlY1QW0wRDl4eHdocW5ENWY5NW9WeUFVSEs1RHBWSU1aaUluT19wRVJrRFNGaU82TFRLekhRY0RlWDVnbmhTRFl6OVE?oc=5",
+          "source": "ActuIA",
+          "date": "2026-10-30"
         },
         {
-          "title": "Amazon Ergo: What Amazon's First Open-Weight AI Model Can Do, What It Costs and the License Catch - Around Prague",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQmF5NnNYVzk4RjVPVzJiTV80cFdrOVFaQ2xXNHJzbzdtWGhFcldhNHVoRDZzZjhNc2U4dFg5MFNKLTY1X0lHQ05MaDNwSU1YR2d4dDRpWi04S3d3VTRyNWhaaGRjSGFpdENFOTRNcnVqMmhKcnQ1a1AxX1FPR3pFd1VzOGZmVXpHU3RSczZNU250QUZaeHBDQkY4cVpWQ3N5cFRzYks0eHVpUi1PNkdUSzVkbWNiU3drQnRVUQ?oc=5",
-          "source": "Around Prague",
-          "date": "2026-12-03"
+          "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
+          "url": "https://huggingface.co/blog/mistral-large4",
+          "source": "Hugging Face",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Mistral AI Releases Weights for the 1T-Parameter Mistral Large 4 Model - KuCoin",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMGlQQUFQbmp2NVJLLTd4VjdmX0ZFbzNVNE9COWhzQVI5U0pXdThHQ09Ha2pQUlR5RkwwQmZnempUWkNUenAzS0NHQUxzQXpFbTBadWQ0WUdhaktOM3FrS3ozeUlMNG5ZNC1Fak9KS2VXM3pxVDlqVEVMV1ZHSktJTHNJRUloLXdtdk40elJtVEJ4VFJ5TzdDUA?oc=5",
+          "source": "KuCoin",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Mistral Large 4 Goes Open Weight, Lands Ahead of Meta but Behind China - www.trendingtopics.eu",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9oNzh4M0FTU1RoNkNiTzN6bTRMaWxqdnJIQ19TVFlyeERKSXlqa0N4eVY3RTZEa2N0Sjljc1VuMC1PUjlJbExMOS1WZHZpemZJTGpQc21FYzRqaDFsaDczcERwbUo3LWt4a1E3cEtjMFFDclMxSzRlWlJNTEpJYzNJZjdMX1o5aUc3cTJ1NlVDcUU5dE9yTlRULTZFaGc?oc=5",
+          "source": "www.trendingtopics.eu",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Mistral Large 4 Open Weights: 51% Cyber Index [2026] - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUl3dFEwM1FjaWpUazRUT0kyNVpjVk51eDlfZjQ0dUZSZ1ctbW5xRUtzakU3YTZsYlpQdUt1cWlqZlR0VERRWW94NzROUVBaNXFqNDYzTUk5emt3bjZsa2U0ZDFfYXo3Z25rNnpIa3lLSlMwM3dZZHM5QUVpck9fN1ZvaTllMUU?oc=5",
+          "source": "shattered.io",
+          "date": "2026-10-29"
+        },
+        {
+          "title": "Mistral Releases Mistral Large 4 for Self-Hosted Cyber Defense - WinBuzzer",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnVyT1ZIZG9vUnNBMFA3T2ZKYXd0VWlzQlp1SDFDRElLSlpiU1NOR2trZkZvUFBxeU5VbkpyLXB4UGFtRUxXcWRybHktQi1RLWtVLUl1Y2F2LUxSZkJhR2JNT1cxcjk1STdSeU5TVEVscmppWDVpdUx0ZFNsVm1mSkVCVVdhNGZNSmRpaHdRNjZPUTU4NTgyNnNXd1ZGb0V0?oc=5",
+          "source": "WinBuzzer",
+          "date": "2026-10-29"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8806818181818182,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.5859649122807018,
+          "effort": "high"
+        }
+      }
+    },
+    {
+      "id": "flung-8b",
+      "name": "FLUNG 8B",
+      "company": "Black Forest Labs",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "summary": "Black Forest Labs has launched FLUNG 8B, its first text model.",
+      "specs": {
+        "params": "8B",
+        "context": null,
+        "modalities": [
+          "text"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Black Forest Labs launches FLUNG 8B, its first text model - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-krypton",
+      "name": "Gemini 4 Krypton",
+      "company": "Google",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "summary": "Gemini 4 Krypton reportedly appears in Pro-tier tests.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Gemini 4 Cobalt and Krypton reportedly appear in Pro-tier tests. Hold the launch party. - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hVDRTUmVralVESFJYblFrTHowbzN2TDZEN19EY1o4ZmI1SzlrQUg5c3pjVE9Oc1JiZEd2UG1hSzRFLXJH?oc=5",
+          "source": "Digg",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "claude-mythos-preview",
+      "name": "Claude Mythos Preview",
+      "company": "Anthropic",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "summary": "Anthropic's Claude Mythos Preview triggered market concern among financial officials.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Anthropic Claude Mythos Preview Sparks Wall Street Panic: Bessent, Powell Summon CEOs; Cloudflare Tumbles 8% - TradingKey",
+          "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQXzVzalo3bDhsRFp0dzVLcVNmMnROU3dlek9sbEtwZFhmeGxJSFpQQmc2VVZRVGp4TGdxZXdzelBCTGhrMzdJb0lhb0trempxZnM2dktCNFQ4Tjh1NnpLS2hWUTVkVDAtMFVKSHJUcVdRUXc2VW1PcVN2WXhOektSQXhCTF9NMFVXcU5FRjlFNU9BbThUaGdxd2hUY0xQMWpQZC14VFd6dmNQS0NwVmhwMlVsZFZIN0Fuc2NPNEJZQVFVOHB3VzZLM292MUJYMTBRMVAyU2NiNXJrb195QmtwN0c4c3Bydjh4SVpxTGtqRUlMWGNpQmlQWmFDVFJjdw?oc=5",
+          "source": "TradingKey",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "juice-1",
+      "name": "Juice-1",
+      "company": "MagicPath",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-05",
+      "summary": "MagicPath has launched Juice-1, described as the first design taste model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "MagicPath launches Juice-1, the first design taste model - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNei1UdmVkbWRDcVctWHdlWEg3SF9TWTdIQ01zQ2gyUXNwenFfdllnUGtqSm12MW04X0dsYXV5WUZzZ2dQZWU5dUwxcUxiX3VhSVJHeEpqQjRXRERuMWNPQUdmcE1CRTBEbDR1dXdxYld2QjhtVkVpQlVYMm9RTVlTWHc2Z2UyRlhzRWtZOXVMWGtqNkxIWHFucS1faw?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -3129,110 +3768,6 @@
           "date": "2026-11-30"
         }
       ]
-    },
-    {
-      "id": "glm-5-4",
-      "name": "GLM-5.4",
-      "company": "Zhipu AI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-04",
-      "summary": "GLM-5.4 is a coding-focused model and Zhipu's first loop transformer.",
-      "specs": {
-        "params": null,
-        "context": "1M tokens",
-        "modalities": [
-          "text",
-          "image"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "GLM-5.4 vs Gemini 4 Pro: The Model That Isn't There - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tZkFOTUYtRFJQRDRTWWtmMTFHT0FiXzRkMF9hZ1ZvVVBqTmZkY0hNbTJySHRZcElYbHRGakV6NGQteWo3ZUplTHdyUEtzVE1nQWNCZ1dVZTlpbG1GbnpVVDhCVko?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GLM-5.4 vs Qwen 4 Max: Seven Cents and a Scoreboard - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11VzBvaG9LNjFCTnFQVDI2MklYaWpGek9nd3pIRXJBYmR5dWZFZTUyX0REemxfRWdOV0JlVTVmdHpIUFZ4azUxSkhoVS1IelI5VnZob1NpR01BcmxGZXFTZlRR?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GLM-5.4 vs Grok 4.5: The 200K Pricing Cliff Explained - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wbjl1MmtZWGl0eHJubXpxWW1yLXYxMDc1Z0dlTnlMb2ZXWVR3ZlVXVlVEN19naHFMYWJDWTFEWU1QRlN1RUs2NTc2ZUNHTlpIYXhNXzVKU3RkZFQ0MFdV?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "SCX.ai lands Z.ai partnership to launch GLM-5.4 in Australia - ChannelLife Australia",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNYjNTS3VRTEdVRGVLZEIzRXBrcVQ1cjUtZzQwRFFOTE5hOEx4aEFDemowV2RJOU9YVU1EN0Z1a0lEOFNPM0R2Ml9nQ3F6ZFVTQTBXTDgyaEZocmlDNjBOTllfc1BvSktRVzFwckpLakxka1owekd6VFc4MUNWOUZldS13cTM3WEFqdUpLcmxiZUJuQ0hvYXRfMg?oc=5",
-          "source": "ChannelLife Australia",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "GLM-5.4 Mistral Cloud: EU API Pricing Dec 2 - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JQ1ljRzBmdU13cURxV0w5LXhxRGY5d3JpQ09ncWh3NXNGWDNub2JpS1RQTnNjZHlYTi16RmNvdFZ1MDVQdmtHa1FfWE5EdWd4Z1RfOXZ6SHRPbFJsVDRjb19zZ19IM3J3dnp0d0VydVVTbVN6cEpuTHBadw?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
-          "url": "https://mistral.ai/news/glm-5-4/",
-          "source": "Mistral",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Z.ai Opens GLM-5.4 API at $4.40 Output; Mistral Hosts It - FourWeekMBA",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZGRWWHpnd1NmQjlJS0x6NTJJOFhOdFNlV2FlTERnZzBtRUhwcG9abE1SUmxKeUh1MHZ2d2ZULUx6LTBsMXU4OTRoVE1vZ2w2NTZ6NlY2b1FxZHJpTFlONk16UTROUm5IclNLa1BfR3Nqb0VEcWRKODN3ZmZTVmoyVW90Vk51VzlRZ2c?oc=5",
-          "source": "FourWeekMBA",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "GLM-5.4 API arrives at $1.40, plus what the new models cost - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQdVJhN0U0UUFtN3I0MHFhNnBPd0RMazFlTnJfdkZHWlZsNHFIMmRzQThqWmJMZmdGcktTaTAtM182enNhdHk3S3M1YnBuRHZrWVBjeGNnWVdKSjdEVDlFVmNSejEwTFRnM3l4M1dvNG4xY3lITFptOXZQYXB1ejdtTjJQR3U?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Mistral Cloud Welcomes GLM-5.4 at $1.4 Entry Price - Brief IA",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaFY0YU53WDF6LW9HOEpCc1BieUNXejNzc3VpMG9rTzRWc0pOVU0yRnZDNHJGcGx4ZWpvSjZBRGNXbXNXVkgxMWdmaTZXWUVvSzFiS192WW05aWRTS3BEd0JmRkJneHBYWUdnT28zZUdZWDVzeWticnBnSXRfZW1wZHZwRTJLR2g0aDdB?oc=5",
-          "source": "Brief IA",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "AI models shipped this week: GPT-6.2, GLM-5.4, ERNIE 5.5 and GigaChat 4 - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYkpaRklYaklTRG56aF9pY1NnTzhDelU2a2lpR0o3MWVvejVFOERXUVJpd3p3cmlCQWVBZVpPOHR4dTFFUmdhYi1CcHRRTWxfcmwwSzVXbENWcERxTWQtclI3RkZSZUNjNEF4dVN0eGhiaG9ZcUFEQ0tRc19kcDNEOE1fUjNqQ0pCZlVXS2RGdw?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-11-29"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9053030303030303,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.6736842105263158,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "grok-4-8",
@@ -3860,55 +4395,6 @@
       ]
     },
     {
-      "id": "medgemma-2",
-      "name": "MedGemma 2",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-03",
-      "last_seen": "2026-12-04",
-      "summary": "Google released MedGemma 2, open health AI models built on Gemma 4.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Google AI Releases MedGemma 2: Open Medical AI Model With Tool Calling - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTdIBgwFBVV95cUxOWWV4MmEyY0M1UC1QSHNFM1VidFFNMHR5aDljemZiVGlrRUlHUTVsS1pCOHp3TnMzTmVVZTJtUk0zdlJxS0FZMVRtWXIxWXJNbU1LR0IzckwtMEo1UEg5U2VmUThEcktJSHpZZURBbmtPRUFiSUtZUFVLUlpqZk9nYnRpTQ?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google releases MedGemma 2 open health AI models built on Gemma 4 - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOckV3WG5kb0RjNEo3dDQ1MlFiYmdMa2Z2c1ZJaTdYM1lLWEFLRzFrbnE5N1lqX1VoNkJodDZHS2NRa1I0eUVkVjVKS2Rjc2tETVA3OUZ6ZmJqWmRGRERzSGp4TGZRY0YwOHVBd0dZR3ptVVliallFRzRieTdBNTZBaVlpcVhhQ1FCWUlERmQzdw?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Google Unveils MedGemma 2, Its Most Powerful Health AI - SQ Magazine",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE10dUN6R1dJcGhhLWNkbnhWVTF5bG95bUFfZG55N3VFcWZyUXFiODVMdDZwanIwM014NVV6ZFNGRXlNREdQYk5FMmpMd2xlVGpyeVdLcVdjVXprdFc5cU9OdnNyR1dBYTViS3BYQmF2Q3RpY3Nl?oc=5",
-          "source": "SQ Magazine",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Google releases MedGemma 2, an open healthcare AI that runs offline on phones - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE44RHBtUDV5dGxDekxPZ1pMaEx3VEhKU0hDbHlhcGp2ZUJoMnNVU1VWMDUweG51bTl4NDh3UVVGNk85RERwYlFYdzQ0ODMzay1IZ0lyQWFfSWNJSEpRZ0xIR0lRWkMzQTUxQW9vbEVfNzh3UUVNUEE?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Introducing MedGemma 2: our most advanced open model for healthcare - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBIWTBtc0tYMVdyeU4zaVBES2oxQm82MTEzWE9rV2REWHRqQ3EzcmhRM1ZEWXJIcy0xTEdwc3pXUnB5aWNMZkhpSEVMT2xWOWhyUlhEeU5pSmZFMUVVZWpmcWF3VWVLWlQ3TFh0Q2wtZnpFQndYbXc?oc=5",
-          "source": "blog.google",
-          "date": "2026-12-03"
-        }
-      ]
-    },
-    {
       "id": "clipstral",
       "name": "Clipstral",
       "company": "Mistral",
@@ -4251,6 +4737,152 @@
       ]
     },
     {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-23",
+      "last_seen": "2026-12-04",
+      "summary": "Wall Street reacts to Google's Gemini 4 release.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "audio",
+          "video"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Gemini 4: Google Launches Faster AI Voice, Real-Time Translation in 70+ Languages and Live Video Assistance - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnJKWDBVQm52SzFLeFpVcndaNVlxV1NiLWZHLUQ3UEVJSko4YWRNRUhibnZwdng4ajU0ak1DaG1IZXZ2NkM2cVpXT0daMmdSMVVxekJKWlZWLVc1VnJSQVdDN2xNRWNqSTdoOGZCc3RVelJuWE5LNWk5bVdIU1VxZTJEQm81V2lHYjNpbnJR?oc=5",
+          "source": "theopenpress.in",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Google announces Gemini 4 flagship AI model after months of delays - DD News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
+          "source": "DD News",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "DeepMind's Melvin Johnson says benchmarks are saturating every few weeks as Gemini 4 splits into four models - finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWURMYW1uZG9WeXFSMzVsM3dwN24wLVFJSDNrR25rT0MySEE5OHNZb05xME1sVFpOaHd2YlpWMHNMS0FkRER6c05SNEJzTjhGUFpnV2NnUFpTaEk?oc=5",
+          "source": "finance.biggo.com",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Google climbs to third on Artificial Analysis Progress Index as Gemini 4 closes gap - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFlzLU9pZkhDQnFFTEdDZHl1eVJJQmxyeXBVM2xnTlFDRF90N1d4V2VSNDY4b18zTTNHY3FnalJrQWhFbktsbFY5eWtoTDlwWUNnNVZfa01iYUpGQU4yYWFDakdEeUM3WFFGTU0tSGRkMU4tS3hTR3pIbUdwUGRpdg?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Will Google Turn The Tables In AI Race? Wall Street Reacts To Gemini 4. - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1EwOTNINTF0ZG02WmFKZlJPN2J6N3RucjFiMFJkc0Z5V0wwMzVTaHFYek1WYU9nRWFqUG9YQjZBRV9jVzB4WXRMTFZwRmJjc01UZmw1MEhFelFQLS1YNzA0WHBXME8tYnBZQTNGZ1VsYkxxaDdJMWlVcmpBTjlYMmU3cGE5LWFPeDlFRjY1TWNkUlBZdFE0dlkxR2M3ZUxNcHg2dkxmNi1sVGtkbHVaMF9kNA?oc=5",
+          "source": "Investor's Business Daily",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Gemini 4 Is Here: When You May Be Able to Use Google’s New AI Model - CNET",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGlLZk9HaWFCSG5aQ0daaEpscW9hLTFrYjlBTktRb3VXNV8wNzhRSXg0aWJnUGw2QVAwRHNzQTRGNGluTzBFOEd4OEJQb1pjYTBrWUhBcFk3SHVpMkZORlFUcTAya1dMRXdvcU15ZERZVzFyeFJBQXhYRHB0NGdCdjl2TVctZHlDczJXTGRHMzI?oc=5",
+          "source": "CNET",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Google makes Gemini 4 AI model available to a trusted few - InfoWorld",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFDZ2QtYWxZTXNjdldyTHlFejNiaGNfNWVVX3M4OGU0RHZISGRVUWpJdnhzR2YwaURIZHVfY3NHMXp4cjhsdzR6eGprcmE2MVg5dU9oTmlYSHo4clJSZTQyWXZrVHpYRTd4RzhBSDdMMkV1YnpNMFlzbUZvbXFmV0o5SUNxWHpCLXBlbGY4ZEFYZVRNRkJwaHp5RURpTlR2eVUyQXFkYw?oc=5",
+          "source": "InfoWorld",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Google announces Gemini 4 flagship AI model after months of delays - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0kxM3JDazhISnQtVGJ1Q2phRmxPR2Mtb2R4X1dQX0U3TkVZLWV0YUZNSnRfQ25OQnRuWHpNczNHSzhCZFFkdHFCWEVXYUhuazBDLWJ0eV92WU9nMDR6Nnl5ZDRCOG5UdWtwNnpTNkVtS2NLejVrX1Y3eXFvbDRMc0Y2Q2hvN0Q5YTEzTVA3NDFLaHprbnpuNWVBejNPVUlKemJCSHZUcHZSVE9iNmt3TWxXMXFBWkU?oc=5",
+          "source": "Reuters",
+          "date": "2026-09-30"
+        },
+        {
+          "title": "Google Grapples With Employee Skepticism About New Gemini 4 - Bloomberg.com",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUo1VEZLVjIyY1ZXMXVfUzB5ZVpjSzlZQjFGLWVCSWdWMzYxbDJabnNMU3BuTDliOTdSb1hjcGFTNmdVWnJjcU9PVlpKeHlULUtsNjQ4X0hGaTJmVXp6eTVCVW1UODJFX2xsTGhybE95VzNWZVpnUTlDSHdrYk5rUmtZYzVzaEJ0T1o1X1psU1Y4OHVVdWMwUlBHMjhDXzNjQ21ZOUYteXYtWVZtaXVvUHFBM1M?oc=5",
+          "source": "Bloomberg.com",
+          "date": "2026-09-30"
+        },
+        {
+          "title": "Google says Gemini 4 release is coming ‘as soon as possible’ - 9to5Google",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN21yak1oLTF0cEVnZVY3RDZZZGVwdHFnS3RPMV9vOExBQ1ozeG02VFhETFo0N0xIN1F2RVRPTjJ2MnVsZkpDdFg0c3MtdnF0Y3l3Sm5tbTNob0Y2NkNTakszdHBKdldoblE5Vm1iX3YzTlFpUnRaZW1KWVB2U09CVTdlU1ItSTFLSW5VRktaX2RiUy1jcU9Naw?oc=5",
+          "source": "9to5Google",
+          "date": "2026-09-24"
+        },
+        {
+          "title": "Google Nears Release of Flagship Gemini 4 AI Model - The Information",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXh3OWdvQ3NBQ240aUxVR2NOd0hsMTZITHFpQjFuZlhQMU5ZeWpfaHdNd21lZVlyRzZzcUo5OUhJVEcwVnlFWjkwSENSdkdqb1NMMUFMaWE0a2lwbkw2Z25rMFBUYXZWOTk4VEU0dnRhTWk5YkQ5bkx3VmROWV9pYm5FRVZ0MnlKV0Rqell0LWU?oc=5",
+          "source": "The Information",
+          "date": "2026-09-23"
+        }
+      ]
+    },
+    {
+      "id": "gpt-image-2",
+      "name": "GPT Image 2",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "summary": "Overview of GPT Image 2 (ChatGPT Images 2.0) covering features and API pricing.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "image"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT Image 2 (ChatGPT Images 2.0): Features, API Pricing and What Replaced It - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE1yRlVSOTI1TU80Z2RhZzdoMS11b0YzdVNfcHlNb1YtdUVmd3EzX25EV3Jlb1pjaFRwMWdKX1FCUW5kU2w4VElF?oc=5",
+          "source": "Fello AI",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "ajax",
+      "name": "Ajax",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-04",
+      "summary": "PewDiePie has launched an AI model called Ajax.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "PewDiePie Launches Ajax AI Model After OpenAI Banned Him Twice - TechJuice",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWZ1Qll6WFA5cnBtX040MFdXdUNBMWdKY09oQ0RHWnVTaS1rQ21OZE1NcjlRa0lGZlFxSjJWQk1WazAycm1PdUdKbHlVT2x0akFoX0JDM0tWOGt1a2ZWYzhnNThpQnBNLXIxTnJuN19ReElweGoxYm9ONmVNMUNXanVMTWpxbW9iQkZFajdhaVJyWTNsYk9pdQ?oc=5",
+          "source": "TechJuice",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
       "id": "visionpsy2",
       "name": "VisionPsy2",
       "company": "Unknown",
@@ -4564,91 +5196,6 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1GLWNMRmhzNUZfTGpiaFhuRnlySnVteU4teVh4Vkp6WmYyMzctNWx5Y0J0YzFXR3A5WUpIU1p4ekRPUHZpWWJSQzBBVHN5dVZPUkJZLURSSy1reTg?oc=5",
           "source": "OrcaRouter",
           "date": "2026-10-11"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4",
-      "name": "Gemini 4",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-12-02",
-      "summary": "Wall Street reacts to Google's Gemini 4 release.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Google announces Gemini 4 flagship AI model after months of delays - DD News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
-          "source": "DD News",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "DeepMind's Melvin Johnson says benchmarks are saturating every few weeks as Gemini 4 splits into four models - finance.biggo.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWURMYW1uZG9WeXFSMzVsM3dwN24wLVFJSDNrR25rT0MySEE5OHNZb05xME1sVFpOaHd2YlpWMHNMS0FkRER6c05SNEJzTjhGUFpnV2NnUFpTaEk?oc=5",
-          "source": "finance.biggo.com",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Google climbs to third on Artificial Analysis Progress Index as Gemini 4 closes gap - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFlzLU9pZkhDQnFFTEdDZHl1eVJJQmxyeXBVM2xnTlFDRF90N1d4V2VSNDY4b18zTTNHY3FnalJrQWhFbktsbFY5eWtoTDlwWUNnNVZfa01iYUpGQU4yYWFDakdEeUM3WFFGTU0tSGRkMU4tS3hTR3pIbUdwUGRpdg?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Will Google Turn The Tables In AI Race? Wall Street Reacts To Gemini 4. - Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1EwOTNINTF0ZG02WmFKZlJPN2J6N3RucjFiMFJkc0Z5V0wwMzVTaHFYek1WYU9nRWFqUG9YQjZBRV9jVzB4WXRMTFZwRmJjc01UZmw1MEhFelFQLS1YNzA0WHBXME8tYnBZQTNGZ1VsYkxxaDdJMWlVcmpBTjlYMmU3cGE5LWFPeDlFRjY1TWNkUlBZdFE0dlkxR2M3ZUxNcHg2dkxmNi1sVGtkbHVaMF9kNA?oc=5",
-          "source": "Investor's Business Daily",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Gemini 4 Is Here: When You May Be Able to Use Google’s New AI Model - CNET",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGlLZk9HaWFCSG5aQ0daaEpscW9hLTFrYjlBTktRb3VXNV8wNzhRSXg0aWJnUGw2QVAwRHNzQTRGNGluTzBFOEd4OEJQb1pjYTBrWUhBcFk3SHVpMkZORlFUcTAya1dMRXdvcU15ZERZVzFyeFJBQXhYRHB0NGdCdjl2TVctZHlDczJXTGRHMzI?oc=5",
-          "source": "CNET",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Google makes Gemini 4 AI model available to a trusted few - InfoWorld",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFDZ2QtYWxZTXNjdldyTHlFejNiaGNfNWVVX3M4OGU0RHZISGRVUWpJdnhzR2YwaURIZHVfY3NHMXp4cjhsdzR6eGprcmE2MVg5dU9oTmlYSHo4clJSZTQyWXZrVHpYRTd4RzhBSDdMMkV1YnpNMFlzbUZvbXFmV0o5SUNxWHpCLXBlbGY4ZEFYZVRNRkJwaHp5RURpTlR2eVUyQXFkYw?oc=5",
-          "source": "InfoWorld",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Google announces Gemini 4 flagship AI model after months of delays - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0kxM3JDazhISnQtVGJ1Q2phRmxPR2Mtb2R4X1dQX0U3TkVZLWV0YUZNSnRfQ25OQnRuWHpNczNHSzhCZFFkdHFCWEVXYUhuazBDLWJ0eV92WU9nMDR6Nnl5ZDRCOG5UdWtwNnpTNkVtS2NLejVrX1Y3eXFvbDRMc0Y2Q2hvN0Q5YTEzTVA3NDFLaHprbnpuNWVBejNPVUlKemJCSHZUcHZSVE9iNmt3TWxXMXFBWkU?oc=5",
-          "source": "Reuters",
-          "date": "2026-09-30"
-        },
-        {
-          "title": "Google Grapples With Employee Skepticism About New Gemini 4 - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUo1VEZLVjIyY1ZXMXVfUzB5ZVpjSzlZQjFGLWVCSWdWMzYxbDJabnNMU3BuTDliOTdSb1hjcGFTNmdVWnJjcU9PVlpKeHlULUtsNjQ4X0hGaTJmVXp6eTVCVW1UODJFX2xsTGhybE95VzNWZVpnUTlDSHdrYk5rUmtZYzVzaEJ0T1o1X1psU1Y4OHVVdWMwUlBHMjhDXzNjQ21ZOUYteXYtWVZtaXVvUHFBM1M?oc=5",
-          "source": "Bloomberg.com",
-          "date": "2026-09-30"
-        },
-        {
-          "title": "Google says Gemini 4 release is coming ‘as soon as possible’ - 9to5Google",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPN21yak1oLTF0cEVnZVY3RDZZZGVwdHFnS3RPMV9vOExBQ1ozeG02VFhETFo0N0xIN1F2RVRPTjJ2MnVsZkpDdFg0c3MtdnF0Y3l3Sm5tbTNob0Y2NkNTakszdHBKdldoblE5Vm1iX3YzTlFpUnRaZW1KWVB2U09CVTdlU1ItSTFLSW5VRktaX2RiUy1jcU9Naw?oc=5",
-          "source": "9to5Google",
-          "date": "2026-09-24"
-        },
-        {
-          "title": "Google Nears Release of Flagship Gemini 4 AI Model - The Information",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNXh3OWdvQ3NBQ240aUxVR2NOd0hsMTZITHFpQjFuZlhQMU5ZeWpfaHdNd21lZVlyRzZzcUo5OUhJVEcwVnlFWjkwSENSdkdqb1NMMUFMaWE0a2lwbkw2Z25rMFBUYXZWOTk4VEU0dnRhTWk5YkQ5bkx3VmROWV9pYm5FRVZ0MnlKV0Rqell0LWU?oc=5",
-          "source": "The Information",
-          "date": "2026-09-23"
         }
       ]
     },
@@ -5043,87 +5590,6 @@
           "date": "2026-12-02"
         }
       ]
-    },
-    {
-      "id": "gpt-6-2-astra",
-      "name": "GPT-6.2 Astra",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-17",
-      "last_seen": "2026-12-02",
-      "summary": "OpenAI launched GPT-6.2 Astra to negative reception from power users.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI GPT-6.2 Astra Cracks UK Hardest Cyber Test - TechJuice",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOc2FYMDlRUjByNHJCVk9VWURET3dUSW93UHZyTWotRVJ1Z1pnNlV2NjZEeUQxNVZ6bkJyWjluQmpLZjQxTXF6clBVU3Z1VW12azJIVTliV3FxMmNPaGVqOTlsTWRzUTZlTnBESVNlelhwdWJzX0lfS0ZTdjJpaHh6a1ZlVFljanFZaHlmdk9sbw?oc=5",
-          "source": "TechJuice",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "GPT-6.2 Astra passes the UK AI Security Institute's toughest test in five hours - Mezha",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPaExraWtxSnVycDB1Y2VKa0ZxU1p2aEVXaExXOVBFazdhdXQ4YkZ3QlRIekU1LWNzQzBibExaUEtjOHdXSFdkQWxHWEQxYW1oanRnamxQX2FwWlJOYm9IbEpVRjdLcGY1aGRLOEI5NnJ0Qm5kQ0w5bFVwdmsyUndnUnJqMW91M0s5d3B3QjRhbTQwZ2twaWRWazNn0gGaAUFVX3lxTE9oTGtpa3FKdXJwMHVjZUprRnFTWnZoRVdoTFc5UEVrN2F1dDhiRndCVEh6RTUtY3NDMGJsTFpQS2M4d1dIV2RBbEdYRDFhbWhqdGdqbFBfYXBaUk5ib0hsSlVGN0twZjVoZEs4Qjk2cnRCbmRDTDlsVXB2azJSd2dScmoxb3UzSzl3cHdCNGFtNDBna3BpZFZrM2c?oc=5",
-          "source": "Mezha",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "OpenAI cuts GPT-6.2 usage: Astra hits limits 40% faster, Sol 25% faster",
-          "url": "https://twitter.com/thsottiaux/status/2125784147889393806",
-          "source": "Hacker News",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "GPT-6.2 Astra is the first model to beat Googlers' code golf records",
-          "url": "https://bjin.github.io/go-codegolf-benchmark/#leaderboard",
-          "source": "Hacker News",
-          "date": "2026-11-22"
-        },
-        {
-          "title": "'Essentially unusable': OpenAI launches GPT-6.2 Astra and Sol to negative reception from AI power users - VentureBeat",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOM0p5RXctRUhTQzMxTEdQYnJxaVozUkFlQmJOSEJrQjVfeEdrdDJBcExkcmhEUGpoZTN0dXo3dVhxajVwWlpWdVAyRzNDUTBEdi1rekFrT0l3VlgxMFVic1c1ZG9fTVpaVEh0UzAtOUdGRmtVSDdHdHpHRzRiWGY3QUVndjItemljNG8wZVJrNWo3azFrWTVHQmtWczhTcDdGblJmbjhiOFEyS0pULWNQSG9MVkNLVzhJTjBFaUtGaE16UFA0d1c2YzMtX3Z4Tkdm?oc=5",
-          "source": "VentureBeat",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "OpenAI Unveils New Astra AI Model After Scrapping Prior Release - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMDZRbHhnZ2VCVnRmSk1mcDlBeDBocDdRV0xmX2JtT3BleW9JNExid3ZuVlpFXzRWVlFTaVRqb3pIWWJONi02cXlLREN3a3h2eUdIZ3VVLU52OGhiN2FoaEhYRnVVdFg4NnpsMHRTSW5nb0w1TlJUaFhKbVM2cEZLa2FDTksxd2R2ZGlfWXU4b09ibUtjWjZBczFUQUlrVTNFY1o4UTI2WVVWdUlST0Z5NlhHR3Q?oc=5",
-          "source": "Bloomberg.com",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "OpenAI upgrades ChatGPT and Codex with new GPT-6.2 Astra and Sol models - 9to5Mac",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxORmtXTWpWb3ZFOENEcGNqb3BrWHI3alUyNFJCS0FrNE16cEVLSl9oQmVWTVJLdXJKLTc3RlUyUnJFSmpDcjJjTmdsZ19sUDYxSU1LSnluNGM1NUVZY3dvSF90ZU5QRDQxWWd5THp4ajQ5OGdhVjljSFZnOXd5a0h1R09XdThlS2NlTkM2T2EtYmQ3aXhNWW9pMVhxZnVxLU80SlppcnB3?oc=5",
-          "source": "9to5Mac",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Introducing GPT-6.2 Astra and Sol",
-          "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-          "source": "OpenAI",
-          "date": "2026-11-17"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9684343434343434,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.9583333333333335,
-          "effort": "xhigh"
-        },
-        "fmath": {
-          "score": 0.9263157894736842,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "nano-banana",
@@ -6139,107 +6605,6 @@
         "fmath": {
           "score": 0.9263157894736842,
           "effort": "max"
-        }
-      }
-    },
-    {
-      "id": "mistral-large-4",
-      "name": "Mistral Large 4",
-      "company": "Mistral",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-06",
-      "last_seen": "2026-11-30",
-      "summary": "Mistral released Mistral Large 4 (Le Chonk), a 1.05T parameter multimodal MoE model.",
-      "specs": {
-        "params": "1.05T",
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Mistral Large 4 Parameter Gap: 675B Official vs 1.05T Claim [2026] - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lNWNpMGpBdEVfUzYzdFZKaEZlSzZXLUZTWHBLTVdTbVlwWldvaUZYUnUwYXRYaERaem1yWUNMbk9yRkxsdFlxOG10YUxUSVdzSXFHb3EzV0c4LTJZa2JGZ1AwbVAwYmhsLW1xSHZ6aw?oc=5",
-          "source": "shattered.io",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Mistral Large 4: Europe’s answer to closed frontier AI models - IO+",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNelV1aDlyY3hSUnM1X21ZZTBTQjluZ0NMWTVIQ1NiSV84b05WeVNSbktpUVk0TkFhS3RwNDBkN01Db0lOZ2F0MVZBUWt1V2hwdDlUWmp2WWRpb2dwNkhzc2xJRkN4eHJqdUJJY25CWWlzRFdHT2JvcXJTWjhkSUE5bjFZVkxubU9qeExqdEVTTQ?oc=5",
-          "source": "IO+",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Mistral Large 4 Goes Open Weight at 1T Parameters - Technology Org",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU2VhbzFSQTU1QlhoY28wc2N3Vy0xeXE1VG5QMEI1RUFLbkpaX0luLXVSNGJoaUx6Y2s0aHhGSlZXVUo5VFozRWFPMTR2bW1XRFFuRFd5NWVqdUpfX3dsWDNkbUNrT2lDb2lyM0NsWERfZUNFN0oyTjZTckYyTzNJZjZDVnFpcTZFYjV4NVU4djVHX0FDRHNJUQ?oc=5",
-          "source": "Technology Org",
-          "date": "2026-11-03"
-        },
-        {
-          "title": "Mistral AI makes the trained model parameters of Mistral Large 4 available - mspbusiness.com",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdDNmQTdPM3dmYmI5S1NuemF4eU0wemNpY0g5eDJoTWsxZ0hKOFZRenlOOFVlSmotZTU5UEtieV80eUZBbW9EUGJFMFdiUEpZa0dZNUJRRWJsb2VuX200SkhmVmN6NnJJd1hUVk93VW1IaWRRb041cndieFRPb1RoaFVzRmJ2TWRTSXlZX2J5VDdUb0dYVlhvMmdadFNnWk1FaXFQOEkzQjRfb1RWYk5VOTZPX2R3bHkwekUzdVBOUmJ0QWRCVy1SaVRB?oc=5",
-          "source": "mspbusiness.com",
-          "date": "2026-10-30"
-        },
-        {
-          "title": "Mistral Large 4 drops from 38 to 25 on new Artificial Analysis index - ActuIA",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWFIyUDJ4WXM2ckYyR0dZUDNNMUhtRGw1UTZwa1dlRlU0Uk5RR3BlQTVTMXpGNTQwQWViZ1ZqcjIyMFRIZTZJczg3RVFPVkpFckV1emJhVlZhOUx3MURZMlY1QW0wRDl4eHdocW5ENWY5NW9WeUFVSEs1RHBWSU1aaUluT19wRVJrRFNGaU82TFRLekhRY0RlWDVnbmhTRFl6OVE?oc=5",
-          "source": "ActuIA",
-          "date": "2026-10-30"
-        },
-        {
-          "title": "Welcome Le Chonk: Mistral Large 4 on Hugging Face",
-          "url": "https://huggingface.co/blog/mistral-large4",
-          "source": "Hugging Face",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "Mistral AI Releases Weights for the 1T-Parameter Mistral Large 4 Model - KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMGlQQUFQbmp2NVJLLTd4VjdmX0ZFbzNVNE9COWhzQVI5U0pXdThHQ09Ha2pQUlR5RkwwQmZnempUWkNUenAzS0NHQUxzQXpFbTBadWQ0WUdhaktOM3FrS3ozeUlMNG5ZNC1Fak9KS2VXM3pxVDlqVEVMV1ZHSktJTHNJRUloLXdtdk40elJtVEJ4VFJ5TzdDUA?oc=5",
-          "source": "KuCoin",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "Mistral Large 4 Goes Open Weight, Lands Ahead of Meta but Behind China - www.trendingtopics.eu",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQek9oNzh4M0FTU1RoNkNiTzN6bTRMaWxqdnJIQ19TVFlyeERKSXlqa0N4eVY3RTZEa2N0Sjljc1VuMC1PUjlJbExMOS1WZHZpemZJTGpQc21FYzRqaDFsaDczcERwbUo3LWt4a1E3cEtjMFFDclMxSzRlWlJNTEpJYzNJZjdMX1o5aUc3cTJ1NlVDcUU5dE9yTlRULTZFaGc?oc=5",
-          "source": "www.trendingtopics.eu",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "Mistral Large 4 Open Weights: 51% Cyber Index [2026] - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQUl3dFEwM1FjaWpUazRUT0kyNVpjVk51eDlfZjQ0dUZSZ1ctbW5xRUtzakU3YTZsYlpQdUt1cWlqZlR0VERRWW94NzROUVBaNXFqNDYzTUk5emt3bjZsa2U0ZDFfYXo3Z25rNnpIa3lLSlMwM3dZZHM5QUVpck9fN1ZvaTllMUU?oc=5",
-          "source": "shattered.io",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "Mistral Releases Mistral Large 4 for Self-Hosted Cyber Defense - WinBuzzer",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOSnVyT1ZIZG9vUnNBMFA3T2ZKYXd0VWlzQlp1SDFDRElLSlpiU1NOR2trZkZvUFBxeU5VbkpyLXB4UGFtRUxXcWRybHktQi1RLWtVLUl1Y2F2LUxSZkJhR2JNT1cxcjk1STdSeU5TVEVscmppWDVpdUx0ZFNsVm1mSkVCVVdhNGZNSmRpaHdRNjZPUTU4NTgyNnNXd1ZGb0V0?oc=5",
-          "source": "WinBuzzer",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "Mistral’s Large 4 open weights arrive with a 1-point coding lead over GLM-5.3: \"There’s nothing you can’t do with this model that you can do with competitors.\" - The New Stack",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE41UGNJLUhMTjRUUVRSOXUyQ3dxbjVjZ3Q0YXFLYVZmZE1QZmxGSG9tQVFySU8wN3IxakcwSzNwMURTelYwWDF3N05sTnFKYjQ1elFNSEs3cWVsZ0gzLU9V?oc=5",
-          "source": "The New Stack",
-          "date": "2026-10-29"
-        },
-        {
-          "title": "Mistral releases weights for its trillion-parameter AI model, targeting cybersecurity - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOMjNidjZYcnoxeE9Gc3NzX05BMlFMeDVwRjF2eWNNQ0FZTWR2amRmYm9YVzFKbmJteUR1TEZpallEUXBoeFVKeDBQemNhd3ExckNJUzYxMmFIXy1NNEhqNUdHeW1OVWdyVVRMa2ItV2pxOWhEdzlXRU80NVhOd1FPRFdGSDh0VHRTLWFXamJJUlNabTQyMlVNNjBqc3FMQkg1enB3TlBQcW1ESmhJa1lrcVRpeHJWRFNjdjhB?oc=5",
-          "source": "TechCrunch",
-          "date": "2026-10-29"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.8806818181818182,
-          "effort": "high"
-        },
-        "fmath": {
-          "score": 0.5859649122807018,
-          "effort": "high"
         }
       }
     },
@@ -7803,61 +8168,6 @@
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBnOWowc3VxYlFEeC1OTWkwemlVOFliNU93WVJRZ0VGNnR4c3ZKUHI0QVhwUkhYS1pTaGUyV29PQUZrSnBfamx2aHNTNVpnMjBsa3pxd2pEbVhXM091?oc=5",
           "source": "OrcaRouter",
           "date": "2026-09-26"
-        }
-      ]
-    },
-    {
-      "id": "gemini-3-8-live",
-      "name": "Gemini 3.8 Live",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-09-24",
-      "summary": "Google introduced Gemini 3.8 Live.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Power your agents: Gemini 3.8 Live with Live Avatar is now generally available - Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNT0ZVdHZ6VWNpUURySWpVcGF2Ym5SZzdTbzJaVlVzeU52UUlCX3ZsRjZ6cFlnNktHbjFmZjBUS01FREJlbXhZdzQtUk1uYzZFUE10emxSSGhtcmptQ0g2TXBSeVhVSWtaTnpOT2dwd183bHQ0TC1CVW5rUW93dGhvX01uLXZ6OHlCcHg3MjZjdENNLVRnWHU0Qlh0MEYybkJ1M1VxTzMtdFZHSFhLcEUtT3o2MlFjOUNDYVE?oc=5",
-          "source": "Google Cloud",
-          "date": "2026-09-24"
-        },
-        {
-          "title": "Introducing Gemini 3.8 Live with Live Avatar - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMVR6bVg0OGpENG9SaWNDa3FnQWVxV2xwSjAxOXRXN09GcWxvbURoaTZVNkl0THIzX01rNnpEWkFuMGtpV2JPZXlJTmpLekZLeUF5Um5qWnlpaVYwNUZfOWdMcFlVd1dkeU1XVTItOEZ5eXRQRDJhWnlZMlVYbjFIV09kdTFEQUtTMU1HMFMxTVdENU5CajZqeTZwblBqd1JJc3Z2bi15amE?oc=5",
-          "source": "blog.google",
-          "date": "2026-09-24"
-        },
-        {
-          "title": "Introducing Gemini 3.8 Live with Live Avatar",
-          "url": "https://deepmind.google/blog/introducing-gemini-38-live-with-live-avatar/",
-          "source": "Google DeepMind",
-          "date": "2026-09-24"
-        },
-        {
-          "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTNBTjVVXzE2ZXpJdkoxcHo2cTNVVG1pZEs0dXhMU0d4dnNzcU5iZWppYkJMeVpCeWZVQ3dKSzVzZXNoeTltY3RJaXJtckQ2LXZnWlpGQ1V4Yi1HZUdjdFdPMUFua18weUpTazgweFp5YnlVTjB2RVJiTnVFMllTUThtQVlrT3liYnd1dmhfUGxiRHZOb3pub1dGR3pXbk9UMnZzV1hZdF96UUVLcTdWanZVc2YtaGtkZXNzY1ZCQQ?oc=5",
-          "source": "blog.google",
-          "date": "2026-09-15"
-        },
-        {
-          "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-          "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
-          "source": "Google DeepMind",
-          "date": "2026-09-15"
-        },
-        {
-          "title": "Gemini 3.8 Live and 3.8 Live Extended Thinking",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
-          "source": "Hacker News",
-          "date": "2026-09-15"
         }
       ]
     },
