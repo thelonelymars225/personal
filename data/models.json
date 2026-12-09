@@ -1,6 +1,319 @@
 {
-  "updated": "2026-12-08T18:41:13.124Z",
+  "updated": "2026-12-09T11:37:04.064Z",
   "models": [
+    {
+      "id": "qwen4",
+      "name": "Qwen4",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-09",
+      "summary": "Alibaba released an open Qwen4 model with a million-token context.",
+      "specs": {
+        "params": "57 billion",
+        "context": "1M tokens",
+        "modalities": [
+          "multimodal"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Alibaba Releases Qwen4 Model for Lower-Cost Local AI - Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXy13V0swcWMwSnlCMXJOb3hQQklHaHVSOXZKbXdLamtyclhYQ2tHNmdSeFpXTzluYzNJMU5QQkpaSVFxQWVzX3p5S1JtT2s3cC11ZDFFdG92VnUxR28xeld3?oc=5",
+          "source": "Peradaban.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Releases Qwen4 AI Model With Lower Hardware Costs - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vVVpqWkh4Y191U3kyYWFkZkxBYlg1ajh3eWpqaTdZdkNMQ19kWEhpdzFsdE1lZVJYczFEZXIwWW5ZVTZqbnVqb3NVQ2kwZTc3cHh2TXV1ZXpDWGtZZGhkUzRzQQ?oc=5",
+          "source": "cwibc.co.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Launches Qwen4 Model With Lower Memory and AI Costs - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NkFzU2lMVG5VcmpHc2tvYWNRWHFBd0Uyd29TcVd2MWd5RXFCa2lJeWNhbTIyMVEyZHJVWFI0ZldrZE9LS2Y5MU0xUWlTUWFyMTBhTXp4ZXVvNkV0am1IWlZrWWc3NzA?oc=5",
+          "source": "Demokratis.co.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Releases Qwen4 Model for Lower Memory AI Systems - SuaraGarut.ID",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEQTBrS0xpdWMzcVZseDJYMTZMU3NVeE1NelE3b2xnOW9TR0lYZTJ1TGp2ZVo4STZoYUItanQwMnRDTEk0WFowbXNkaFNBX0pWYlU3UThIakhFRkpBdmFxbm5GMA?oc=5",
+          "source": "SuaraGarut.ID",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Launches Qwen4 Model Designed to Cut AI Memory and Hardware Costs - gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGs5MHM4VXFCLWdlVzZUOUNLWmpzallORTJ6X3AyS2xyYmtGazNWWURBdy0zM2NtX256cG40N0tMbGhXYzRyTWIyanZlZFFOWkJ4WVZueU1Wblpid2JXczhTZl9QT0lwbVJ6WlR3eFh2b1dxUmR4QjVhWmp6RVZFR2N6RHZJdXFYSWdMQXE5b0xkdw?oc=5",
+          "source": "gadget.qoo10.co.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on modest hardware - Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5",
+          "source": "Tom's Hardware",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Alibaba’s Qwen4 Model Runs 57B Parameters On Modest Hardware - Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkQ3NXIzX2lGMWo4elJ1cmY3T1Y1R2tybUhiZTZpVklIU0JOOENMVXR2SGpSVXZtWm42ejZDSk1id0tUQVZqUnVvUHlraHFMbTcxR2ozLU1Ycnk1TWFnRWRPcWtuSWgxTE9QUFdnX2pEeUVEQjhnVHBmbk9RZ3BvOTdJSnhCV0Iza3hqb1FYWi1LLXRic0NRWnVn?oc=5",
+          "source": "Dataconomy",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Alibaba’s free Qwen4 model hits 710 tokens per second on an RTX 5090 - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1hjdXJGQ1RJeWVTZXZ3YnlWblN0MU5FeEdTSjI4SmZwY0p2U0llMm0tLTBGT3FVc2Y1c1hmNHpoWjIzSG1sTjFGOEwwb1dWQng2OTAzZ1A5QVplNGZGQXRZN0dJVUpkdzMwZHo2ZUxWY2RmVGo4ZjNXem02Qng3cW1pLW1UOXZGOF9sT0dZc2tZbVluMThQVFQ2T2QtQzR0cDlQNC1WSnp4OXd0cC1Ec2JnM3RYeV9uTDhBQWdRa0ZQNEF3?oc=5",
+          "source": "TIKR.com",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "MiniMax M4 vs Qwen 4: 47 vs 43 and Half the Input Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Y0xnazFZeFlPc0E4ZDJKTUVoM25NOW9JUE5uLWhKZ1ZHM0FJNW5QSjY0MnowVW5IUEFad3k0NGwxQWRjY3o4dDdTN0RWMnF4VEd4WGdWRTNkTi13Tkc0dw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Alibaba Opens the Door to Qwen4 With a Powerful Million-Token AI Model - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVXZlTXd2blVWenBVUTQtai1ZTDFTaXhEZDdSLU1QWGJfRkEtWG13OVIwVUtzeFlYa09lZEZ6el9tcUV0LVJpUHNxUHFYTHFaeGx3bFQ5VzdkYWtxQU1FQ0NicGpuRmNwd0ZEcEJBTEpLdm8?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-05"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Throughput on RTX 5090",
+          "score": "710 tokens per second",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-23",
+      "last_seen": "2026-12-09",
+      "summary": "Wall Street reacts to Google's Gemini 4 release.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "audio",
+          "video"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GOOGL Stock Rises After Gemini 4 Argon Launch, But JPMorgan Says Google Must Reclaim AI Leadership - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjJSRG9ZOEhRSERuWlJZSUFBNTZnaEVMNlBmMDJjemhZMFRaNkk5TUwyZG9FXzY2MmZFRXQ3QmhuTU1xV05lYUYwSjZOUURIZkYwUm1MbGMwOG9iMl9FSnVqdzVUZjUtQjMteW91VW9VTjIwQnZ2Nlg4Z3FvSmhSUERuSVNIZF9ENS0yNXlyU2Q2MXFiQ3A0SlFraUpFZEpFM1Iwb3U1SWNwSDluTjc2NHVXMktWMHM?oc=5",
+          "source": "Stocktwits",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Gemini 4 Live, 4 Live Translate tools launched - Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZCVW53Tnp3cGZUYUhSMzVkT2oxSHRVZ1h3Q0hSYmR6RUhQMlpPQWFjTGk5aXpYNW5abFBIeDdLc0xOM1prY01KODUwZ1RwbnhuMWJqOXJFRFpodDFHbVRfUHJ2RnJ4RzNBRVJTWDI1UXJqOXBxNGFuMXB1R2p5X2JXQV9XdGw5cEJDVmQtaEo0YUQzYzg0SVM5ZklIc1BUZGZGdzJpQVZ6WlNFNXVDYzQwaXFFeHJISzU0T05TcXpjUQ?oc=5",
+          "source": "Deccan Herald",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - Legora",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
+          "source": "Legora",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google’s Gemini 4 API blocks more harmful requests than OpenAI’s - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3VUxTdnN4SW1qNXg1dk12cUNBN1IwWmYwOXZZcEdJZjV3dVZiNGlzbnNRaEo1b281TjdCWVMySkxUeWs0Zld5UXlRelBxRi1BdUVUYzlyWENieUJxU1hYU2Y2bmlQWmhYaHNUZXBlSGZ2RndrRUdVVnhTTQ?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Gemini 4: Google Launches Faster AI Voice, Real-Time Translation in 70+ Languages and Live Video Assistance - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnJKWDBVQm52SzFLeFpVcndaNVlxV1NiLWZHLUQ3UEVJSko4YWRNRUhibnZwdng4ajU0ak1DaG1IZXZ2NkM2cVpXT0daMmdSMVVxekJKWlZWLVc1VnJSQVdDN2xNRWNqSTdoOGZCc3RVelJuWE5LNWk5bVdIU1VxZTJEQm81V2lHYjNpbnJR?oc=5",
+          "source": "theopenpress.in",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Google announces Gemini 4 flagship AI model after months of delays - DD News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
+          "source": "DD News",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "DeepMind's Melvin Johnson says benchmarks are saturating every few weeks as Gemini 4 splits into four models - finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWURMYW1uZG9WeXFSMzVsM3dwN24wLVFJSDNrR25rT0MySEE5OHNZb05xME1sVFpOaHd2YlpWMHNMS0FkRER6c05SNEJzTjhGUFpnV2NnUFpTaEk?oc=5",
+          "source": "finance.biggo.com",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Google climbs to third on Artificial Analysis Progress Index as Gemini 4 closes gap - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFlzLU9pZkhDQnFFTEdDZHl1eVJJQmxyeXBVM2xnTlFDRF90N1d4V2VSNDY4b18zTTNHY3FnalJrQWhFbktsbFY5eWtoTDlwWUNnNVZfa01iYUpGQU4yYWFDakdEeUM3WFFGTU0tSGRkMU4tS3hTR3pIbUdwUGRpdg?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Will Google Turn The Tables In AI Race? Wall Street Reacts To Gemini 4. - Investor's Business Daily",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1EwOTNINTF0ZG02WmFKZlJPN2J6N3RucjFiMFJkc0Z5V0wwMzVTaHFYek1WYU9nRWFqUG9YQjZBRV9jVzB4WXRMTFZwRmJjc01UZmw1MEhFelFQLS1YNzA0WHBXME8tYnBZQTNGZ1VsYkxxaDdJMWlVcmpBTjlYMmU3cGE5LWFPeDlFRjY1TWNkUlBZdFE0dlkxR2M3ZUxNcHg2dkxmNi1sVGtkbHVaMF9kNA?oc=5",
+          "source": "Investor's Business Daily",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Gemini 4 Is Here: When You May Be Able to Use Google’s New AI Model - CNET",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGlLZk9HaWFCSG5aQ0daaEpscW9hLTFrYjlBTktRb3VXNV8wNzhRSXg0aWJnUGw2QVAwRHNzQTRGNGluTzBFOEd4OEJQb1pjYTBrWUhBcFk3SHVpMkZORlFUcTAya1dMRXdvcU15ZERZVzFyeFJBQXhYRHB0NGdCdjl2TVctZHlDczJXTGRHMzI?oc=5",
+          "source": "CNET",
+          "date": "2026-10-01"
+        },
+        {
+          "title": "Google makes Gemini 4 AI model available to a trusted few - InfoWorld",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFDZ2QtYWxZTXNjdldyTHlFejNiaGNfNWVVX3M4OGU0RHZISGRVUWpJdnhzR2YwaURIZHVfY3NHMXp4cjhsdzR6eGprcmE2MVg5dU9oTmlYSHo4clJSZTQyWXZrVHpYRTd4RzhBSDdMMkV1YnpNMFlzbUZvbXFmV0o5SUNxWHpCLXBlbGY4ZEFYZVRNRkJwaHp5RURpTlR2eVUyQXFkYw?oc=5",
+          "source": "InfoWorld",
+          "date": "2026-10-01"
+        }
+      ]
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-09",
+      "summary": "Google is rolling out Nano Banana 3 to some Gemini users.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "image"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Nano Banana 3 Is Rolling Out in Gemini, and It Can Edit One Object at a Time - SammyGuru",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sclR0ZG9xVzJtZVdkSnJQeUtVZ19yekNxZ2lkZ25HTjRUcGtablYwZnlqRlFmSTJ6RElPNzEteDRRZk9Ua1FoREFpR2tEX0VLcWxiTG9odk84TGJDeW9vdQ?oc=5",
+          "source": "SammyGuru",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google unveils Nano Banana 3 image model with layer support and 8K upscaling - Adgully",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXExNGNWZFlwT1JEVC12TzBZakE0S09OVFR6ZFdhSjZUU1M2VFFCTkE5c184cGdSVERiNjkwNU1Pd196TEllNWU3YktZc05Zd29QNGgwMlNoWTNVZHJVcmlaQ3BaUzZxb29aNDBtTkViVU95bHJyVnpqdFBqYkUtWWNxNFBBcTdLU2JCcFhHSVY0SkhvUzljQWpWYkV4aWRVSTl1cjlPd1gtX1BQNzd0WQ?oc=5",
+          "source": "Adgully",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Launches Nano Banana 3 With New AI Image Editing Tools in Gemini App: What’s New - Mashable India",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZDJpaE0xZElwYVJZM2hoS2xKcDgyUXpnV2c0MGtwRmNZV09GNXNoZ28wM1ZzMDB2WW5QdEs3OXVLd2lHRDNQbVRqVVNTTjVVeDk0YW1tZ053NGxlM255Zkp5WjMwaXVlOTlWeUJNd3ZVeG04ZzJmWGhteVhLVlBjOG1nTE91dmlKanRnMlMzc1pmYXNacDhWRTJ2YWN6TGpVYWNuTUZBdllubDVJcXFoUGlnUGVkaVQ2amJKbGNn?oc=5",
+          "source": "Mashable India",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Nano Banana 3 Launches With Built-In Layers, Transparent PNGs, and 8K - JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdDFmRjY1ZHNlbi1GSThTM3QxSHA2NUtBWDNCTTU3dnhfNmR2akx0OTV3MXROYVowUEFZVTdJRDhZQUZobG5rRzNQeXVUWXlzdlRKN09ZamhFZjZRQmJnS0Rn?oc=5",
+          "source": "JournalArta",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Nano Banana 3 starts trending on Google after release: Here’s why - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDJBYmZMVU1vdTEzMm00akdqN25RWjFSZVQ0alFZeUY3bG8wLUFrb1Fodnd0aHYzc18wN0ZhZ0FDaFBzTGZ0UHRLVWhKaFZ4U2NoN01LNU11YUJIUEdYMmJBNW9BZm51V3ZnX1hVbnlFOUk3MHZVS0hLVkIwMmUtdVUxVTFLYkJEc293T1hJeWt5eC02Njc4X3U4MjhxVDE4ZDNad0VUa01Ebl9tdU9uQlVETGVTOV9INXZaaGZ30gHEAUFVX3lxTFBXR0hUSDVvV25sSl9seFk2bUxZejB0N2xFU3hlRFZweWVQTklUSjFueGlwSnpJblRYZGtMbkJodXVfQ2o0SGg1WkxqYnlZc3ZyR1h1YnUybUpyeEgyT05weFA1RnNfd1dHclk5NUVBSTZWdDRQTGg3SVBCaVhZU2llX1NmRzY3eXB3LU5WQ3RNRDlBN1ZEZmowS1loNGViemt6NUlibWxqWldUTWJsT0EwTjRCdTNwWjM3cUt0MVF4Rl9uTkU?oc=5",
+          "source": "The Financial Express",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers - TechSpot",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2lEQ19iSTY5QVhONGdhRkdER3F2QXVTSERWejU1NGU5TXc5RHVhMnhaWWpMYlljN2wwbkNnQjVxNVA0U2RfMFI1VW13bk04STMzQWRLeHAzUFFBRm9vSVU5YnB0RHNEbkVXUTdxbmNfXzFPWkVFWVpZVmh5SzVzN1FDV0FBcW5tSnFneklJa0V1MTRiOW9tUVN3?oc=5",
+          "source": "TechSpot",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Executives Tease Nano Banana 3, Its Latest Image Model - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnBOTTdXNmpxZnAtS2hhcUJOeUljaVJ2b2FnZE9IejhaaXE0eHhuaEpCS0xJTGI5eW1lRE5scXJVN3dFdXBkQS1LTWJCLWxtWndrQXhtZE52RUxHVUk1UlhjSzlQcHB5SmVxRl8wZU9fazV2c2I2SVl3Vk05blgtOGRKekM1ZW5LY2dERzBqaGc?oc=5",
+          "source": "OfficeChai",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google's Nano Banana 3 model surfaces on Cloud quotas and SKUs pages before any announcement - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YM05KMVVjM09vdkxiWEM0YnhXSkxCdndGOWNXdFJUTkVsYmJ2czBpdW9kUk9aTU1yZU1OYnZHX0Jxd2owcTI2WDctaHlLU1diVFlnYTFDZXJfZF9PNl9pWW5RYzRvaHhYV3RNWGJfb1Y5NUNs?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Nano Banana 3 Leak: What Google's SKU Listing Means - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45b29COGNTSm5jelYwcXYta01ORUdsakZrX2YtdXJKd090NXphaVVPVU9qdVJ5WVBPVzF5ampZeDRVR1JhUmdIanBYYXZLdHpGQWF3VGRUZlFGSDRIMUg2dkRLeTBacjlJY1Uw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google may release Nano (Neon) Banana 3 AI image model today - Windows Report",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWxfVVB4cllBZ1NtS2ZzNWtaSDJCWll2TW1nNW1OQjRUeHdERHg3eWVjdlR3M1dhUEozbDlvd1d0ZlE3OWxBNk5fb2NPTXd4OS1zUllRdHpIZHJnYUFKOHdWYmVrOElBTnliNmFDaXlXUnRCSE55MHNkRDd3b1NzRjVlZ25xdmtxUnlyZnZn?oc=5",
+          "source": "Windows Report",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google begins rolling out Nano Banana 3 to some Gemini users - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVLXRwMEp5WkVVYlhSbU1IeFRLcVVuNTA3bG1FdTFNWlFsS1drT0ZEWWU2MUV6ajM1NldnVmFyMjlFbFBrS0tYZWpZWGNKd2I3VmxtLWp0azZPYVJUYUVPMFhMMmJSNDVQU1BXby11NFE?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "source": "Google AI Blog",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "nano-banana-2",
+      "name": "Nano Banana 2",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "summary": "Google Launches Nano Banana 2 With Layer-Based Photo Editing",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Google Launches Nano Banana 2 With Layer-Based Photo Editing - ETV Bharat",
+          "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ2VOWlR0U1F2TkNEckFoYmhFb3Y2T1FDcURhT2tNVk1HeV8xUGY3bjMweWZpVlNvMG5GRmpTSWVPYzZnckEwd09MQXk3aktIYnBTUU1TSl94MHdWVHdzSnpicTVYbG12WDVkWWdWandRNkUxdVljUWhaS3pmMG82VjRaZ3huZEk4cHhlNUJZcUk4ZngxaS1zVG1qT0lWaUtlWE9FZ1UyMUJJcHZCaVVNSjJMMVVSOVBNVjhmVjJaQVJqWFdsTGNEd3RqdF9pd2NvYTNhMlBOdWNXVUtYeW5TbnZYUlVCQUVadTEwOGtVSXpkTFI2bVN1VGJyQ2p3SzRGTF9uWmwyOHhTOUdlQ21hZdIBlgJBVV95cUxNRlFiWmlSaHRPVU1ITmpQUVEwNTB3Z2huZS1oSERpd2d5eVZqWWF6Z0U1aEV3enI1a2ZyNUIxNEF0aERfMmN2ajREMVU0MEtkNjBhRVdMbXBNZmVwMkFHaTZUUmF6Zmw0OEw4Y3ZVSGZrWmttWjF2QzBHWnBUa3ZRVWpNYU5xWTB4VDIwalg2N2JhTW9vS0V2aHBzTTMzZkQybTBNLXpFbDhtZ0xhczJZcGdHcWdobGhQNHZ4TXphMUY3ZENmWFk0VUtGUXkxNUFSWnF5cEY0Q1RRcS1RMTdHbGhBTGl4SVhSRWxVaVRNWmRUaVZuMS01NC1vRUdtcVhJZjF5VWVkVGVUcE91bTVTbDduZjd0UQ?oc=5",
+          "source": "ETV Bharat",
+          "date": "2026-12-09"
+        }
+      ]
+    },
     {
       "id": "gemini-4-argon",
       "name": "Gemini 4 Argon",
@@ -1064,107 +1377,6 @@
       }
     },
     {
-      "id": "qwen4",
-      "name": "Qwen4",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-08",
-      "summary": "Alibaba released an open Qwen4 model with a million-token context.",
-      "specs": {
-        "params": "57 billion",
-        "context": "1M tokens",
-        "modalities": [
-          "multimodal"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on modest hardware - Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5",
-          "source": "Tom's Hardware",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Alibaba’s Qwen4 Model Runs 57B Parameters On Modest Hardware - Dataconomy",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkQ3NXIzX2lGMWo4elJ1cmY3T1Y1R2tybUhiZTZpVklIU0JOOENMVXR2SGpSVXZtWm42ejZDSk1id0tUQVZqUnVvUHlraHFMbTcxR2ozLU1Ycnk1TWFnRWRPcWtuSWgxTE9QUFdnX2pEeUVEQjhnVHBmbk9RZ3BvOTdJSnhCV0Iza3hqb1FYWi1LLXRic0NRWnVn?oc=5",
-          "source": "Dataconomy",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Alibaba’s free Qwen4 model hits 710 tokens per second on an RTX 5090 - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "AI models shipped this week: Qwen4, Amazon Ergo and Gemini 4 Live - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1hjdXJGQ1RJeWVTZXZ3YnlWblN0MU5FeEdTSjI4SmZwY0p2U0llMm0tLTBGT3FVc2Y1c1hmNHpoWjIzSG1sTjFGOEwwb1dWQng2OTAzZ1A5QVplNGZGQXRZN0dJVUpkdzMwZHo2ZUxWY2RmVGo4ZjNXem02Qng3cW1pLW1UOXZGOF9sT0dZc2tZbVluMThQVFQ2T2QtQzR0cDlQNC1WSnp4OXd0cC1Ec2JnM3RYeV9uTDhBQWdRa0ZQNEF3?oc=5",
-          "source": "TIKR.com",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "MiniMax M4 vs Qwen 4: 47 vs 43 and Half the Input Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Y0xnazFZeFlPc0E4ZDJKTUVoM25NOW9JUE5uLWhKZ1ZHM0FJNW5QSjY0MnowVW5IUEFad3k0NGwxQWRjY3o4dDdTN0RWMnF4VEd4WGdWRTNkTi13Tkc0dw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Alibaba Opens the Door to Qwen4 With a Powerful Million-Token AI Model - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVXZlTXd2blVWenBVUTQtai1ZTDFTaXhEZDdSLU1QWGJfRkEtWG13OVIwVUtzeFlYa09lZEZ6el9tcUV0LVJpUHNxUHFYTHFaeGx3bFQ5VzdkYWtxQU1FQ0NicGpuRmNwd0ZEcEJBTEpLdm8?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5",
-          "source": "Notebookcheck",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead - Wccftech",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQOGEydFVLajhTTG9OSEhRZTBrMkNBN040QXlZU3Jqd1JVdHBPc3BwM3BmcTdFUG9pWkk4RW9iYWk2Z3Z4MjVwWTUtdWZRMmc2SzdzNlFBSmY3WjlmQzBMLTQtYlU3V2l0Y01aaXNUOUdreWQ4VHZkaWV6VFgxQlpnVDdJTXlWMmRpTFYwTElIYlVOMU9oemhnRGgxTnNGZ3RFSDFpZTc2SUVReElrQTdQMlptS2FVV1paSTd5RFNxdHhuMVNQUTZ2dkFENU1QWTdXZXlSYy05NkFHeUgyYVHSAeMBQVVfeXFMTTNpYW9zUC1SRUI0VWhPUXEwTDItLUFVcEVIRFNTNGxvZFF4OHVFNlBYX21GVktqUzkzN20yV0ZBZTJXN3hYQnpXRi1uZkpFWkx2TldScFVWNjZNTTZuaG1rRC1uUjQ4S2E4OE1KeUZSNXI5ZGFXcjlaTVVVM0VER08tNkVYZkFBeGZXMzd6X2lPT0M0SXB3YWVfMW9nNnoxaWJCaFdfd0NCQ0tka2xXeldOQWd6TzFHRFU4bk1tMGZZWXRPd3V5QmwzeXZ0XzlVdE9yT2RmNk10RHdzQWtNWVVuWW8?oc=5",
-          "source": "Wccftech",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Qwen4 multimodal AI model's architecture and launch details - The Cryptonomist",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE8wUE5iZ1FOUnhrekJBZmFVRFZlemhDcTVWSWotajRUVmlCdGNEVjV3OURZRzF0NTFIazhzYkUyanBCUnV5VFV1ckI1ZVduZWY1WG00cnZjMnBiOUtqSmRYZGhvaml1R2FBS0hNOFUwOXI5Zw?oc=5",
-          "source": "The Cryptonomist",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba Releases Qwen4 Open Model With Million Token Context - SuaraGarut.ID",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13ck1XeXVKQ2R3Ukx2bHZzZWt6bkIwaEVZLWpQY1BzdldYSHVuNmtkZU5QQkhraTF5bzFwS19IbklXLXg2SEM4WGFHRVF1aUI3Z0trZkxDR0wta1FFYWNQcnNVM3NuZnJMN3c?oc=5",
-          "source": "SuaraGarut.ID",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba Releases Its First Open-Weight Qwen4 Model - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQWUl6YWJmMlJ4LS1NbVB2Q0EtWWZXYTMwOFF1OFlSUnVmNHVEMTB4YmpGYzhjQ0pleEVrVWxOVGZPQWpQbG5pWUQzTFdlRndzNXpQMXVITFdZUTNUQkNwbk1KUXE5TXA2MXI3U0M5ZW5mb3BWeFVUTWRGRWVMU1FKLURCSTg1WXpGR1lhRw?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-04"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Throughput on RTX 5090",
-          "score": "710 tokens per second",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
-          "date": "2026-12-08"
-        }
-      ]
-    },
-    {
       "id": "crash-dynamics-model",
       "name": "Crash Dynamics Model",
       "company": "Mistral",
@@ -1374,100 +1586,6 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
           "source": "OrcaRouter",
           "date": "2026-10-25"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4",
-      "name": "Gemini 4",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-12-08",
-      "summary": "Wall Street reacts to Google's Gemini 4 release.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "audio",
-          "video"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - Legora",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
-          "source": "Legora",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google’s Gemini 4 API blocks more harmful requests than OpenAI’s - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3VUxTdnN4SW1qNXg1dk12cUNBN1IwWmYwOXZZcEdJZjV3dVZiNGlzbnNRaEo1b281TjdCWVMySkxUeWs0Zld5UXlRelBxRi1BdUVUYzlyWENieUJxU1hYU2Y2bmlQWmhYaHNUZXBlSGZ2RndrRUdVVnhTTQ?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Gemini 4: Google Launches Faster AI Voice, Real-Time Translation in 70+ Languages and Live Video Assistance - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnJKWDBVQm52SzFLeFpVcndaNVlxV1NiLWZHLUQ3UEVJSko4YWRNRUhibnZwdng4ajU0ak1DaG1IZXZ2NkM2cVpXT0daMmdSMVVxekJKWlZWLVc1VnJSQVdDN2xNRWNqSTdoOGZCc3RVelJuWE5LNWk5bVdIU1VxZTJEQm81V2lHYjNpbnJR?oc=5",
-          "source": "theopenpress.in",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Google announces Gemini 4 flagship AI model after months of delays - DD News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
-          "source": "DD News",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "DeepMind's Melvin Johnson says benchmarks are saturating every few weeks as Gemini 4 splits into four models - finance.biggo.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWURMYW1uZG9WeXFSMzVsM3dwN24wLVFJSDNrR25rT0MySEE5OHNZb05xME1sVFpOaHd2YlpWMHNMS0FkRER6c05SNEJzTjhGUFpnV2NnUFpTaEk?oc=5",
-          "source": "finance.biggo.com",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Google climbs to third on Artificial Analysis Progress Index as Gemini 4 closes gap - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFlzLU9pZkhDQnFFTEdDZHl1eVJJQmxyeXBVM2xnTlFDRF90N1d4V2VSNDY4b18zTTNHY3FnalJrQWhFbktsbFY5eWtoTDlwWUNnNVZfa01iYUpGQU4yYWFDakdEeUM3WFFGTU0tSGRkMU4tS3hTR3pIbUdwUGRpdg?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Will Google Turn The Tables In AI Race? Wall Street Reacts To Gemini 4. - Investor's Business Daily",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1EwOTNINTF0ZG02WmFKZlJPN2J6N3RucjFiMFJkc0Z5V0wwMzVTaHFYek1WYU9nRWFqUG9YQjZBRV9jVzB4WXRMTFZwRmJjc01UZmw1MEhFelFQLS1YNzA0WHBXME8tYnBZQTNGZ1VsYkxxaDdJMWlVcmpBTjlYMmU3cGE5LWFPeDlFRjY1TWNkUlBZdFE0dlkxR2M3ZUxNcHg2dkxmNi1sVGtkbHVaMF9kNA?oc=5",
-          "source": "Investor's Business Daily",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Gemini 4 Is Here: When You May Be Able to Use Google’s New AI Model - CNET",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGlLZk9HaWFCSG5aQ0daaEpscW9hLTFrYjlBTktRb3VXNV8wNzhRSXg0aWJnUGw2QVAwRHNzQTRGNGluTzBFOEd4OEJQb1pjYTBrWUhBcFk3SHVpMkZORlFUcTAya1dMRXdvcU15ZERZVzFyeFJBQXhYRHB0NGdCdjl2TVctZHlDczJXTGRHMzI?oc=5",
-          "source": "CNET",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Google makes Gemini 4 AI model available to a trusted few - InfoWorld",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFDZ2QtYWxZTXNjdldyTHlFejNiaGNfNWVVX3M4OGU0RHZISGRVUWpJdnhzR2YwaURIZHVfY3NHMXp4cjhsdzR6eGprcmE2MVg5dU9oTmlYSHo4clJSZTQyWXZrVHpYRTd4RzhBSDdMMkV1YnpNMFlzbUZvbXFmV0o5SUNxWHpCLXBlbGY4ZEFYZVRNRkJwaHp5RURpTlR2eVUyQXFkYw?oc=5",
-          "source": "InfoWorld",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Google announces Gemini 4 flagship AI model after months of delays - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPa0kxM3JDazhISnQtVGJ1Q2phRmxPR2Mtb2R4X1dQX0U3TkVZLWV0YUZNSnRfQ25OQnRuWHpNczNHSzhCZFFkdHFCWEVXYUhuazBDLWJ0eV92WU9nMDR6Nnl5ZDRCOG5UdWtwNnpTNkVtS2NLejVrX1Y3eXFvbDRMc0Y2Q2hvN0Q5YTEzTVA3NDFLaHprbnpuNWVBejNPVUlKemJCSHZUcHZSVE9iNmt3TWxXMXFBWkU?oc=5",
-          "source": "Reuters",
-          "date": "2026-09-30"
-        },
-        {
-          "title": "Google Grapples With Employee Skepticism About New Gemini 4 - Bloomberg.com",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMUo1VEZLVjIyY1ZXMXVfUzB5ZVpjSzlZQjFGLWVCSWdWMzYxbDJabnNMU3BuTDliOTdSb1hjcGFTNmdVWnJjcU9PVlpKeHlULUtsNjQ4X0hGaTJmVXp6eTVCVW1UODJFX2xsTGhybE95VzNWZVpnUTlDSHdrYk5rUmtZYzVzaEJ0T1o1X1psU1Y4OHVVdWMwUlBHMjhDXzNjQ21ZOUYteXYtWVZtaXVvUHFBM1M?oc=5",
-          "source": "Bloomberg.com",
-          "date": "2026-09-30"
         }
       ]
     },
@@ -1709,99 +1827,6 @@
       ]
     },
     {
-      "id": "nano-banana-3",
-      "name": "Nano Banana 3",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-08",
-      "summary": "Google is rolling out Nano Banana 3 to some Gemini users.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "image"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Google Executives Tease Nano Banana 3, Its Latest Image Model - OfficeChai",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnBOTTdXNmpxZnAtS2hhcUJOeUljaVJ2b2FnZE9IejhaaXE0eHhuaEpCS0xJTGI5eW1lRE5scXJVN3dFdXBkQS1LTWJCLWxtWndrQXhtZE52RUxHVUk1UlhjSzlQcHB5SmVxRl8wZU9fazV2c2I2SVl3Vk05blgtOGRKekM1ZW5LY2dERzBqaGc?oc=5",
-          "source": "OfficeChai",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google's Nano Banana 3 model surfaces on Cloud quotas and SKUs pages before any announcement - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YM05KMVVjM09vdkxiWEM0YnhXSkxCdndGOWNXdFJUTkVsYmJ2czBpdW9kUk9aTU1yZU1OYnZHX0Jxd2owcTI2WDctaHlLU1diVFlnYTFDZXJfZF9PNl9pWW5RYzRvaHhYV3RNWGJfb1Y5NUNs?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Nano Banana 3 Leak: What Google's SKU Listing Means - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45b29COGNTSm5jelYwcXYta01ORUdsakZrX2YtdXJKd090NXphaVVPVU9qdVJ5WVBPVzF5ampZeDRVR1JhUmdIanBYYXZLdHpGQWF3VGRUZlFGSDRIMUg2dkRLeTBacjlJY1Uw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google may release Nano (Neon) Banana 3 AI image model today - Windows Report",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWxfVVB4cllBZ1NtS2ZzNWtaSDJCWll2TW1nNW1OQjRUeHdERHg3eWVjdlR3M1dhUEozbDlvd1d0ZlE3OWxBNk5fb2NPTXd4OS1zUllRdHpIZHJnYUFKOHdWYmVrOElBTnliNmFDaXlXUnRCSE55MHNkRDd3b1NzRjVlZ25xdmtxUnlyZnZn?oc=5",
-          "source": "Windows Report",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google begins rolling out Nano Banana 3 to some Gemini users - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVLXRwMEp5WkVVYlhSbU1IeFRLcVVuNTA3bG1FdTFNWlFsS1drT0ZEWWU2MUV6ajM1NldnVmFyMjlFbFBrS0tYZWpZWGNKd2I3VmxtLWp0azZPYVJUYUVPMFhMMmJSNDVQU1BXby11NFE?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "source": "Google AI Blog",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google rolling out Nano Banana 3 with precise control, new Gemini app image editor - 9to5Google",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1HX0psdzNxbkhwTzZJOHpvcEo1eU9iazRmOHNmbTdyU2VnU1lRQlFCVlM4T3Y1bmRPOFdjdjV2b0V2SndTZGljSDRMYUJsOU4yN3dQcVJZOTlVUGdrWDR2ZGZDa3NOQQ?oc=5",
-          "source": "9to5Google",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google launches Nano Banana 3 with precise image editing, transparent backgrounds, and 8K upscaling - Android Authority",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBsUG1WYXJjSEdraktaOE1WelFNVVFTSXgySHRoSTc0MDBfYk9ieWNjZnBJVzFCdHd6eDRXbHhLVjVCZElJZjRjU01TcTZlWWV1ajY4bXpRcXZhd1RLR3dfV1N0c1kxOEpPbjdYSVgwdXNlWUNmbHI5VA?oc=5",
-          "source": "Android Authority",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google DeepMind launches Nano Banana 3 with editable image layers, SVG live text, and 8K upscaling - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVVNNOXRDSC1YazVwcHdRQUVUeExaM0JkRzZxRlRuUzA5YU1DN2FKcFNIazU1c29scWFYcGpEcXJNb28xU1AzcS1pMUZfcE1FOGIzbGdNWlJ6ZkNvX2U3S0huNUtrcDBMLVhWZnFyamp3ZDF5V0hMYXppT3dpakNURlM1aV92X1gtd0UxWV9tQjFXNkJacXRQUWU1ZUV2RWc1YU1PcGFpYVRHb1NFYnpsWEVhbkFqRExa?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google Launches Nano Banana 3, Says It Brings Precise Creative Control Over Images - OfficeChai",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE02RDdIOHlqUFFaNFZRdGlNRlhITVEwOHlhYjlXRkFTRDBpaHNoSEd2RXVFR1BBZTJpOU9YTlNlMldnejVpOE9WenlpeXlkT2tJc0E?oc=5",
-          "source": "OfficeChai",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google unveils Nano Banana 3 image model supporting transparency and layers - Ars Technica",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYmNqMmQxS2hxclZlUXBydHhQeVd5VU1tUXp5N0VaZDZXR0g1Vy1yQkhLbE5sRXFFa2tfdFhTRHhvd29yekxQYjVnOGk4ek8zOUZQejMzWGttbXRxS25WeXhvOEFOT20yb21GZU0yYmw1VVRyNTdWX1pvTVBpOGMyWHBhRkNQcGxhbVNYb2FfNGtPUXZueTJsMXVTb1ZsemNuanA0a3RzUnJaOTh4WWhtSg?oc=5",
-          "source": "Ars Technica",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google unveils Nano Banana 3 model with layer-based editing support — TechCrunch - UA.NEWS",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPMmZBcVJaT21IVm5qWkFMdktqbUJvSkpEUUc3cUZlcVFGamJDQjBCQ0JoOHZEUl8yZ2FweVd3UjVsSTVrWmdtOVhadmtrRnA3Sm9LcjNaOG9EMzkxTGY3dXN0aFpSSEh5aTg5eFN6MkdpelRUZXdkY1kzMmtkaEJvcXdHN05TcGtlLXdJZTAzRHA1bXNpYTZYM3pDWHpPT0QzeHgwR2JsWHY5SDY2XzBJazZiVWkzbnVTbDZBUWpn?oc=5",
-          "source": "UA.NEWS",
-          "date": "2026-12-08"
-        }
-      ]
-    },
-    {
       "id": "qwen4-35b",
       "name": "Qwen4 35B",
       "company": "Alibaba",
@@ -1923,6 +1948,74 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa19SSWxxTWFpdFNBVUFEQjRDUGpJUkh4TDhXMTF2NW5PakFZV2FTUUY0RVRBS0FwNjJTQnZMTUh3MkVrS29NUnhUZTAyWGJnVmFOLXJBcEt5R2Y4WFVvaDdTa05YWmxkRUJTWi05UVplZ1g1LTBpYVlGVVhpbm5SUWlwbTJPZUJnM1lwd0RfaE94R01ybXhiN2gzUnpuWmNrRUNSSmFpRFU2V3cwc0xqTzBYNlJleHM4VkUw?oc=5",
           "source": "HackerNoon",
           "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-3",
+      "name": "GPT-6.3",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-08",
+      "summary": "GPT-6.3 release watch: What Amp’s model strings show",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6.3 release watch: What Amp’s model strings show - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "genie-4",
+      "name": "Genie 4",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-28",
+      "last_seen": "2026-12-08",
+      "summary": "Genie 4 world model opened to developers in the Gemini API.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google ships Gemini on Mac agent control and Genie 4 world model access, TestingCatalog reports - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTFAxb1NwcEw0cVYxTTVDdmJ6UFp0cllkUUotREduLVFqZTY5Vk9lMEhNNTlJZHM5TkZMdVdpTjJweE5BOVdy?oc=5",
+          "source": "Digg",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google opens Genie 4 world model to developers in Gemini API - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2h2ZmI3a2ZqUkNQTDVBXzVXVExTUVhlVGhPNVZkQUxFSzQxUXZzSTg5TkJ5TWpDOTZQVjNZUVJ3RGhQY21Tekg2Qmh1QjBubnlBWVV1bnRRVl9ZVTVuTFh1dU5xRUZ1SC1MSzV1djVxNDdpdm05SEI3N0tURGs4OVRSVFBWTlpGd3lkdUF4RVgwOHBISDNB?oc=5",
+          "source": "TestingCatalog AI News",
+          "date": "2026-11-19"
+        },
+        {
+          "title": "Google Debuts New AI Models, Genie 4 and Gemini 4 Carbon: What You Need to Know - CNET",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3dNRVVrVHlSbjdXQm5QRlh3WTMxakJ0eGg5V2tmcnp1UnplX0M5MkRtanpNTG1Rc3RQRkxPcWJPSkNaejNCWXcxSGRRRnQ2dTcyRi1INTdCQU5rQWlVcHBMeFNyS0oybW9KTTV0ZWRhY24xdlhVd1RjT2tvbllEUmwwTEVzTExVNFVCQS1hUFE?oc=5",
+          "source": "CNET",
+          "date": "2026-10-28"
         }
       ]
     },
@@ -3196,31 +3289,6 @@
           "title": "Sber GigaEdge LLM: 129M Parameters, 73 MB, Offline - shattered.io",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVUFsSTFHNEN2cTg2OUlLa2VZTWdaeGJWeVhkQ000ei1kNWhtRTVZWmFKbDI5NVU1YzJCS19aNUduSFlUYXN4TzdzUVlabG1lamJBOTJxQjJ2Z3I2WE81S1JBUEdCYVJDbmptU1lVQ2dRbnoyOENIWFFObTBiN1B3LUctanpvZVM4TWpaS3laWG1fR1p6?oc=5",
           "source": "shattered.io",
-          "date": "2026-12-07"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6-3",
-      "name": "GPT-6.3",
-      "company": "OpenAI",
-      "status": "rumored",
-      "confidence": "medium",
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-07",
-      "summary": "Leaked gray-scale tests of an OpenAI GPT-6.3 model reportedly show strong code-generation capabilities versus Gemini 4.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
-          "source": "BigGo Finance",
           "date": "2026-12-07"
         }
       ]
@@ -6715,7 +6783,7 @@
       ],
       "scores": {
         "gpqa": {
-          "score": 0.8680555555555556,
+          "score": 0.8693181818181818,
           "effort": "xhigh"
         },
         "arc2": {
@@ -8627,37 +8695,6 @@
           "effort": "xhigh"
         }
       }
-    },
-    {
-      "id": "genie-4",
-      "name": "Genie 4",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-28",
-      "last_seen": "2026-11-19",
-      "summary": "Genie 4 world model opened to developers in the Gemini API.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Google opens Genie 4 world model to developers in Gemini API - TestingCatalog AI News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPM2h2ZmI3a2ZqUkNQTDVBXzVXVExTUVhlVGhPNVZkQUxFSzQxUXZzSTg5TkJ5TWpDOTZQVjNZUVJ3RGhQY21Tekg2Qmh1QjBubnlBWVV1bnRRVl9ZVTVuTFh1dU5xRUZ1SC1MSzV1djVxNDdpdm05SEI3N0tURGs4OVRSVFBWTlpGd3lkdUF4RVgwOHBISDNB?oc=5",
-          "source": "TestingCatalog AI News",
-          "date": "2026-11-19"
-        },
-        {
-          "title": "Google Debuts New AI Models, Genie 4 and Gemini 4 Carbon: What You Need to Know - CNET",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQT3dNRVVrVHlSbjdXQm5QRlh3WTMxakJ0eGg5V2tmcnp1UnplX0M5MkRtanpNTG1Rc3RQRkxPcWJPSkNaejNCWXcxSGRRRnQ2dTcyRi1INTdCQU5rQWlVcHBMeFNyS0oybW9KTTV0ZWRhY24xdlhVd1RjT2tvbllEUmwwTEVzTExVNFVCQS1hUFE?oc=5",
-          "source": "CNET",
-          "date": "2026-10-28"
-        }
-      ]
     },
     {
       "id": "rumble-2-flash",
