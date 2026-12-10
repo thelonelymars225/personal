@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T03:15:13.711Z",
+  "updated": "2026-12-10T22:58:40.862Z",
   "models": [
     {
       "id": "gpt-6-3",
@@ -25,6 +25,12 @@
           "date": "2026-12-10"
         },
         {
+          "title": "GPT-6.3 Astra: Why the Comeback Is Harder Than the Leak - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OV1d2YlFvTVdBa1ZqWnpjYS10Y2NKQzRHeVBLbG9JLWNiSThLa1JaY1JGR0tjcG53RUFJYkRrTWdUNnFTUFU1QmlZX3hVREE2ODRCZE12cnhiN05nbWw1ai1EWmFJSVV5aE10dDVRclBIM01P?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-10"
+        },
+        {
           "title": "GPT-6.3 release watch: What Amp’s model strings show - Kingy AI",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5",
           "source": "Kingy AI",
@@ -35,6 +41,124 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
           "source": "BigGo Finance",
           "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "nano-banana-3",
+      "name": "Nano Banana 3",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-08",
+      "last_seen": "2026-12-10",
+      "summary": "Google is rolling out Nano Banana 3 to some Gemini users.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "image"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Ideogram 4.6 Dev, a locally executable image generation AI, has been released, boasting advanced image editing capabilities and test results that surpass Nano Banana 3. - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5DcmswZ3dmMWFtakZNTWpQb0ZTdlhVODA2Rk9LMEl3SlpOM0lfeFE3ak1nWmpQWHNUeGdqSmMzcXkyVmdVYVlvWTNmdTZiX05Gd045N2hic21jNE5yc0lWeVRpelk3SW83S3hz?oc=5",
+          "source": "GIGAZINE",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Google Releases Nano Banana 3 With Image Layers, Transparent Backgrounds and 8K Upscaling - gHacks",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMmFwYUY2bEVPOFJkTHpJaG13d0E0OE5PR0xZZ0Q5VjJVS3VPcUE3RkJJeHF5djhNMnJ6aHpZWkRDNUpMbTJZaTJXRmNSQWZuTDBjX2hKOUZCSWY5MmJtOEhnSldKMzI4TS1jeEVMdXBIdGF5Vm9LbFN4a3Rkb0xXSG5PdTkxbGMta1pqcUhFM2w2LURvYWtrTUVBbnZDTFZCYW0weTBFRWlDc0NBV05zWFloVndCR2pWd25ISHM1eHo?oc=5",
+          "source": "gHacks",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Nano Banana 3 Is Rolling Out in Gemini, and It Can Edit One Object at a Time - SammyGuru",
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sclR0ZG9xVzJtZVdkSnJQeUtVZ19yekNxZ2lkZ25HTjRUcGtablYwZnlqRlFmSTJ6RElPNzEteDRRZk9Ua1FoREFpR2tEX0VLcWxiTG9odk84TGJDeW9vdQ?oc=5",
+          "source": "SammyGuru",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google unveils Nano Banana 3 image model with layer support and 8K upscaling - Adgully",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXExNGNWZFlwT1JEVC12TzBZakE0S09OVFR6ZFdhSjZUU1M2VFFCTkE5c184cGdSVERiNjkwNU1Pd196TEllNWU3YktZc05Zd29QNGgwMlNoWTNVZHJVcmlaQ3BaUzZxb29aNDBtTkViVU95bHJyVnpqdFBqYkUtWWNxNFBBcTdLU2JCcFhHSVY0SkhvUzljQWpWYkV4aWRVSTl1cjlPd1gtX1BQNzd0WQ?oc=5",
+          "source": "Adgully",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Launches Nano Banana 3 With New AI Image Editing Tools in Gemini App: What’s New - Mashable India",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZDJpaE0xZElwYVJZM2hoS2xKcDgyUXpnV2c0MGtwRmNZV09GNXNoZ28wM1ZzMDB2WW5QdEs3OXVLd2lHRDNQbVRqVVNTTjVVeDk0YW1tZ053NGxlM255Zkp5WjMwaXVlOTlWeUJNd3ZVeG04ZzJmWGhteVhLVlBjOG1nTE91dmlKanRnMlMzc1pmYXNacDhWRTJ2YWN6TGpVYWNuTUZBdllubDVJcXFoUGlnUGVkaVQ2amJKbGNn?oc=5",
+          "source": "Mashable India",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Nano Banana 3 Launches With Built-In Layers, Transparent PNGs, and 8K - JournalArta",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdDFmRjY1ZHNlbi1GSThTM3QxSHA2NUtBWDNCTTU3dnhfNmR2akx0OTV3MXROYVowUEFZVTdJRDhZQUZobG5rRzNQeXVUWXlzdlRKN09ZamhFZjZRQmJnS0Rn?oc=5",
+          "source": "JournalArta",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Nano Banana 3 starts trending on Google after release: Here’s why - The Financial Express",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDJBYmZMVU1vdTEzMm00akdqN25RWjFSZVQ0alFZeUY3bG8wLUFrb1Fodnd0aHYzc18wN0ZhZ0FDaFBzTGZ0UHRLVWhKaFZ4U2NoN01LNU11YUJIUEdYMmJBNW9BZm51V3ZnX1hVbnlFOUk3MHZVS0hLVkIwMmUtdVUxVTFLYkJEc293T1hJeWt5eC02Njc4X3U4MjhxVDE4ZDNad0VUa01Ebl9tdU9uQlVETGVTOV9INXZaaGZ30gHEAUFVX3lxTFBXR0hUSDVvV25sSl9seFk2bUxZejB0N2xFU3hlRFZweWVQTklUSjFueGlwSnpJblRYZGtMbkJodXVfQ2o0SGg1WkxqYnlZc3ZyR1h1YnUybUpyeEgyT05weFA1RnNfd1dHclk5NUVBSTZWdDRQTGg3SVBCaVhZU2llX1NmRzY3eXB3LU5WQ3RNRDlBN1ZEZmowS1loNGViemt6NUlibWxqWldUTWJsT0EwTjRCdTNwWjM3cUt0MVF4Rl9uTkU?oc=5",
+          "source": "The Financial Express",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers - TechSpot",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2lEQ19iSTY5QVhONGdhRkdER3F2QXVTSERWejU1NGU5TXc5RHVhMnhaWWpMYlljN2wwbkNnQjVxNVA0U2RfMFI1VW13bk04STMzQWRLeHAzUFFBRm9vSVU5YnB0RHNEbkVXUTdxbmNfXzFPWkVFWVpZVmh5SzVzN1FDV0FBcW5tSnFneklJa0V1MTRiOW9tUVN3?oc=5",
+          "source": "TechSpot",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Executives Tease Nano Banana 3, Its Latest Image Model - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnBOTTdXNmpxZnAtS2hhcUJOeUljaVJ2b2FnZE9IejhaaXE0eHhuaEpCS0xJTGI5eW1lRE5scXJVN3dFdXBkQS1LTWJCLWxtWndrQXhtZE52RUxHVUk1UlhjSzlQcHB5SmVxRl8wZU9fazV2c2I2SVl3Vk05blgtOGRKekM1ZW5LY2dERzBqaGc?oc=5",
+          "source": "OfficeChai",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google's Nano Banana 3 model surfaces on Cloud quotas and SKUs pages before any announcement - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YM05KMVVjM09vdkxiWEM0YnhXSkxCdndGOWNXdFJUTkVsYmJ2czBpdW9kUk9aTU1yZU1OYnZHX0Jxd2owcTI2WDctaHlLU1diVFlnYTFDZXJfZF9PNl9pWW5RYzRvaHhYV3RNWGJfb1Y5NUNs?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Nano Banana 3 Leak: What Google's SKU Listing Means - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45b29COGNTSm5jelYwcXYta01ORUdsakZrX2YtdXJKd090NXphaVVPVU9qdVJ5WVBPVzF5ampZeDRVR1JhUmdIanBYYXZLdHpGQWF3VGRUZlFGSDRIMUg2dkRLeTBacjlJY1Uw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google may release Nano (Neon) Banana 3 AI image model today - Windows Report",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWxfVVB4cllBZ1NtS2ZzNWtaSDJCWll2TW1nNW1OQjRUeHdERHg3eWVjdlR3M1dhUEozbDlvd1d0ZlE3OWxBNk5fb2NPTXd4OS1zUllRdHpIZHJnYUFKOHdWYmVrOElBTnliNmFDaXlXUnRCSE55MHNkRDd3b1NzRjVlZ25xdmtxUnlyZnZn?oc=5",
+          "source": "Windows Report",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "flux-3-1",
+      "name": "FLUX 3.1",
+      "company": "Black Forest Labs",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-10",
+      "last_seen": "2026-12-10",
+      "summary": "Black Forest Labs Releases FLUX 3.1 Video, Generating 20-Second AI Videos at a 50% Discount",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Black Forest Labs Releases FLUX 3.1 Video, Generating 20-Second AI Videos at a 50% Discount - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNLUdGNnhUaEdpM2FsTG03OU8yR05HVEIwamt0VHNtMVgzLWIxaG1fQVpFRFUyaFhRQThnU09wcVpxT2l2LXV2bk10YWdnZFk3QXY4ZEFJUGR3cGZKN01WSUNaOE1kNEFJc2Zya0ZfY0dSaWdBRDJGdHptV0xGbzlPN19iVmc5QQ?oc=5",
+          "source": "Wisevoter",
+          "date": "2026-12-10"
         }
       ]
     },
@@ -234,99 +358,6 @@
       ]
     },
     {
-      "id": "nano-banana-3",
-      "name": "Nano Banana 3",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
-      "summary": "Google is rolling out Nano Banana 3 to some Gemini users.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "image"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Nano Banana 3 Is Rolling Out in Gemini, and It Can Edit One Object at a Time - SammyGuru",
-          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1sclR0ZG9xVzJtZVdkSnJQeUtVZ19yekNxZ2lkZ25HTjRUcGtablYwZnlqRlFmSTJ6RElPNzEteDRRZk9Ua1FoREFpR2tEX0VLcWxiTG9odk84TGJDeW9vdQ?oc=5",
-          "source": "SammyGuru",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google unveils Nano Banana 3 image model with layer support and 8K upscaling - Adgully",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaXExNGNWZFlwT1JEVC12TzBZakE0S09OVFR6ZFdhSjZUU1M2VFFCTkE5c184cGdSVERiNjkwNU1Pd196TEllNWU3YktZc05Zd29QNGgwMlNoWTNVZHJVcmlaQ3BaUzZxb29aNDBtTkViVU95bHJyVnpqdFBqYkUtWWNxNFBBcTdLU2JCcFhHSVY0SkhvUzljQWpWYkV4aWRVSTl1cjlPd1gtX1BQNzd0WQ?oc=5",
-          "source": "Adgully",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Launches Nano Banana 3 With New AI Image Editing Tools in Gemini App: What’s New - Mashable India",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQZDJpaE0xZElwYVJZM2hoS2xKcDgyUXpnV2c0MGtwRmNZV09GNXNoZ28wM1ZzMDB2WW5QdEs3OXVLd2lHRDNQbVRqVVNTTjVVeDk0YW1tZ053NGxlM255Zkp5WjMwaXVlOTlWeUJNd3ZVeG04ZzJmWGhteVhLVlBjOG1nTE91dmlKanRnMlMzc1pmYXNacDhWRTJ2YWN6TGpVYWNuTUZBdllubDVJcXFoUGlnUGVkaVQ2amJKbGNn?oc=5",
-          "source": "Mashable India",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Nano Banana 3 Launches With Built-In Layers, Transparent PNGs, and 8K - JournalArta",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9rdDFmRjY1ZHNlbi1GSThTM3QxSHA2NUtBWDNCTTU3dnhfNmR2akx0OTV3MXROYVowUEFZVTdJRDhZQUZobG5rRzNQeXVUWXlzdlRKN09ZamhFZjZRQmJnS0Rn?oc=5",
-          "source": "JournalArta",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Nano Banana 3 starts trending on Google after release: Here’s why - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSDJBYmZMVU1vdTEzMm00akdqN25RWjFSZVQ0alFZeUY3bG8wLUFrb1Fodnd0aHYzc18wN0ZhZ0FDaFBzTGZ0UHRLVWhKaFZ4U2NoN01LNU11YUJIUEdYMmJBNW9BZm51V3ZnX1hVbnlFOUk3MHZVS0hLVkIwMmUtdVUxVTFLYkJEc293T1hJeWt5eC02Njc4X3U4MjhxVDE4ZDNad0VUa01Ebl9tdU9uQlVETGVTOV9INXZaaGZ30gHEAUFVX3lxTFBXR0hUSDVvV25sSl9seFk2bUxZejB0N2xFU3hlRFZweWVQTklUSjFueGlwSnpJblRYZGtMbkJodXVfQ2o0SGg1WkxqYnlZc3ZyR1h1YnUybUpyeEgyT05weFA1RnNfd1dHclk5NUVBSTZWdDRQTGg3SVBCaVhZU2llX1NmRzY3eXB3LU5WQ3RNRDlBN1ZEZmowS1loNGViemt6NUlibWxqWldUTWJsT0EwTjRCdTNwWjM3cUt0MVF4Rl9uTkU?oc=5",
-          "source": "The Financial Express",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google launches Nano Banana 3 with layers, transparent PNG output and SVG support for developers - TechSpot",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNS2lEQ19iSTY5QVhONGdhRkdER3F2QXVTSERWejU1NGU5TXc5RHVhMnhaWWpMYlljN2wwbkNnQjVxNVA0U2RfMFI1VW13bk04STMzQWRLeHAzUFFBRm9vSVU5YnB0RHNEbkVXUTdxbmNfXzFPWkVFWVpZVmh5SzVzN1FDV0FBcW5tSnFneklJa0V1MTRiOW9tUVN3?oc=5",
-          "source": "TechSpot",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Executives Tease Nano Banana 3, Its Latest Image Model - OfficeChai",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdnBOTTdXNmpxZnAtS2hhcUJOeUljaVJ2b2FnZE9IejhaaXE0eHhuaEpCS0xJTGI5eW1lRE5scXJVN3dFdXBkQS1LTWJCLWxtWndrQXhtZE52RUxHVUk1UlhjSzlQcHB5SmVxRl8wZU9fazV2c2I2SVl3Vk05blgtOGRKekM1ZW5LY2dERzBqaGc?oc=5",
-          "source": "OfficeChai",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google's Nano Banana 3 model surfaces on Cloud quotas and SKUs pages before any announcement - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YM05KMVVjM09vdkxiWEM0YnhXSkxCdndGOWNXdFJUTkVsYmJ2czBpdW9kUk9aTU1yZU1OYnZHX0Jxd2owcTI2WDctaHlLU1diVFlnYTFDZXJfZF9PNl9pWW5RYzRvaHhYV3RNWGJfb1Y5NUNs?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Nano Banana 3 Leak: What Google's SKU Listing Means - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE45b29COGNTSm5jelYwcXYta01ORUdsakZrX2YtdXJKd090NXphaVVPVU9qdVJ5WVBPVzF5ampZeDRVR1JhUmdIanBYYXZLdHpGQWF3VGRUZlFGSDRIMUg2dkRLeTBacjlJY1Uw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google may release Nano (Neon) Banana 3 AI image model today - Windows Report",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxORWxfVVB4cllBZ1NtS2ZzNWtaSDJCWll2TW1nNW1OQjRUeHdERHg3eWVjdlR3M1dhUEozbDlvd1d0ZlE3OWxBNk5fb2NPTXd4OS1zUllRdHpIZHJnYUFKOHdWYmVrOElBTnliNmFDaXlXUnRCSE55MHNkRDd3b1NzRjVlZ25xdmtxUnlyZnZn?oc=5",
-          "source": "Windows Report",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google begins rolling out Nano Banana 3 to some Gemini users - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBVLXRwMEp5WkVVYlhSbU1IeFRLcVVuNTA3bG1FdTFNWlFsS1drT0ZEWWU2MUV6ajM1NldnVmFyMjlFbFBrS0tYZWpZWGNKd2I3VmxtLWp0azZPYVJUYUVPMFhMMmJSNDVQU1BXby11NFE?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-          "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-          "source": "Google AI Blog",
-          "date": "2026-12-08"
-        }
-      ]
-    },
-    {
       "id": "nano-banana-2",
       "name": "Nano Banana 2",
       "company": "Google",
@@ -347,6 +378,31 @@
           "title": "Google Launches Nano Banana 2 With Layer-Based Photo Editing - ETV Bharat",
           "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOZ2VOWlR0U1F2TkNEckFoYmhFb3Y2T1FDcURhT2tNVk1HeV8xUGY3bjMweWZpVlNvMG5GRmpTSWVPYzZnckEwd09MQXk3aktIYnBTUU1TSl94MHdWVHdzSnpicTVYbG12WDVkWWdWandRNkUxdVljUWhaS3pmMG82VjRaZ3huZEk4cHhlNUJZcUk4ZngxaS1zVG1qT0lWaUtlWE9FZ1UyMUJJcHZCaVVNSjJMMVVSOVBNVjhmVjJaQVJqWFdsTGNEd3RqdF9pd2NvYTNhMlBOdWNXVUtYeW5TbnZYUlVCQUVadTEwOGtVSXpkTFI2bVN1VGJyQ2p3SzRGTF9uWmwyOHhTOUdlQ21hZdIBlgJBVV95cUxNRlFiWmlSaHRPVU1ITmpQUVEwNTB3Z2huZS1oSERpd2d5eVZqWWF6Z0U1aEV3enI1a2ZyNUIxNEF0aERfMmN2ajREMVU0MEtkNjBhRVdMbXBNZmVwMkFHaTZUUmF6Zmw0OEw4Y3ZVSGZrWmttWjF2QzBHWnBUa3ZRVWpNYU5xWTB4VDIwalg2N2JhTW9vS0V2aHBzTTMzZkQybTBNLXpFbDhtZ0xhczJZcGdHcWdobGhQNHZ4TXphMUY3ZENmWFk0VUtGUXkxNUFSWnF5cEY0Q1RRcS1RMTdHbGhBTGl4SVhSRWxVaVRNWmRUaVZuMS01NC1vRUdtcVhJZjF5VWVkVGVUcE91bTVTbDduZjd0UQ?oc=5",
           "source": "ETV Bharat",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-1",
+      "name": "GPT-6.1",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-09",
+      "last_seen": "2026-12-09",
+      "summary": "OpenAI Launches GPT-6.1 Terra for Everyday Computer Tasks",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "OpenAI Launches GPT-6.1 Terra for Everyday Computer Tasks - TechJuice",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQVmV3N1k1dWpQeTZnc3dVWDJvcDd1MjV2RWhUaWRndlZ2a2tkajFhLU5JbXV5cnhBRmEzalp3UlJPcVNZbUNBVjJ6bERVNGlGMXVzdDBCblhxV0lOMmNMWmJGRnhQdWN5V0t5V0x4MFFZVTFrZnE3T0RJMWx2VFQzVw?oc=5",
+          "source": "TechJuice",
           "date": "2026-12-09"
         }
       ]
