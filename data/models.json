@@ -1,6 +1,43 @@
 {
-  "updated": "2026-12-09T11:37:04.064Z",
+  "updated": "2026-12-10T03:15:13.711Z",
   "models": [
+    {
+      "id": "gpt-6-3",
+      "name": "GPT-6.3",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-10",
+      "summary": "GPT-6.3 release watch: What Amp’s model strings show",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6.3 Raptor Unleashed: OpenAI Reveals Next-Gen Internal AI Model with Stunning Benchmark Results for the First Time - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vb0xiaVhzdUo2S2JpWEVTX0o3cUEzXzZtbU9JWU9TM19QRHU5bWY2WWlFSWREbTh4TldlMjBPVlRSRWItSHUtRE1mUjlnaGQ0eVNJ?oc=5",
+          "source": "36Kr",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "GPT-6.3 release watch: What Amp’s model strings show - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-07"
+        }
+      ]
+    },
     {
       "id": "qwen4",
       "name": "Qwen4",
@@ -135,6 +172,18 @@
           "date": "2026-12-09"
         },
         {
+          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Z9IBkgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Zw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQk41VWlMb1JManlDSktPNlAwU0kwQU5FTUpTdTM1bndYQVl3ZVd1T21GLTBXdDdBNG1XaHdaUTlOWmFMNFdiMDRYVnlWbU12bXFZY0p3U0htZHhKc2NINVFUaVFwVDJIaEdDb3c5a21TWllTY2ZnQXJ1bzFhckE2djVmNVhVcWNHeVVuc1kyeTZtcUlXWk5TWDJR0gGaAUFVX3lxTE5CTjVVaUxvUkxqeUNKS082UDBTSTBBTkVNSlN1MzVud1hBWXdlV3VPbUYtMFd0N0E0bVdod1pROU5aYUw0V2IwNFhWeVZtTXZtcVljSndTSG1keEpzY0g1UVRpUXBUMkhoR0NvdzlrbVNaWVNjZmdBcnVvMWFyQTZ2NWY1WFVxY0d5VW5zWTJ5Nm1xSVdaTlNYMlE?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-09"
+        },
+        {
           "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - Legora",
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
           "source": "Legora",
@@ -180,18 +229,6 @@
           "title": "Will Google Turn The Tables In AI Race? Wall Street Reacts To Gemini 4. - Investor's Business Daily",
           "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNU1EwOTNINTF0ZG02WmFKZlJPN2J6N3RucjFiMFJkc0Z5V0wwMzVTaHFYek1WYU9nRWFqUG9YQjZBRV9jVzB4WXRMTFZwRmJjc01UZmw1MEhFelFQLS1YNzA0WHBXME8tYnBZQTNGZ1VsYkxxaDdJMWlVcmpBTjlYMmU3cGE5LWFPeDlFRjY1TWNkUlBZdFE0dlkxR2M3ZUxNcHg2dkxmNi1sVGtkbHVaMF9kNA?oc=5",
           "source": "Investor's Business Daily",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Gemini 4 Is Here: When You May Be Able to Use Google’s New AI Model - CNET",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPTGlLZk9HaWFCSG5aQ0daaEpscW9hLTFrYjlBTktRb3VXNV8wNzhRSXg0aWJnUGw2QVAwRHNzQTRGNGluTzBFOEd4OEJQb1pjYTBrWUhBcFk3SHVpMkZORlFUcTAya1dMRXdvcU15ZERZVzFyeFJBQXhYRHB0NGdCdjl2TVctZHlDczJXTGRHMzI?oc=5",
-          "source": "CNET",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Google makes Gemini 4 AI model available to a trusted few - InfoWorld",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQRXFDZ2QtYWxZTXNjdldyTHlFejNiaGNfNWVVX3M4OGU0RHZISGRVUWpJdnhzR2YwaURIZHVfY3NHMXp4cjhsdzR6eGprcmE2MVg5dU9oTmlYSHo4clJSZTQyWXZrVHpYRTd4RzhBSDdMMkV1YnpNMFlzbUZvbXFmV0o5SUNxWHpCLXBlbGY4ZEFYZVRNRkJwaHp5RURpTlR2eVUyQXFkYw?oc=5",
-          "source": "InfoWorld",
           "date": "2026-10-01"
         }
       ]
@@ -1948,37 +1985,6 @@
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQa19SSWxxTWFpdFNBVUFEQjRDUGpJUkh4TDhXMTF2NW5PakFZV2FTUUY0RVRBS0FwNjJTQnZMTUh3MkVrS29NUnhUZTAyWGJnVmFOLXJBcEt5R2Y4WFVvaDdTa05YWmxkRUJTWi05UVplZ1g1LTBpYVlGVVhpbm5SUWlwbTJPZUJnM1lwd0RfaE94R01ybXhiN2gzUnpuWmNrRUNSSmFpRFU2V3cwc0xqTzBYNlJleHM4VkUw?oc=5",
           "source": "HackerNoon",
           "date": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6-3",
-      "name": "GPT-6.3",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-08",
-      "summary": "GPT-6.3 release watch: What Amp’s model strings show",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "GPT-6.3 release watch: What Amp’s model strings show - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-07"
         }
       ]
     },
@@ -10022,33 +10028,6 @@
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
           "source": "Hacker News",
           "date": "2026-09-15"
-        }
-      ]
-    },
-    {
-      "id": "multimatte",
-      "name": "MultiMatte",
-      "company": "MultiMatte",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-10",
-      "last_seen": "2026-09-10",
-      "summary": "A promptable image background removal model shown on Hacker News.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "image"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Show HN: MultiMatte, a Promptable Image Background Removal Model",
-          "url": "https://usefeyn.com/blog/multimatte/",
-          "source": "Hacker News",
-          "date": "2026-09-10"
         }
       ]
     }
