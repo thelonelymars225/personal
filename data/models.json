@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T22:58:40.862Z",
+  "updated": "2026-12-11T15:18:49.065Z",
   "models": [
     {
       "id": "gpt-6-3",
@@ -8,7 +8,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-11",
       "summary": "GPT-6.3 release watch: What Amp’s model strings show",
       "specs": {
         "params": null,
@@ -18,6 +18,12 @@
       },
       "by": "claude",
       "sources": [
+        {
+          "title": "GPT-6.3 Release Date: What the Friday Claim Rests On - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MGVTZTNiR1Ntb1pXYWtqZ3Mwb3JmNllKLW93aXFfYmNJdlY5UUw3UnNKUlZPTlI5d1VSUVNiay16LVlCd205N3Y3bDlQTU9QUHZNUm5wOHFaWVZ5dDBQUWFKazhrcDE2ZXVGV01R?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-11"
+        },
         {
           "title": "GPT-6.3 Raptor Unleashed: OpenAI Reveals Next-Gen Internal AI Model with Stunning Benchmark Results for the First Time - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vb0xiaVhzdUo2S2JpWEVTX0o3cUEzXzZtbU9JWU9TM19QRHU5bWY2WWlFSWREbTh4TldlMjBPVlRSRWItSHUtRE1mUjlnaGQ0eVNJ?oc=5",
@@ -41,6 +47,31 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
           "source": "BigGo Finance",
           "date": "2026-12-07"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4",
+      "name": "DeepSeek V4",
+      "company": "DeepSeek",
+      "status": "rumored",
+      "confidence": "low",
+      "first_seen": "2026-12-11",
+      "last_seen": "2026-12-11",
+      "summary": "INTELLECT-4 Leak: Agent Loop, Depth Dial, DeepSeek V4",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "INTELLECT-4 Leak: Agent Loop, Depth Dial, DeepSeek V4 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZVloYlYzN2tIOHNndFZCQ25RZFNKbVc1djBmVDFvZ3g0SWtncDFxcnIxeDkxVHRJYmtZcms4SDZEbmJ1Z2FKMU1YVENiYTZYc2tnS2F5SzZGbzJmY3ZabDhNdExTUFhfaGYxd1NR?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-11"
         }
       ]
     },
