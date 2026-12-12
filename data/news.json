@@ -1,15 +1,910 @@
 {
-  "updated": "2026-12-11T15:18:49.065Z",
+  "updated": "2026-12-12T09:42:41.806Z",
   "items": [
     {
-      "title": "GPT-6.3 Astra Is Tipped To Land Today With A New ‘Persistent’ Mode That Keeps Codex Agents Working Until The Job Is Done, As OpenAI Turns To China For Its Consumer Device - Wccftech",
+      "title": "OpenAI launches GPT-6.3 Astra with video understanding and improved coding capabilities - India Today",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTNoZUZmLTVpQno1UnpEVWlPYlJhQk1PVkQtc1pHanBRUVF0NV8wdW14MUR6OTZZZjhsRjFlUFIycTFpZ3BXaGdMVTE1NG0yTWhhY3lQYWgyVTNvRmYwdWRCRjRGdmk1TUJJd2RUNmt6bWN1NlFMemI5SktwVHpHNzB5bzd5R0NIdEprZ3VhUW1GbGhNVmprdGFSWEp6cnRVazVVQi02SFFTcTQ2Nk1Nak1HdUFtRVhIWVJoamJyR3YtaHlUTk9uMXhfNlNmdktiY1F0SzZVMHo2LTBwS1hOVHBfTUhHMU4x0gHuAUFVX3lxTFBQM1FSVmhBYUI2TmFZR3pPMEwwcGdyN3loZHFuN1M2bENVMkFMWEM5NUlHdkJGT1NOaHlJRFZ2aUl6VXpoS2UtMDNoWXFtazZRSTZTTGtOV2xkQWhhZi1FUjNVLXpIbnlyZVJfN3otVC1fX2tzSTFvbmExRVJ6T3hESkozUU43blBNclV1WTZrdFlWTm05bkdXaHM5SGo1NU91NVFzWW80ZjA4b3U4SkhhUUtBMGI2WS15SnNYUm9IUDcxMGlMVzk5bU1fTDAzczRHX1pGUVZHaEpobWh6VmczcWdjZ201aDhVa2ZneUE?oc=5",
+      "source": "India Today",
+      "date": "2026-12-12T08:39:10.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTNoZUZmLTVpQno1UnpEVWlPYlJhQk1PVkQtc1pHanBRUVF0NV8wdW14MUR6OTZZZjhsRjFlUFIycTFpZ3BXaGdMVTE1NG0yTWhhY3lQYWgyVTNvRmYwdWRCRjRGdmk1TUJJd2RUNm",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with enhanced audio, video processing capabilities - Gulf Today",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU25VTkpXOWw2c0ZZWk45STUzYnhOQTFVYVFROXYyMmN1Vmh2MWZxXy1pQ0ctS3pJWV81RHRnNnljc2h3V2pndE9WaDBDbk9leTZpeFFfS1N3SUVfdDRnTnREblc2aUJxNVY2cHZWRW5WMkV5bGdKdVZTQ0owZ3U5LU5vRFhoNnUtLUstRnkyeGw5OHRHNHBpcU82eks3REJfNlc3YTRlXzhrODdwY29aOEZWZ0JuTEpBbXRN?oc=5",
+      "source": "Gulf Today",
+      "date": "2026-12-12T08:02:43.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxQU25VTkpXOWw2c0ZZWk45STUzYnhOQTFVYVFROXYyMmN1Vmh2MWZxXy1pQ0ctS3pJWV81RHRnNnljc2h3V2pndE9WaDBDbk9leTZpeFFfS1N3SUVfdDRnTnREblc2aUJxNVY2cHZWRW",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "QUICK TAKE | GPT-6.3 Astra: Seven Things to Know About OpenAI’s New AI Model - Open Magazine",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnZBQXNvZDd3b0xoQzQxSUZzd1NuREdlM2NrTXk3M19nSk13YkxoYlBxQzVFbjJCT3hxQmZYcTF4MG4wX2wtOEhwZUktMWMtcGtIbTh3VUxuYVljcDFkdVNrMUYycEJqMTM1b2JWQkktbDlGbjFkX1FFZjRqWUxYTkhLdldueF9Sek14OFRrR0twelBqMWRIMGU5c0hFTWg5VXdxRDVUOE5heEwtZUNZ?oc=5",
+      "source": "Open Magazine",
+      "date": "2026-12-12T07:52:49.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirwFBVV95cUxNYnZBQXNvZDd3b0xoQzQxSUZzd1NuREdlM2NrTXk3M19nSk13YkxoYlBxQzVFbjJCT3hxQmZYcTF4MG4wX2wtOEhwZUktMWMtcGtIbTh3VUxuYVljcDFkdVNrMUYycEJqMTM1b2JWQk",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra: What’s New in OpenAI’s AI? | Jeevan Utsah News - jeevanutsahnews.in",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5FTDRtNVBWNU1DSklFRVpEbmRuNDVMTzFLWV9LbGpnZkZhc1BKc3dud2VvR2dielF6VDdycVVJaFVEN1E0MzBrNzYxNjcxdjdOQVN6V2xhaVZObml0dW4wQWpCQkxaNHBGR3k3VUxUbGZoN3lpYnhPYQ?oc=5",
+      "source": "jeevanutsahnews.in",
+      "date": "2026-12-12T07:30:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5FTDRtNVBWNU1DSklFRVpEbmRuNDVMTzFLWV9LbGpnZkZhc1BKc3dud2VvR2dielF6VDdycVVJaFVEN1E0MzBrNzYxNjcxdjdOQVN6V2xhaVZObml0dW4wQWpCQkxaNHBGR3k3VUxUbG",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Releases GPT-6.3 Astra: Per-Task Cost Cut to One-Eleventh of Claude, Usage Allowance Tripled - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5BMXM0VEVEMjlNaE1Ya1Ntd3RfOGY0SUtOdDZocmlfYlhua1k2ZzhnQV9hV1hwSmZjSGJzaEI1dk1fR2kyVVR6ODdqRW1rLXRkNHBWYVk0bGRnUmVvRFc0WG82blNXc2Fpd0hUeUJsYk5lckpRbWc?oc=5",
+      "source": "BigGo Finance",
+      "date": "2026-12-12T07:25:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5BMXM0VEVEMjlNaE1Ya1Ntd3RfOGY0SUtOdDZocmlfYlhua1k2ZzhnQV9hV1hwSmZjSGJzaEI1dk1fR2kyVVR6ODdqRW1rLXRkNHBWYVk0bGRnUmVvRFc0WG82blNXc2Fpd0hUeUJsYk",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI releases GPT-6.3 Astra: Model directly hears sound, sees movement and works on tasks for over 24 hours - UkrMedia News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9IeDgwV282Q3NtMUFqemUtX3JYVnZaTUk4SjR2NzJkbU9TeUxsdVlWX2tHZmZBaHBzcmI0RE9MbzN6ZGplaEYzZF9tRGdPWlcxNzgyZVBycUs2Umk2em9RSERQRHhRRHRlN3NjOFRVQnpLcGg1UUtTVWRn?oc=5",
+      "source": "UkrMedia News",
+      "date": "2026-12-12T07:09:52.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9IeDgwV282Q3NtMUFqemUtX3JYVnZaTUk4SjR2NzJkbU9TeUxsdVlWX2tHZmZBaHBzcmI0RE9MbzN6ZGplaEYzZF9tRGdPWlcxNzgyZVBycUs2Umk2em9RSERQRHhRRHRlN3NjOFRVQn",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI releases GPT-6.3 Astra after users criticize previous AI model - NewsBytes",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONWNQUy1acXpmc1BEQnJPeExMMmw2b1A3QTRXelRVb19wd3V5bnNGdlhyS3B1SWFyYzlkZWRvRl9kaC1uXzg0dTlYUEM3Z3VjNk5LOFJFZjVnOTV6U3pCS0duOUNtTUNsLU83ak5FVHJJZjdKNTJBNDVHMlFsaHFocHF0S0FWZUlsLUhTSE02VEQ4M2ttMGRHRnlFZ3RIaHAzWVFtYUhBTXQ?oc=5",
+      "source": "NewsBytes",
+      "date": "2026-12-12T06:42:10.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxONWNQUy1acXpmc1BEQnJPeExMMmw2b1A3QTRXelRVb19wd3V5bnNGdlhyS3B1SWFyYzlkZWRvRl9kaC1uXzg0dTlYUEM3Z3VjNk5LOFJFZjVnOTV6U3pCS0duOUNtTUNsLU83ak5FVH",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with improved AI capabilities - The Hans India",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmJFaHc2Tl90VGM4NnJrMlpoRUl0M0hmcU5uNGsxRkExRHBodHlwYkY0aDRHUHE3OWVlOVg1Qk1iUUVqalRHbnVtelA0WjlqdnF0ZTBiOEJRelpQWlhLNTJ1YmFPOHR3eUVRVUhrbWpjY3k0SkFTdE10T1paMXp2QlNZQWdxU2JrNTBaVnFSSFAyT1NBZG83NVdtYjRSSC00N2xIRzJSSlBjMjTSAasBQVVfeXFMT1piRWh3Nk5fdFRjODZyazJaaEVJdDNIZnFObjRrMUZBMURwaHR5cGJGNGg0R1BxNzllZTlYNUJNYlFFampUR251bXpQNFo5anZxdGUwYjhCUXpaUFpYSzUydWJhTzh0d3lFUVVIa21qY2N5NEpBU3RNdE9aWjF6dkJTWUFncVNiazUwWlZxUkhQMk9TQWRvNzVXbWI0UkgtNDdsSEcyUkpQYzI0?oc=5",
+      "source": "The Hans India",
+      "date": "2026-12-12T06:40:48.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmJFaHc2Tl90VGM4NnJrMlpoRUl0M0hmcU5uNGsxRkExRHBodHlwYkY0aDRHUHE3OWVlOVg1Qk1iUUVqalRHbnVtelA0WjlqdnF0ZTBiOEJRelpQWlhLNTJ1YmFPOHR3eUVRVUhrbW",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra that can work autonomously for more than a day - Khaleej Times",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlQ2Ym01Q3htQ2JtVExiSk1vRGNFUWllV0pFa29rY2t2TzVSdW5UMXRKR1dNZVYwUHlVQks2OFFNbmZZN01LM2hWTUdHMmhzVVRqR3plMk1iYjJ2ckpyaFZXd1hiV25pQmNySGxYVWNBbTFXZ0NWaU8zRzRHVFZkOVRsQjdYM2RsYU1obG9SdzV5U1ZWYjZ4Wm1xd9IBmwFBVV95cUxPdlQ2Ym01Q3htQ2JtVExiSk1vRGNFUWllV0pFa29rY2t2TzVSdW5UMXRKR1dNZVYwUHlVQks2OFFNbmZZN01LM2hWTUdHMmhzVVRqR3plMk1iYjJ2ckpyaFZXd1hiV25pQmNySGxYVWNBbTFXZ0NWaU8zRzRHVFZkOVRsQjdYM2RsYU1obG9SdzV5U1ZWYjZ4Wm1xdw?oc=5",
+      "source": "Khaleej Times",
+      "date": "2026-12-12T06:28:03.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxPdlQ2Ym01Q3htQ2JtVExiSk1vRGNFUWllV0pFa29rY2t2TzVSdW5UMXRKR1dNZVYwUHlVQks2OFFNbmZZN01LM2hWTUdHMmhzVVRqR3plMk1iYjJ2ckpyaFZXd1hiV25pQmNySGxYVW",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra with improved coding and video capabilities - Daijiworld",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYXNjMEpvZUJIVVZXSnl6bXRaOU9yX3VCanZZNUpmMF92RDY5UWlnXzNaSWR0VE5IZXY4bmNLZUtkQnRFcU1LaVVFdldlS0oxZkl1TGNmcEkyRzBMeFZQbC1Ib091WGdmZGc?oc=5",
+      "source": "Daijiworld",
+      "date": "2026-12-12T06:10:53.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYXNjMEpvZUJIVVZXSnl6bXRaOU9yX3VCanZZNUpmMF92RDY5UWlnXzNaSWR0VE5IZXY4bmNLZUtkQnRFcU1LaVVFdldlS0oxZkl1TGNmcEkyRzBMeFZQbC1Ib091WGdmZGc?oc=5\" ",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with autonomous mode amid encryption security concerns - Daily Times",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQW42dmdVc01iMDhneFpNNEY4Y0s2My1NMjFMbFF1MGFWenBsTm5FazFTNER2WUtMUm1Ra2tfOVNQN2NlaGIxZ2UtMjVnNFRmR2VuaEJIcFF5ekRXYk13cEY4OE9IRVdDamo3MktRUVdCZmQ5MGpsUVh1TjFaNE9zUG1mdEtRYVZvZElGaFJzQldtd0xqT0hCTGNKTjdiM1VXNjM2VDRQal9kVHZ0OUJVVHo1SzY3Ui1iSXE4?oc=5",
+      "source": "Daily Times",
+      "date": "2026-12-12T06:10:47.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQW42dmdVc01iMDhneFpNNEY4Y0s2My1NMjFMbFF1MGFWenBsTm5FazFTNER2WUtMUm1Ra2tfOVNQN2NlaGIxZ2UtMjVnNFRmR2VuaEJIcFF5ekRXYk13cEY4OE9IRVdDamo3MktRUV",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra, claims superior performance at ‘one-tenth’ of rival's cost - ANI News",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWlLY19EdnB6aXpVem1YMDBSNEJTWkhIcEsySnhUaW9mT1M3d0phUWcxMU9kamZhTEhuRURUMnRkRWZVbkZZQVlnajhBaUx5S2IzdFNkOHRqSnlQMkxqQzhUcTF3M0s4RlQzMzE2Zi1nb0xTdElTSHBKQUcwb29GbWxobkZDU1UycTRhLWtxWUZmTi1WODM4ZjB1eVk5YTFWam9ScXAxUHhEWmJxS1RfU1lROWVHS3J6VG01dUlMRlJ4bmJuSnZQc3BMdTJtMXhuc0xIUllPbk5YUXpx?oc=5",
+      "source": "ANI News",
+      "date": "2026-12-12T05:59:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWlLY19EdnB6aXpVem1YMDBSNEJTWkhIcEsySnhUaW9mT1M3d0phUWcxMU9kamZhTEhuRURUMnRkRWZVbkZZQVlnajhBaUx5S2IzdFNkOHRqSnlQMkxqQzhUcTF3M0s4RlQzMzE2Zi",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra: AI That Understands Videos, Animate And Work On Tasks - Times Now",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQmE1aWlmWm5OOG9samozNXNfTTc5dzA5bVdEZUZ1TkNEd3R4d1lGNXRDZ2hLYVM4cmZoSHZiUWhUclZoSTFMWmZOMm5GRkVlQS1jOXpFOXM0LXRSVlRBTlotVWZwaGViSmRwUHpQZlU1UmwzMjBqU1BqenZQSG53OEdYb1YtSjNROXpLSEVYRDR6bWlkZ2JTQ01hNU4xNXdZdlJwckc5NU0zV3BMcEhYSmNETGhUT3VLeDRVSldLNGw5VGE0N0lPX003RzlFTERkNXpONEdNZWFYMWpGY3QySzBR0gHnAUFVX3lxTFBhOEx1VjdpZW5JQlFrTnFlOFRvNkN4OTgxSnZQeU1NOGJ5TXNzeFBfOEZ2OEZzUEgtX3NrSklDV2N5bjlmeGhWaGdRV0N4RE5pTnVYWjd5QkNzdW1YeUhGVjJxX3NDZXIxSVJRVmE3MG11a01PMFZPWFFhc2VnSGt5ZUVNbmlVdDJSeDRJQ2JOQzVNNzJkTVJfYWF1TlYwSV9xTHdIV0VhcUZMQ2xMamZ0dFVDNC1SZTk1cGMyc0tRZDZ5YUgwRnpuZVV3THhYTDdzS2hwbzlOYXdYaDBIa3lZMU1ITHdHTQ?oc=5",
+      "source": "Times Now",
+      "date": "2026-12-12T05:02:48.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQmE1aWlmWm5OOG9samozNXNfTTc5dzA5bVdEZUZ1TkNEd3R4d1lGNXRDZ2hLYVM4cmZoSHZiUWhUclZoSTFMWmZOMm5GRkVlQS1jOXpFOXM0LXRSVlRBTlotVWZwaGViSmRwUHpQZl",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "An AI that codes uninterrupted for over a day: Inside OpenAI’s new GPT-6.3 Astra - Mathrubhumi English",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFpDSlFEMjQwVFB1bUdtMUJJTUJyNkk4Sk0xendaVGZkN296UXpuWm9UTkFHdFFPd19wYXdyRmNzeUd2UjJzUFBZZmFob1BCUlNGTjB6TWJ6bURISjc2bzQ5U0Y3VHhKdk1kSWZBaGpNNmZQWVA2VDFJS0NBenlKdVdTcXh0RWk4NnpxTklHVWxMQmVzRzRtVkpZbWR3eGtYelY4eG5wckkzdXQzM3AwOV9NT3ZOZnFpZW9pRlVlaWZXN3BGOUVfbnVR0gHKAUFVX3lxTFB0WkNKUUQyNDBUUHVtR20xQklNQnI2SThKTTF6d1pUZmQ3b3pRem5ab1ROQUd0UU93X3Bhd3JGY3N5R3ZSMnNQUFlmYWhvUEJSU0ZOMHpNYnptREhKNzZvNDlTRjdUeEp2TWRJZkFoak02ZlBZUDZUMUlLQ0F6eUp1V1NxeHRFaTg2enFOSUdVbExCZXNHNG1WSlltZHd4a1h6Vjh4bnBySTN1dDMzcDA5X01Pdk5mcWllb2lGVWVpZlc3cEY5RV9udVE?oc=5",
+      "source": "Mathrubhumi English",
+      "date": "2026-12-12T04:45:41.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxQdFpDSlFEMjQwVFB1bUdtMUJJTUJyNkk4Sk0xendaVGZkN296UXpuWm9UTkFHdFFPd19wYXdyRmNzeUd2UjJzUFBZZmFob1BCUlNGTjB6TWJ6bURISjc2bzQ5U0Y3VHhKdk1kSWZBaG",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra That Understands Video and Audio Directly - UrduPoint",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeU01NHVCYURZOU15TmxTNDRrV2FKOGNXcDN1SUxpSHU1bXJoNXY0eGVEd2tXMEpNTWktVzV0T3JJQ1E3UGdiV2VNY2lGYUkwaVAwSTlORlNsYzFUaWpaRzRaVHZwNXZDeGNaeDBuTnFjWEo0VWFZZnAwcDhOLWJYREFsMzVCNWJ0bGlJcm1fR0hMREprd0JIYmFmQzNwTkROajlSVEZyT2p4N2JRS1FsWFpYNEJhOEFWcC12S0drR1d0emEwVU5WQkZJQ1RtbkNaTHFJWlJ3Q2h4eEpyX1RoQzVTOFNGQQ?oc=5",
+      "source": "UrduPoint",
+      "date": "2026-12-12T04:25:01.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeU01NHVCYURZOU15TmxTNDRrV2FKOGNXcDN1SUxpSHU1bXJoNXY0eGVEd2tXMEpNTWktVzV0T3JJQ1E3UGdiV2VNY2lGYUkwaVAwSTlORlNsYzFUaWpaRzRaVHZwNXZDeGNaeDBuTn",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra… Enhanced Coding, Design, and Voice Processing - 재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HNDBvQjU1dnlxbk4xTTdEajdQdW1TQm51SjdGQ2VvenVUQ3NVZHdidjhGUHhFRHBqYXlDc3c1VjV3YTRVc0xfLUZKZ015T3JFUHJWcklZMkFRWHZBajBLZjBB?oc=5",
+      "source": "재경일보",
+      "date": "2026-12-12T04:00:10.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HNDBvQjU1dnlxbk4xTTdEajdQdW1TQm51SjdGQ2VvenVUQ3NVZHdidjhGUHhFRHBqYXlDc3c1VjV3YTRVc0xfLUZKZ015T3JFUHJWcklZMkFRWHZBajBLZjBB?oc=5\" target=\"_bl",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra: New AI Model With Native Audio and Video - thedigitalbriefnews.com",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE93YTZDVjV4Mm5qWXlQb1F2UHUyVkJnRVNmenJ0N2lGVkJsNnV1X3pGSUxzUTZtR2Q5WnRLSEMzRVlxOElKSzN0bkk0YzQ1YVJIMW1DcXp3TVBnOXVLUUhLdDVmTlJlOGIwcndDRURaaw?oc=5",
+      "source": "thedigitalbriefnews.com",
+      "date": "2026-12-12T03:53:54.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE93YTZDVjV4Mm5qWXlQb1F2UHUyVkJnRVNmenJ0N2lGVkJsNnV1X3pGSUxzUTZtR2Q5WnRLSEMzRVlxOElKSzN0bkk0YzQ1YVJIMW1DcXp3TVBnOXVLUUhLdDVmTlJlOGIwcndDRURaaw",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI’s GPT-6.3 Astra Adds Audio and Video Analysis - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxORXQ5dEpfbGl4NjE3S3E3cVZmaTdZOWpfWVVkbUdUenBENlZaR0wwSlpXcGd6d2hJMFRnN1hCcTB5eklGdFM4b0tIbjRXMTlkSXNla1B5UlJLN0l2RGo4QkhGNGF3eWNPQTBHdTBma3lIck9pRGpxbUQ4RHh6TkZrZDhoU18tVFZHZzBVUUJmOA?oc=5",
+      "source": "The Defiant",
+      "date": "2026-12-12T03:31:33.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxORXQ5dEpfbGl4NjE3S3E3cVZmaTdZOWpfWVVkbUdUenBENlZaR0wwSlpXcGd6d2hJMFRnN1hCcTB5eklGdFM4b0tIbjRXMTlkSXNla1B5UlJLN0l2RGo4QkhGNGF3eWNPQTBHdTBma3",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "Google to charge 1.25x for Gemini 4 cache writes from January 12 - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVdlREIwdnBtUmZpajYzUmtkSTROR2lHbjc4YktkNVpyclgxM0hEQk1pWXd1dmllZXlNVDZGWWVVdTl5aGdyOXhLVW8tekFhS3lodmVmdFdVbU5ac1BDd2J2RlR3TUozajRkSWZjSW5fYmY4RGdtaE5NOG5yQk91ZzFNdXZyaE53TTJ6MQ?oc=5",
+      "source": "MLQ.ai",
+      "date": "2026-12-12T03:25:19.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOQVdlREIwdnBtUmZpajYzUmtkSTROR2lHbjc4YktkNVpyclgxM0hEQk1pWXd1dmllZXlNVDZGWWVVdTl5aGdyOXhLVW8tekFhS3lodmVmdFdVbU5ac1BDd2J2RlR3TUozajRkSWZjSW",
+      "tags": [],
+      "models": [
+        "gemini-4"
+      ]
+    },
+    {
+      "title": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship - Techloy",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmJMdkFEODlucTk1R2hxNF8wVC1BZ25SUGlNQkh6TnRlbjdTdGNJd2Nyc2c3WkMzZ2w1Q09hSFZXak9BdFFFbVZFUVpyNTBVcE9qMjAzb21WTmtzWHJNOUVNd2FFZ0VSQU1DdGZNUVVKMFNvUXZFYXAtQnFzd1NTeE5naW13MW5oQVpEVVBSUFFVRHUyRHc?oc=5",
+      "source": "Techloy",
+      "date": "2026-12-12T03:02:26.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxORmJMdkFEODlucTk1R2hxNF8wVC1BZ25SUGlNQkh6TnRlbjdTdGNJd2Nyc2c3WkMzZ2w1Q09hSFZXak9BdFFFbVZFUVpyNTBVcE9qMjAzb21WTmtzWHJNOUVNd2FFZ0VSQU1DdGZNUV",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Indian Express",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1djR0UUV0VWxOS012WE5wZ3I2VnF1WVFTUUctOUpNM3M0ajB0V2lIVnppTzNIcWgyOTZGaWo1Yk91eUpGZUZHS1dseXp1dTZ1djNES2M3ZXF0aUJ1ekVTVDR4Q0VIWWhzQ1Y0SEZsbHNzZXo0SHhhY09fbTVqemx2WG_SAecBQVVfeXFMT1RlNDNTdDBOZHNmUG5VZ3pBV1pUZXUySU5zTmFNNU1QbWMwdVBsSldTR2FxVHZfeWx3Qjd6TVUtX1p3cGZ4Y3RhanlYSHVYTmtPbHgxX25Vdm1mal81WVNCWmZsYUYyUmE0cUw4NXY0dFFFdFVsTktNdlhOcGdyNlZxdVlRU1FHLTlKTTNzNGowdFdpSFZ6aU8zSHFoMjk2RmlqNWJPdXlKRmVGR0tXbHl6dXU2dXYzREtjN2VxdGlCdXpFU1Q0eENFSFloc0NWNEhGbGxzc2V6NEh4YWNPX201anpsdlhv?oc=5",
+      "source": "The Indian Express",
+      "date": "2026-12-12T02:55:12.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1dj",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "Is GPT-6.3 Astra better than Claude Fable 5.2? Fable leads by a point; Astra costs far less per task - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2xYb2FEUTFTZG0yQkVkT0ZKYU4xN21jTUJfMjRTOVRrTWwwQWdPVTh0bjVXTWFXczBnYzg3d3NXNDZ0TzU4UTlOUGdaYTFIMWNycGhoUFczQzFQaVl0TzFWNmdzZ3lNZ3JRUXR6UTBoNl9ZQW0zV3VJMEZIa2Fhb3puV2FDT1BXWkNNQzJnQUVOLXR4R2tlU21VbTVFZ1U3YURsVjJDenh6VEl0?oc=5",
+      "source": "Nacionale",
+      "date": "2026-12-12T02:42:04.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ2xYb2FEUTFTZG0yQkVkT0ZKYU4xN21jTUJfMjRTOVRrTWwwQWdPVTh0bjVXTWFXczBnYzg3d3NXNDZ0TzU4UTlOUGdaYTFIMWNycGhoUFczQzFQaVl0TzFWNmdzZ3lNZ3JRUXR6UT",
+      "tags": [],
+      "models": [
+        "gpt-6-3",
+        "claude-fable-5-2"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra, ChatGPT's new flagship AI model - Laodong.vn",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtkSkxuUEZOdmQtTUphakJxMjQtc3d1SXRKeWtHMEREODg0TWNOUFl2NklWTDRIejdDblRrZGdSTFpnYllMTzRKQ2swV3hndXlDYjBFdEZLb3NhY0JqeVBwNmh1UzRNNWpuTHotdmdjemowcHA0eV9VbURPUWFKdXFXLV8xMTFRWUlHZ2xxaGVPb0J1Q2J3NlN1ZVRsbVFWSnNWUHBEYXhadEE?oc=5",
+      "source": "Laodong.vn",
+      "date": "2026-12-12T02:26:21.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtkSkxuUEZOdmQtTUphakJxMjQtc3d1SXRKeWtHMEREODg0TWNOUFl2NklWTDRIejdDblRrZGdSTFpnYllMTzRKQ2swV3hndXlDYjBFdEZLb3NhY0JqeVBwNmh1UzRNNWpuTHotdm",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZFZKZmJuUTVqT0RwZHF5S2QtWU14UWVyVUdGU1RNSjdRZEJpbTNfS0swYlZQemllU1A0LVBKcHVCSDVNOTJoWnZjNnBHRjl3ejFv?oc=5",
+      "source": "36Kr",
+      "date": "2026-12-12T02:13:55.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZFZKZmJuUTVqT0RwZHF5S2QtWU14UWVyVUdGU1RNSjdRZEJpbTNfS0swYlZQemllU1A0LVBKcHVCSDVNOTJoWnZjNnBHRjl3ejFv?oc=5\" target=\"_blank\">GPT-6.3 Astra U",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3",
+        "gpt-7"
+      ]
+    },
+    {
+      "title": "Weak Reception for GPT-6.2 Drags on Revenue as Multiple OpenAI Business Lines Miss Fourth-Quarter Targets - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ta3Z1TjRlTzZFOGlFTmFucXE4QlUyVHQ4clo3ODhmV201SjdMMDhBUnVwNGNYS2xBQjhtUFFRQjJtNGZEQTRrV2FFOFd6cEpZUFVWdWxGWC1XdWoySl9lVldzSjZwN0wzVlNST09nUURSWG5rYkE?oc=5",
+      "source": "BigGo Finance",
+      "date": "2026-12-12T02:05:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE5Ta3Z1TjRlTzZFOGlFTmFucXE4QlUyVHQ4clo3ODhmV201SjdMMDhBUnVwNGNYS2xBQjhtUFFRQjJtNGZEQTRrV2FFOFd6cEpZUFVWdWxGWC1XdWoySl9lVldzSjZwN0wzVlNST09nUU",
+      "tags": [],
+      "models": [
+        "gpt-6-2"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra Released: Native Audio & Video Integration, 24-Hour Continuous Thinking, Drastically Lower Cost Than Fable 5.2 - 36Kr",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83OHJlR1JkY2NBM1hwSjJES3U2QzByX3hueUoyS3dwZzlZTzhkY05HMUJ3MmZxX0VBVDdtaUNnaFRYTnNOczRodlFRUEwxV3lnSkNr?oc=5",
+      "source": "36Kr",
+      "date": "2026-12-12T01:34:38.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTE83OHJlR1JkY2NBM1hwSjJES3U2QzByX3hueUoyS3dwZzlZTzhkY05HMUJ3MmZxX0VBVDdtaUNnaFRYTnNOczRodlFRUEwxV3lnSkNr?oc=5\" target=\"_blank\">GPT-6.3 Astra R",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "Is GPT-6.3 Astra better than GPT-6.2 Astra? What changed, and what early testers say - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2VRNlJMTmp6Slp5NTRIYTJPazN1aDJBbVAtTG1SS1Q5YjM1MEwxNlNEdFI4anpiR2ZlUlh4dmNad0xvVV9MRVFQVFdlUFNWQkNxcnpJTkowek40S3lwOW9iMXJjcUh4bmVIckVhM2JBYXhyeU1OUElPb2xuNGdIZ1FqR1dLSmR6QUpyWVdlQXcxSHllb3lsRGVTeFlMTjdGZTk1VE4tQzU?oc=5",
+      "source": "Nacionale",
+      "date": "2026-12-12T00:29:26.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN2VRNlJMTmp6Slp5NTRIYTJPazN1aDJBbVAtTG1SS1Q5YjM1MEwxNlNEdFI4anpiR2ZlUlh4dmNad0xvVV9MRVFQVFdlUFNWQkNxcnpJTkowek40S3lwOW9iMXJjcUh4bmVIckVhM2",
+      "tags": [],
+      "models": [
+        "gpt-6-3",
+        "gpt-6-2"
+      ]
+    },
+    {
+      "title": "OpenAI Launches 'GPT-6.3 Astra': \"Autonomous Work for More Than 24 Hours\" - 아시아경제",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCV0NtalVTeGFjTThnd2ltbl9MNl9HdURXcVNWYXZNS09tc2FTcExPME1YaGF6MXZUZlhXS2lPTDVzYlh1WFJLVzZETGVod2hFNlU5ZThrN0RDYllBM3JBUHRucmY3NDRTeUNiME1RdWNpN2RqeW80?oc=5",
+      "source": "아시아경제",
+      "date": "2026-12-12T00:27:49.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBCV0NtalVTeGFjTThnd2ltbl9MNl9HdURXcVNWYXZNS09tc2FTcExPME1YaGF6MXZUZlhXS2lPTDVzYlh1WFJLVzZETGVod2hFNlU5ZThrN0RDYllBM3JBUHRucmY3NDRTeUNiME1RdW",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with new ways to understand sound and video - Android Authority",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWEVBZldXbENYOXNvc1ZWNVpiYWdyMDJtREExRXNZVlBTanYxUFpUVUp4RW9ILVNMbERfNDN3d3NSdW5DMHE3aHNqcnR1ci1zby1uUWd2TXlaSFFhbTc5UjYzMEJPdw?oc=5",
+      "source": "Android Authority",
+      "date": "2026-12-11T23:15:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZkFVX3lxTE1sWEVBZldXbENYOXNvc1ZWNVpiYWdyMDJtREExRXNZVlBTanYxUFpUVUp4RW9ILVNMbERfNDN3d3NSdW5DMHE3aHNqcnR1ci1zby1uUWd2TXlaSFFhbTc5UjYzMEJPdw?oc=5\" targe",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "Sam Altman asks users to forgive OpenAI for GPT-6.2 as GPT-6.3 Astra arrives - Techish Kenya",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGRjY3ZVNtUlhSU0w3RWt1SXhEck9VMURrZE5pTV9pRHdYVGxETV9wWE41WDJPZGdzWU1feEtXTU5KN2VWWnluZ29SbnAzYU5NMy1sMWJ1T2poWWJDS3NoZG90ZWlvWUhXRWRPYXpTaHUxUzRL?oc=5",
+      "source": "Techish Kenya",
+      "date": "2026-12-11T22:35:05.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBGRjY3ZVNtUlhSU0w3RWt1SXhEck9VMURrZE5pTV9pRHdYVGxETV9wWE41WDJPZGdzWU1feEtXTU5KN2VWWnluZ29SbnAzYU5NMy1sMWJ1T2poWWJDS3NoZG90ZWlvWUhXRWRPYXpTaH",
+      "tags": [],
+      "models": [
+        "gpt-6-2",
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra System Card - OpenAI",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5",
+      "source": "OpenAI",
+      "date": "2026-12-11T22:34:45.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTFBvVDE3ZC1SV0Y2UVRmQ0lXWWVnRnBjeDZ4alN5UUhTWFJ0R0dzVVpyQk5Mem14MkJuWHB0Ml9EZjRQRWZrV0FOSE1KRnBibTI3X293by1pcGI4bnNaY0E?oc=5\" target=\"_blank\">",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Releases GPT-6.3 Astra After Backlash - Gizmodo",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpWVFpZYXZPWVNkd1d2ZFowQ1ptNHNjdHFsZTlWN0c4ZFBGR2dUQUVxN054SGJUSWQwSjFtT0xIRWpmaGVVdldaaTRvQUlfdzJ5SXZTQnNTWnJyRG9Ga21ocE15VjJRN3BiRGY5NVRJTVRQSG1hZkNSeGg2OU9hTUdabllEaHdqb3F0dUFxb1p4Zw?oc=5",
+      "source": "Gizmodo",
+      "date": "2026-12-11T21:59:01.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOblpWVFpZYXZPWVNkd1d2ZFowQ1ptNHNjdHFsZTlWN0c4ZFBGR2dUQUVxN054SGJUSWQwSjFtT0xIRWpmaGVVdldaaTRvQUlfdzJ5SXZTQnNTWnJyRG9Ga21ocE15VjJRN3BiRGY5NV",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Unveiled: The First Cutting-Edge Model with Native Audio-Visual Understanding, Capable of Autonomous Work for an Entire Day - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHFYa090bE1taFdQZXloVzhaSkllYjJwQi05d3luLVBNbVgwbDBTRDhxY0pPNm1LNkRBWWgwMlhTNWFxUjI0M1BPd1pEbF9rekI2QWhtTFRNdWpFeEZzQWFOVFVKUHpxbFZ2QWlDUUhHXzdjLW1SNUVmZGdDUzdzNXFXaXpFaVU5dHk4Rk1Sd1J0aWJGaWhKS29n?oc=5",
+      "source": "Moomoo",
+      "date": "2026-12-11T21:45:12.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxNMHFYa090bE1taFdQZXloVzhaSkllYjJwQi05d3luLVBNbVgwbDBTRDhxY0pPNm1LNkRBWWgwMlhTNWFxUjI0M1BPd1pEbF9rekI2QWhtTFRNdWpFeEZzQWFOVFVKUHpxbFZ2QWlDUU",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS1xMkgyWGpEX1AtNXdnZjdqNEFtTHJvRjI5LXJ3QndKYzh2Rk80NXNfMUExd0hDUEtHd1U5azBTeFlJdw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T21:45:07.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ0l3WVFGajh6ZTVmYzdkd19Mcy1jVDg3ZXJVMUtuSjNBRm9YM01Pd0tOaW85YXkxNTlIaGtELVZ3c1dJVTlqZ296Q1NHWEFGTXhjV0E3SEFqTENiQm5nM2VVZ1VFV3J0U1daZEhVWS",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra for ChatGPT and Codex - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SNVREMjhmTUY1RXk3NXkxaFh4Q2Nzb2NmSE0teXl4VVNoWGliRDRHRDkyZGhLVTdzU256ZjVYVVlvN29XS25IcHNwTk8zYms2eURyODR1aEZNb0J5Xzh1bldmNl9XUDQ?oc=5",
+      "source": "Demokratis.co.id",
+      "date": "2026-12-11T21:29:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SNVREMjhmTUY1RXk3NXkxaFh4Q2Nzb2NmSE0teXl4VVNoWGliRDRHRDkyZGhLVTdzU256ZjVYVVlvN29XS25IcHNwTk8zYms2eURyODR1aEZNb0J5Xzh1bldmNl9XUDQ?oc=5\" targ",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra following criticisms of prior AI model - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RWlpaTN4NHRlSnlnLTRUbmtYQUFLMjFHbE9PYS1rdDQzZm5PVlh2enBwQWFQN2dHT3NmRmVZZU12MnNvMm9Jczc2R05nSFNaUUlNdGlIRV9PdWphb3FuSUE?oc=5",
+      "source": "Yahoo Finance",
+      "date": "2026-12-11T21:22:37.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxOZmQtSUtyQURNVk5zcnVKMHJHZzlOaWFjbTRmMTJMcUd5TFdLX2RGRWUtejQtRm1KelRGYzlIZVZtSGE0X0owRUI3djFaZXhaX0VtVm5mVFB0QUthR1B4Nkg2Y3Y4S0FodWRiWlQ1RW",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Releases New GPT-6.3 Astra Flagship Model - Thurrott.com",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQalJ5VHZGVXN5VEpBN3BhRVduZEY4cnJfaXMwY2NnZV9uX2gyVWplZjc5eTJkbm5mamlDX1BTeE83S2I4YXJVRnFINVRjZ0REUUdHdTdqR2pjaEY5dmRoNlE4cVRBYUkwZ281NHFfa05Gc2l1bXZ2QUxmbFJ1TnFLWXNINUtFRFRZWTZINA?oc=5",
+      "source": "Thurrott.com",
+      "date": "2026-12-11T21:16:14.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQalJ5VHZGVXN5VEpBN3BhRVduZEY4cnJfaXMwY2NnZV9uX2gyVWplZjc5eTJkbm5mamlDX1BTeE83S2I4YXJVRnFINVRjZ0REUUdHdTdqR2pjaEY5dmRoNlE4cVRBYUkwZ281NHFfa0",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
+      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+      "source": "Hacker News",
+      "date": "2026-12-11T21:12:51Z",
+      "snippet": "",
+      "tags": [],
+      "models": [
+        "gpt-6-3",
+        "claude-fable-5-2"
+      ]
+    },
+    {
+      "title": "How to use GPT-6.3 Astra in ChatGPT and Codex, and how to turn on persistent mode - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnNnN1MzQmFPQmN0LWwybW5UWkFsdEQ0ampSQmFLSHd5ZEc1X2tMcjBlZ0diNkVPeVQwc0lKb3k4N0FCUGhFS1I1MHdHMEV6SWg0VkEzMFN2RncyMUhkR19Bb2V4ZXRTQkQteUl6UkFQRThIc0wtUUs2QTJuLUtVUkQyNGpQNGhEY083U3pNaldvRVozSUg5Q2hGN0duTWNNOFQxM2JqUQ?oc=5",
+      "source": "Nacionale",
+      "date": "2026-12-11T21:12:44.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnNnN1MzQmFPQmN0LWwybW5UWkFsdEQ0ampSQmFLSHd5ZEc1X2tMcjBlZ0diNkVPeVQwc0lKb3k4N0FCUGhFS1I1MHdHMEV6SWg0VkEzMFN2RncyMUhkR19Bb2V4ZXRTQkQteUl6Uk",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra After Users Express Disappointment With Previous Model - International Business Times",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wT0w4WXBBWDhmU3lYLUpNSHN4T1JVa0EtSTQ1UzNVUjZpSmpJWHJrQUpGeXhyQi1ZU3dwaFhfTEVLRVQ0RDJLclhrRVAtZldjRmFySUVIMjJlYzVOdFFwR2hDcHVOZ0tZS1BsWUJEcWxFSzBj?oc=5",
+      "source": "International Business Times",
+      "date": "2026-12-11T21:05:41.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1wT0w4WXBBWDhmU3lYLUpNSHN4T1JVa0EtSTQ1UzNVUjZpSmpJWHJrQUpGeXhyQi1ZU3dwaFhfTEVLRVQ0RDJLclhrRVAtZldjRmFySUVIMjJlYzVOdFFwR2hDcHVOZ0tZS1BsWUJEcW",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship - MacRumors",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpdXZpaW9XZzdJckpBV0x6aWhEMVg2QnpHTXhYek5rWlFZdEw5UmgtN1UxWmJiMEUwRmdSb24wdzJpRTdDNkFhV3FNcU1IcWYxTVMwNlM2ek1oUGswUFN1eGZiYXU3ZzZHc0E?oc=5",
+      "source": "MacRumors",
+      "date": "2026-12-11T20:57:16.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBpdXZpaW9XZzdJckpBV0x6aWhEMVg2QnpHTXhYek5rWlFZdEw5UmgtN1UxWmJiMEUwRmdSb24wdzJpRTdDNkFhV3FNcU1IcWYxTVMwNlM2ek1oUGswUFN1eGZiYXU3ZzZHc0E?oc=5\" ",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra vs Grok 4.8: Only One Is Shipping Today - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WMDN2Qk1YZ050THJGNGpKMGlybVBXM2ZQTmlmaFMxcWgzUzEwZFQxTmxHcU40c0NIc1hZc2FBMWZrQmFSZmhWWVlnSGRyYjkwV29qdWNNcmwwRVVRWGVF?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-11T20:56:58.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WMDN2Qk1YZ050THJGNGpKMGlybVBXM2ZQTmlmaFMxcWgzUzEwZFQxTmxHcU40c0NIc1hZc2FBMWZrQmFSZmhWWVlnSGRyYjkwV29qdWNNcmwwRVVRWGVF?oc=5\" target=\"_blank\"",
+      "tags": [],
+      "models": [
+        "gpt-6-3",
+        "grok-4-8"
+      ]
+    },
+    {
+      "title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2 | World News - Hindustan Times",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkRFSlh2VUsxT2cyTFVNT1JzRTRBeS1rVDIwU3h5dWZoTHZlY1ktNXVXV0dlbE94TnI5UTgyRGFObG1FaGpQb0xlRnBES3hUYkU0WFRKSVA3bElvYWZHVjNCb3V1Qm5acHJKRTJrTldrdDVfdXUyanp1RTFkMDlIc3R0d20yOFpocjFsNmlubWdqSzdKVlZOYUYweTV4Zm1KM19UWTZqeVNKN3lIaVRqYnZGM0J1YVcyYUp2Q1k4UmdtNHgtSmowYjd2UDE3Q2c0ZlNIN3l3TU00WjBWeU15WWNOUG5qdERiZEHSAe8BQVVfeXFMTTNQTHVSdGRZZmtKYVpWdVVsc2twTk5qd3B0VjVsQ1NrUlhIaDdiLUZ6dGR3WUJ5U1Bra3dqdWdiLVRVQ21YamV6S0lPcmExbWtjbV9pWWRmUEQ0VGZvNmlOZG44akdJWXJSVVhxYlVPbDA4eGVLNFdOeDNDc0JEUFRXcUxZYmRZSkc0bDZFYU5oSm54LXVJQjRfSDc1ajlqWGhqYUVmTHpKUkxaTGR6cjRaN1hVeUtmZzVYWnIwR0xFdUI4QnhNb1NSM0ZvbEtRYm9maVhVYmlhSmNqd0trM2lzMHZrTVo1MW1zQjRVbms?oc=5",
+      "source": "Hindustan Times",
+      "date": "2026-12-11T20:54:24.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkRFSlh2VUsxT2cyTFVNT1JzRTRBeS1rVDIwU3h5dWZoTHZlY1ktNXVXV0dlbE94TnI5UTgyRGFObG1FaGpQb0xlRnBES3hUYkU0WFRKSVA3bElvYWZHVjNCb3V1Qm5acHJKRTJrTl",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-2"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0lGeHM3ZFladE9tdF95enp2OHpCREdSZ0ZjajVOMUJKcnB6OGRFMFBuWEQ1emk0bFJZR1RlRGJYNVBGSGF4NGlhdEZNNDVrcmJyV2M2Xw?oc=5",
+      "source": "The Decoder",
+      "date": "2026-12-11T20:45:53.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Debuts GPT-6.3 Astra With Native Audio-Video Perception, Triples Usage Caps - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xUy1kLVZ5RWJzVnk5cGFndVhrZDltOUZ1R05xRkF4dEFaMjdvNHpKdG52S20zY1ZsT2hVRGtOYjJ3Mkl2N2h5N2w2UkpiNTVsQ1BmMXZrb0tSdXk0X1dJWUh5YS1SR1RDYXl0QTRESXVPNU9MeEE?oc=5",
+      "source": "BigGo Finance",
+      "date": "2026-12-11T20:25:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE4xUy1kLVZ5RWJzVnk5cGFndVhrZDltOUZ1R05xRkF4dEFaMjdvNHpKdG52S20zY1ZsT2hVRGtOYjJ3Mkl2N2h5N2w2UkpiNTVsQ1BmMXZrb0tSdXk0X1dJWUh5YS1SR1RDYXl0QTRESX",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI releases GPT-6.3 Astra with 3 times the usage for some ChatGPT plans - NewsBreak: Local News & Alerts",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1ZrU3l3Zkg1LXFCblY1UzlCb3dIWVlKakhqSXN0RVNkVVdLcmM3SXdZYjJ3TnNjSWpIdC15UVlxV1J0Z1lpUXhGcU41RDBTTll3TmxIdU5zYmU4TzRkY0x5NXVHbVNkaDEwOUcyX002eXpkYTB1b2VMdTNOWnlYZzJuRUFQYWgzZURzSEpmaWNXcHA2RGV4cEdUUDVqcmtkMEE3QUVkY1A4Uk9SclA0blBHVDFQYl9CWmIzM29WemQxWENDc2pkV2xUcG1URDRyZVNz?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "date": "2026-12-11T20:23:07.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZ1ZrU3l3Zkg1LXFCblY1UzlCb3dIWVlKakhqSXN0RVNkVVdLcmM3SXdZYjJ3TnNjSWpIdC15UVlxV1J0Z1lpUXhGcU41RDBTTll3TmxIdU5zYmU4TzRkY0x5NXVHbVNkaDEwOUcyX0",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPaUpzNDRQN0ZORDdULUZJcE1qQXliNzFNYzhiQTZwZmp6UkxVY0NIVzFvMjV0SGVKeTJDQ05abEJPU081UzNoZmQtTXprYUd2ZXpfX1JVc1JGN2lGYnNoUkxkTzhEOHp3LVZvMFRvUEVTYjY1amU5NGlYU2xfU2c4RFU3UjNFZw?oc=5",
+      "source": "cwibc.co.id",
+      "date": "2026-12-11T20:22:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPaUpzNDRQN0ZORDdULUZJcE1qQXliNzFNYzhiQTZwZmp6UkxVY0NIVzFvMjV0SGVKeTJDQ05abEJPU081UzNoZmQtTXprYUd2ZXpfX1JVc1JGN2lGYnNoUkxkTzhEOHp3LVZvMFRvUE",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+      "source": "WSJ",
+      "date": "2026-12-11T20:20:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMD",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Launches GPT-6.3 Astra With Native Audio and Video - Demokratis.co.id",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1ZEtEY1kyVTBOdEs0WnVCZHpCYTR3ZEdXU3AtLUJJNThERjJOdENmclBFUXNLR1dNdEpUTTBBaDdxTGJwNEwzcjNRa0xwRXZqOXJzZ2xhako3ZVp0d0tBZmhUVl8?oc=5",
+      "source": "Demokratis.co.id",
+      "date": "2026-12-11T20:19:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTFB1ZEtEY1kyVTBOdEs0WnVCZHpCYTR3ZEdXU3AtLUJJNThERjJOdENmclBFUXNLR1dNdEpUTTBBaDdxTGJwNEwzcjNRa0xwRXZqOXJzZ2xhako3ZVp0d0tBZmhUVl8?oc=5\" target=\"",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI unveils new GPT-6.3 Astra AI model - Ticker News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnB5ZGxYNUVwajhJcEZIRk9sSEFHSnNvRFpFUVVYVUZneGlMamZiTTBNUEtzRmU3bkRiTmNyb01fRHQyNGVSSnloSEpsZTVoVWNETjNxOGY1bVg2ZExFcmZGWlByVGxpbmtSMl9vNjJGMkZud28wbFlLVFRoUGJQeFEzMnVDRXAzQ2VZUw?oc=5",
+      "source": "Ticker News",
+      "date": "2026-12-11T20:04:43.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQbnB5ZGxYNUVwajhJcEZIRk9sSEFHSnNvRFpFUVVYVUZneGlMamZiTTBNUEtzRmU3bkRiTmNyb01fRHQyNGVSSnloSEpsZTVoVWNETjNxOGY1bVg2ZExFcmZGWlByVGxpbmtSMl9vNj",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "What is GPT-6.3 Astra? OpenAI's new model can hear audio and watch video, for paid ChatGPT plans - Nacionale",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2JFTVI2ZUNhUGU3czlSN2VSUDJCVkJnLS0xSlFBNE1hcTdNYXNJRmtydlZDblhvSHJnMGluTlZaMkRqM0MwY3ZZXzdObTFBMi1ONTZnUzNMMXdHT0hNZVRkLVNrNlBwQk5GcnBpYU0xd1Ywc0F0b3V4S2lVVjk1SHhtdlF0QjhwV01OSjFZaHY2S0V0SGFvdFIwYmNqTlJvX21F?oc=5",
+      "source": "Nacionale",
+      "date": "2026-12-11T20:02:01.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2JFTVI2ZUNhUGU3czlSN2VSUDJCVkJnLS0xSlFBNE1hcTdNYXNJRmtydlZDblhvSHJnMGluTlZaMkRqM0MwY3ZZXzdObTFBMi1ONTZnUzNMMXdHT0hNZVRkLVNrNlBwQk5GcnBpYU",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI introduces GPT 6.3 Astra - investingLive",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBDbllvWTVUdkl1NW1pdkxldVl3NlFFdFVwTi16Q0l6aFdVYWNBWV9JUTE1N0paWldBOXIxN1BSWXlyUFRvLWNJeTVFeGtsVmtGYnJGQVp3THFXLVZISnlGdEpnUTRPOENlRGlNUlJsZXo?oc=5",
+      "source": "investingLive",
+      "date": "2026-12-11T19:50:10.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBDbllvWTVUdkl1NW1pdkxldVl3NlFFdFVwTi16Q0l6aFdVYWNBWV9JUTE1N0paWldBOXIxN1BSWXlyUFRvLWNJeTVFeGtsVmtGYnJGQVp3THFXLVZISnlGdEpnUTRPOENlRGlNUlJsZX",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra to address backlash over its previous model - Quartz",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWXBhdzNvaUxQNWtTNFpUX1QwWG96Ql80RTdwTnk0SmlPcUNFc1BaQzNWVkFPbmNRZGEwMDFJSVJuTlh4MzhJMHprMzV2Z2M2eklVa2t2WDZUMm9JNVpnMjBVa2xIb2NfbEE?oc=5",
+      "source": "Quartz",
+      "date": "2026-12-11T19:47:04.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTE5yWXBhdzNvaUxQNWtTNFpUX1QwWG96Ql80RTdwTnk0SmlPcUNFc1BaQzNWVkFPbmNRZGEwMDFJSVJuTlh4MzhJMHprMzV2Z2M2eklVa2t2WDZUMm9JNVpnMjBVa2xIb2NfbEE?oc=5\" ",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI’s GPT-6.3 Astra Comes Within a Point of Claude Fable 5.2 - www.trendingtopics.eu",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LSW5kM0Z3eEloYXBYMHFYVE9yWHpwd3VhVk5IMm5ERTdsQnJNYkd4SXVmQmgxQW00YkJUQ054ekFTY0lVbk1LZUdTR2M5ejRnRWhzUVR5MXlvSmF2TUtpSWhrcHplMS10?oc=5",
+      "source": "www.trendingtopics.eu",
+      "date": "2026-12-11T19:46:56.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE9LSW5kM0Z3eEloYXBYMHFYVE9yWHpwd3VhVk5IMm5ERTdsQnJNYkd4SXVmQmgxQW00YkJUQ054ekFTY0lVbk1LZUdTR2M5ejRnRWhzUVR5MXlvSmF2TUtpSWhrcHplMS10?oc=5\" tar",
+      "tags": [],
+      "models": [
+        "gpt-6-3",
+        "claude-fable-5-2"
+      ]
+    },
+    {
+      "title": "OpenAI’s GPT-6.3 Astra takes first place on Arena’s Code Arena: WebDev leaderboard - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1fekdCN1VDaXhBc3JYVldPUmdzSHNBY1hRQmtXWXp5cWpWdENHOWVQemVzcnd0Nk5WV01LaDdyRHdRMG42QS1KbjdyTDdNd1ZQMHR5cTNuRTY3XzZTQ1JwSHJ0OEN2WHU3bzJ6RGxiYks3R21TT1lKOW02QQ?oc=5",
+      "source": "Crypto Briefing",
+      "date": "2026-12-11T19:46:54.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1fekdCN1VDaXhBc3JYVldPUmdzSHNBY1hRQmtXWXp5cWpWdENHOWVQemVzcnd0Nk5WV01LaDdyRHdRMG42QS1KbjdyTDdNd1ZQMHR5cTNuRTY3XzZTQ1JwSHJ0OEN2WHU3bzJ6RGxiYk",
+      "tags": [
+        "benchmark"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra: OpenAI unveils its latest AI model - KarloBag.eu",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkFHcmpwcjlSZUFJZ0tZaEdaU2tVYmRZNklGVmFzcUdqb0pOSGplU0lORnlTallWNktrX1pXdDUzN3RST0d1Z21nUVBZS3lpNmpVaHV4YmgtOVBIVTVzSzdMVXhmVHFBWXB6bU1WaUhZQU9fWURYZUhuSTlsX0JqVUtSSVVYdk1Del9HX3ZLMXhEMmQwcHMwQzFDdGpUTXQwNVRrLVBiQU1MV05zVlUxN1dXdVQ2YTFtTFRmVQ?oc=5",
+      "source": "KarloBag.eu",
+      "date": "2026-12-11T19:44:10.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxNVkFHcmpwcjlSZUFJZ0tZaEdaU2tVYmRZNklGVmFzcUdqb0pOSGplU0lORnlTallWNktrX1pXdDUzN3RST0d1Z21nUVBZS3lpNmpVaHV4YmgtOVBIVTVzSzdMVXhmVHFBWXB6bU1WaU",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT 6.3 Astra Places Second Behind Fable 5.2 On Artificial Analysis Intelligence Index - OfficeChai",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVFxTXg5a2ZUMXRBeFB4WTUzQTdkZlVrYTIyV0ZieHN0TDdMWmZnRFNOTFg5MmplRkhWbHBQRnFjUjRHUGxuanVLdTFvQkRXRXRwRkVrWk5DaW5yRkJRaEVzMHlHckN4ZjV0Ymp1eWI1aktHeDJYeEhlb3FtSlE0VGRCZUdUOE93VDd2Yk1DUzh4THl1MF9LQXNpVy0wbUpqR1h4TndVWnpHZV9oa05ycG5ocw?oc=5",
+      "source": "OfficeChai",
+      "date": "2026-12-11T19:23:28.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQOVFxTXg5a2ZUMXRBeFB4WTUzQTdkZlVrYTIyV0ZieHN0TDdMWmZnRFNOTFg5MmplRkhWbHBQRnFjUjRHUGxuanVLdTFvQkRXRXRwRkVrWk5DaW5yRkJRaEVzMHlHckN4ZjV0Ymp1eW",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra Benchmarks, Cost and Capabilities - Vals AI",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wUlNUTWJWMUZiZ2x6LTN0THlsM1Qxd1BlSGFvejhjZG53TVh1aVFPVTNIbnJSQlh5UkhfVVo2SXpaNXcweko0TkJJWmNIeGxXRDkwQmFGLXRQNXM?oc=5",
+      "source": "Vals AI",
+      "date": "2026-12-11T19:23:15.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wUlNUTWJWMUZiZ2x6LTN0THlsM1Qxd1BlSGFvejhjZG53TVh1aVFPVTNIbnJSQlh5UkhfVVo2SXpaNXcweko0TkJJWmNIeGxXRDkwQmFGLXRQNXM?oc=5\" target=\"_blank\">GPT-",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI releases GPT-6.3 Astra, targeting usability complaints without raising API prices - Superpower Daily",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlFlamhGXzdqYWtEQ2ROb082SFZFcEJMeGpVSlZMMm0wdjhoRUNuXzFNTmMtaW5YdWdGMkl6T2hNZTZzZU1lblBVZU50bUYtR0JIS0wwT3ljUlZwc1hONkdTcWlJaFVtZWdZandIbVVsN1liclNKQ0JHdWVIVmwtUzZfUDRFMnJlTWEyUENhRzNiSkxYU0RpSVZ6akNMcVd0dzBBUEh6UkEwRzF6QVJJbThMWV94Sy03OFFyQWJB?oc=5",
+      "source": "Superpower Daily",
+      "date": "2026-12-11T19:19:03.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxOTlFlamhGXzdqYWtEQ2ROb082SFZFcEJMeGpVSlZMMm0wdjhoRUNuXzFNTmMtaW5YdWdGMkl6T2hNZTZzZU1lblBVZU50bUYtR0JIS0wwT3ljUlZwc1hONkdTcWlJaFVtZWdZandIbV",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI Releases GPT-6.3 Astra With New Persistent Mode and Better Coding - The Mac Observer",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVc1WUJBLUlKdGJtZjZkNlRtb3JETnZWX0V4QWl3dEY0SkpjNy1lNERhWjMyQWNPZzRuTGxINTgxcHlCczMxME9vWF95cDV1RDlPeUVZZ2xOQ21rRWtQVkhySC1JY2k1ZEVkVmVjVlItTUNqeFZhRnRXd1VCUkktakRTamhvOEIyamlxb0tzdmxNZFVyWnM4Q3JjaUE3LU4yVFFzOGhvbFE5Zw?oc=5",
+      "source": "The Mac Observer",
+      "date": "2026-12-11T19:17:18.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUVc1WUJBLUlKdGJtZjZkNlRtb3JETnZWX0V4QWl3dEY0SkpjNy1lNERhWjMyQWNPZzRuTGxINTgxcHlCczMxME9vWF95cDV1RDlPeUVZZ2xOQ21rRWtQVkhySC1JY2k1ZEVkVmVjVl",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new - 9to5Mac",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAtWHlSVXh6NmIwRTMxU24xWDQxdlVWY216TXRuMWs0YkFTZG1jUi0wVEtNRzRsalFwMVlrOVpRVlowRmFlUzM5Tko5eHJHU2ZrbU9zU3hreFFVTUJCMDBvM0IzMmJuVldGYUEySzE1VlhuNVE?oc=5",
+      "source": "9to5Mac",
+      "date": "2026-12-11T19:07:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFAtWHlSVXh6NmIwRTMxU24xWDQxdlVWY216TXRuMWs0YkFTZG1jUi0wVEtNRzRsalFwMVlrOVpRVlowRmFlUzM5Tko5eHJHU2ZrbU9zU3hreFFVTUJCMDBvM0IzMmJuVldGYUEySzE1Vl",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches its latest, most advanced model GPT-6.3 Astra - Türkiye Today",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU0lkRVZ6VFh0dmRxRENCX0VnS1pEdkJCaGxzWFA1bHBWamM4VkUwMnBMZXJST3ZFV2x1OG9DODk1N0xzRHQzUjBQQ3NTWWlYVWQ4M3Vnb1U2UGgzRVh4MDdRM3FFc1JfZWdYR2ZRQkQ4aDZQdjVJa1FQZVhYc2tJTktPRE11V21RSGdTbXJ2OGwwaUQ3WXRUbkMtWEV2TVJ5V0I4VjNjZUs?oc=5",
+      "source": "Türkiye Today",
+      "date": "2026-12-11T19:07:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqAFBVV95cUxOU0lkRVZ6VFh0dmRxRENCX0VnS1pEdkJCaGxzWFA1bHBWamM4VkUwMnBMZXJST3ZFV2x1OG9DODk1N0xzRHQzUjBQQ3NTWWlYVWQ4M3Vnb1U2UGgzRVh4MDdRM3FFc1JfZWdYR2ZRQk",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with native audio-video perception and 24-hour Persistent mode - VentureBeat",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELWJtbUVtNk0xbUdEeDZuSGdrYlhUVG1ZLU9wa254WVExWXQta3B0MzlNbld3MDNlOFpVekxJclhPRDhwVHhCM0JZNnM5Tmpvd0Z6ay1fUlB1VGFiUHh4cnc?oc=5",
+      "source": "VentureBeat",
+      "date": "2026-12-11T19:04:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixgFBVV95cUxPSUVmSlFiZHF1SS1UaWxDZlBBOGY2X2dUb244ZHRpajFQQ1pwMDlGMEpuMFB3M1dLTDZxVzVCRFVGcmpoemNXZjZhZ1ZMaFhtYURNUEtTSkFjY3l4RXNrbFdQMzNtSV9uQVpBLUxELW",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model - CNBC",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWDkwMmkwdi12RS0tYjk1cG8wWHdKOWdqZjdvZHoxSXF0QXdueE5VVVHSAZsBQVVfeXFMT25oTVdpUW5lR0tlMlFpZ1BVeEZfNXNmN1RlV05ENjNpWDFSVHUzbXVJWjBMWXdyYS1wYWp2T1hwZlRaeVg5VjhUUzd3MFhjclVXQTYtWll0aW5BMjhCczVnWXBFQTllVzR5ajFiMkUzOFJDbEdDMDIySzV5SU1tTXY4SjlOZ2xCM2lManB0MmtVVjRxTHpTdUxhdG8?oc=5",
+      "source": "CNBC",
+      "date": "2026-12-11T19:00:01.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxOdXBnVTFOSndtWnBhc2doWTNNelIzUy1COXRyd1lEeUdONk1kQjY4UzZ3SVdFSENOSVUtbUxDeXNndGhvVUlGSnVaQzRGWmJhQThKcXp6WjBnU1ExYVlDQmtQX1Z6X1JoVHFrRjVrWD",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "source": "The Verge",
+      "date": "2026-12-11T19:00:00.000Z",
+      "snippet": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke mo",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI launches new flagship model GPT-6.3 Astra - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2wzakN2dy1MQkk2b2VITVNXUC05Q09yOXUzYzRJaXA0YUZGREdrQkxzUjZRWHRzY3ZMN3hvdkxNYw?oc=5",
+      "source": "Fortune",
+      "date": "2026-12-11T19:00:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxNZ1BHMWVqeE1SQmJWUXRXM2FsaGJnQ3h5cjRUallEOUpEQmhFS0ljaFp4ZF8wRmtrMlU1YWQ1QmV1ZkE0V3BJc1QtSV91T2dxRDlEdmphdVBNbFA3cjZuRV9XZWRBYjBKOE40WklTX2",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio - The Verge",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDRLTUZTR2dGbTI4Ql9KUzNYMGI1TVZJbW9SQlQ0YU53QURuY0pIaG9fb0V3b3F3SC1YVEw3WVhqckM4VzJIeXlIMzE5dm9Ndm9ZOUNjWlR5QThGOXAyV056cWxMcTRIYUkycnVQOTRSNll1VXctVmRSSF9IbUJpT1FiODRodGM?oc=5",
+      "source": "The Verge",
+      "date": "2026-12-11T19:00:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPUDRLTUZTR2dGbTI4Ql9KUzNYMGI1TVZJbW9SQlQ0YU53QURuY0pIaG9fb0V3b3F3SC1YVEw3WVhqckM4VzJIeXlIMzE5dm9Ndm9ZOUNjWlR5QThGOXAyV056cWxMcTRIYUkycnVQOT",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - CNA",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNbm5fSm41M2ppVDVrbFlGNW9ZYVRZSWdwSzB0QW1NQ09EbFpYYVhkTExOSjhPdXliMjhydDJVRlhoRk1teVZQYUZZS1QxVE5VNVlXeVNmQzMwZnZQQWtoUXVvY3pjMjVVSS1Nay0zUGlMcm1UNUR1cDJ3YkJjc3d2ek1DOWNHUnRnUjEyVjk5VQ?oc=5",
+      "source": "CNA",
+      "date": "2026-12-11T19:00:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxNbm5fSm41M2ppVDVrbFlGNW9ZYVRZSWdwSzB0QW1NQ09EbFpYYVhkTExOSjhPdXliMjhydDJVRlhoRk1teVZQYUZZS1QxVE5VNVlXeVNmQzMwZnZQQWtoUXVvY3pjMjVVSS1Nay0zUG",
+      "tags": [
+        "announcement"
+      ],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "Claude Fable 5.1 Costs $10 per Million Tokens: All 61 Claude Models and Distills, Grouped - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHh5X2JsVWItY3AwZzV2R1RnTkFGa0lxUEJ2b3NXVU5nWjEycTI4WHFQUlFhRC05TGlFZWlheXNtUkpJamw2VGJ6WS13NXFLMmYtcThIdXRERm80RmtCMWV1cWYtREwzMTN0bWtiTW14UTljeDh5bUxXZFFXcWlJWFFCb3VpdGJ0Yl91Q25jVzZUQkVxaUdyd0JvUE91U0g3VDFfMHk0SGRnS1pSeWc?oc=5",
+      "source": "HackerNoon",
+      "date": "2026-12-11T16:22:02.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxQeHh5X2JsVWItY3AwZzV2R1RnTkFGa0lxUEJ2b3NXVU5nWjEycTI4WHFQUlFhRC05TGlFZWlheXNtUkpJamw2VGJ6WS13NXFLMmYtcThIdXRERm80RmtCMWV1cWYtREwzMTN0bWtiTW",
+      "tags": [],
+      "models": []
+    },
+    {
+      "title": "Google AI Ultra Lets Subscribers Run Gemini 4 in 3rd Party Coding Apps - WinBuzzer",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQai1qcGluWEhOWXpObTQxaVFBQ2lTM1J6d1NrUEhQSVkzQTNrQ01Ld3daVExsYmJfc1pIb1RSalBWTjFqMFFnRkVyTDhNMTRxS2RhWDU1bXozLUJKbVg0ZXpjNUUtVlhoN1REamF5Nnc1M1FCdWNFbVZFcTNKZFUxYjItNXp4RHM1RExsVEdZX1UtcjJOWjFxYzM2QWYyZGRmOXh6cmhNNjc0Z1NhTGdBODJFc1A4UQ?oc=5",
+      "source": "WinBuzzer",
+      "date": "2026-12-11T14:07:22.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxQai1qcGluWEhOWXpObTQxaVFBQ2lTM1J6d1NrUEhQSVkzQTNrQ01Ld3daVExsYmJfc1pIb1RSalBWTjFqMFFnRkVyTDhNMTRxS2RhWDU1bXozLUJKbVg0ZXpjNUUtVlhoN1REamF5Nn",
+      "tags": [],
+      "models": [
+        "gemini-4"
+      ]
+    },
+    {
+      "title": "Google Opens Gemini 4 To Seven Third-party Coding Tools For AI Ultra Users - Dataconomy",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPX1JsdzdRcWNNU0QxUk9XejM4dnpTT0FRVE0zQXhaajE0bURCSEs4Rld3LUw1dDVoVmhYX1JSaU5ORmdkdHpjUmQxTzc2a0Z2V3p0UTJlblgzTTFvcFg2RXNGTzBIUGZCZWVTa0Z2VElLMUZhTU91NDJqUVlBZ0hHYVFnN0lwWVRVbUJKbElVNlJpbFFP?oc=5",
+      "source": "Dataconomy",
+      "date": "2026-12-11T12:32:28.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxPX1JsdzdRcWNNU0QxUk9XejM4dnpTT0FRVE0zQXhaajE0bURCSEs4Rld3LUw1dDVoVmhYX1JSaU5ORmdkdHpjUmQxTzc2a0Z2V3p0UTJlblgzTTFvcFg2RXNGTzBIUGZCZWVTa0Z2VE",
+      "tags": [],
+      "models": [
+        "gemini-4"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra Is Tipped To Land Today With A New ‘Persistent’ Mode That Keeps Codex Agents Working Until The Job Is Done, As OpenAI Turns To China For Its Consumer Device [Update: Launched] - Wccftech",
       "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxQNnl2RVZGVTVqU2ZkZkdoZGRuenJmMGZybTJhdzZWUi04Sm5WOUlCRTB2Tnc4YThlLXlxNC12WE5hM1BSckZwQWZNaHYzcDUxQmJnUl8zcmNZTk50YlZFQ21DMkxjVmN5Z0RDb09BaWlaVGR4bHVueEEwTTl6a0xEbC1rV2lhZ2x4OTJuRGNqcVNmZHpRYUxtV3Z1NXlKRTZvLTQ1NWtfdThjdmExUVYtSGRiTzJJV3c1SFhDYlBnVUhrWEFab3MzcGRuZmZ0ZkdaTkZLVHZNTVJiTmh3dVN2NHFuVGkzZ2kwUU9pb3ZSRy1kWFl2T0dGV1dVZjU5eTRmem1LSzJRTTJZUndsYXNpM0NhcjJwNmE10gGeAkFVX3lxTE1XVWVYckFaTTBpTE5EaGFFY29fZVlMWEdsbUhISlNUYWEwSkU1d1dYUFIwSkEyc3JxeWNXa0NWd0RqQjVjakJxTDRobjlPMEdQd21Qc09nYTZsSU1id080Tl9hX1E2ajd3YWZtWjN2N1dyT0RIZTg2SWE5TTZFeFRlblFISHhrNGZZUE5RRE9saWlGendYQzZJdzRWd0JabXFmOVI3dHNUdHBUQjdfZ0lQNlJCYmFseXNKN1RFT3BWUGFwMUU2M0o3bzRvdFZiRnFtQktOOEJRbmF3NVE0XzlKNS11RlpIVS02REs0ci1wRzdXVUthc2pPNUx3R1dOTnMwYWZjbGRCOVNFVnhjRzVxQV80dnRUenRKNG91dUE?oc=5",
       "source": "Wccftech",
       "date": "2026-12-11T12:11:28.000Z",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAJBVV95cUxQNnl2RVZGVTVqU2ZkZkdoZGRuenJmMGZybTJhdzZWUi04Sm5WOUlCRTB2Tnc4YThlLXlxNC12WE5hM1BSckZwQWZNaHYzcDUxQmJnUl8zcmNZTk50YlZFQ21DMkxjVmN5Z0RDb09BaW",
-      "tags": [],
+      "tags": [
+        "release"
+      ],
       "models": [
         "gpt-6-3"
+      ]
+    },
+    {
+      "title": "What Does 35B-A3B Mean? How Qwen4 and Other Mixture-of-Experts Models Count Their Parameters - Medium",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmcza29uR3R0UVlKeTBpQ0tYY2NhdEExNk5ZYnBLWndHX1FWc0xhWnY4VlVWUEk4YWJIaXBFaTR3WE1lN29OT21BcHRFbFI5WDA4VnRqSkh2VjN2VDc2d1dhd3VkekVDc0V0VDRQd0R3NUp2bm1feGpNcWJoUVVOSUZ2dGt6eE5Hb0xLbW1fazluaU5xUmR2VEhxOE1uakdCanRTR3V5Y25fUlJWRFozOThRYzdhYUxZR3Zib2dSUG1CaHo2NE42MHpCQlV6SUU3UW1yM3NBdFNpbFNmZ2J4QQ?oc=5",
+      "source": "Medium",
+      "date": "2026-12-11T11:40:36.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxOZmcza29uR3R0UVlKeTBpQ0tYY2NhdEExNk5ZYnBLWndHX1FWc0xhWnY4VlVWUEk4YWJIaXBFaTR3WE1lN29OT21BcHRFbFI5WDA4VnRqSkh2VjN2VDc2d1dhd3VkekVDc0V0VDRQd0",
+      "tags": [],
+      "models": [
+        "qwen4"
       ]
     },
     {
@@ -112,6 +1007,17 @@
       ]
     },
     {
+      "title": "GLM-5.4 API Endpoints Differ Up to Sevenfold in Speed and Sixfold in Cost Per Task - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBETWFJN0lrSmVzdXZjc0hnNVFIVDlFR2lvazJRRDZJSXNZSGJ2Qzdkd1ZMdFpkU3hKcEdmTjdXV0xFel94SDlKbk42Q2UwM080a0k4UjRFNk5EYUV6TzlNZmdqSE5YdGJhXzA1eGZ6SWYxMlRQX2FHbzJBN3NqdzBabEFMdFU?oc=5",
+      "source": "Wisevoter",
+      "date": "2026-12-11T02:14:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxOZHBETWFJN0lrSmVzdXZjc0hnNVFIVDlFR2lvazJRRDZJSXNZSGJ2Qzdkd1ZMdFpkU3hKcEdmTjdXV0xFel94SDlKbk42Q2UwM080a0k4UjRFNk5EYUV6TzlNZmdqSE5YdGJhXzA1eG",
+      "tags": [],
+      "models": [
+        "glm-5-4"
+      ]
+    },
+    {
       "title": "GPT-6.3 Release Date: What the Friday Claim Rests On - OrcaRouter",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MGVTZTNiR1Ntb1pXYWtqZ3Mwb3JmNllKLW93aXFfYmNJdlY5UUw3UnNKUlZPTlI5d1VSUVNiay16LVlCd205N3Y3bDlQTU9QUHZNUm5wOHFaWVZ5dDBQUWFKazhrcDE2ZXVGV01R?oc=5",
       "source": "OrcaRouter",
@@ -122,6 +1028,19 @@
       ],
       "models": [
         "gpt-6-3"
+      ]
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "source": "OpenAI",
+      "date": "2026-12-11T00:00:00.000Z",
+      "snippet": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "gpt-6"
       ]
     },
     {
@@ -247,6 +1166,15 @@
       "models": []
     },
     {
+      "title": "Mythic Chip Runs Qwen 2.5 LLMs With GPU-level Accuracy - Quantum Zeitgeist",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5fbWZRYjFwMlRfbjM0ZWpJcllzODBEUWt2aTUxdUNaNS0zUExCMUx3dVlJb3RISmdUWDNZTUlqT3lqWDM5NV9OQkV4MnNUb3l5T0RqNHQxVlFJUmVvMGFjRlZUMEh5d0Q2VWxyRw?oc=5",
+      "source": "Quantum Zeitgeist",
+      "date": "2026-12-10T15:52:09.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE5fbWZRYjFwMlRfbjM0ZWpJcllzODBEUWt2aTUxdUNaNS0zUExCMUx3dVlJb3RISmdUWDNZTUlqT3lqWDM5NV9OQkV4MnNUb3l5T0RqNHQxVlFJUmVvMGFjRlZUMEh5d0Q2VWxyRw?oc=",
+      "tags": [],
+      "models": []
+    },
+    {
       "title": "Mythic Says Its M1 Analog Chip Runs Qwen 2.5 AI Models Near GPU Accuracy - Wisevoter",
       "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFB6RGJfTG14d1AxcjhRUW9mdlRIUC1VTjRIc2hyekVDNEVFelJnc1l1NkxZZ20yY3EwUTV4NF9HMktFQ3BzekxjS3lOakN4LUpvSUVEYnBVYVlUR2pnLXVkS0dkRXB0bW5qQ2Z3Nk8xeHNfR3BVUWpqcw?oc=5",
       "source": "Wisevoter",
@@ -340,6 +1268,15 @@
       ]
     },
     {
+      "title": "Moonshot AI’s Kimi K3.1 Closes Cyber Gap With Anthropic - Silicon UK",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE93WjlZQWtQSzlVMTdDWWExZzhUNF96MldHdV81enFVMC1kUmN6UkhNeTRoT2tUOTN4cTlUdm4yVGFDRHVGM3VPaGtRVDRjV2hUcGRkV0g0dGdoeEs0dkFjYlh1M0hRYnFvLTg5VVh3NTBMV3NX?oc=5",
+      "source": "Silicon UK",
+      "date": "2026-12-10T09:30:24.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE93WjlZQWtQSzlVMTdDWWExZzhUNF96MldHdV81enFVMC1kUmN6UkhNeTRoT2tUOTN4cTlUdm4yVGFDRHVGM3VPaGtRVDRjV2hUcGRkV0g0dGdoeEs0dkFjYlh1M0hRYnFvLTg5VVh3NT",
+      "tags": [],
+      "models": []
+    },
+    {
       "title": "GPT-6.3 Astra in Codex Enterprise: \"Persistent\" Explained - OrcaRouter",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBSUDRWUzdQcUwzSWRjMERjalZxczJERmlWN0V6aU9QY3lTS3FKSVE1TUIyWkJJTkF5R2xmbm0wRFZqYVhrTWRwZUNVNkdhSDM0V3otSVNnYXR2QVQzVGxOTEFBYlRqR1B0U0dhU1NmbnNOel9yWTZnY1R3?oc=5",
       "source": "OrcaRouter",
@@ -359,6 +1296,17 @@
       "tags": [],
       "models": [
         "gemini-4"
+      ]
+    },
+    {
+      "title": "Qwen4-35B uncensored AI models surge on Hugging Face - Cybernews",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1RMMHFTRTV3MmdzWHhKc0lkbnR1SHNlLWswOEgtZVkwS3pnQS0tc3d5SW9ZQ0c5cUdZS3RlWEt0YlNFcVk3Y3BLQ2NndDdibWRCT2ZXajRfcGhaVVd6TDhXUi1qQ05WdmJreWVmYldVMURxeUV5MnpSM0k5RGlBMjJURndQQ0VQbGhwVTZXOA?oc=5",
+      "source": "Cybernews",
+      "date": "2026-12-10T08:00:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1RMMHFTRTV3MmdzWHhKc0lkbnR1SHNlLWswOEgtZVkwS3pnQS0tc3d5SW9ZQ0c5cUdZS3RlWEt0YlNFcVk3Y3BLQ2NndDdibWRCT2ZXajRfcGhaVVd6TDhXUi1qQ05WdmJreWVmYl",
+      "tags": [],
+      "models": [
+        "qwen4"
       ]
     },
     {
@@ -1602,17 +2550,6 @@
       "tags": [
         "release"
       ],
-      "models": [
-        "qwen4"
-      ]
-    },
-    {
-      "title": "Qwen4-35B uncensored AI models surge on Hugging Face - Cybernews",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1RMMHFTRTV3MmdzWHhKc0lkbnR1SHNlLWswOEgtZVkwS3pnQS0tc3d5SW9ZQ0c5cUdZS3RlWEt0YlNFcVk3Y3BLQ2NndDdibWRCT2ZXajRfcGhaVVd6TDhXUi1qQ05WdmJreWVmYldVMURxeUV5MnpSM0k5RGlBMjJURndQQ0VQbGhwVTZXOA?oc=5",
-      "source": "Cybernews",
-      "date": "2026-12-08T15:46:06.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPM1RMMHFTRTV3MmdzWHhKc0lkbnR1SHNlLWswOEgtZVkwS3pnQS0tc3d5SW9ZQ0c5cUdZS3RlWEt0YlNFcVk3Y3BLQ2NndDdibWRCT2ZXajRfcGhaVVd6TDhXUi1qQ05WdmJreWVmYl",
-      "tags": [],
       "models": [
         "qwen4"
       ]
@@ -4096,1025 +5033,6 @@
       ],
       "models": [
         "claude-haiku"
-      ]
-    },
-    {
-      "title": "Qe – Qwen3.8-Flash-Next wrote its own inference engine, 2x llama.cpp",
-      "url": "https://github.com/haschka/qe",
-      "source": "Hacker News",
-      "date": "2026-12-05T14:41:55Z",
-      "snippet": "",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "qwen3-8-flash-next"
-      ]
-    },
-    {
-      "title": "Google Adds Gemini 4 Neon to AI Mode, Opens Carbon to Pro - FourWeekMBA",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2pMZW9iRDBYNXBrTFRNcEVidTczMlRtQ2s3bXdYSzBZWklBbzk5aGtwNjViNFR5NHBFSFdFUHVQM1VwR1B1d3A0Q0ZVWGotQnVhWkZTQUpJaFNVWGRsMUstNTVpdVVmeTVMOUtXWmNoZlZJR0M3YnctTzZwVHM2WjJEWC11THVncVFkdA?oc=5",
-      "source": "FourWeekMBA",
-      "date": "2026-12-05T14:40:46.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQZ2pMZW9iRDBYNXBrTFRNcEVidTczMlRtQ2s3bXdYSzBZWklBbzk5aGtwNjViNFR5NHBFSFdFUHVQM1VwR1B1d3A0Q0ZVWGotQnVhWkZTQUpJaFNVWGRsMUstNTVpdVVmeTVMOUtXWm",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Gemini 4 Gluon, Cobalt and Krypton leak out of a VSCode extension - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlZrTFZ6aDRCRWpaeG03RkIweDh1Y1NxejQxSjJFSzdaVWE0OWlCOW05YkpHTnBmOWk5dzNiVVB3SzBJdmNTbTQxRXZZRG0xQ1RkWktuU1lfVWdHMjRZUEpwRlRxV2Z2bXRmclRJaHlwQzg3WkxNUnJvOU1LdHNYNFEtSjM5bWcydHlaVmlB?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-05T14:34:35.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxPSlZrTFZ6aDRCRWpaeG03RkIweDh1Y1NxejQxSjJFSzdaVWE0OWlCOW05YkpHTnBmOWk5dzNiVVB3SzBJdmNTbTQxRXZZRG0xQ1RkWktuU1lfVWdHMjRZUEpwRlRxV2Z2bXRmclRJaH",
-      "tags": [
-        "leak",
-        "rumor"
-      ],
-      "models": [
-        "gemini-4-gluon",
-        "gemini-4-cobalt",
-        "gemini-krypton"
-      ]
-    },
-    {
-      "title": "Amazon Just Launched a Frontier AI Model That Runs Entirely on Its Own Chips. Here's What That Means For Nvidia Investors. - Nasdaq",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnlPdVB6eGJLLWp5b2VqLUM1NTQwWE1CZ25mSzNBa0pxb0RSYmFXS3NEWlVFbHFLRU43TWpGSXBkeW53QlZRSHo0MEIyZWJkYnV3SWtXZGg2VUMtV1g5azI4YV9yRWxaaUJ6SllpdEhLZXdxUWtCRG1pTEZVZTFkdW9UNDFHT2dfaGgxTjVJWl9paUNBQ1JrMG8ySUVmcDBwd2k4ZFhQNjQwOEUxNXEzWW5tWFA5WjE5ekF4YVRfQQ?oc=5",
-      "source": "Nasdaq",
-      "date": "2026-12-05T14:21:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnlPdVB6eGJLLWp5b2VqLUM1NTQwWE1CZ25mSzNBa0pxb0RSYmFXS3NEWlVFbHFLRU43TWpGSXBkeW53QlZRSHo0MEIyZWJkYnV3SWtXZGg2VUMtV1g5azI4YV9yRWxaaUJ6SllpdE",
-      "tags": [
-        "release"
-      ],
-      "models": []
-    },
-    {
-      "title": "No AI Model Could Turn A Profit On Andon Labs' \"Make Me A Million-Bench,\" Where Fable 5.2, GPT-6.2 Astra & Gemini 4 Neon Ran Real Businesses - OfficeChai",
-      "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDJ0cFd4ZDRwY1VBOFZvUHdGVC1pb0RrMndfTVBwX2VOZXpXbGZhRWdnMVZyZ1FXTVRvTkNkWEFRLW14U2tISUItSFhWZ2xMQmNiSUVHOGNtZWJkdThvZ2FDQ0laNGQ0N1ByZGYyMUFNN3ItMGJyMVczT3Y4em9xLXlzb29RYVFySzdjQkIwdHJmbEhldmN5RFNWTWVDODVXWkIzaEdJN0RIYWdmSWJCdTBQZnZFOXhVdEdMS2FDUnJfV1V5WWV5LVhoRUowbEFJdVkxTWxWX1NzN2x4QmtlWWVPNFVmZ0xSdGh2LW1CWmdTZw?oc=5",
-      "source": "OfficeChai",
-      "date": "2026-12-05T14:18:44.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8gFBVV95cUxNZDJ0cFd4ZDRwY1VBOFZvUHdGVC1pb0RrMndfTVBwX2VOZXpXbGZhRWdnMVZyZ1FXTVRvTkNkWEFRLW14U2tISUItSFhWZ2xMQmNiSUVHOGNtZWJkdThvZ2FDQ0laNGQ0N1ByZGYyMU",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "fable-5-2",
-        "gpt-6-2-astra",
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Google releases CellGemma to give cancer research a virtual first pass - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VVDYzczA0c3EyMEkxZUdsM2RYeG5ocV9Ua09BMHQ3YXhoTHFUZWpjSnhPZkF1SzdfWTlWMk93czhjZw?oc=5",
-      "source": "Digg",
-      "date": "2026-12-05T14:17:52.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE1VVDYzczA0c3EyMEkxZUdsM2RYeG5ocV9Ua09BMHQ3YXhoTHFUZWpjSnhPZkF1SzdfWTlWMk93czhjZw?oc=5\" target=\"_blank\">Google releases CellGemma to give can",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "cellgemma"
-      ]
-    },
-    {
-      "title": "Anthropic Claude Mythos Preview Sparks Wall Street Panic: Bessent, Powell Summon CEOs; Cloudflare Tumbles 8% - TradingKey",
-      "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQXzVzalo3bDhsRFp0dzVLcVNmMnROU3dlek9sbEtwZFhmeGxJSFpQQmc2VVZRVGp4TGdxZXdzelBCTGhrMzdJb0lhb0trempxZnM2dktCNFQ4Tjh1NnpLS2hWUTVkVDAtMFVKSHJUcVdRUXc2VW1PcVN2WXhOektSQXhCTF9NMFVXcU5FRjlFNU9BbThUaGdxd2hUY0xQMWpQZC14VFd6dmNQS0NwVmhwMlVsZFZIN0Fuc2NPNEJZQVFVOHB3VzZLM292MUJYMTBRMVAyU2NiNXJrb195QmtwN0c4c3Bydjh4SVpxTGtqRUlMWGNpQmlQWmFDVFJjdw?oc=5",
-      "source": "TradingKey",
-      "date": "2026-12-05T14:14:32.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi_gFBVV95cUxQXzVzalo3bDhsRFp0dzVLcVNmMnROU3dlek9sbEtwZFhmeGxJSFpQQmc2VVZRVGp4TGdxZXdzelBCTGhrMzdJb0lhb0trempxZnM2dktCNFQ4Tjh1NnpLS2hWUTVkVDAtMFVKSHJUcV",
-      "tags": [
-        "announcement"
-      ],
-      "models": [
-        "claude-mythos-preview"
-      ]
-    },
-    {
-      "title": "Gemini 4 Cobalt, Gemini 4 Gluon Apart From Krypton Spotted In Google's Code Indicating Possible Launches - OfficeChai",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVBoekZzTHJTMjJ1b0tabG1ITUtWTklfMWlSS29EdlM3Rm8wa0J3NXh3cTlvZzFiOWhCb0E2YmctUUlwV2ktSkVyMGhLZzVKa1RhZnhqcWM4WHgtX3NjaUUyVWpOa3FDVk90TF9wN2tsM3BhWHBnY2htYXRLUTdPdjEzazJXR0x1MFgzc0lvWFZlWS1tNUlFS1RhY3oyYTVZYTdHOGNRbTJYU2RHakhoMjlPZG52dF9XMGZMR09xWjlwdmdoelpMNA?oc=5",
-      "source": "OfficeChai",
-      "date": "2026-12-05T14:00:14.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxNaVBoekZzTHJTMjJ1b0tabG1ITUtWTklfMWlSS29EdlM3Rm8wa0J3NXh3cTlvZzFiOWhCb0E2YmctUUlwV2ktSkVyMGhLZzVKa1RhZnhqcWM4WHgtX3NjaUUyVWpOa3FDVk90TF9wN2",
-      "tags": [
-        "rumor",
-        "leak"
-      ],
-      "models": [
-        "gemini-4-cobalt",
-        "gemini-4-gluon"
-      ]
-    },
-    {
-      "title": "Ai2 Releases Molmo 3 for Spatial Image Analysis - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQUU1JeDJKVlBsYWVOWTVQOHhYQ2hjTzd5c1BZTHdSWnlXQ29oVHJwS3pHdXVDeDdub3VyWEJZVWotV1YzeFRFLWgwdXU2QXE2WDNiZUdfaEo3UXFkSHJvQjhkWlBZay1BWE9GZmY2Q1c2RVgxakdHQXRKNWFtTFNGblp3?oc=5",
-      "source": "Wisevoter",
-      "date": "2026-12-05T13:53:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxQUU1JeDJKVlBsYWVOWTVQOHhYQ2hjTzd5c1BZTHdSWnlXQ29oVHJwS3pHdXVDeDdub3VyWEJZVWotV1YzeFRFLWgwdXU2QXE2WDNiZUdfaEo3UXFkSHJvQjhkWlBZay1BWE9GZmY2Q1",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "molmo-3"
-      ]
-    },
-    {
-      "title": "Google’s VS Code extension reportedly lists Gemini 4 Cobalt and Krypton as Pro models - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWnpJQUZ6WHNoSFl5eGo1VGtqcWhLbXk2cmlZMk44MnV3YVdub2RydDlLZGVRQVBHdEl1SVVmUWMyNEpob0paTC1KdVVOSWxhX3ZsTkxpcXVGUWRXcVRxQTBmcldGXzJPYmtHblZEOFAzQWRXZlFMaA?oc=5",
-      "source": "Crypto Briefing",
-      "date": "2026-12-05T13:43:07.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE5fWnpJQUZ6WHNoSFl5eGo1VGtqcWhLbXk2cmlZMk44MnV3YVdub2RydDlLZGVRQVBHdEl1SVVmUWMyNEpob0paTC1KdVVOSWxhX3ZsTkxpcXVGUWRXcVRxQTBmcldGXzJPYmtHblZEOF",
-      "tags": [
-        "rumor",
-        "leak"
-      ],
-      "models": [
-        "gemini-4-cobalt",
-        "gemini-krypton"
-      ]
-    },
-    {
-      "title": "Lyra-326M, a 14-year-old trains an LLM from scratch on one RTX 3060 Ti - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmZvTXVqckNUUXhyZFhyTlNvb0d3NUFLYWFTR0JUT29FbmszU1E3bmJiZFRKU01fWk9IcE5GZEtTQnhhRE9raUZydnhrSUt5alR5czJuYWZyZDhGdDEwQzMzMm9jdnBzRHZzcEU0N29BRDdMOUI0N1ZDLWNGaTNhdFFTQ1h2QkU?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-05T13:33:01.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxQQmZvTXVqckNUUXhyZFhyTlNvb0d3NUFLYWFTR0JUT29FbmszU1E3bmJiZFRKU01fWk9IcE5GZEtTQnhhRE9raUZydnhrSUt5alR5czJuYWZyZDhGdDEwQzMzMm9jdnBzRHZzcEU0N2",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "lyra-326m"
-      ]
-    },
-    {
-      "title": "Minimax M4 ties Kimi K3.1 Pro as the top open Chinese AI model while cutting task costs by more than half - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIxdUFLOVNaa2NiNnRJWlgzbk5kVUVBY2dpQUw4cGk4aDNySjZzQjRCTDBsYTJEOU5fd0twanpKZjBqRDVfS21USFNzNmhPV3BPNFJuZVJiLUdjTVB3OHYtRWFqcFN4SVd6UUdCem91VU9nWlFMWV9qcE1KS3N6ZEZYY25faE9zemc5Mk94bi16dVN4SldTTy1hbHZUcFR6VEltNTdJY3FlR3duR29n?oc=5",
-      "source": "The Decoder",
-      "date": "2026-12-05T13:10:04.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxPSWI5cllJbmtULWg0dUxNQzdFTENTOUJja0tmUlIxdUFLOVNaa2NiNnRJWlgzbk5kVUVBY2dpQUw4cGk4aDNySjZzQjRCTDBsYTJEOU5fd0twanpKZjBqRDVfS21USFNzNmhPV3BPNF",
-      "tags": [
-        "release",
-        "benchmark",
-        "open-weights"
-      ],
-      "models": [
-        "minimax-m4"
-      ]
-    },
-    {
-      "title": "Google Gemini 4 Neon Crosses 100 Trillion Tokens: Sundar Pichai Reveals AI Ultra Subscription Surge - The United Indian",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUY1U0tfNnpBNVl5bFplc2xPbkgybzlJUUNDVm54WndLYzNpc2pmcGdTOGlvMk1oQk9nSEs1U2FLbkJWRU0zeE93YmxwS0NuNmR4bmtCWkNqdVNGOHNfd3p3NURRX1RsREVreVdQckZ3RFhKSldrZ1hhT296Y0pVM1FpM0I2dkZoUFo5VTRtM04?oc=5",
-      "source": "The United Indian",
-      "date": "2026-12-05T12:36:17.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQZUY1U0tfNnpBNVl5bFplc2xPbkgybzlJUUNDVm54WndLYzNpc2pmcGdTOGlvMk1oQk9nSEs1U2FLbkJWRU0zeE93YmxwS0NuNmR4bmtCWkNqdVNGOHNfd3p3NURRX1RsREVreVdQck",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Gemini 4 Cobalt and Krypton reportedly appear in Pro-tier tests. Hold the launch party. - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hVDRTUmVralVESFJYblFrTHowbzN2TDZEN19EY1o4ZmI1SzlrQUg5c3pjVE9Oc1JiZEd2UG1hSzRFLXJH?oc=5",
-      "source": "Digg",
-      "date": "2026-12-05T12:23:07.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE1hVDRTUmVralVESFJYblFrTHowbzN2TDZEN19EY1o4ZmI1SzlrQUg5c3pjVE9Oc1JiZEd2UG1hSzRFLXJH?oc=5\" target=\"_blank\">Gemini 4 Cobalt and Krypton reporte",
-      "tags": [
-        "rumor",
-        "leak"
-      ],
-      "models": [
-        "gemini-4-cobalt",
-        "gemini-4-krypton"
-      ]
-    },
-    {
-      "title": "Sweeney Calls Google's Gemini Neon Wildly Intelligent - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFhHN3M4V0lJUVRTX2dPTkROSXY0RVFJUXJHczdwamM3TWRlcXNYcjRlTkV2bVRnRTBwd3NveERhWWJ0b1dYZWdYLXhwcEtpZ09US3VyandDbC1FTXNZV1RfaVJkcE1ReWVyR1BXZkVDd1JLR1VhZW1PdXN6SGdWUlB3?oc=5",
-      "source": "Wisevoter",
-      "date": "2026-12-05T12:14:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxPVFhHN3M4V0lJUVRTX2dPTkROSXY0RVFJUXJHczdwamM3TWRlcXNYcjRlTkV2bVRnRTBwd3NveERhWWJ0b1dYZWdYLXhwcEtpZ09US3VyandDbC1FTXNZV1RfaVJkcE1ReWVyR1BXZk",
-      "tags": [
-        "announcement"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "ByteDance's Seed TTS 3.0 edges Alibaba's Qwen for No. 1 in a voice arena - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFB6WlhjV0dFa29EeEp1VmNNNlhucUU3S3JBZG40NTR2eGMzSTFKRHdSb0lwVTlLLXVCa0NpZXQxWTFCQURQWTN3VzVWNUplVDBRdllna1dVcm5RSkhGeTM4bFVHT1hZc0RncE9RQ2tmbHkyR1A0TjIwQ2ZiSHo1Z3BXb0w0Y05wSS1NUmVOY3JQR0U?oc=5",
-      "source": "MLQ.ai",
-      "date": "2026-12-05T12:01:45.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxPVFB6WlhjV0dFa29EeEp1VmNNNlhucUU3S3JBZG40NTR2eGMzSTFKRHdSb0lwVTlLLXVCa0NpZXQxWTFCQURQWTN3VzVWNUplVDBRdllna1dVcm5RSkhGeTM4bFVHT1hZc0RncE9RQ2",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "seed-tts-3-0"
-      ]
-    },
-    {
-      "title": "Epic Games CEO Tim Sweeney Calls Google’s Gemini Neon “Wildly Intelligent” After Using It On Advanced Mathematics, Admitting That It Outpaced His Own Ability To Keep Up - Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORzhhRXFFNkttanR2Y0VRSVc1SktrdC1rRERKNmt6X9IBkgFBVV95cUxPY2NmMkQ4ZzZtb21CUG9SZzFuejlMMndaS0RtSERjSW1EZ1Y3SjVFWUZlWm8tUmdQWTc2a3JzNUZnOXQtWTloVDJDdkVJOXpCenlqTjNVR0hFbmhJNk9nQmxwTmZCUXNXLTZKNmM4bXBFZTJvVkpZVndHTWh3dkdOaDJ1WHUteUpndG45YThoMHhDUQ?oc=5",
-      "source": "Wccftech",
-      "date": "2026-12-05T11:50:13.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxPaU1ENWcxb1lxWjd4TV9kaXVmU01wNWFBdzJpTU1wSkRzcE9GQUNHTkNFUnE1dUg0YktlM0NiUEdSanhaZG92MlJJR0l1anhzZ3MtVFFwb1pvVmVQenVRTF9ESkpqWTc1TGF4dnpORz",
-      "tags": [],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Gemini 4 Neon in Google Search, Who Can Use It - Meteora Web",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUhtWXp1Z2NoRHpOb3IweWlIZnV0SERlZ1B6NlNlT0dkOEFDVmFQY05rdmVfU1ptWnpSdHVVOTBxTHhkVFgzcmhvTVhmV2FUdThkcm1Maks5RXJrYUdnVEM3UFpmUkY4VWViTkdXSWliU0dwSFY4SzFOSXpldERXck9sR0V4dw?oc=5",
-      "source": "Meteora Web",
-      "date": "2026-12-05T11:36:03.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxNQUhtWXp1Z2NoRHpOb3IweWlIZnV0SERlZ1B6NlNlT0dkOEFDVmFQY05rdmVfU1ptWnpSdHVVOTBxTHhkVFgzcmhvTVhmV2FUdThkcm1Maks5RXJrYUdnVEM3UFpmUkY4VWViTkdXSW",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Gemini usage hits all-time high, 'Neon' model crosses 100 trillion tokens - Inshorts",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1QydW82YU42eExlR2FEbHoyVVR5NlNNWm5uUFZUMVRFaWg0ZzMwU3gyNE5kdk5JQjRlS295Qmt4d0lzd004ampkRHg0aklRb3NmV1NXdTE1MWZYZy1pdFBxQUMzcUtHcEF0bUxuVldtbjFHb0g0NkFTblBPcUZ6dVdfVEpDWm9ORE1Eb01nY2RlOUlnTGZDSmVzbVFfLUdwVlJKYkJmVEFHZllfWFJaY1cxdHdIbm8?oc=5",
-      "source": "Inshorts",
-      "date": "2026-12-05T11:23:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxPM1QydW82YU42eExlR2FEbHoyVVR5NlNNWm5uUFZUMVRFaWg0ZzMwU3gyNE5kdk5JQjRlS295Qmt4d0lzd004ampkRHg0aklRb3NmV1NXdTE1MWZYZy1pdFBxQUMzcUtHcEF0bUxuVl",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Gemini App Usage Hits Record High As Gemini 4 Neon Crosses 100 Trillion Tokens - News Mobile",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQR05Wd2hhMEFqZ29qUHRFZEVKb0gyVjJmdDBIWi1pVWFBMkl1RTNVelhRTlNWdHJ1SkVvRkswMGFMX2FSeXFZUW43WnlId3FOZHlmUVc3X0RVT3JzaTlxMFZXMzhCSkxxdnJQcVNkV042OVJVRE9GUGhYcDluTzAxenJyaVRfUGZWQjJkSjYzMGxHVmo0TkRPVDh3RUZKZEh6NG83a2xzN204NUljOE1PWExOTWd6UmZIY0E?oc=5",
-      "source": "News Mobile",
-      "date": "2026-12-05T11:14:01.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxQR05Wd2hhMEFqZ29qUHRFZEVKb0gyVjJmdDBIWi1pVWFBMkl1RTNVelhRTlNWdHJ1SkVvRkswMGFMX2FSeXFZUW43WnlId3FOZHlmUVc3X0RVT3JzaTlxMFZXMzhCSkxxdnJQcVNkV0",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "OpenAI models crack toughest UK cyberattack test in just five hours without human help - IOL",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUZ0SHBFLWNCVGlvRWNmR21DU1ZxMWFETzQ3QnlrUm4xSk5ZWDR0OGo3VkhoZ0htZTZIVkR0S054cnRJWjk4QS1IcWgwc21rMExOMzRFMWpyeDczLWNkaDBIYnhpQUh6WER4NzE5LW9UQUdKNGQ2M3NDRzh1ckVWOFZWdGN4dy1MTFU2TDZFSWFPdEJiREQ2QmN0bkM2UExNMFR1NXJDLXJUQXVvbjZQT0xBZ0duQ1hlYTBPNmNfcXZ6c1U?oc=5",
-      "source": "IOL",
-      "date": "2026-12-05T11:00:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeUZ0SHBFLWNCVGlvRWNmR21DU1ZxMWFETzQ3QnlrUm4xSk5ZWDR0OGo3VkhoZ0htZTZIVkR0S054cnRJWjk4QS1IcWgwc21rMExOMzRFMWpyeDczLWNkaDBIYnhpQUh6WER4NzE5LW",
-      "tags": [
-        "benchmark"
-      ],
-      "models": []
-    },
-    {
-      "title": "Soket AI releases open weights of 26-billion-parameter EKA-1 model - Indian Television Dot Com",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFowVF9EdUswV0lUZ29vYVFXQ3BKMlV2cGRIME5UcExZUGVoR2hNd1QyTDhQcjdIME8taHVHaldrRTZLd0x4c1F4c09nT2pKVjhnNFB4UGxGdlhBbVlVTnkyUW01Z0U5U3NacFVHN1lLVFE0YWlXaVpLQzRoUTc0WkZZYXFlWF8yV1hoazI3RDFmQVd5MUU0UVlsUFlqaGZzU3c?oc=5",
-      "source": "Indian Television Dot Com",
-      "date": "2026-12-05T10:58:19.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQMFowVF9EdUswV0lUZ29vYVFXQ3BKMlV2cGRIME5UcExZUGVoR2hNd1QyTDhQcjdIME8taHVHaldrRTZLd0x4c1F4c09nT2pKVjhnNFB4UGxGdlhBbVlVTnkyUW01Z0U5U3NacFVHN1",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "eka-1"
-      ]
-    },
-    {
-      "title": "Qwen 4 Launch: Alibaba Open-Source Promise in Doubt - shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQampWbG5WUTgzWGd1Sld6UHBNTmN4dEVMMUVSZXdoc2JpeTl3MHplX09MWTdzRk9HeDVoaFVnaGV0Uk11Z0xDSWgyMVI4RVFUNzA3VkZ5U2phaXNyb1RKLVJ1VjJfOS15TXQzYWZIX05VSEhqbG5kWlplZjJZcWxXWG90dGNrRjJTa0lUNQ?oc=5",
-      "source": "shattered.io",
-      "date": "2026-12-05T10:25:42.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQampWbG5WUTgzWGd1Sld6UHBNTmN4dEVMMUVSZXdoc2JpeTl3MHplX09MWTdzRk9HeDVoaFVnaGV0Uk11Z0xDSWgyMVI4RVFUNzA3VkZ5U2phaXNyb1RKLVJ1VjJfOS15TXQzYWZIX0",
-      "tags": [
-        "release"
-      ],
-      "models": []
-    },
-    {
-      "title": "Seed TTS 3.0 vs Qwen Audio 3.1 TTS Plus: One Elo Point Apart - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mbG5ZSnVJcndYY0FRcXVyZ0RPalotTUZ5Rl81NmgtYlRZcWlxbnBNYlZlV3hGcUpDVjRKenhJNUFteFlFYUJNam45eFNoZGtMRC0tcGp6NS1jSVpValIzR2xzaDh6WmhtUkcyaDd6TXZXU2VGczNMVjdn?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T10:04:27.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5mbG5ZSnVJcndYY0FRcXVyZ0RPalotTUZ5Rl81NmgtYlRZcWlxbnBNYlZlV3hGcUpDVjRKenhJNUFteFlFYUJNam45eFNoZGtMRC0tcGp6NS1jSVpValIzR2xzaDh6WmhtUkcyaDd6TX",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "seed-tts-3-0",
-        "qwen-audio-3-1-tts-plus"
-      ]
-    },
-    {
-      "title": "Gemini Usage Hits All-Time High, Gemini 4 Neon Crosses 100 Trillion Tokens, Says Pichai - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZng3SlMxTURqS3IyRzYwZHBla24wc0tFb0N4RHBqSzFQRXBUeFBza1EwX3RvMjNkbnBJUlJ0M3B0QXBWczVHSlV1OF9ib1dDeUJ3?oc=5",
-      "source": "شبكة تواصل الإخبارية",
-      "date": "2026-12-05T09:58:14.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiU0FVX3lxTFBRZng3SlMxTURqS3IyRzYwZHBla24wc0tFb0N4RHBqSzFQRXBUeFBza1EwX3RvMjNkbnBJUlJ0M3B0QXBWczVHSlV1OF9ib1dDeUJ3?oc=5\" target=\"_blank\">Gemini Usage Hi",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "OpenBMB Releases MiniCPM5 On-Device AI Model for Phones - UrduPoint",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZDRlUy0xTDY2d3JmQ1NsY0IwWkV5akMxNXVTb1RXY2psNGlsOHVzR0JrTkxUTHVpbjZ2YTRXRy14X2xTbVZxWHVybGVBRV95eDhueEpZM2RRQVNtckw1U2cxWUpsUkFEeXl2RFh4RHVGa0t4UTdwMEF2TFVXaldCQnFMQW10YmpXTV9QVVNHTkY2LXdaWG1hMHZfdVZaMkd1b1p0VEpheFNOZzhJc3Y3LWhIaHl0bEg4YkItMk1SY1FQQnJrWUZZeU1ZNUs4cFJFdVE?oc=5",
-      "source": "UrduPoint",
-      "date": "2026-12-05T09:40:01.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZDRlUy0xTDY2d3JmQ1NsY0IwWkV5akMxNXVTb1RXY2psNGlsOHVzR0JrTkxUTHVpbjZ2YTRXRy14X2xTbVZxWHVybGVBRV95eDhueEpZM2RRQVNtckw1U2cxWUpsUkFEeXl2RFh4RH",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "minicpm5"
-      ]
-    },
-    {
-      "title": "SGLang 1.0 Is Out, DeepSeek V4 Flash Runs on a 16 GB GPU - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjdQV0tEY3ljMnAwNWRMdXhpYjUzMm1KNVZBSHFENHc0LWxHMzl4a2ZGMkp3N3dYMWpwdjFncWpub0pZV2xUSTdnUXBCWGM4NDVXV0hGY1ZlSnE0aEdpMnEtYXc2YnlBdHRBcThVcTc1aVo2bzR0VU50VU5RTFNWenZBcGhIc2gw?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-05T08:52:10.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYjdQV0tEY3ljMnAwNWRMdXhpYjUzMm1KNVZBSHFENHc0LWxHMzl4a2ZGMkp3N3dYMWpwdjFncWpub0pZV2xUSTdnUXBCWGM4NDVXV0hGY1ZlSnE0aEdpMnEtYXc2YnlBdHRBcThVcT",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "deepseek-v4-flash"
-      ]
-    },
-    {
-      "title": "OpenAI Claims AI Model Disproved Four Dimensional Poincare Conjecture - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE95SG9KdmdqQXZ6NS1SRlE3WlVPaUdPZ2NDQ3ZxTDdkNjJJbVdULWJJRmlTdG9vMHlpN1hsNjVzVUNLek9lVTZvaHRKN3l0bkNudDd5SHd0eG54WE9mNHkyeEJaRHhzZzdMSEhkWG1qTWVFRnR2eUZ0eQ?oc=5",
-      "source": "Demokratis.co.id",
-      "date": "2026-12-05T08:49:36.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE95SG9KdmdqQXZ6NS1SRlE3WlVPaUdPZ2NDQ3ZxTDdkNjJJbVdULWJJRmlTdG9vMHlpN1hsNjVzVUNLek9lVTZvaHRKN3l0bkNudDd5SHd0eG54WE9mNHkyeEJaRHhzZzdMSEhkWG1qTW",
-      "tags": [
-        "announcement"
-      ],
-      "models": []
-    },
-    {
-      "title": "Black Forest Labs launches FLUNG 8B, its first text model - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-05T08:48:14.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacm",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "flung-8b"
-      ]
-    },
-    {
-      "title": "Sundar Pichai says Gemini usage has hit 'all time highs' as Gemini 4 Neon crosses 100 trillion... - Moneycontrol.com",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUjFvd0NmR2tCUm54MGk3T1ZJN01SS25aYUhlMmJrZW9nUWNOSXVQelJtNXB5TTZnaVhsRFN5UGRhMG9BTmg3Z0ZTbGZzNWF0UkxMbERLdThmOFVhVGlEcmVCckxFMUx3S0VOMjFWVmRGSmdWYXZpWnZVaWhLUzlmVjdBdWtBTGFQNVR5N25BVGM3OTh1RDRTR2F3NVI5VXNzVXp6R3YtcVZSN0g5clV3cWN6Z29jSDNSWkx3d2had3ZKcVdZU1hkR1k2cVhTNWt5b2tGOWpEVDVMQVotT3o4V1RScUt0cUpTcXRBUFgydDBaR2PSAfgBQVVfeXFMTVpvNV8yMm4tQ1V5Mm5HZWxHU1lMd3V2U3BocEVkOEtYbVo5d1Z0QW1KeFhtbExpV1dYa3VRWmRmV2REaGpsRnQ0QjhIa0gxWmN6MEQ2RWRKb3RRUHZGQlBlTktIWndKMExMTTZpaDNHc2FQN3lUU3dGZWZoREd4TUpzZ184VWZmWU5Sb3o2djhEWlBuQW5zUUNLa2tHVFZwakkxcXAzalR3S3Z3RjZ5RjdyQzZlOHUxUURZcW9RZlRtaWxwZW1KSzJFcFpadHhhVGVNaW90dWdHaThIOHZPZWxSVG5tcTExUzhJTnBEb182Y3o4RFp6d28?oc=5",
-      "source": "Moneycontrol.com",
-      "date": "2026-12-05T08:01:55.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxOUjFvd0NmR2tCUm54MGk3T1ZJN01SS25aYUhlMmJrZW9nUWNOSXVQelJtNXB5TTZnaVhsRFN5UGRhMG9BTmg3Z0ZTbGZzNWF0UkxMbERLdThmOFVhVGlEcmVCckxFMUx3S0VOMjFWVm",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5",
-      "source": "Notebookcheck",
-      "date": "2026-12-05T08:01:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUz",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "qwen4"
-      ]
-    },
-    {
-      "title": "Elon Musk has a two-word response to Google CEO Sundar Pichai’s Gemini 4 Neon milestone - CNBC TV18",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPakhWZE94dzZOb3I5d1ZldjA4NUxtZFZxNjBHYmlKamx5cDVXWWJCdmtCN1VhUUpuUXc5SmozUEN3OTNoZWN4b2YxU3VSVktaZ2czcV9kM1RhT0RzbXFDZkhUWW55OTdTWTlNY1VtaExfTGVOdVN2VG5tLXVxZWk0YnpsLXBwenBaa3ZXZ2I5ZUZZazBYMm5QaU5XUEU1MmJRcUkwM0lMRDMxcW1QOFBYNFdodWRoSVFSekN0ZHZ5YXo1SXptdG5Kc1RLY0ZXcVXSAdQBQVVfeXFMT1BGcWY5RzJzX05td3Q2WEswZkJiNGhsLWY4LW1IQU44YzJjWURTY09XRVdiNjBiQkY5cC1zbnAwWU8xanpsQnoxNldQd2JRelJkSDNyd3hQaG5WZFZ6MVFQQ3U2TVhfSDRERjVCME1OcHBETlBXVGZHMVZjd2ROSW40bXNiTFpSMjBZMUR0eEFBMXlFa3ZDQzNQQ0RTM0pIYUsycjlfdXhPLWRBRlkzYVlHZkFDOEhnUkxhUnlfcklub1lybEpaX3RhR3piV1FtTHdlMWE?oc=5",
-      "source": "CNBC TV18",
-      "date": "2026-12-05T07:57:53.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMizwFBVV95cUxPakhWZE94dzZOb3I5d1ZldjA4NUxtZFZxNjBHYmlKamx5cDVXWWJCdmtCN1VhUUpuUXc5SmozUEN3OTNoZWN4b2YxU3VSVktaZ2czcV9kM1RhT0RzbXFDZkhUWW55OTdTWTlNY1VtaE",
-      "tags": [
-        "announcement"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Claude Fable 5.2 and Mythos 5.2: Benchmarks and Pricing - Fello AI",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeElxa0JKY3NHc1ljYXpMNHBtc1F6bk9rTUZSS2x0b3U4YnM3TW9nR0RHckZ5RmFSSmxiUi04MTJlWGpLSTlpaG96YXZRQQ?oc=5",
-      "source": "Fello AI",
-      "date": "2026-12-05T07:28:16.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeElxa0JKY3NHc1ljYXpMNHBtc1F6bk9rTUZSS2x0b3U4YnM3TW9nR0RHckZ5RmFSSmxiUi04MTJlWGpLSTlpaG96YXZRQQ?oc=5\" target=\"_blank\">Claude Fable 5.2 and ",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "claude-fable-5-2",
-        "claude-mythos-5-2"
-      ]
-    },
-    {
-      "title": "OpenAI releases GPT-6.2 Astra and Sol, ITmedia reports; Microsoft pitches cheaper MAI models, per Pirat_Nation - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5VRUhJSzZWbjZSMmtpb3E3TGZucFpEMTl1QXpzd0kxWEU1eDdCMUdIMjVJQUZteXk1ZDU0Vl93WVYzdGl2?oc=5",
-      "source": "Digg",
-      "date": "2026-12-05T07:23:14.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE5VRUhJSzZWbjZSMmtpb3E3TGZucFpEMTl1QXpzd0kxWEU1eDdCMUdIMjVJQUZteXk1ZDU0Vl93WVYzdGl2?oc=5\" target=\"_blank\">OpenAI releases GPT-6.2 Astra and S",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-2-astra",
-        "gpt-6-2-sol"
-      ]
-    },
-    {
-      "title": "Amazon Ergo: Fast Open-Weights AI, Tested Against Rivals - Intelligent Living",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9MMl9sbVBlejRFVXotdi1vVlV3ME1XOGJKeXZIVGVMTFVtNlN2QjM3a1lueWZES0tGb3RtaGxLMC1uaE5xaTN0RGs4THVPdHk5Y3RteUdyMFpYR0YtdU1Ia2Y0ZFFGaHZJWllBSmVmMVVETVlGN3c?oc=5",
-      "source": "Intelligent Living",
-      "date": "2026-12-05T07:18:50.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidkFVX3lxTE9MMl9sbVBlejRFVXotdi1vVlV3ME1XOGJKeXZIVGVMTFVtNlN2QjM3a1lueWZES0tGb3RtaGxLMC1uaE5xaTN0RGs4THVPdHk5Y3RteUdyMFpYR0YtdU1Ia2Y0ZFFGaHZJWllBSmVmMV",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "Ai2 Molmo 3 Vision Model Beats Gemini 4 Argon on Depth in Own Tests; Code Not Yet Posted - Tech Times",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcm9ZNnBGU1RMRFpBZ1RscGJiOVRDOEdLS0RsRzROTDJTX2ZtQmc5VkZJYzQxekdqMnA5UWlZbGdJS2p5c0RtRU5iZVRvZUhGVEM2UW9zNGRibUFTU1dZZWI4TC1BeUU4eFhNcF9GOWtLblBHUFBBOEkwMGJTaVVqMW9XcVlmbjF5VWJKdVl6aDVhSzhaRTJEcmk4UHVmTER4RUtERWZUNGdNQm5raVhSYWtYeFNjREdEdkVfQVJDcDNGaVZveGdUMUx6bzdvSkVuT0E?oc=5",
-      "source": "Tech Times",
-      "date": "2026-12-05T06:47:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxOcm9ZNnBGU1RMRFpBZ1RscGJiOVRDOEdLS0RsRzROTDJTX2ZtQmc5VkZJYzQxekdqMnA5UWlZbGdJS2p5c0RtRU5iZVRvZUhGVEM2UW9zNGRibUFTU1dZZWI4TC1BeUU4eFhNcF9GOW",
-      "tags": [
-        "announcement",
-        "benchmark"
-      ],
-      "models": [
-        "molmo-3"
-      ]
-    },
-    {
-      "title": "Google adds Gemini 4 Neon to Search AI Mode for paid tiers - AI Weekly",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0Rka3hCOHUxWk15aEllNy1OMXFjVG9HNWRBZU5KUWF2ak1qd2JtVV92NWZGU1V3VTZYV1IwUGdHZHB6anJmN2lwdV9JU1ZqbzFFQkJNTnBPcHRuYnRhc3RHYWI5SFpEM2doY0hBTWJjQm0xTS1EUlFaQXlpQ0l1QTlIVk1DZUMtSkdSX1Vn?oc=5",
-      "source": "AI Weekly",
-      "date": "2026-12-05T06:30:58.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxQR0Rka3hCOHUxWk15aEllNy1OMXFjVG9HNWRBZU5KUWF2ak1qd2JtVV92NWZGU1V3VTZYV1IwUGdHZHB6anJmN2lwdV9JU1ZqbzFFQkJNTnBPcHRuYnRhc3RHYWI5SFpEM2doY0hBTW",
-      "tags": [
-        "update",
-        "release"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "Alibaba Opens the Door to Qwen4 With a Powerful Million-Token AI Model - Kingy AI",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVXZlTXd2blVWenBVUTQtai1ZTDFTaXhEZDdSLU1QWGJfRkEtWG13OVIwVUtzeFlYa09lZEZ6el9tcUV0LVJpUHNxUHFYTHFaeGx3bFQ5VzdkYWtxQU1FQ0NicGpuRmNwd0ZEcEJBTEpLdm8?oc=5",
-      "source": "Kingy AI",
-      "date": "2026-12-05T06:25:19.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTE5NVXZlTXd2blVWenBVUTQtai1ZTDFTaXhEZDdSLU1QWGJfRkEtWG13OVIwVUtzeFlYa09lZEZ6el9tcUV0LVJpUHNxUHFYTHFaeGx3bFQ5VzdkYWtxQU1FQ0NicGpuRmNwd0ZEcEJBTE",
-      "tags": [
-        "announcement"
-      ],
-      "models": [
-        "qwen4"
-      ]
-    },
-    {
-      "title": "Qwen3.8-27B and the rise of open AI models worldwide - KarloBag.eu",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPczRFUXdPVXlKaldxcU5MOFE0b3RfdHhYWk9rMENUaG9YV1AwQnRZMTZ4NWdENGdvSGYtcVpCSElzOS1mMzRjVnktRjN0cTFveUc2MXFSVUVuVUNzSGh5ckk1Vi1wd0Q2VzRZMWVCbEZna1JEQVJGSGMwVVB0QV9XSUJ4Y0hpWlQtSUtzZUlxdTZqMUU4bW5rcUFVNEtKUUgyVHAyME1adUVBRGh4aEFIcGpYYlNpMmFGa2VWazlR?oc=5",
-      "source": "KarloBag.eu",
-      "date": "2026-12-05T06:20:18.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivgFBVV95cUxPczRFUXdPVXlKaldxcU5MOFE0b3RfdHhYWk9rMENUaG9YV1AwQnRZMTZ4NWdENGdvSGYtcVpCSElzOS1mMzRjVnktRjN0cTFveUc2MXFSVUVuVUNzSGh5ckk1Vi1wd0Q2VzRZMWVCbE",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "qwen3-8-27b"
-      ]
-    },
-    {
-      "title": "Mistral Launches Crash Dynamics Model That Predicts Vehicle Crash Outcomes In Seconds - The Daily Scrum News",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGZiZ1RnYl9CQ1QzYTZJMXlKLWFzTlFPOHFfYzViSVZrU0IzUFJ2Uk5tY2FGbGVrckk5Ym1fZXRaOWlSZ3NwX3hLaTc2cGhubnpYVVdsQ1QzQXJsZHdQT1ZJQ1FUZDBzSXYycTRaU3VGLXZoeE1OcHpsU3ZSSmRhbUJWcU0zc3ZybURTNDdBR0M4eDFNZGsyT3Nwem9LYVF5VWsyNEVITFpkLTNWczl1Y3N3T05Pd2lZMGNjOQ?oc=5",
-      "source": "The Daily Scrum News",
-      "date": "2026-12-05T05:24:33.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxPVGZiZ1RnYl9CQ1QzYTZJMXlKLWFzTlFPOHFfYzViSVZrU0IzUFJ2Uk5tY2FGbGVrckk5Ym1fZXRaOWlSZ3NwX3hLaTc2cGhubnpYVVdsQ1QzQXJsZHdQT1ZJQ1FUZDBzSXYycTRaU3",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "crash-dynamics-model"
-      ]
-    },
-    {
-      "title": "MiniMax M4 vs Qwen 4: 47 vs 43 and Half the Input Price - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Y0xnazFZeFlPc0E4ZDJKTUVoM25NOW9JUE5uLWhKZ1ZHM0FJNW5QSjY0MnowVW5IUEFad3k0NGwxQWRjY3o4dDdTN0RWMnF4VEd4WGdWRTNkTi13Tkc0dw?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T05:21:04.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiYEFVX3lxTE15Y0xnazFZeFlPc0E4ZDJKTUVoM25NOW9JUE5uLWhKZ1ZHM0FJNW5QSjY0MnowVW5IUEFad3k0NGwxQWRjY3o4dDdTN0RWMnF4VEd4WGdWRTNkTi13Tkc0dw?oc=5\" target=\"_blan",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "minimax-m4",
-        "qwen4"
-      ]
-    },
-    {
-      "title": "MiniMax M4 vs Mistral Large 4: 21 Points, One Open Licence - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1sdzBTSndfYkNmdUJKRWZPb0JhZ1VveW5LU216VHNWTjdUTEZldUZRbmR0Qy1IN2NFOFdULWdHR3V2blVLMUtHNExZQWIwUG1HcEFoOU5FSXJpY2tQZUlLZTlmR1d3RkltU21EdA?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T05:13:39.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE1sdzBTSndfYkNmdUJKRWZPb0JhZ1VveW5LU216VHNWTjdUTEZldUZRbmR0Qy1IN2NFOFdULWdHR3V2blVLMUtHNExZQWIwUG1HcEFoOU5FSXJpY2tQZUlLZTlmR1d3RkltU21EdA?oc=",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "minimax-m4",
-        "mistral-large-4"
-      ]
-    },
-    {
-      "title": "Google Boosts Real-Time AI Interactions with Gemini 4 Live and Live Translate, supporting over 70 languages - varindia",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0k3aWljNG9KUEd1blFHNEl2czF0V1ZmMWNhRTBVd29RcnZ5WkZKNWJ1cGExTXE0YU56WHU4WUJxTldLTjdCM3hzZ1gxT3RsUEZibkktQTR1STZZd0t4REtrLTFXamNYMUNYNndhYnZBLVRSMjZQVkxlZXlLMzZSWXZfZ2NCaU55ajZmcWEzMDJ1U3ZtS0szdWxJSERtYk53UUw4d0Z2QWZ0LWRoUVNGUWtYTW84RzNtMWE5WkVSOVhTaG11amhGMUxuT1N6QVdnblE?oc=5",
-      "source": "varindia",
-      "date": "2026-12-05T04:12:57.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxPM0k3aWljNG9KUEd1blFHNEl2czF0V1ZmMWNhRTBVd29RcnZ5WkZKNWJ1cGExTXE0YU56WHU4WUJxTldLTjdCM3hzZ1gxT3RsUEZibkktQTR1STZZd0t4REtrLTFXamNYMUNYNndhYn",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gemini-4-live-translate"
-      ]
-    },
-    {
-      "title": "GPT-6.2 Cyber vs Gemini 3.8 Flash Cyber: One Has Numbers - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LdUJfaS1EeU1mZi1hbmx5S3lUUHZneVRnYkNVdFJJNVI1a1d5eUZiS2t1LTczMzlzZTl6bzRMRVJ4MW5HdWUzLW9rWWFJaUg2c0pSbkJ6ZjZhbHU4ckVnUVJMbENGVW5jN083Znhwdm91bWhHZkV4UGl3?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T03:46:50.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE5LdUJfaS1EeU1mZi1hbmx5S3lUUHZneVRnYkNVdFJJNVI1a1d5eUZiS2t1LTczMzlzZTl6bzRMRVJ4MW5HdWUzLW9rWWFJaUg2c0pSbkJ6ZjZhbHU4ckVnUVJMbENGVW5jN083Znhwdm",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "gpt-6-2-cyber",
-        "gemini-3-8-flash-cyber"
-      ]
-    },
-    {
-      "title": "The Magic That Is Alibaba’s Qwen4-35B-A3B LLM, A 57B Sparse Engine & 1M Context Window, With The Ability To Run Comfortably On Everyday Laptops - Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHpKWmdycjN4ckhOUi1McTgydTRUbnNUckd2N3hKcEZpWjdEQ3NPa3ZBN2pQVVVYUDlXczAtYnQwSEcxUWd1S3FTcExUM1pTb2s0M3pob0k5SWEyUXh2dHJFbkJLS0NCdHFKYTFqMzdtX29EczlGMHZKRXhDVkM5UkZPY0FHQdIBiwFBVV95cUxQU1ZpanQxUXlLU3JoUDRvcU9NTWc3Smh1Yk1YNVFhNnRRVFdReDNQNjVmb01RY3k2bXhVLUhwLXRDSWJiU0lsWHdVNS1wcTJQN3h3TFlqemZIb2pRUnJDRXZkUWEwZUpOV1lEMlE5TTNMT2dJSWQ2cFRkNm0weXRkck9lYjhLT0w1UXhF?oc=5",
-      "source": "Wccftech",
-      "date": "2026-12-05T03:34:53.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihgFBVV95cUxPOHpKWmdycjN4ckhOUi1McTgydTRUbnNUckd2N3hKcEZpWjdEQ3NPa3ZBN2pQVVVYUDlXczAtYnQwSEcxUWd1S3FTcExUM1pTb2s0M3pob0k5SWEyUXh2dHJFbkJLS0NCdHFKYTFqMz",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "qwen4-35b-a3b"
-      ]
-    },
-    {
-      "title": "Google launches MedGemma 2 open model with native medical tool calling - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjF0dFRDRE1ndEs5YmhKenhMRmxILUI4MXFmczJ1WFh0ZUJVQTRrS1BzUEh5a2JtelpNdXJMYjZnT2VfYUoxS0d6eU1IUExMN2tQcGJ6Mm5rRkxNZ3RIZTh6aWJ4UVlsQjhfRHVyZkxUSzhUUGNTTjJ5U2tfVnpnZjhnSDJDRGRHLWY3a19lS3RvX3h1TUFFZXB1TXptZGFHUGNfTmpUbnN2Q0V50gGyAUFVX3lxTE12UEJJMmo3eFFtWktVdFM0TzY3aVA0S3kwX0ZTRUttbHVKMjJtZlR3T2d6aFQ1ZElHVTB3Y2MxdVhHMmhlV2J2Rl82SzduaV9TcmpUMWhvNXZEQ1VoTWJkQ2hmN24zNVpmUnhHbmV4ZmVlQ1oyNDZFZGhKVTYxYXY0OFdWQ21FQ1RxUUc3RnJWNERNclFDd2plZHQ2WFhSV21hdnA1STROZkZNUngybERZMkE?oc=5",
-      "source": "TechGig",
-      "date": "2026-12-05T03:10:15.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMirAFBVV95cUxNVjF0dFRDRE1ndEs5YmhKenhMRmxILUI4MXFmczJ1WFh0ZUJVQTRrS1BzUEh5a2JtelpNdXJMYjZnT2VfYUoxS0d6eU1IUExMN2tQcGJ6Mm5rRkxNZ3RIZTh6aWJ4UVlsQjhfRHVyZk",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "medgemma-2"
-      ]
-    },
-    {
-      "title": "MiniMax M4 model with Huawei AI chips reportedly achieved Nvidia GB300 token output level - Huawei Central",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5wM3ByTlp6MzNhWFV5MnVIcFpQYzhfNy02ZFU0U3VyTk1QdkJuRmx2TXY4ZUpvSUZ4aDRmNnM3LWREelJXa25lbFNmcGhTZ3h3TnR1a19CY0FlQjNtREVPcFBYbmh5Sk5QcHJnT2xUbFB0cWFhRXktY2pjd9IBgAFBVV95cUxPYWh1Y2NGTXZQamdTNG4xcVdqR3hiZ1RVVWw4RXgyd3UzLTZxRGV0eEtKVmNleVhtWEwtb18tOW8yMW1yWTNaOUxDQ2MxdWpFTlZOOUt5X3ZybEg0SWJUN0NaeDlYYmZLVVdsSjRvSG1uTWx1c1M0bENMYW1pUWVRdQ?oc=5",
-      "source": "Huawei Central",
-      "date": "2026-12-05T03:01:16.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5wM3ByTlp6MzNhWFV5MnVIcFpQYzhfNy02ZFU0U3VyTk1QdkJuRmx2TXY4ZUpvSUZ4aDRmNnM3LWREelJXa25lbFNmcGhTZ3h3TnR1a19CY0FlQjNtREVPcFBYbmh5Sk5QcHJnT2xUbF",
-      "tags": [
-        "rumor",
-        "leak"
-      ],
-      "models": [
-        "minimax-m4"
-      ]
-    },
-    {
-      "title": "Gemini 4 Live vs Gemini 4 Argon: Argon Ends 15 Dec - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1zWTF3dzFxcURUZnY3b0pEcDk4NHZUT2s0R0taU0VmakRpSXMwbjdzY2d6elFNSmhNQWpmT19uUlZCOGRXZ3M2ZWgyekFMeERsQWNGRUhER2RBQ3dRdTA5RWpkT1VYLXJrX2praDJyZw?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T02:42:07.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMib0FVX3lxTE1zWTF3dzFxcURUZnY3b0pEcDk4NHZUT2s0R0taU0VmakRpSXMwbjdzY2d6elFNSmhNQWpmT19uUlZCOGRXZ3M2ZWgyekFMeERsQWNGRUhER2RBQ3dRdTA5RWpkT1VYLXJrX2praDJyZw",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "gemini-4-argon"
-      ]
-    },
-    {
-      "title": "Qwen Releases Qwen4-35B-A3B - App Developer Magazine",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1haC16ZWFOVVRJZHJYSmpSTTZYd1dNbjc4V3ItVXVPekJCTVlVSGI5cGhoN25aa01NVnNueVUyTm5SakpTalJFX2xzZWxTLUhkWERZWE1kc3dRS0xYZU95a3dnNEwxb2ZTR1AxX0R3?oc=5",
-      "source": "App Developer Magazine",
-      "date": "2026-12-05T02:31:13.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMibkFVX3lxTE1haC16ZWFOVVRJZHJYSmpSTTZYd1dNbjc4V3ItVXVPekJCTVlVSGI5cGhoN25aa01NVnNueVUyTm5SakpTalJFX2xzZWxTLUhkWERZWE1kc3dRS0xYZU95a3dnNEwxb2ZTR1AxX0R3?o",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "qwen4-35b-a3b"
-      ]
-    },
-    {
-      "title": "Gemini 4 Live vs Gemini 4 Pro: One Has No Model Card - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBfWjNGS0NhZzJpT1JYWnZhaDRYZVRHZGxBa29OSDZSYjFVOXdEZDhhMklfUFlydkFIdWFNMFFvejdWcHpWbXhrT1BtQ2g2Mm1RRTU2RXJKY0RVVmxQY3dhMDBaSWkwYXlEemRpcg?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T02:23:02.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBfWjNGS0NhZzJpT1JYWnZhaDRYZVRHZGxBa29OSDZSYjFVOXdEZDhhMklfUFlydkFIdWFNMFFvejdWcHpWbXhrT1BtQ2g2Mm1RRTU2RXJKY0RVVmxQY3dhMDBaSWkwYXlEemRpcg?oc=",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "gemini-4-live",
-        "gemini-4-pro"
-      ]
-    },
-    {
-      "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T02:15:46.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0Uj",
-      "tags": [
-        "rumor",
-        "leak"
-      ],
-      "models": [
-        "claude-6-9",
-        "claude-fable-5-2"
-      ]
-    },
-    {
-      "title": "Anthropic Model 4: Inside the Unreleased Claude at 178.6 - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T02:07:56.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMia0FVX3lxTE5kQ3ZZNnhQVVIzUlFTNy1EdGVmdWNiTTNlRW1YR0stZmNFcmNGZVh1Q0RMd090V3BJSkx1eEV2QkcwclNKQW1ERjZCTm51ZGx5UzFlbzRiWWVuWnc5bG9tNjJ6Rk9SZzhtek1R?oc=5\"",
-      "tags": [
-        "rumor",
-        "leak"
-      ],
-      "models": [
-        "anthropic-model-4"
-      ]
-    },
-    {
-      "title": "Allen Institute releases MolmoWeb 2 visual agents with pixels-only browsing - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX1d3S2tpcERLVUlHV3B2YmtuMDdYT25BTzJyOEUydTQtUEpzV3FkNEw5TzEzSV83TV92emVTWEp3dTA4anFlN1V4eE5PUnA4dlJ4djlYaTMyM1I2WW51czV1bi1idGJMYjVxbEhHRUVKN3RhV3d2S1JpNDJON1o3NzhFVzhGWHI4Ry1PNHE2dmFLLURnUFQweTBUTGNZMEV3OHdmN1VvRm9PbExzVllkTXBiZlBVa2NRWi1XS3hSTkpHUE94ZjZxUjdxSlVSRG9wbXdxcWZsdlc2Ny1wODBiRGRtOHgwRjJD0gG4AUFVX3lxTE1pYWhkdTFxSW1MME5xNU1ibXJ1M0NtQlVxT1RkTVl3VDlUVmZBdExOdzdLazFFeUZka1J1VUVjYUR2RllKclB5REJodzN5R3N6V09oUDBzMzA4ZTIzdHlvejFnN3FvOXkxdjY4empzdXM3c3IyN3c4V2FYOTR6SE1qWjJtTW1DMEEzWllpTExSNFBGaldMX3dBYnQtSXdZTTh0S0o3VjlvTklsSXBzQlVTdGRBOThFeFU?oc=5",
-      "source": "TechGig",
-      "date": "2026-12-05T01:47:49.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxNX1d3S2tpcERLVUlHV3B2YmtuMDdYT25BTzJyOEUydTQtUEpzV3FkNEw5TzEzSV83TV92emVTWEp3dTA4anFlN1V4eE5PUnA4dlJ4djlYaTMyM1I2WW51czV1bi1idGJMYjVxbEhHRU",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "molmoweb-2"
-      ]
-    },
-    {
-      "title": "Allen Institute releases MolmoWeb 2 visual agents with pixels-only browsing - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXpKai1nNzlxWmhtSWlrUllMUFAzT1F1cjk4VTRJUFQ5T3E4UXdFQUpJeUpyUXRKd2Frci16aDhrVExvLVN5YjU1QjNEbEVaUEJiT2JPRlVOcnVuX1VtTFZwR25RdHo4SHUtZm1jN2duekZwTHJzU2VtNmlhM21jaWxaS2VYZ2NIdnNIeTN6V1NNeFB0YzlsZDdVY2h0QnB5T3JLdkpJOTFSZGc3ZzZYU1JzZ9IBuAFBVV95cUxNaWFoZHUxcUltTDBOcTVNYm1ydTNDbUJVcU9UZE1Zd1Q5VFZmQXRMTnc3S2sxRXlGZGtSdVVFY2FEdkZZSnJQeURCaHczeUdzeldPaFAwczMwOGUyM3R5b3oxZzdxbzl5MXY2OHpqc3VzN3NyMjd3OFdhWDk0ekhNaloybU1tQzBBM1pZaUxMUjRQRmpXTF93QWJ0LUl3WU04dEtKN1Y5b05JbElwc0JVU3RkQTk4RXhV?oc=5",
-      "source": "TechGig",
-      "date": "2026-12-05T01:42:54.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxQaXpKai1nNzlxWmhtSWlrUllMUFAzT1F1cjk4VTRJUFQ5T3E4UXdFQUpJeUpyUXRKd2Frci16aDhrVExvLVN5YjU1QjNEbEVaUEJiT2JPRlVOcnVuX1VtTFZwR25RdHo4SHUtZm1jN2",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "molmoweb-2"
-      ]
-    },
-    {
-      "title": "Qwen 4 release dates, models, pricing and tests - Kingy AI",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZlV1ZmUzR1ZoeEZlTWpZaWFBUmxmcE5PeG5Nb3RYYjB3TGp0NTNpYUtMRXVnS3JPMUNtbmx6NnRLX3o3SXdhVWl5dE4tcXJCYmg4dWctbTAxLTN2MlE?oc=5",
-      "source": "Kingy AI",
-      "date": "2026-12-05T01:32:27.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZlV1ZmUzR1ZoeEZlTWpZaWFBUmxmcE5PeG5Nb3RYYjB3TGp0NTNpYUtMRXVnS3JPMUNtbmx6NnRLX3o3SXdhVWl5dE4tcXJCYmg4dWctbTAxLTN2MlE?oc=5\" target=\"_blank\">",
-      "tags": [
-        "rumor"
-      ],
-      "models": [
-        "qwen-4"
-      ]
-    },
-    {
-      "title": "Gemini 4 Neon rolls into Google Search, but Hydrogen keeps the keys - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZNzhNY1c1NWR2dHBmSkg5Wl9UenFPUloySUhYejA4VTNEc1pDTmdPSjNpZmlsWTBSb2FvQmJ3QUsyTmxn?oc=5",
-      "source": "Digg",
-      "date": "2026-12-05T00:53:21.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiREFVX3lxTE9ZNzhNY1c1NWR2dHBmSkg5Wl9UenFPUloySUhYejA4VTNEc1pDTmdPSjNpZmlsWTBSb2FvQmJ3QUsyTmxn?oc=5\" target=\"_blank\">Gemini 4 Neon rolls into Google Sea",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gemini-4-neon"
-      ]
-    },
-    {
-      "title": "SubQ Savant vs Grok 4.7: Where the 200K Price Cliff Bites - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LOXZJOGFyTk5vcFF6MUl3U1lNR1pfTFFUUkM2N1BoS0JxVjBKVjFKT21DMjdKNE5iLUVVSGlJMlB2dG1DVzBaOUNxdXZkVHJzYXZNTllFdTFhUGlWTllIcHFGZkk?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-05T00:50:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LOXZJOGFyTk5vcFF6MUl3U1lNR1pfTFFUUkM2N1BoS0JxVjBKVjFKT21DMjdKNE5iLUVVSGlJMlB2dG1DVzBaOUNxdXZkVHJzYXZNTllFdTFhUGlWTllIcHFGZkk?oc=5\" target=\"",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "savant",
-        "grok-4-7"
-      ]
-    },
-    {
-      "title": "OpenAI puts full-duplex GPT-Live voice in the API - StartupHub.ai",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVFlN1JWSFg4RHBQdWtOT1pXc1dBSGd2R2RIZGhkTzQzNGpZT3h5RzZDc2F4Tm5kYlB6eUd5SHpvSzFpOUMtQzAwU0lLa3E2djR3bElPOUhSRjQ4ZjJMSlRHYVBFVm40V1R3RG54TV9BZF9ERDU2dHpieTNiWnZyVnBVVmMzWUxnVXZ4Y2g2QXVqRG5iQldBNG5PMGJLUkNZMEVuSkxwZ1E0RnNBc0l2WThB?oc=5",
-      "source": "StartupHub.ai",
-      "date": "2026-12-05T00:14:39.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNOVFlN1JWSFg4RHBQdWtOT1pXc1dBSGd2R2RIZGhkTzQzNGpZT3h5RzZDc2F4Tm5kYlB6eUd5SHpvSzFpOUMtQzAwU0lLa3E2djR3bElPOUhSRjQ4ZjJMSlRHYVBFVm40V1R3RG54TV",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-live-1"
-      ]
-    },
-    {
-      "title": "Alibaba’s Wan 4.0 reportedly tops Higgsfield Arena under ‘Black Falcon’ codename - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9rQXFxNFRYOXljb2ZFV25la1RNc1lJZ2pkc2dPcTdxeW0xVDZlemh3bE9PTXpaalhPQ3c4b0dkZWpzeTY4bFBRMWx6aW8zbnltdDlFWl9QQVBhZ2RvSVA1ZmVCQ1NCaXRxSlNFeFJoSU51RGxDZGUwQUlTSQ?oc=5",
-      "source": "Crypto Briefing",
-      "date": "2026-12-04T23:59:18.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE9rQXFxNFRYOXljb2ZFV25la1RNc1lJZ2pkc2dPcTdxeW0xVDZlemh3bE9PTXpaalhPQ3c4b0dkZWpzeTY4bFBRMWx6aW8zbnltdDlFWl9QQVBhZ2RvSVA1ZmVCQ1NCaXRxSlNFeFJoSU",
-      "tags": [
-        "rumor",
-        "leak",
-        "benchmark"
-      ],
-      "models": [
-        "wan-4-0"
-      ]
-    },
-    {
-      "title": "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYTg?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-04T23:56:49.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYT",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "savant",
-        "deepseek-v4-1"
-      ]
-    },
-    {
-      "title": "Google launches MedGemma 2 open model with native medical tool calling - TechGig",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlBCSTJqN3hRbVpLVXRTNE82N2lQNEt5MF9GU0VLbWx1SjIybWZUd09nemhUNWRJR1Uwd2NjMXVYRzJoZVdidkZfNks3bmlfU3JqVDFobzV2RENVaE1iZENoZjduMzVaZlJ4R25leGZlZUNaMjQ2RWRoSlU2MWF2NDhXVkNtRUNUcVFHN0ZyVjRETXJRQ3dqZWR0NlhYUldtYXZwNUk0TmZGTVJ4MmxEWTJB0gGyAUFVX3lxTE12UEJJMmo3eFFtWktVdFM0TzY3aVA0S3kwX0ZTRUttbHVKMjJtZlR3T2d6aFQ1ZElHVTB3Y2MxdVhHMmhlV2J2Rl82SzduaV9TcmpUMWhvNXZEQ1VoTWJkQ2hmN24zNVpmUnhHbmV4ZmVlQ1oyNDZFZGhKVTYxYXY0OFdWQ21FQ1RxUUc3RnJWNERNclFDd2plZHQ2WFhSV21hdnA1STROZkZNUngybERZMkE?oc=5",
-      "source": "TechGig",
-      "date": "2026-12-04T23:30:37.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNdlBCSTJqN3hRbVpLVXRTNE82N2lQNEt5MF9GU0VLbWx1SjIybWZUd09nemhUNWRJR1Uwd2NjMXVYRzJoZVdidkZfNks3bmlfU3JqVDFobzV2RENVaE1iZENoZjduMzVaZlJ4R25leG",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "medgemma-2"
-      ]
-    },
-    {
-      "title": "GLM-5.4 vs Grok 4.5: The 200K Pricing Cliff Explained - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wbjl1MmtZWGl0eHJubXpxWW1yLXYxMDc1Z0dlTnlMb2ZXWVR3ZlVXVlVEN19naHFMYWJDWTFEWU1QRlN1RUs2NTc2ZUNHTlpIYXhNXzVKU3RkZFQ0MFdV?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-04T23:05:42.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE9Wbjl1MmtZWGl0eHJubXpxWW1yLXYxMDc1Z0dlTnlMb2ZXWVR3ZlVXVlVEN19naHFMYWJDWTFEWU1QRlN1RUs2NTc2ZUNHTlpIYXhNXzVKU3RkZFQ0MFdV?oc=5\" target=\"_blank\"",
-      "tags": [
-        "update"
-      ],
-      "models": [
-        "glm-5-4",
-        "grok-4-5"
-      ]
-    },
-    {
-      "title": "Bezos introduces Ergo, Amazon’s 1.1-trillion-parameter open AI model - Digg",
-      "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XOUItcDNIMzRYbF9LTlV4LWxjdmJ1Q0xWOEMzeUFjOUw5Q0hZNnhza0FEb2V0b1NPRXBZRDI3bmxmdw?oc=5",
-      "source": "Digg",
-      "date": "2026-12-04T22:55:32.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiQkFVX3lxTE9XOUItcDNIMzRYbF9LTlV4LWxjdmJ1Q0xWOEMzeUFjOUw5Q0hZNnhza0FEb2V0b1NPRXBZRDI3bmxmdw?oc=5\" target=\"_blank\">Bezos introduces Ergo, Amazon’s 1.1-t",
-      "tags": [
-        "release",
-        "announcement",
-        "open-weights"
-      ],
-      "models": [
-        "ergo"
-      ]
-    },
-    {
-      "title": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-04T22:20:52.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5\" tar",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "glm-5-4",
-        "deepseek-v4-pro"
-      ]
-    },
-    {
-      "title": "PewDiePie Launches Ajax AI Model After OpenAI Banned Him Twice - TechJuice",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWZ1Qll6WFA5cnBtX040MFdXdUNBMWdKY09oQ0RHWnVTaS1rQ21OZE1NcjlRa0lGZlFxSjJWQk1WazAycm1PdUdKbHlVT2x0akFoX0JDM0tWOGt1a2ZWYzhnNThpQnBNLXIxTnJuN19ReElweGoxYm9ONmVNMUNXanVMTWpxbW9iQkZFajdhaVJyWTNsYk9pdQ?oc=5",
-      "source": "TechJuice",
-      "date": "2026-12-04T22:11:04.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimAFBVV95cUxNdWZ1Qll6WFA5cnBtX040MFdXdUNBMWdKY09oQ0RHWnVTaS1rQ21OZE1NcjlRa0lGZlFxSjJWQk1WazAycm1PdUdKbHlVT2x0akFoX0JDM0tWOGt1a2ZWYzhnNThpQnBNLXIxTnJuN1",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "ajax"
-      ]
-    },
-    {
-      "title": "Gemini 4 Live Translate: It Starts Faster, Lags Longer - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9WT1VVc0hkMEpwcjJIWXhRaVRKY0hQZExQUWtrUVJaUm1fUDJxVUpSaTIxV0xfNk5SZkhxMy1tOG51VnZ2MlNHUmk1ZW5jVWVob2MxNG1YdmtpaVR0VDhmQzZRcXVhdE1GemFCcXIwZnlHcVRPVzQ1cXBB?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-04T21:57:21.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiekFVX3lxTE9WT1VVc0hkMEpwcjJIWXhRaVRKY0hQZExQUWtrUVJaUm1fUDJxVUpSaTIxV0xfNk5SZkhxMy1tOG51VnZ2MlNHUmk1ZW5jVWVob2MxNG1YdmtpaVR0VDhmQzZRcXVhdE1GemFCcXIwZn",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "gemini-4-live-translate"
-      ]
-    },
-    {
-      "title": "Anthropic Launches Claude Fable 5.2 for Coding - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNlVuWVpIQnh4T2kzTVpKT0FvclJPMGQzRFluM2tuamkxbzFFamJOaE5FUDloTDAyMVVPakp6TDRVbFpDczV0c1U1VlNNWFFnVWZJQm5UY095SVlISjlkT0tpRGhhTl80X3RZRDFaOFF4YlNaQWdEdkdhWG01Y0U?oc=5",
-      "source": "Wisevoter",
-      "date": "2026-12-04T21:36:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNlVuWVpIQnh4T2kzTVpKT0FvclJPMGQzRFluM2tuamkxbzFFamJOaE5FUDloTDAyMVVPakp6TDRVbFpDczV0c1U1VlNNWFFnVWZJQm5UY095SVlISjlkT0tpRGhhTl80X3RZRDFaOF",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "claude-fable-5-2"
-      ]
-    },
-    {
-      "title": "Microsoft launches MAI-Transcribe-2.5, an hour of audio in under 6 seconds - Pasquale Pillitteri",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE1oMnlhSFZUZzZzV2F4ZElrSUs3ajU1a0ZHamdkOTlQSmZ4M1hTc1lfWWx4OXl4Z0hiWHZheUlFZE5HWTlFNUtaQTM0ZlRzUEdlLXpvUHBobExDdXdZdGx5Y0VCT1E2M0dyTjRhMWxWRlZjS0dFQ2l2cjdqS0NUcXpRdHUyU0NfLXYtSEx3cHcyTEU?oc=5",
-      "source": "Pasquale Pillitteri",
-      "date": "2026-12-04T21:25:57.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOTE1oMnlhSFZUZzZzV2F4ZElrSUs3ajU1a0ZHamdkOTlQSmZ4M1hTc1lfWWx4OXl4Z0hiWHZheUlFZE5HWTlFNUtaQTM0ZlRzUEdlLXpvUHBobExDdXdZdGx5Y0VCT1E2M0dyTjRhMW",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "mai-transcribe-2-5"
-      ]
-    },
-    {
-      "title": "Anthropic’s Claude Fable 5.2 Scores 41.3% on Coding Benchmark - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZHFyYVBLZ09VZkY3MHNWanVxSjJacFFTU1RsdU1FSERxSjlYY1JSOWE0dDJvQkkxMjJGVk5jTGFyRmJ5TnlaR0Y0MWxFaGMyVmlkcXNBckpsbEU?oc=5",
-      "source": "www.tokenpost.com",
-      "date": "2026-12-04T21:21:25.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZHFyYVBLZ09VZkY3MHNWanVxSjJacFFTU1RsdU1FSERxSjlYY1JSOWE0dDJvQkkxMjJGVk5jTGFyRmJ5TnlaR0Y0MWxFaGMyVmlkcXNBckpsbEU?oc=5\" target=\"_blank\">Anth",
-      "tags": [
-        "benchmark"
-      ],
-      "models": [
-        "claude-fable-5-2"
-      ]
-    },
-    {
-      "title": "OpenEuroLLM Releases Prelude 9B - App Developer Magazine",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwazFybXBnbjBSeWxENWVtMmFLRkxLN1JtcVR6Xy02OVVQVExGSjNlUXBQRGJ3Q29JWHRjd3I5dlQxVVQ4dldWcm50Rll3cGx4VGJURjFGQUd2YV9UalRwUGpYRWpwcFZ2dFprdUdKdE9aakU?oc=5",
-      "source": "App Developer Magazine",
-      "date": "2026-12-04T21:01:23.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMic0FVX3lxTFBwazFybXBnbjBSeWxENWVtMmFLRkxLN1JtcVR6Xy02OVVQVExGSjNlUXBQRGJ3Q29JWHRjd3I5dlQxVVQ4dldWcm50Rll3cGx4VGJURjFGQUd2YV9UalRwUGpYRWpwcFZ2dFprdUdKdE",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "prelude-9b"
-      ]
-    },
-    {
-      "title": "Best AI model scores 29.7 out of 100 on a new self-improvement test - MLQ.ai",
-      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFJNcC0tVFlGdzg1NzREYTZOOUl6XzRrT1FRdThxY2NicU5tcWtIcDNXZGxpNmx2a2lEMDhua1lZQWJmUHBEQmJDc3BsWVNDcmtCTm1oT3BUa0VrZ0xHelh6ZWEwSGhyVWthQ3pRQUo1R0RWNWlSR2drVVVnZXBFUzJ4S0Z6dTl0eTRfY3dxRGk?oc=5",
-      "source": "MLQ.ai",
-      "date": "2026-12-04T20:36:59.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxNdFJNcC0tVFlGdzg1NzREYTZOOUl6XzRrT1FRdThxY2NicU5tcWtIcDNXZGxpNmx2a2lEMDhua1lZQWJmUHBEQmJDc3BsWVNDcmtCTm1oT3BUa0VrZ0xHelh6ZWEwSGhyVWthQ3pRQU",
-      "tags": [
-        "benchmark"
-      ],
-      "models": []
-    },
-    {
-      "title": "Mistral Crashtral Predicts Full-Vehicle Crash Deformation in Seconds - TechnoSports Media Group",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PSk1DVlRMcUVvaU5uNjVYbW9rNDNzR2tTS1k2SFB6Y243a0hSSEtvdzhEQ3VqYWVvWWt4dmFhYk5kMUNxU1JEUTFfQncyYVliOV90MUpIc05uckhhb2JoUjdGM3BJa0J6VURrR1JIVG4yWWdTYnVER1Nrbw?oc=5",
-      "source": "TechnoSports Media Group",
-      "date": "2026-12-04T20:14:50.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE1PSk1DVlRMcUVvaU5uNjVYbW9rNDNzR2tTS1k2SFB6Y243a0hSSEtvdzhEQ3VqYWVvWWt4dmFhYk5kMUNxU1JEUTFfQncyYVliOV90MUpIc05uckhhb2JoUjdGM3BJa0J6VURrR1JIVG",
-      "tags": [
-        "release",
-        "announcement"
-      ],
-      "models": [
-        "crashtral"
-      ]
-    },
-    {
-      "title": "MiniMax M4 launches by API, open weights promised later - BetaNews",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5",
-      "source": "BetaNews",
-      "date": "2026-12-04T20:06:35.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE1NVHFvVXNQdmVwanU4QVpRQktZYUlxQTB4SmUxLXJEbDlKblhncFFZckNsSWxNZ3RIY05tSkQ5b0FIOTZ1RnJRZFE2OWQ1N0k2NGhISTd1LThORXJ3OEhNMDdXQmFsZzAz?oc=5\" tar",
-      "tags": [
-        "release",
-        "announcement"
-      ],
-      "models": [
-        "minimax-m4"
-      ]
-    },
-    {
-      "title": "Alibaba releases open Qwen4 model with million-token context and local builds - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0NtRF8zR24yTzA1UU5zbjdvZjlkZWFadndsQTlTd2hHZUtHdHFCVEhFSjMteDd4RG1jSW5DdkVRdERnNUNIVWxBbVc2MXIyOG0tUjJFRGtZRFNQMWdHc1pwSjA5T21qbExMRXNiWEtJTWlaWm00N2kwYTNPdHZtVC03azhXYnFlY2ZCaG9EdmRQRU9zUTlrN1VWREI4eTkzMnEwci1pdmFmX2Y3QVZWTw?oc=5",
-      "source": "Superpower Daily",
-      "date": "2026-12-04T19:59:51.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisAFBVV95cUxPT0NtRF8zR24yTzA1UU5zbjdvZjlkZWFadndsQTlTd2hHZUtHdHFCVEhFSjMteDd4RG1jSW5DdkVRdERnNUNIVWxBbVc2MXIyOG0tUjJFRGtZRFNQMWdHc1pwSjA5T21qbExMRXNiWE",
-      "tags": [
-        "release",
-        "open-weights"
-      ],
-      "models": [
-        "qwen4"
-      ]
-    },
-    {
-      "title": "Inkling 2 Mini: Launches, Pricing, Benchmarks and Updates - Superpower Daily",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QZkxCY2pwSWhrRE8yQ2lUUGp1OHY5LUVib1ZVS01BSmZRT2Zfd2tJZk16dnVzdXdRQnZWTEJlWHU2LUNxMm5HeDYxMFRiS1oxN0xrQUZpVVhyVGZBUGc?oc=5",
-      "source": "Superpower Daily",
-      "date": "2026-12-04T19:59:51.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QZkxCY2pwSWhrRE8yQ2lUUGp1OHY5LUVib1ZVS01BSmZRT2Zfd2tJZk16dnVzdXdRQnZWTEJlWHU2LUNxMm5HeDYxMFRiS1oxN0xrQUZpVVhyVGZBUGc?oc=5\" target=\"_blank\">",
-      "tags": [
-        "release",
-        "benchmark"
-      ],
-      "models": [
-        "inkling-2-mini"
-      ]
-    },
-    {
-      "title": "After OpenAI, Anthropic Shares Pre-training Loss (Perplexity) Data, Suggests There Are 2 Unreleased Models Better Than Fable 5.2 - OfficeChai",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa2dhVEFPbTJLcGROWlJwUTNsSWUwVDMyeURXS29tQkQ0VkFyY0JCUUNEYzFoeDJWRUo1eDVTaW43SmJHeTEyODlVUXdXX0JGV2t0MGE0SzRjY2NuendfblRTcmxwNWl2UHRMNTE2enRVdFVsUS1MeENMbFNBa2poUlRlRG5mRUxiaEdfVm4wYk5DVklPSFZxb1VCMzQ5ZDlhbWM2TF9DZk01VTJfOENhd09xM3pNeTFvNEFNaXhwYXc0MjhRaDBxUzBCWjZDMUp1TUUwTlRBLXFlM2xyTUx3al95cFRXUQ?oc=5",
-      "source": "OfficeChai",
-      "date": "2026-12-04T19:45:18.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa2dhVEFPbTJLcGROWlJwUTNsSWUwVDMyeURXS29tQkQ0VkFyY0JCUUNEYzFoeDJWRUo1eDVTaW43SmJHeTEyODlVUXdXX0JGV2t0MGE0SzRjY2NuendfblRTcmxwNWl2UHRMNTE2en",
-      "tags": [
-        "rumor",
-        "leak"
-      ],
-      "models": [
-        "claude-fable-5-2"
       ]
     }
   ]

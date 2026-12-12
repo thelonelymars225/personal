@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T15:18:49.065Z",
+  "updated": "2026-12-12T09:42:41.806Z",
   "models": [
     {
       "id": "gpt-6-3",
@@ -8,7 +8,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-11",
+      "last_seen": "2026-12-12",
       "summary": "GPT-6.3 release watch: What Amp’s model strings show",
       "specs": {
         "params": null,
@@ -19,34 +19,101 @@
       "by": "claude",
       "sources": [
         {
-          "title": "GPT-6.3 Release Date: What the Friday Claim Rests On - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92MGVTZTNiR1Ntb1pXYWtqZ3Mwb3JmNllKLW93aXFfYmNJdlY5UUw3UnNKUlZPTlI5d1VSUVNiay16LVlCd205N3Y3bDlQTU9QUHZNUm5wOHFaWVZ5dDBQUWFKazhrcDE2ZXVGV01R?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-11"
+          "title": "OpenAI Launches 'GPT-6.3 Astra': \"Autonomous Work for More Than 24 Hours\" - 아시아경제",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCV0NtalVTeGFjTThnd2ltbl9MNl9HdURXcVNWYXZNS09tc2FTcExPME1YaGF6MXZUZlhXS2lPTDVzYlh1WFJLVzZETGVod2hFNlU5ZThrN0RDYllBM3JBUHRucmY3NDRTeUNiME1RdWNpN2RqeW80?oc=5",
+          "source": "아시아경제",
+          "date": "2026-12-12"
         },
         {
-          "title": "GPT-6.3 Raptor Unleashed: OpenAI Reveals Next-Gen Internal AI Model with Stunning Benchmark Results for the First Time - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9vb0xiaVhzdUo2S2JpWEVTX0o3cUEzXzZtbU9JWU9TM19QRHU5bWY2WWlFSWREbTh4TldlMjBPVlRSRWItSHUtRE1mUjlnaGQ0eVNJ?oc=5",
+          "title": "GPT-6.3 Astra Released: Native Audio & Video Integration, 24-Hour Continuous Thinking, Drastically Lower Cost Than Fable 5.2 - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83OHJlR1JkY2NBM1hwSjJES3U2QzByX3hueUoyS3dwZzlZTzhkY05HMUJ3MmZxX0VBVDdtaUNnaFRYTnNOczRodlFRUEwxV3lnSkNr?oc=5",
           "source": "36Kr",
-          "date": "2026-12-10"
+          "date": "2026-12-12"
         },
         {
-          "title": "GPT-6.3 Astra: Why the Comeback Is Harder Than the Leak - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5OV1d2YlFvTVdBa1ZqWnpjYS10Y2NKQzRHeVBLbG9JLWNiSThLa1JaY1JGR0tjcG53RUFJYkRrTWdUNnFTUFU1QmlZX3hVREE2ODRCZE12cnhiN05nbWw1ai1EWmFJSVV5aE10dDVRclBIM01P?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-10"
+          "title": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZFZKZmJuUTVqT0RwZHF5S2QtWU14UWVyVUdGU1RNSjdRZEJpbTNfS0swYlZQemllU1A0LVBKcHVCSDVNOTJoWnZjNnBHRjl3ejFv?oc=5",
+          "source": "36Kr",
+          "date": "2026-12-12"
         },
         {
-          "title": "GPT-6.3 release watch: What Amp’s model strings show - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-12-08"
+          "title": "OpenAI launches GPT-6.3 Astra, ChatGPT's new flagship AI model - Laodong.vn",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtkSkxuUEZOdmQtTUphakJxMjQtc3d1SXRKeWtHMEREODg0TWNOUFl2NklWTDRIejdDblRrZGdSTFpnYllMTzRKQ2swV3hndXlDYjBFdEZLb3NhY0JqeVBwNmh1UzRNNWpuTHotdmdjemowcHA0eV9VbURPUWFKdXFXLV8xMTFRWUlHZ2xxaGVPb0J1Q2J3NlN1ZVRsbVFWSnNWUHBEYXhadEE?oc=5",
+          "source": "Laodong.vn",
+          "date": "2026-12-12"
         },
         {
-          "title": "Leaked Gray-Scale Tests of OpenAI's New GPT-6.3 Model Surface, With Code-Generation Capabilities Outpacing Gemini 4 - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8yRDhFb0F2Ri1Rb3pZTjVmSWVzSGpnQUFZaWZJUU50RThvTnY5YjBkRHJlaU9rbDdJb05PanZNejlDdFEzNlREREp1cDVQalVLSnBWZHBhTWE1QndjbVJNTXRMTU1TMTVTV0p4Z3ZZS0dhZm5yUUE?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-07"
+          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1djR0UUV0VWxOS012WE5wZ3I2VnF1WVFTUUctOUpNM3M0ajB0V2lIVnppTzNIcWgyOTZGaWo1Yk91eUpGZUZHS1dseXp1dTZ1djNES2M3ZXF0aUJ1ekVTVDR4Q0VIWWhzQ1Y0SEZsbHNzZXo0SHhhY09fbTVqemx2WG_SAecBQVVfeXFMT1RlNDNTdDBOZHNmUG5VZ3pBV1pUZXUySU5zTmFNNU1QbWMwdVBsSldTR2FxVHZfeWx3Qjd6TVUtX1p3cGZ4Y3RhanlYSHVYTmtPbHgxX25Vdm1mal81WVNCWmZsYUYyUmE0cUw4NXY0dFFFdFVsTktNdlhOcGdyNlZxdVlRU1FHLTlKTTNzNGowdFdpSFZ6aU8zSHFoMjk2RmlqNWJPdXlKRmVGR0tXbHl6dXU2dXYzREtjN2VxdGlCdXpFU1Q0eENFSFloc0NWNEhGbGxzc2V6NEh4YWNPX201anpsdlhv?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship - Techloy",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmJMdkFEODlucTk1R2hxNF8wVC1BZ25SUGlNQkh6TnRlbjdTdGNJd2Nyc2c3WkMzZ2w1Q09hSFZXak9BdFFFbVZFUVpyNTBVcE9qMjAzb21WTmtzWHJNOUVNd2FFZ0VSQU1DdGZNUVVKMFNvUXZFYXAtQnFzd1NTeE5naW13MW5oQVpEVVBSUFFVRHUyRHc?oc=5",
+          "source": "Techloy",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra… Enhanced Coding, Design, and Voice Processing - 재경일보",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HNDBvQjU1dnlxbk4xTTdEajdQdW1TQm51SjdGQ2VvenVUQ3NVZHdidjhGUHhFRHBqYXlDc3c1VjV3YTRVc0xfLUZKZ015T3JFUHJWcklZMkFRWHZBajBLZjBB?oc=5",
+          "source": "재경일보",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra That Understands Video and Audio Directly - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeU01NHVCYURZOU15TmxTNDRrV2FKOGNXcDN1SUxpSHU1bXJoNXY0eGVEd2tXMEpNTWktVzV0T3JJQ1E3UGdiV2VNY2lGYUkwaVAwSTlORlNsYzFUaWpaRzRaVHZwNXZDeGNaeDBuTnFjWEo0VWFZZnAwcDhOLWJYREFsMzVCNWJ0bGlJcm1fR0hMREprd0JIYmFmQzNwTkROajlSVEZyT2p4N2JRS1FsWFpYNEJhOEFWcC12S0drR1d0emEwVU5WQkZJQ1RtbkNaTHFJWlJ3Q2h4eEpyX1RoQzVTOFNGQQ?oc=5",
+          "source": "UrduPoint",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra: AI That Understands Videos, Animate And Work On Tasks - Times Now",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQmE1aWlmWm5OOG9samozNXNfTTc5dzA5bVdEZUZ1TkNEd3R4d1lGNXRDZ2hLYVM4cmZoSHZiUWhUclZoSTFMWmZOMm5GRkVlQS1jOXpFOXM0LXRSVlRBTlotVWZwaGViSmRwUHpQZlU1UmwzMjBqU1BqenZQSG53OEdYb1YtSjNROXpLSEVYRDR6bWlkZ2JTQ01hNU4xNXdZdlJwckc5NU0zV3BMcEhYSmNETGhUT3VLeDRVSldLNGw5VGE0N0lPX003RzlFTERkNXpONEdNZWFYMWpGY3QySzBR0gHnAUFVX3lxTFBhOEx1VjdpZW5JQlFrTnFlOFRvNkN4OTgxSnZQeU1NOGJ5TXNzeFBfOEZ2OEZzUEgtX3NrSklDV2N5bjlmeGhWaGdRV0N4RE5pTnVYWjd5QkNzdW1YeUhGVjJxX3NDZXIxSVJRVmE3MG11a01PMFZPWFFhc2VnSGt5ZUVNbmlVdDJSeDRJQ2JOQzVNNzJkTVJfYWF1TlYwSV9xTHdIV0VhcUZMQ2xMamZ0dFVDNC1SZTk1cGMyc0tRZDZ5YUgwRnpuZVV3THhYTDdzS2hwbzlOYXdYaDBIa3lZMU1ITHdHTQ?oc=5",
+          "source": "Times Now",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "OpenAI launches GPT-6.3 Astra, claims superior performance at ‘one-tenth’ of rival's cost - ANI News",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWlLY19EdnB6aXpVem1YMDBSNEJTWkhIcEsySnhUaW9mT1M3d0phUWcxMU9kamZhTEhuRURUMnRkRWZVbkZZQVlnajhBaUx5S2IzdFNkOHRqSnlQMkxqQzhUcTF3M0s4RlQzMzE2Zi1nb0xTdElTSHBKQUcwb29GbWxobkZDU1UycTRhLWtxWUZmTi1WODM4ZjB1eVk5YTFWam9ScXAxUHhEWmJxS1RfU1lROWVHS3J6VG01dUlMRlJ4bmJuSnZQc3BMdTJtMXhuc0xIUllPbk5YUXpx?oc=5",
+          "source": "ANI News",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "OpenAI launches GPT-6.3 Astra with autonomous mode amid encryption security concerns - Daily Times",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQW42dmdVc01iMDhneFpNNEY4Y0s2My1NMjFMbFF1MGFWenBsTm5FazFTNER2WUtMUm1Ra2tfOVNQN2NlaGIxZ2UtMjVnNFRmR2VuaEJIcFF5ekRXYk13cEY4OE9IRVdDamo3MktRUVdCZmQ5MGpsUVh1TjFaNE9zUG1mdEtRYVZvZElGaFJzQldtd0xqT0hCTGNKTjdiM1VXNjM2VDRQal9kVHZ0OUJVVHo1SzY3Ui1iSXE4?oc=5",
+          "source": "Daily Times",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "OpenAI unveils GPT-6.3 Astra with improved coding and video capabilities - Daijiworld",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4tYXNjMEpvZUJIVVZXSnl6bXRaOU9yX3VCanZZNUpmMF92RDY5UWlnXzNaSWR0VE5IZXY4bmNLZUtkQnRFcU1LaVVFdldlS0oxZkl1TGNmcEkyRzBMeFZQbC1Ib091WGdmZGc?oc=5",
+          "source": "Daijiworld",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "gpt-7",
+      "name": "GPT-7",
+      "company": "OpenAI",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "summary": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZFZKZmJuUTVqT0RwZHF5S2QtWU14UWVyVUdGU1RNSjdRZEJpbTNfS0swYlZQemllU1A0LVBKcHVCSDVNOTJoWnZjNnBHRjl3ejFv?oc=5",
+          "source": "36Kr",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -72,6 +139,110 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZVloYlYzN2tIOHNndFZCQ25RZFNKbVc1djBmVDFvZ3g0SWtncDFxcnIxeDkxVHRJYmtZcms4SDZEbmJ1Z2FKMU1YVENiYTZYc2tnS2F5SzZGbzJmY3ZabDhNdExTUFhfaGYxd1NR?oc=5",
           "source": "OrcaRouter",
           "date": "2026-12-11"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-2",
+      "name": "GPT-6.2",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-11",
+      "summary": "OpenAI officially debuted GPT-6.2.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2 | World News - Hindustan Times",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkRFSlh2VUsxT2cyTFVNT1JzRTRBeS1rVDIwU3h5dWZoTHZlY1ktNXVXV0dlbE94TnI5UTgyRGFObG1FaGpQb0xlRnBES3hUYkU0WFRKSVA3bElvYWZHVjNCb3V1Qm5acHJKRTJrTldrdDVfdXUyanp1RTFkMDlIc3R0d20yOFpocjFsNmlubWdqSzdKVlZOYUYweTV4Zm1KM19UWTZqeVNKN3lIaVRqYnZGM0J1YVcyYUp2Q1k4UmdtNHgtSmowYjd2UDE3Q2c0ZlNIN3l3TU00WjBWeU15WWNOUG5qdERiZEHSAe8BQVVfeXFMTTNQTHVSdGRZZmtKYVpWdVVsc2twTk5qd3B0VjVsQ1NrUlhIaDdiLUZ6dGR3WUJ5U1Bra3dqdWdiLVRVQ21YamV6S0lPcmExbWtjbV9pWWRmUEQ0VGZvNmlOZG44akdJWXJSVVhxYlVPbDA4eGVLNFdOeDNDc0JEUFRXcUxZYmRZSkc0bDZFYU5oSm54LXVJQjRfSDc1ajlqWGhqYUVmTHpKUkxaTGR6cjRaN1hVeUtmZzVYWnIwR0xFdUI4QnhNb1NSM0ZvbEtRYm9maVhVYmlhSmNqd0trM2lzMHZrTVo1MW1zQjRVbms?oc=5",
+          "source": "Hindustan Times",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "OpenAI API Key, Pricing & GPT-6.2 Models Guide - theoptimist.news",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YzNKS3J3eTMtdTNNaGVCbVhvdXNzal8yOGhwdmR1YVZjTmRSM3NnSW5aUDFweGpxckkwNWxHdUFFdUZqRWNJZGJva0dTWnFFZVk2XzZCSG5rOHZCcWtXWkFZbG5HTjlkbTlXUmdB?oc=5",
+          "source": "theoptimist.news",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "OpenAI Unveils Brand-New GPT-6.2: The Next-Generation AI Model Officially Debuts - eu.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zRDEyTU43dEtiVFo5RTNqanhSM0htWWdyeTNXaUxaMVVpTUYwZ21yNElDU2NpNktfUDE1YzlGNXpNNUhoUFY1OVhIZFJ1TVA4U1BV?oc=5",
+          "source": "eu.36kr.com",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Grok Build Adds OpenAI GPT-6.2 Models to Terminal Coding Agent - www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NQmtBRDB2czl3NkQxemV2aENTMS1EOGJsOGwxT3laTG1BeDdHSFh0ZER4XzNnR3lac050WVlTS1A4UXh4d3p1MjhNOHAtdm05LVE5MURZMk1SeXc?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6",
+      "name": "GPT-6",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-11",
+      "summary": "GPT-6 gets improved prompt caching with higher hit rates and new controls.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Grok Build adds OpenAI’s GPT-6 models to its AI coding agent - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "source": "OpenAI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
+          "source": "OpenAI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "GPT-6 and Intelligent UI for everyone",
+          "url": "https://openai.com/index/gpt-6-for-everyone",
+          "source": "OpenAI",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "A model guide for the GPT-6 family",
+          "url": "https://openai.com/index/practical-guide-building-gpt-6",
+          "source": "OpenAI",
+          "date": "2026-10-02"
+        },
+        {
+          "title": "Better prompt caching for GPT-6",
+          "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
+          "source": "OpenAI",
+          "date": "2026-09-22"
         }
       ]
     },
@@ -1200,7 +1371,17 @@
           "source": "www.trendingtopics.eu",
           "date": "2026-12-04"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8800505050505051,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.49473684210526314,
+          "effort": "xhigh"
+        }
+      }
     },
     {
       "id": "m4",
@@ -3221,43 +3402,6 @@
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwazFybXBnbjBSeWxENWVtMmFLRkxLN1JtcVR6Xy02OVVQVExGSjNlUXBQRGJ3Q29JWHRjd3I5dlQxVVQ4dldWcm50Rll3cGx4VGJURjFGQUd2YV9UalRwUGpYRWpwcFZ2dFprdUdKdE9aakU?oc=5",
           "source": "App Developer Magazine",
           "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6-2",
-      "name": "GPT-6.2",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-07",
-      "summary": "OpenAI officially debuted GPT-6.2.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI API Key, Pricing & GPT-6.2 Models Guide - theoptimist.news",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE16YzNKS3J3eTMtdTNNaGVCbVhvdXNzal8yOGhwdmR1YVZjTmRSM3NnSW5aUDFweGpxckkwNWxHdUFFdUZqRWNJZGJva0dTWnFFZVk2XzZCSG5rOHZCcWtXWkFZbG5HTjlkbTlXUmdB?oc=5",
-          "source": "theoptimist.news",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "OpenAI Unveils Brand-New GPT-6.2: The Next-Generation AI Model Officially Debuts - eu.36kr.com",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE4zRDEyTU43dEtiVFo5RTNqanhSM0htWWdyeTNXaUxaMVVpTUYwZ21yNElDU2NpNktfUDE1YzlGNXpNNUhoUFY1OVhIZFJ1TVA4U1BV?oc=5",
-          "source": "eu.36kr.com",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Grok Build Adds OpenAI GPT-6.2 Models to Terminal Coding Agent - www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NQmtBRDB2czl3NkQxemV2aENTMS1EOGJsOGwxT3laTG1BeDdHSFh0ZER4XzNnR3lac050WVlTS1A4UXh4d3p1MjhNOHAtdm05LVE5MURZMk1SeXc?oc=5",
-          "source": "www.tokenpost.com",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -7420,61 +7564,6 @@
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLXpLbTdNanZZcE1zcG9Jem5RUUxxUEQ1U0VqZWJpZlEyaF93Z0dmNVR4V3oyYlNRRXRTbFhUdUluY0FSNnRoYmRHRTdmN3VhZjhheHdxTGwwT090c3g3b0Y3T1FfbGpXWVFuS1NKZEZTT3NWektfVV9xNjlhZVNxUDNDZnpLbURyMnRTbE1UdnBibDNG?oc=5",
           "source": "Pasquale Pillitteri",
           "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6",
-      "name": "GPT-6",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-02",
-      "summary": "GPT-6 gets improved prompt caching with higher hit rates and new controls.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Grok Build adds OpenAI’s GPT-6 models to its AI coding agent - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "OpenAI",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
-          "source": "OpenAI",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "GPT-6 and Intelligent UI for everyone",
-          "url": "https://openai.com/index/gpt-6-for-everyone",
-          "source": "OpenAI",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "A model guide for the GPT-6 family",
-          "url": "https://openai.com/index/practical-guide-building-gpt-6",
-          "source": "OpenAI",
-          "date": "2026-10-02"
-        },
-        {
-          "title": "Better prompt caching for GPT-6",
-          "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-          "source": "OpenAI",
-          "date": "2026-09-22"
         }
       ]
     },
