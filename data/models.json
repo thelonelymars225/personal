@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T04:36:43.509Z",
+  "updated": "2026-12-13T21:51:54.292Z",
   "models": [
     {
       "id": "gpt-6-3",
@@ -22,6 +22,36 @@
           "title": "OpenAI unveils GPT-6.3 Astra with improved professional and video capabilities - Chosunbiz",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R21McTRod3hxVy1NVldpQmFSX2JibnpmMmdtaC1JbGk1REJoNElCQ0t4aXJjVnZic3pDeHhKMDZBYXpqS2Jud1Jtb1UwbDlJM2liWmU0TE00WEtwVHc2aV9qN1ZrdWdRejZnZlo2eC1sV3NjcGFlQlJB0gGOAUFVX3lxTFBrU2YzZDF1NVMxdzZNMkdPQ2E3LU4tbjhjLVRaV2hObHEwcU4tQVJMSjhNN0ZkVzl1M0hybWtwR0ZTcTNPNU94TUJTVTRPZ2dXM2xSV0RERDM2VXlfYlc0QnBRUkF6R0FnTTlDcEY0aDJyckdTSElHUnlZLVh2dmQ2SndTdUV2NHNxam54Y1E?oc=5",
           "source": "Chosunbiz",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnFNbGNLdUFfMXNjV2Y2Zk1ZbHFkZkJ6SHdlVExDSTl5OUpySWQ2TDRSRXdReXkxS3l6eUFGUTluS3dreDNRTEhGOTRzLWQwR1lmTjJhMk5UQ3pfZm9GbDJUU0R5MnlGMVk5b0JGSTZ5aVdoSk5NbTVwa3RIRXI1ZNIBgAFBVV95cUxPTnFNbGNLdUFfMXNjV2Y2Zk1ZbHFkZkJ6SHdlVExDSTl5OUpySWQ2TDRSRXdReXkxS3l6eUFGUTluS3dreDNRTEhGOTRzLWQwR1lmTjJhMk5UQ3pfZm9GbDJUU0R5MnlGMVk5b0JGSTZ5aVdoSk5NbTVwa3RIRXI1ZA?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "OpenAI launches GPT-6.3 Astra with ability to work autonomously for a day - Business Standard",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0ZrUmtWb0lxZVhNeDl4SVBoMWVzVTFEcnZ0bTlNbERrZGxCY3N4VVVLaGkxdVpPRk1UdUhXQWlDZV8xbG5rYnFtcm4xVmRYZmtVcl8xVmFSVWx1ZnNuaENDbFN6VFMyajdGWW1iYnJFZm1QcG16SjdBWGNSNVlZbXlWNGdhYjB2ZlcxQlJ4TG1hTF91RFp3VkxpOWsxdDhneHJNb2VJdVZLaUpJRWlqOG9TME9KbDRzNnFld3A2WTR2dXJkOUxObTY3T09qclgzUk5VRm1TY0lwVHFuT0xBUjN2ek1vS0HSAecBQVVfeXFMT09Ga1JrVm9JcWVYTXg5eElQaDFlc1UxRHJ2dG05TWxEa2RsQmNzeFVVS2hpMXVaT0ZNVHVIV0FpQ2VfMWxua2JxbXJuMVZkWGZrVXJfMVZhUlVsdWZzbmhDQ2xTelRTMmo3RlltYmJyRWZtUHBteko3QVhjUjVZWW15VjRnYWIwdmZXMUJSeExtYUxfdURad1ZMaTlrMXQ4Z3hyTW9lSXVWS2lKSUVpajhvUzBPSmw0czZxZXdwNlk0dnVyZDlMTm02N09PanJYM1JOVUZtU2NJcFRxbk9MQVIzdnpNb0tB?oc=5",
+          "source": "Business Standard",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "OpenAI releases GPT-6.3 Astra that can work on one task for a day - 3News",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ySElMZldBV1Q1dkNLdTBzMFZfMFNUR2lrQWJla0xTRUIzT0hOc0RPYzhZaUZaQlpmSWU5N1doSlQxVXR3WFNnVDdEdjZOZ2Zsa1NEQ1dMOFhnYmM2d2lTUGN6dHZGMFpuZmZjR1JWYm9GOXUtMXc?oc=5",
+          "source": "3News",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "OpenAI Unveils GPT-6.3 Astra As It Seeks To Keep Pace With Anthropic - Deccan Chronicle",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0c9IBvwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0cw?oc=5",
+          "source": "Deccan Chronicle",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra To Keep Pace With Anthropic - tovima.com",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2xwbHlxWXV4aWtucHpiWnZVeEVWSUlpb2tUQmIwNlc3dWlRaW5MWWloRDNYMG1yTFc0QU9hOUE4b09xdWNjblRUR3d6cHZXVFBqRWpuT21PTDFyT2hueDY5RmkzQjFqck8xdDlvdFFzWmQ4SURkWUxzLWM0MFBRQzBuY3dHQk16QUtYY1pVS2Q?oc=5",
+          "source": "tovima.com",
           "date": "2026-12-13"
         },
         {
@@ -59,36 +89,100 @@
           "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmJMdkFEODlucTk1R2hxNF8wVC1BZ25SUGlNQkh6TnRlbjdTdGNJd2Nyc2c3WkMzZ2w1Q09hSFZXak9BdFFFbVZFUVpyNTBVcE9qMjAzb21WTmtzWHJNOUVNd2FFZ0VSQU1DdGZNUVVKMFNvUXZFYXAtQnFzd1NTeE5naW13MW5oQVpEVVBSUFFVRHUyRHc?oc=5",
           "source": "Techloy",
           "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-23",
+      "last_seen": "2026-12-13",
+      "summary": "Wall Street reacts to Google's Gemini 4 release.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "audio",
+          "video"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google's Gemini 4 Neon Processes 100 Trillion API Tokens Within Three Weeks of Launch - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fYkZLeGx2d1ZrSmtBalUtSkR3cE92Uk5VWnIzQkFYYTBCWlRGaDJhT0l3eXRsNzNsQUlsWnhHdDd4Ql8wNGlKODNnZnNtTHpsdlVoTW9FQW9wRVZvdmUtVDVQeEtGa1k2VjZfeVFDWXhtMjBFclJGRnZxTzE?oc=5",
+          "source": "Wisevoter",
+          "date": "2026-12-13"
         },
         {
-          "title": "OpenAI Launches GPT-6.3 Astra… Enhanced Coding, Design, and Voice Processing - 재경일보",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5HNDBvQjU1dnlxbk4xTTdEajdQdW1TQm51SjdGQ2VvenVUQ3NVZHdidjhGUHhFRHBqYXlDc3c1VjV3YTRVc0xfLUZKZ015T3JFUHJWcklZMkFRWHZBajBLZjBB?oc=5",
-          "source": "재경일보",
+          "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyZmdLUm1fSGFQa0d4bmhUdmJMWnhRUlF3eTBTbWlIV21kZ1BMVHhRc1hCMzYtQ1I5OEVGOTc4b0M3c3U4c0xZWHR6SmdXNkpNWHgyYzRmcUh2SmdMaXBzOXVTTmNZZ1JaQ1JUMA?oc=5",
+          "source": "Crypto Briefing",
           "date": "2026-12-12"
         },
         {
-          "title": "OpenAI Launches GPT-6.3 Astra That Understands Video and Audio Directly - UrduPoint",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeU01NHVCYURZOU15TmxTNDRrV2FKOGNXcDN1SUxpSHU1bXJoNXY0eGVEd2tXMEpNTWktVzV0T3JJQ1E3UGdiV2VNY2lGYUkwaVAwSTlORlNsYzFUaWpaRzRaVHZwNXZDeGNaeDBuTnFjWEo0VWFZZnAwcDhOLWJYREFsMzVCNWJ0bGlJcm1fR0hMREprd0JIYmFmQzNwTkROajlSVEZyT2p4N2JRS1FsWFpYNEJhOEFWcC12S0drR1d0emEwVU5WQkZJQ1RtbkNaTHFJWlJ3Q2h4eEpyX1RoQzVTOFNGQQ?oc=5",
-          "source": "UrduPoint",
-          "date": "2026-12-12"
+          "title": "GOOGL Stock Rises After Gemini 4 Argon Launch, But JPMorgan Says Google Must Reclaim AI Leadership - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjJSRG9ZOEhRSERuWlJZSUFBNTZnaEVMNlBmMDJjemhZMFRaNkk5TUwyZG9FXzY2MmZFRXQ3QmhuTU1xV05lYUYwSjZOUURIZkYwUm1MbGMwOG9iMl9FSnVqdzVUZjUtQjMteW91VW9VTjIwQnZ2Nlg4Z3FvSmhSUERuSVNIZF9ENS0yNXlyU2Q2MXFiQ3A0SlFraUpFZEpFM1Iwb3U1SWNwSDluTjc2NHVXMktWMHM?oc=5",
+          "source": "Stocktwits",
+          "date": "2026-12-09"
         },
         {
-          "title": "OpenAI Launches GPT-6.3 Astra: AI That Understands Videos, Animate And Work On Tasks - Times Now",
-          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOQmE1aWlmWm5OOG9samozNXNfTTc5dzA5bVdEZUZ1TkNEd3R4d1lGNXRDZ2hLYVM4cmZoSHZiUWhUclZoSTFMWmZOMm5GRkVlQS1jOXpFOXM0LXRSVlRBTlotVWZwaGViSmRwUHpQZlU1UmwzMjBqU1BqenZQSG53OEdYb1YtSjNROXpLSEVYRDR6bWlkZ2JTQ01hNU4xNXdZdlJwckc5NU0zV3BMcEhYSmNETGhUT3VLeDRVSldLNGw5VGE0N0lPX003RzlFTERkNXpONEdNZWFYMWpGY3QySzBR0gHnAUFVX3lxTFBhOEx1VjdpZW5JQlFrTnFlOFRvNkN4OTgxSnZQeU1NOGJ5TXNzeFBfOEZ2OEZzUEgtX3NrSklDV2N5bjlmeGhWaGdRV0N4RE5pTnVYWjd5QkNzdW1YeUhGVjJxX3NDZXIxSVJRVmE3MG11a01PMFZPWFFhc2VnSGt5ZUVNbmlVdDJSeDRJQ2JOQzVNNzJkTVJfYWF1TlYwSV9xTHdIV0VhcUZMQ2xMamZ0dFVDNC1SZTk1cGMyc0tRZDZ5YUgwRnpuZVV3THhYTDdzS2hwbzlOYXdYaDBIa3lZMU1ITHdHTQ?oc=5",
-          "source": "Times Now",
-          "date": "2026-12-12"
+          "title": "Google Gemini 4 Live, 4 Live Translate tools launched - Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZCVW53Tnp3cGZUYUhSMzVkT2oxSHRVZ1h3Q0hSYmR6RUhQMlpPQWFjTGk5aXpYNW5abFBIeDdLc0xOM1prY01KODUwZ1RwbnhuMWJqOXJFRFpodDFHbVRfUHJ2RnJ4RzNBRVJTWDI1UXJqOXBxNGFuMXB1R2p5X2JXQV9XdGw5cEJDVmQtaEo0YUQzYzg0SVM5ZklIc1BUZGZGdzJpQVZ6WlNFNXVDYzQwaXFFeHJISzU0T05TcXpjUQ?oc=5",
+          "source": "Deccan Herald",
+          "date": "2026-12-09"
         },
         {
-          "title": "OpenAI launches GPT-6.3 Astra, claims superior performance at ‘one-tenth’ of rival's cost - ANI News",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxONWlLY19EdnB6aXpVem1YMDBSNEJTWkhIcEsySnhUaW9mT1M3d0phUWcxMU9kamZhTEhuRURUMnRkRWZVbkZZQVlnajhBaUx5S2IzdFNkOHRqSnlQMkxqQzhUcTF3M0s4RlQzMzE2Zi1nb0xTdElTSHBKQUcwb29GbWxobkZDU1UycTRhLWtxWUZmTi1WODM4ZjB1eVk5YTFWam9ScXAxUHhEWmJxS1RfU1lROWVHS3J6VG01dUlMRlJ4bmJuSnZQc3BMdTJtMXhuc0xIUllPbk5YUXpx?oc=5",
-          "source": "ANI News",
-          "date": "2026-12-12"
+          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Z9IBkgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Zw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-09"
         },
         {
-          "title": "OpenAI launches GPT-6.3 Astra with autonomous mode amid encryption security concerns - Daily Times",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQW42dmdVc01iMDhneFpNNEY4Y0s2My1NMjFMbFF1MGFWenBsTm5FazFTNER2WUtMUm1Ra2tfOVNQN2NlaGIxZ2UtMjVnNFRmR2VuaEJIcFF5ekRXYk13cEY4OE9IRVdDamo3MktRUVdCZmQ5MGpsUVh1TjFaNE9zUG1mdEtRYVZvZElGaFJzQldtd0xqT0hCTGNKTjdiM1VXNjM2VDRQal9kVHZ0OUJVVHo1SzY3Ui1iSXE4?oc=5",
-          "source": "Daily Times",
-          "date": "2026-12-12"
+          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQk41VWlMb1JManlDSktPNlAwU0kwQU5FTUpTdTM1bndYQVl3ZVd1T21GLTBXdDdBNG1XaHdaUTlOWmFMNFdiMDRYVnlWbU12bXFZY0p3U0htZHhKc2NINVFUaVFwVDJIaEdDb3c5a21TWllTY2ZnQXJ1bzFhckE2djVmNVhVcWNHeVVuc1kyeTZtcUlXWk5TWDJR0gGaAUFVX3lxTE5CTjVVaUxvUkxqeUNKS082UDBTSTBBTkVNSlN1MzVud1hBWXdlV3VPbUYtMFd0N0E0bVdod1pROU5aYUw0V2IwNFhWeVZtTXZtcVljSndTSG1keEpzY0g1UVRpUXBUMkhoR0NvdzlrbVNaWVNjZmdBcnVvMWFyQTZ2NWY1WFVxY0d5VW5zWTJ5Nm1xSVdaTlNYMlE?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - Legora",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
+          "source": "Legora",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google’s Gemini 4 API blocks more harmful requests than OpenAI’s - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3VUxTdnN4SW1qNXg1dk12cUNBN1IwWmYwOXZZcEdJZjV3dVZiNGlzbnNRaEo1b281TjdCWVMySkxUeWs0Zld5UXlRelBxRi1BdUVUYzlyWENieUJxU1hYU2Y2bmlQWmhYaHNUZXBlSGZ2RndrRUdVVnhTTQ?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Gemini 4: Google Launches Faster AI Voice, Real-Time Translation in 70+ Languages and Live Video Assistance - theopenpress.in",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnJKWDBVQm52SzFLeFpVcndaNVlxV1NiLWZHLUQ3UEVJSko4YWRNRUhibnZwdng4ajU0ak1DaG1IZXZ2NkM2cVpXT0daMmdSMVVxekJKWlZWLVc1VnJSQVdDN2xNRWNqSTdoOGZCc3RVelJuWE5LNWk5bVdIU1VxZTJEQm81V2lHYjNpbnJR?oc=5",
+          "source": "theopenpress.in",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Google announces Gemini 4 flagship AI model after months of delays - DD News",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
+          "source": "DD News",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "DeepMind's Melvin Johnson says benchmarks are saturating every few weeks as Gemini 4 splits into four models - finance.biggo.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWURMYW1uZG9WeXFSMzVsM3dwN24wLVFJSDNrR25rT0MySEE5OHNZb05xME1sVFpOaHd2YlpWMHNMS0FkRER6c05SNEJzTjhGUFpnV2NnUFpTaEk?oc=5",
+          "source": "finance.biggo.com",
+          "date": "2026-12-02"
         }
       ]
     },
@@ -215,100 +309,6 @@
           "score": "710 tokens per second",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
           "date": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4",
-      "name": "Gemini 4",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-12-12",
-      "summary": "Wall Street reacts to Google's Gemini 4 release.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "audio",
-          "video"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyZmdLUm1fSGFQa0d4bmhUdmJMWnhRUlF3eTBTbWlIV21kZ1BMVHhRc1hCMzYtQ1I5OEVGOTc4b0M3c3U4c0xZWHR6SmdXNkpNWHgyYzRmcUh2SmdMaXBzOXVTTmNZZ1JaQ1JUMA?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "GOOGL Stock Rises After Gemini 4 Argon Launch, But JPMorgan Says Google Must Reclaim AI Leadership - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjJSRG9ZOEhRSERuWlJZSUFBNTZnaEVMNlBmMDJjemhZMFRaNkk5TUwyZG9FXzY2MmZFRXQ3QmhuTU1xV05lYUYwSjZOUURIZkYwUm1MbGMwOG9iMl9FSnVqdzVUZjUtQjMteW91VW9VTjIwQnZ2Nlg4Z3FvSmhSUERuSVNIZF9ENS0yNXlyU2Q2MXFiQ3A0SlFraUpFZEpFM1Iwb3U1SWNwSDluTjc2NHVXMktWMHM?oc=5",
-          "source": "Stocktwits",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Gemini 4 Live, 4 Live Translate tools launched - Deccan Herald",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZCVW53Tnp3cGZUYUhSMzVkT2oxSHRVZ1h3Q0hSYmR6RUhQMlpPQWFjTGk5aXpYNW5abFBIeDdLc0xOM1prY01KODUwZ1RwbnhuMWJqOXJFRFpodDFHbVRfUHJ2RnJ4RzNBRVJTWDI1UXJqOXBxNGFuMXB1R2p5X2JXQV9XdGw5cEJDVmQtaEo0YUQzYzg0SVM5ZklIc1BUZGZGdzJpQVZ6WlNFNXVDYzQwaXFFeHJISzU0T05TcXpjUQ?oc=5",
-          "source": "Deccan Herald",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Z9IBkgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Zw?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQk41VWlMb1JManlDSktPNlAwU0kwQU5FTUpTdTM1bndYQVl3ZVd1T21GLTBXdDdBNG1XaHdaUTlOWmFMNFdiMDRYVnlWbU12bXFZY0p3U0htZHhKc2NINVFUaVFwVDJIaEdDb3c5a21TWllTY2ZnQXJ1bzFhckE2djVmNVhVcWNHeVVuc1kyeTZtcUlXWk5TWDJR0gGaAUFVX3lxTE5CTjVVaUxvUkxqeUNKS082UDBTSTBBTkVNSlN1MzVud1hBWXdlV3VPbUYtMFd0N0E0bVdod1pROU5aYUw0V2IwNFhWeVZtTXZtcVljSndTSG1keEpzY0g1UVRpUXBUMkhoR0NvdzlrbVNaWVNjZmdBcnVvMWFyQTZ2NWY1WFVxY0d5VW5zWTJ5Nm1xSVdaTlNYMlE?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - Legora",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
-          "source": "Legora",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google’s Gemini 4 API blocks more harmful requests than OpenAI’s - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3VUxTdnN4SW1qNXg1dk12cUNBN1IwWmYwOXZZcEdJZjV3dVZiNGlzbnNRaEo1b281TjdCWVMySkxUeWs0Zld5UXlRelBxRi1BdUVUYzlyWENieUJxU1hYU2Y2bmlQWmhYaHNUZXBlSGZ2RndrRUdVVnhTTQ?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Gemini 4: Google Launches Faster AI Voice, Real-Time Translation in 70+ Languages and Live Video Assistance - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnJKWDBVQm52SzFLeFpVcndaNVlxV1NiLWZHLUQ3UEVJSko4YWRNRUhibnZwdng4ajU0ak1DaG1IZXZ2NkM2cVpXT0daMmdSMVVxekJKWlZWLVc1VnJSQVdDN2xNRWNqSTdoOGZCc3RVelJuWE5LNWk5bVdIU1VxZTJEQm81V2lHYjNpbnJR?oc=5",
-          "source": "theopenpress.in",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Google announces Gemini 4 flagship AI model after months of delays - DD News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
-          "source": "DD News",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "DeepMind's Melvin Johnson says benchmarks are saturating every few weeks as Gemini 4 splits into four models - finance.biggo.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWURMYW1uZG9WeXFSMzVsM3dwN24wLVFJSDNrR25rT0MySEE5OHNZb05xME1sVFpOaHd2YlpWMHNMS0FkRER6c05SNEJzTjhGUFpnV2NnUFpTaEk?oc=5",
-          "source": "finance.biggo.com",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Google climbs to third on Artificial Analysis Progress Index as Gemini 4 closes gap - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObFlzLU9pZkhDQnFFTEdDZHl1eVJJQmxyeXBVM2xnTlFDRF90N1d4V2VSNDY4b18zTTNHY3FnalJrQWhFbktsbFY5eWtoTDlwWUNnNVZfa01iYUpGQU4yYWFDakdEeUM3WFFGTU0tSGRkMU4tS3hTR3pIbUdwUGRpdg?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-01"
         }
       ]
     },
