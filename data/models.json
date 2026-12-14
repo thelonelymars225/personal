@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-13T21:51:54.292Z",
+  "updated": "2026-12-14T14:23:58.539Z",
   "models": [
     {
       "id": "gpt-6-3",
@@ -8,7 +8,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-14",
       "summary": "GPT-6.3 release watch: What Amp’s model strings show",
       "specs": {
         "params": null,
@@ -18,6 +18,48 @@
       },
       "by": "claude",
       "sources": [
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra With Triple Subscriber Usage as Business Revenue Misses Target by 42% - Latin Times",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGM3bVUzaWNEOWxMcmUyQi1MMmRDNEVDdThvdXhGcmlybEJ2MURseEF2c0p0QlRUcFdVTnZaMnprN3lyUE5XUFMwY09NMEVHNnJ4RnhNdThwNkVKNkRzVVk0ZTM3VVFKdzdZRE1nbUtRd0JrYVFIOWhQUTVmSjVhM3pB?oc=5",
+          "source": "Latin Times",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI releases GPT-6.3 Astra - Mashable",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
+          "source": "Mashable",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI's implied valuation rebounds to $1.4T after GPT-6.3 Astra launch - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdEdZZkhtYkk0SndOS2V4RzRNTHV1U0VTWHVTd2szYUM0TDVqMWItdExsWE1rNXV1V19NaHZkLU1KeVhPSldxb1JOdWZ0c2VQLVBPY1ROMnQ2ZHZPc0xqX3FaQXFfc3pzUFpEZFBZMWRWc2VaS0dJMXoyVVd1YW1BMEJiU0NPWGFzRFkzR09veDRPQUItRXl2cTBRTjl3WmpSY3g0a2RmM0M0WEFQUXREWU9XTkV1ZDZDbFNfZk96WVRqdTdQRjBOdl9DZXVDQQ?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI Releases GPT-6.3 Astra; Hong Kong Physical AI Stocks Rally, Innovusion Jumps Over 14% - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VRzFjaUpCVzZ0Ylhyak5oNHVoTEI1RXdWNy1CcjdLYkUyTUhITFdCd3ViMXFMYndxTi1DNlluOHFCa2tLZE1fVmlRUTF4ejFjUWlCZjZZcDlqWnpGdTBSVndwZk1JYm1EYi0yaTlXVEt4SmZfRFE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Hindu",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN2lWSWlCemN6VUZQdXoyVEhlb2lyYkR4d01udUp4alB6VXBJbjJoN3Utc0NFWEh1b0k0ZDVLV281Sy1NMDA5eUtUNlJBcGNyMEQxRi1EUFIwVloyR2o1ZkRhRXNTLVBnN01PTWdvRTlPS2NlTHctMG0wdVVlMG4yemNaWE5GNDJrOS03bUxPNFA5X0VidDA3cXoySlZuQlE0SEt6Q0dWYUpIaXBXcEJJZWlqaFJ6bEt3VlNYUk1pRzh6QkdGdTVXTjRJV2FYeVFfaWJJ0gHTAUFVX3lxTE83aVZJaUJ6Y3pVRlB1ejJUSGVvaXJiRHh3TW51SnhqUHpVcEluMmg3dS1zQ0VYSHVvSTRkNUtXbzVLLU0wMDl5S1Q2UkFwY3IwRDFGLURQUjBWWjJHajVmRGFFc1MtUGc3TU9NZ29FOU9LY2VMdy0wbTB1VWUwbjJ6Y1pYTkY0Mms5LTdtTE80UDlfRWJ0MDdxejJKVm5CUTRIS3pDR1ZhSkhpcFdwQkllaWpoUnpsS3dWU1hSTWlHOHpCR0Z1NVdONElXYVh5UV9pYkk?oc=5",
+          "source": "The Hindu",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI rolls out GPT-6.3 Astra to ChatGPT Edu - EdTech Innovation Hub",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPenplM0ZOUHlUbXVZbnd2bTZ5dVJaUlV0Qy1SdWY3UF95WThISEc1NDR0bUxDTW5ZU05KZTROV2ZlTGhFSmV4SE5KMmE2WGE0ajlWUHZsX1JwcVJhaEdsVlZESXdtRVQ4M25IWjlNeDk3LUE1QmNySjM4WXlLOHcwRW5VNk9TUGFXdUxtQTBB?oc=5",
+          "source": "EdTech Innovation Hub",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "OpenAI unveils GPT-6.3 Astra with advanced audio, video analysis capabilities - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3prcnR4cHdCMVdZTHZyRlRYemo5blptZmp5M3ZzOXRVRW16aU02MzZjaDNnTUtFZ2RTVEVLYkliY0M1VnRUU1R6Tk9nUEpJX1dyMVZ0V1pnMzM0M0N4UGNaUnFwRFdsb1A3MWNRRVdmQ0RWc1NqTFREVGQ4dTg1THR5YTg0ZWNoWTY4MGFmdDlMQVRZTF9fTWJ2VnZCX2hDX0l0Wmt5Vl9ldHVWOEtHd0pTcjhUZUhTMUNWR0lWRmY?oc=5",
+          "source": "Anadolu Ajansı",
+          "date": "2026-12-14"
+        },
         {
           "title": "OpenAI unveils GPT-6.3 Astra with improved professional and video capabilities - Chosunbiz",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R21McTRod3hxVy1NVldpQmFSX2JibnpmMmdtaC1JbGk1REJoNElCQ0t4aXJjVnZic3pDeHhKMDZBYXpqS2Jud1Jtb1UwbDlJM2liWmU0TE00WEtwVHc2aV9qN1ZrdWdRejZnZlo2eC1sV3NjcGFlQlJB0gGOAUFVX3lxTFBrU2YzZDF1NVMxdzZNMkdPQ2E3LU4tbjhjLVRaV2hObHEwcU4tQVJMSjhNN0ZkVzl1M0hybWtwR0ZTcTNPNU94TUJTVTRPZ2dXM2xSV0RERDM2VXlfYlc0QnBRUkF6R0FnTTlDcEY0aDJyckdTSElHUnlZLVh2dmQ2SndTdUV2NHNxam54Y1E?oc=5",
@@ -47,48 +89,63 @@
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0c9IBvwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0cw?oc=5",
           "source": "Deccan Chronicle",
           "date": "2026-12-13"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-1",
+      "name": "DeepSeek-V4.1",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-12-14",
+      "summary": "DeepSeek V4.1 Pro compared against Claude Opus 5.5.",
+      "specs": {
+        "params": "552B",
+        "context": null,
+        "modalities": [
+          "text"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "DeepSeek V4.1-Flash-1214 Launches: Jointly Trained on Nvidia and Ascend 950DT, Agent Capabilities Leap Forward - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUERCMUluSDM2ak5zU1V2LXFxbUdXOFVqSFVSUk4wdzhlakFEdUkycTAtVW1Oay0zUTIyWW1jeVM0NGdkT19HOWVHdXVJMGlNSllFT0QxNlVhX1Y3TXhwcVJIbUhEc2VRb3NHR1M2VVZiLXQ4OUE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-14"
         },
         {
-          "title": "OpenAI Launches GPT-6.3 Astra To Keep Pace With Anthropic - tovima.com",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2xwbHlxWXV4aWtucHpiWnZVeEVWSUlpb2tUQmIwNlc3dWlRaW5MWWloRDNYMG1yTFc0QU9hOUE4b09xdWNjblRUR3d6cHZXVFBqRWpuT21PTDFyT2hueDY5RmkzQjFqck8xdDlvdFFzWmQ4SURkWUxzLWM0MFBRQzBuY3dHQk16QUtYY1pVS2Q?oc=5",
-          "source": "tovima.com",
-          "date": "2026-12-13"
+          "title": "DeepSeek V4.1-Flash document analysis API - Dynamic Business",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGV6S1ZNMkU0X2t6SW56MWhSRFhrNVNEcDg3TlRtWHRzY2F3dU9LYUxON2d5TTdFNERrbThsc2ZjUERneHRPYWxLWWUyaWg1Qm5hbHhwNjZNemV0bE5YRUNWbFZHWEc5WmNWTksyUmMzYTU4Z0dWZmhmYV92a1NYU3RhMzIxZnAyNEtv?oc=5",
+          "source": "Dynamic Business",
+          "date": "2026-12-08"
         },
         {
-          "title": "OpenAI Launches 'GPT-6.3 Astra': \"Autonomous Work for More Than 24 Hours\" - 아시아경제",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCV0NtalVTeGFjTThnd2ltbl9MNl9HdURXcVNWYXZNS09tc2FTcExPME1YaGF6MXZUZlhXS2lPTDVzYlh1WFJLVzZETGVod2hFNlU5ZThrN0RDYllBM3JBUHRucmY3NDRTeUNiME1RdWNpN2RqeW80?oc=5",
-          "source": "아시아경제",
-          "date": "2026-12-12"
+          "title": "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYTg?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
         },
         {
-          "title": "GPT-6.3 Astra Released: Native Audio & Video Integration, 24-Hour Continuous Thinking, Drastically Lower Cost Than Fable 5.2 - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE83OHJlR1JkY2NBM1hwSjJES3U2QzByX3hueUoyS3dwZzlZTzhkY05HMUJ3MmZxX0VBVDdtaUNnaFRYTnNOczRodlFRUEwxV3lnSkNr?oc=5",
-          "source": "36Kr",
-          "date": "2026-12-12"
+          "title": "MiniMax M4 vs DeepSeek V4.1 Pro: Only One Has a Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UDVVMHF4bEZnWEp6MUFBOGdqT2wwbXNqekF1QzRZRkRjZU9TOS1UQk9BdHlJcGN2VzJJa24ycDIxY2p3SDA3a1RhaDk0V2RsM2ZNMmEyaDRHbk5rY2sya1RkLTlXQ1VsNnBwX1ZqQQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-03"
         },
         {
-          "title": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZFZKZmJuUTVqT0RwZHF5S2QtWU14UWVyVUdGU1RNSjdRZEJpbTNfS0swYlZQemllU1A0LVBKcHVCSDVNOTJoWnZjNnBHRjl3ejFv?oc=5",
-          "source": "36Kr",
-          "date": "2026-12-12"
+          "title": "Looped DeepSeek 4.1 arrives, a 552B model that runs on a Mac - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2piSUNadk8tY01PQzMtSm5RVDUtU1pVSDJMTVA4WUxEV1U3V2RrSGJfT2F0a1hwLXBlVlo5djRVNW9lSFlGamJlMzJvelhtWGlBQ3dfNFB3c3k2MC00Z3NuNUUtQnFZdWMzZFhkU1IxUlZVNzVUSER0Q2JuM1hMM0ZTa1o3OE1MTHB3aWRRQ0pPdw?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-02"
         },
         {
-          "title": "OpenAI launches GPT-6.3 Astra, ChatGPT's new flagship AI model - Laodong.vn",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbGtkSkxuUEZOdmQtTUphakJxMjQtc3d1SXRKeWtHMEREODg0TWNOUFl2NklWTDRIejdDblRrZGdSTFpnYllMTzRKQ2swV3hndXlDYjBFdEZLb3NhY0JqeVBwNmh1UzRNNWpuTHotdmdjemowcHA0eV9VbURPUWFKdXFXLV8xMTFRWUlHZ2xxaGVPb0J1Q2J3NlN1ZVRsbVFWSnNWUHBEYXhadEE?oc=5",
-          "source": "Laodong.vn",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1djR0UUV0VWxOS012WE5wZ3I2VnF1WVFTUUctOUpNM3M0ajB0V2lIVnppTzNIcWgyOTZGaWo1Yk91eUpGZUZHS1dseXp1dTZ1djNES2M3ZXF0aUJ1ekVTVDR4Q0VIWWhzQ1Y0SEZsbHNzZXo0SHhhY09fbTVqemx2WG_SAecBQVVfeXFMT1RlNDNTdDBOZHNmUG5VZ3pBV1pUZXUySU5zTmFNNU1QbWMwdVBsSldTR2FxVHZfeWx3Qjd6TVUtX1p3cGZ4Y3RhanlYSHVYTmtPbHgxX25Vdm1mal81WVNCWmZsYUYyUmE0cUw4NXY0dFFFdFVsTktNdlhOcGdyNlZxdVlRU1FHLTlKTTNzNGowdFdpSFZ6aU8zSHFoMjk2RmlqNWJPdXlKRmVGR0tXbHl6dXU2dXYzREtjN2VxdGlCdXpFU1Q0eENFSFloc0NWNEhGbGxzc2V6NEh4YWNPX201anpsdlhv?oc=5",
-          "source": "The Indian Express",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "OpenAI releases GPT-6.3 Astra as new ChatGPT flagship - Techloy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxORmJMdkFEODlucTk1R2hxNF8wVC1BZ25SUGlNQkh6TnRlbjdTdGNJd2Nyc2c3WkMzZ2w1Q09hSFZXak9BdFFFbVZFUVpyNTBVcE9qMjAzb21WTmtzWHJNOUVNd2FFZ0VSQU1DdGZNUVVKMFNvUXZFYXAtQnFzd1NTeE5naW13MW5oQVpEVVBSUFFVRHUyRHc?oc=5",
-          "source": "Techloy",
-          "date": "2026-12-12"
+          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-10-25"
         }
       ]
     },
@@ -122,6 +179,18 @@
           "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations - Crypto Briefing",
           "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyZmdLUm1fSGFQa0d4bmhUdmJMWnhRUlF3eTBTbWlIV21kZ1BMVHhRc1hCMzYtQ1I5OEVGOTc4b0M3c3U4c0xZWHR6SmdXNkpNWHgyYzRmcUh2SmdMaXBzOXVTTmNZZ1JaQ1JUMA?oc=5",
           "source": "Crypto Briefing",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Google Cloud Adds Gemini 4 Argon: Major Next-Gen AI Launch Imminent - nokiapoweruser.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlOUd1cC1EUFQ2N25WcGIwWjZyVDQyOXpjUUNiZW9CdjY2a0plbEVoUlhlem9DUmVKUkp6a0w4cEFGZjhqR094eVNYcmNTUVdOM0NwbEZGaTZ1REVzQklJWk5yRzFtVWoyM3I5bEF3UEk5MmVlWnN6NlJDZUI?oc=5",
+          "source": "nokiapoweruser.com",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Google Teases Gemini 4 as Gemini 3.5 Pro Faces Delays: Can It Catch OpenAI and Anthropic? - Nokiapoweruser",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTZidjlHSUFVM3RzRWhrcHRmUDk3QTNweUc2aENqdVRSNzRMd0d4T0xMcmVqbFk2TW84NGJaeWtsMFBJYV9FREVETWhXNHY1ZmtnZVJlN3NwVkU1NmdGX2U0dks0Z2FMcjJLd1BJakhtSlZSSVhLb1ZiaWZraVZVTUFJaw?oc=5",
+          "source": "Nokiapoweruser",
           "date": "2026-12-12"
         },
         {
@@ -171,43 +240,6 @@
           "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
           "source": "explainx.ai",
           "date": "2026-12-02"
-        },
-        {
-          "title": "Google announces Gemini 4 flagship AI model after months of delays - DD News",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOLUs2Q2JnR3E0NUQxRmVnSGxNUXh1UnNVTExaQ085Y1dxNml3Q2JBN0ZocDNQZkRYZkFJc09hTzAxYWVSQ3FEWTRDdE5Md0xkaE5aeDYtTWJ2enNWVWtoRXEtNGsxbFlPSnlJWDQzcUE4dUlKRDJfdlJpYTJ1eXFOWGpxSkZINm1hNUtQUTBYZGl2OVFROE93?oc=5",
-          "source": "DD News",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "DeepMind's Melvin Johnson says benchmarks are saturating every few weeks as Gemini 4 splits into four models - finance.biggo.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LWURMYW1uZG9WeXFSMzVsM3dwN24wLVFJSDNrR25rT0MySEE5OHNZb05xME1sVFpOaHd2YlpWMHNMS0FkRER6c05SNEJzTjhGUFpnV2NnUFpTaEk?oc=5",
-          "source": "finance.biggo.com",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "gpt-7",
-      "name": "GPT-7",
-      "company": "OpenAI",
-      "status": "announced",
-      "confidence": null,
-      "first_seen": "2026-12-12",
-      "last_seen": "2026-12-12",
-      "summary": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "rules",
-      "sources": [
-        {
-          "title": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZFZKZmJuUTVqT0RwZHF5S2QtWU14UWVyVUdGU1RNSjdRZEJpbTNfS0swYlZQemllU1A0LVBKcHVCSDVNOTJoWnZjNnBHRjl3ejFv?oc=5",
-          "source": "36Kr",
-          "date": "2026-12-12"
         }
       ]
     },
@@ -218,7 +250,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-04",
-      "last_seen": "2026-12-12",
+      "last_seen": "2026-12-13",
       "summary": "Alibaba released an open Qwen4 model with a million-token context.",
       "specs": {
         "params": "57 billion",
@@ -230,6 +262,12 @@
       },
       "by": "claude",
       "sources": [
+        {
+          "title": "Qwen4-35B-A3B: Launches, Pricing, Benchmarks and Updates - Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04NzhFX19oczZkUldoS04yN1ZwSnhkV3hnVDNoQTJuR0ZUX3JLeHlXSFVPRThESW0yRG5CclFTc0VjRDdvN0tyakxwVEV5d1lURl9GWm9Xd2RhMnls?oc=5",
+          "source": "Superpower Daily",
+          "date": "2026-12-13"
+        },
         {
           "title": "Qwen4 35B A3B Abliteration Triggers Sub-Two-Hour Uncensored Open-Weight Releases and Local Agent Security Risks + Video - Howl.Link",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByUHRFcnhuVFlhdXItRWRDdDFNbHN3R3JwUGc4T1ZCZVVQbG1KNGx5QzllTkNESUZ1R1RB?oc=5",
@@ -295,12 +333,6 @@
           "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFFHeEdNUlJ0Qm9VbE9oMUppVnNfQnF0QWQxbU9ZX1hzYnF1cWdZYjYtY1dNTTY0OTVBLVFFSC1LMFlYRDVxVG8tOG5XQzY0eUFYS0I5TmpkY2FCTGxVaW9HUUE0d0w4eDh0MlM2VExJRVhOWWRISl9kR2hFTHlWZnpYeXFiS1V4YktzUA?oc=5",
           "source": "MLQ.ai",
           "date": "2026-12-06"
-        },
-        {
-          "title": "Alibaba’s Qwen4 Matched Claude Sonnet 5.5 on Accounting at 1/167th of the Cost. Bad News for Anthropic - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZ1hjdXJGQ1RJeWVTZXZ3YnlWblN0MU5FeEdTSjI4SmZwY0p2U0llMm0tLTBGT3FVc2Y1c1hmNHpoWjIzSG1sTjFGOEwwb1dWQng2OTAzZ1A5QVplNGZGQXRZN0dJVUpkdzMwZHo2ZUxWY2RmVGo4ZjNXem02Qng3cW1pLW1UOXZGOF9sT0dZc2tZbVluMThQVFQ2T2QtQzR0cDlQNC1WSnp4OXd0cC1Ec2JnM3RYeV9uTDhBQWdRa0ZQNEF3?oc=5",
-          "source": "TIKR.com",
-          "date": "2026-12-06"
         }
       ],
       "benchmarks": [
@@ -309,6 +341,106 @@
           "score": "710 tokens per second",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
           "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "gpt-7",
+      "name": "GPT-7",
+      "company": "OpenAI",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "summary": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra Unveiled: Breakthrough Top-Tier Aesthetic Performance & Massively Expanded Usage Quota Shock Netizens – Many Claim It Deserves the GPT-7 Title - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5kZFZKZmJuUTVqT0RwZHF5S2QtWU14UWVyVUdGU1RNSjdRZEJpbTNfS0swYlZQemllU1A0LVBKcHVCSDVNOTJoWnZjNnBHRjl3ejFv?oc=5",
+          "source": "36Kr",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "claude-6",
+      "name": "Claude 6",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "summary": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out?",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
+          "source": "Fello AI",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-6",
+      "name": "Claude Opus 6",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "summary": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out?",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Claude 6 Release Date: When Will Claude Opus 6 and Fable 6 Come Out? - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBDOTIyU1lXSE9mNHVFNWJ6QnJFMWwwV3lxa1VlcUxaUHdVTF80MnBRcl84YmlDMnM5WTZKaE1XU0FYTTA?oc=5",
+          "source": "Fello AI",
+          "date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3-5-pro",
+      "name": "Gemini 3.5 Pro",
+      "company": "Google",
+      "status": "rumored",
+      "confidence": "low",
+      "first_seen": "2026-12-12",
+      "last_seen": "2026-12-12",
+      "summary": "Google Teases Gemini 4 as Gemini 3.5 Pro Faces Delays: Can It Catch OpenAI and Anthropic?",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Google Teases Gemini 4 as Gemini 3.5 Pro Faces Delays: Can It Catch OpenAI and Anthropic? - Nokiapoweruser",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTZidjlHSUFVM3RzRWhrcHRmUDk3QTNweUc2aENqdVRSNzRMd0d4T0xMcmVqbFk2TW84NGJaeWtsMFBJYV9FREVETWhXNHY1ZmtnZVJlN3NwVkU1NmdGX2U0dks0Z2FMcjJLd1BJakhtSlZSSVhLb1ZiaWZraVZVTUFJaw?oc=5",
+          "source": "Nokiapoweruser",
+          "date": "2026-12-12"
         }
       ]
     },
@@ -1840,57 +1972,6 @@
           "score": "$42",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxObFI3OWpsVFJSS3Y3MlhKSFJ5NVR4V2lhNFdDc3Fsb3licFdOYVp4T2tqV3dLTEw1NUd3MmNKTDRDeVVMWnZRWnI1ZVE2Mjl4Qk82b1pic3pJNmNIT0hXM1hjdGFRQ2ZNMTdnRjI5V3A3el9oWWoxNG83X05ScFMwc3pIaE8zTC16Q2RIUkV4Tm5VdC1VNHBXX1hia1lKLTJORFg1MDAxS3phTk94cncyQ3NJZ2dZNG5idHRfck5vZE9RcUdIck1KUUZKeWZWdVBrZ21tUjYtc2lGdw?oc=5",
           "date": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4-1",
-      "name": "DeepSeek-V4.1",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-12-08",
-      "summary": "DeepSeek V4.1 Pro compared against Claude Opus 5.5.",
-      "specs": {
-        "params": "552B",
-        "context": null,
-        "modalities": [
-          "text"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "DeepSeek V4.1-Flash document analysis API - Dynamic Business",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGV6S1ZNMkU0X2t6SW56MWhSRFhrNVNEcDg3TlRtWHRzY2F3dU9LYUxON2d5TTdFNERrbThsc2ZjUERneHRPYWxLWWUyaWg1Qm5hbHhwNjZNemV0bE5YRUNWbFZHWEc5WmNWTksyUmMzYTU4Z0dWZmhmYV92a1NYU3RhMzIxZnAyNEtv?oc=5",
-          "source": "Dynamic Business",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYTg?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "MiniMax M4 vs DeepSeek V4.1 Pro: Only One Has a Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UDVVMHF4bEZnWEp6MUFBOGdqT2wwbXNqekF1QzRZRkRjZU9TOS1UQk9BdHlJcGN2VzJJa24ycDIxY2p3SDA3a1RhaDk0V2RsM2ZNMmEyaDRHbk5rY2sya1RkLTlXQ1VsNnBwX1ZqQQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Looped DeepSeek 4.1 arrives, a 552B model that runs on a Mac - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2piSUNadk8tY01PQzMtSm5RVDUtU1pVSDJMTVA4WUxEV1U3V2RrSGJfT2F0a1hwLXBlVlo5djRVNW9lSFlGamJlMzJvelhtWGlBQ3dfNFB3c3k2MC00Z3NuNUUtQnFZdWMzZFhkU1IxUlZVNzVUSER0Q2JuM1hMM0ZTa1o3OE1MTHB3aWRRQ0pPdw?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-10-25"
         }
       ]
     },
