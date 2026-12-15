@@ -1,6 +1,317 @@
 {
-  "updated": "2026-12-14T14:23:58.539Z",
+  "updated": "2026-12-15T14:04:28.465Z",
   "models": [
+    {
+      "id": "deepseek-v4-1",
+      "name": "DeepSeek-V4.1",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-12-15",
+      "summary": "DeepSeek V4.1 Pro compared against Claude Opus 5.5.",
+      "specs": {
+        "params": "552B",
+        "context": null,
+        "modalities": [
+          "text"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214 - Buttondown",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5",
+          "source": "Buttondown",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash Records 5.29 Trillion Paid Tokens on Launch Day - The 420.in",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9sb0g5UXlrcy1FenpwX01ZRHhWQ01iMGN0dVY4R3dkb18wZV9MYUJ0VlhRbGJ5Z0lwQmw2Ym12M1Iydmlnb3ppRUZNcjNrQjdWM1loa0I4QV9rR0l1d01ZZzluSkdzZw?oc=5",
+          "source": "The 420.in",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "DeepSeek V4.1-Flash-1214 Launches: Jointly Trained on Nvidia and Ascend 950DT, Agent Capabilities Leap Forward - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUERCMUluSDM2ak5zU1V2LXFxbUdXOFVqSFVSUk4wdzhlakFEdUkycTAtVW1Oay0zUTIyWW1jeVM0NGdkT19HOWVHdXVJMGlNSllFT0QxNlVhX1Y3TXhwcVJIbUhEc2VRb3NHR1M2VVZiLXQ4OUE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "DeepSeek V4.1-Flash document analysis API - Dynamic Business",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGV6S1ZNMkU0X2t6SW56MWhSRFhrNVNEcDg3TlRtWHRzY2F3dU9LYUxON2d5TTdFNERrbThsc2ZjUERneHRPYWxLWWUyaWg1Qm5hbHhwNjZNemV0bE5YRUNWbFZHWEc5WmNWTksyUmMzYTU4Z0dWZmhmYV92a1NYU3RhMzIxZnAyNEtv?oc=5",
+          "source": "Dynamic Business",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYTg?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "MiniMax M4 vs DeepSeek V4.1 Pro: Only One Has a Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UDVVMHF4bEZnWEp6MUFBOGdqT2wwbXNqekF1QzRZRkRjZU9TOS1UQk9BdHlJcGN2VzJJa24ycDIxY2p3SDA3a1RhaDk0V2RsM2ZNMmEyaDRHbk5rY2sya1RkLTlXQ1VsNnBwX1ZqQQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Looped DeepSeek 4.1 arrives, a 552B model that runs on a Mac - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2piSUNadk8tY01PQzMtSm5RVDUtU1pVSDJMTVA4WUxEV1U3V2RrSGJfT2F0a1hwLXBlVlo5djRVNW9lSFlGamJlMzJvelhtWGlBQ3dfNFB3c3k2MC00Z3NuNUUtQnFZdWMzZFhkU1IxUlZVNzVUSER0Q2JuM1hMM0ZTa1o3OE1MTHB3aWRRQ0pPdw?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-10-25"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-23",
+      "last_seen": "2026-12-15",
+      "summary": "Wall Street reacts to Google's Gemini 4 release.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "audio",
+          "video"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google launches free AI agent Gemini and updates Gemini Live voice mode based on Gemini 4 Live model - dev.ua",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVllhVXh1NV9WQUlXX0FDOUkzWGR0R0RKcy1GWno5U3IwQWxKckZ0OU0wNmRwU1B0dURGbjBEUEc2Z3ZNbUYzWTNoVkVtQUpxRWpfdUxFaG9JMEhPOVNVc1lPREtCUXFHd0tHMXd3QmFaSVU2d2Y4dW1KbHlNLW9YaVlmYV84b0Qtdm01UnNTQ1lnaHdVU2h2NkRLSGhjeEFidDk4QkNlZEZORThBNGtPZkJhTmwwVEZ2Q1l2aVg3SVU?oc=5",
+          "source": "dev.ua",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Fish Audio open-sources Realtime1-Mini, a voice agent that scores near Gemini 4 Live at $1.20 an hour - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG1NN3ZFcEdnWTg5WkFuak8tM2thcUtIRGw1VzlrSXRVWmNCZVZtMHdLTEhaSUJiLWJyR1hkVFVGSEY2VTZCcjdSRmJzMkQwSTFSc09hUEdOZFpyX29pX2U2UzQyVFJGU1pNRWR3c3c5VUltWkV2ZWMwZXlrOEtXVkg0ay1YOVZHZFNvX2FkR2xtRm10X1pWU2lZcjd0cmNqMnFqSEhB?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Google's Gemini 4 Neon Processes 100 Trillion API Tokens Within Three Weeks of Launch - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fYkZLeGx2d1ZrSmtBalUtSkR3cE92Uk5VWnIzQkFYYTBCWlRGaDJhT0l3eXRsNzNsQUlsWnhHdDd4Ql8wNGlKODNnZnNtTHpsdlVoTW9FQW9wRVZvdmUtVDVQeEtGa1k2VjZfeVFDWXhtMjBFclJGRnZxTzE?oc=5",
+          "source": "Wisevoter",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyZmdLUm1fSGFQa0d4bmhUdmJMWnhRUlF3eTBTbWlIV21kZ1BMVHhRc1hCMzYtQ1I5OEVGOTc4b0M3c3U4c0xZWHR6SmdXNkpNWHgyYzRmcUh2SmdMaXBzOXVTTmNZZ1JaQ1JUMA?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Google Cloud Adds Gemini 4 Argon: Major Next-Gen AI Launch Imminent - nokiapoweruser.com",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlOUd1cC1EUFQ2N25WcGIwWjZyVDQyOXpjUUNiZW9CdjY2a0plbEVoUlhlem9DUmVKUkp6a0w4cEFGZjhqR094eVNYcmNTUVdOM0NwbEZGaTZ1REVzQklJWk5yRzFtVWoyM3I5bEF3UEk5MmVlWnN6NlJDZUI?oc=5",
+          "source": "nokiapoweruser.com",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Google Teases Gemini 4 as Gemini 3.5 Pro Faces Delays: Can It Catch OpenAI and Anthropic? - Nokiapoweruser",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTZidjlHSUFVM3RzRWhrcHRmUDk3QTNweUc2aENqdVRSNzRMd0d4T0xMcmVqbFk2TW84NGJaeWtsMFBJYV9FREVETWhXNHY1ZmtnZVJlN3NwVkU1NmdGX2U0dks0Z2FMcjJLd1BJakhtSlZSSVhLb1ZiaWZraVZVTUFJaw?oc=5",
+          "source": "Nokiapoweruser",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "GOOGL Stock Rises After Gemini 4 Argon Launch, But JPMorgan Says Google Must Reclaim AI Leadership - Stocktwits",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjJSRG9ZOEhRSERuWlJZSUFBNTZnaEVMNlBmMDJjemhZMFRaNkk5TUwyZG9FXzY2MmZFRXQ3QmhuTU1xV05lYUYwSjZOUURIZkYwUm1MbGMwOG9iMl9FSnVqdzVUZjUtQjMteW91VW9VTjIwQnZ2Nlg4Z3FvSmhSUERuSVNIZF9ENS0yNXlyU2Q2MXFiQ3A0SlFraUpFZEpFM1Iwb3U1SWNwSDluTjc2NHVXMktWMHM?oc=5",
+          "source": "Stocktwits",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Gemini 4 Live, 4 Live Translate tools launched - Deccan Herald",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZCVW53Tnp3cGZUYUhSMzVkT2oxSHRVZ1h3Q0hSYmR6RUhQMlpPQWFjTGk5aXpYNW5abFBIeDdLc0xOM1prY01KODUwZ1RwbnhuMWJqOXJFRFpodDFHbVRfUHJ2RnJ4RzNBRVJTWDI1UXJqOXBxNGFuMXB1R2p5X2JXQV9XdGw5cEJDVmQtaEo0YUQzYzg0SVM5ZklIc1BUZGZGdzJpQVZ6WlNFNXVDYzQwaXFFeHJISzU0T05TcXpjUQ?oc=5",
+          "source": "Deccan Herald",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Z9IBkgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Zw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQk41VWlMb1JManlDSktPNlAwU0kwQU5FTUpTdTM1bndYQVl3ZVd1T21GLTBXdDdBNG1XaHdaUTlOWmFMNFdiMDRYVnlWbU12bXFZY0p3U0htZHhKc2NINVFUaVFwVDJIaEdDb3c5a21TWllTY2ZnQXJ1bzFhckE2djVmNVhVcWNHeVVuc1kyeTZtcUlXWk5TWDJR0gGaAUFVX3lxTE5CTjVVaUxvUkxqeUNKS082UDBTSTBBTkVNSlN1MzVud1hBWXdlV3VPbUYtMFd0N0E0bVdod1pROU5aYUw0V2IwNFhWeVZtTXZtcVljSndTSG1keEpzY0g1UVRpUXBUMkhoR0NvdzlrbVNaWVNjZmdBcnVvMWFyQTZ2NWY1WFVxY0d5VW5zWTJ5Nm1xSVdaTlNYMlE?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - Legora",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
+          "source": "Legora",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Google’s Gemini 4 API blocks more harmful requests than OpenAI’s - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3VUxTdnN4SW1qNXg1dk12cUNBN1IwWmYwOXZZcEdJZjV3dVZiNGlzbnNRaEo1b281TjdCWVMySkxUeWs0Zld5UXlRelBxRi1BdUVUYzlyWENieUJxU1hYU2Y2bmlQWmhYaHNUZXBlSGZ2RndrRUdVVnhTTQ?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5-5",
+      "name": "Claude Opus 5.5",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-15",
+      "summary": "Anthropic released Claude Opus 5.5.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "DeepSeek Computer Use Agent Debuts: Second to Claude Opus 5.5 on OSWorld in Self-Reported Scores - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOcDZsWVpqamc3TExIZXJxbVZYU0xTaERXQUY2VzA0dHY3VEtIeEFJdXl3X1VYT25QdXNYczR3REVUQnZXSTlwSzR1bzhUTlZiUnJZdnNmcXpyYWtpTkZ6QWFiTWZTekhrZWhQcXdVMXVrWjV0YzZvQjZ2SjhwUkZyRVZ1TzA4YU9OZDliYmxPZ3FwdGhBcTJzNnZEWGNJZ2gtZ20zME5WaUVqcXlmU0pTXzVzWU1zSXVhZjJxRE5vMDkxaWlEclJoUjd0Sy01QXFhanRUdWVxOA?oc=5",
+          "source": "Tech Times",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Claude Opus 5.5 Uses 43% of Human Baseline Compute in TasteVal - www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRTJOVWwtRjY4YVRLYUUzallING1FUnZGOFV2WmdraF9IWF96Vmdqc3Jsb2duWjF2X2IwLUdxWkhpUXNtMGR3eUl5UG9oNFVickxkR0JWZFF1cjQ?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-08"
+        },
+        {
+          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Anthropic Launches Mythos 5.2 And Opus 5.5 On AWS GovCloud - Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkdUUVpYcE41UU5uM2JTeTVzSmNLQkFaQ1hVRThuSENlcG9yTmhYYTJlanUyODE4OF9MQzVkVTZlV2VTRnJOajZsQ3B0anpXRnFtaHhlOTFfR2FtOGw1b3RkcE1PMG80MWRMWWhaOEp6cDVXMG9iSjFXd2hwcUZSeGR5SlJCN1ZZY2pmWU1wQ29vaC1Wc2c?oc=5",
+          "source": "Dataconomy",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Gemini 4 Neon and Opus 5.5 jailbreak, a viral X prompt and no proof - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
+          "source": "Cointribune",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
+          "source": "ForkLog",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-10-25"
+        },
+        {
+          "title": "Claude Opus 5.5 and Claude Sonnet 5.5 are now available in Google Antigravity - Google Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYlRVVVRvR21CSnQ3QUFkSkZBcWZhSmk4UTEzZmJlbU1PZ0k5cWFUTjg3TDBkdkdpdzJ6bU9TUGREdjQxZ2dxTllMODNMYTdlUVNJbDZ5bmFUMHNGNzhFby1MQ3ZNbUp0UVJLX3N5aHJmaDlKS1YteVIya1V3ZFBmOGxHWGNuWTFoQ1FjVTZTVHI2bTRvUU04ek44SmUyLUdjZEhTdk02WTlDOF9UUFVMRlkya2dPSDk4RUdn?oc=5",
+          "source": "Google Cloud",
+          "date": "2026-10-20"
+        },
+        {
+          "title": "Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTJMZ1lvVFRqajJaWF9udFJqNTktMWJMeE4xemx4S1R1S2xXT21uNnVBV2JJMkY0WXJ4YjZsdFBUbUpjWG1iYjZQRFFzWkhleDdkTTl3eGNOOGJhTW1IRmhucjZaX1hQbnZyWjhDdmVfUEt4RU5pTDBIV1lKb3ZyYmN4Nm9qLU1aaTZZLW1sVWhGY0dkb0trUDM3TE1pNnI0Mm9KZk5YQm1wT2Q2NnFLcURRZDAyVGtMaWdjX1h3?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-09-22"
+        },
+        {
+          "title": "Anthropic releases Claude Opus 5.5, beating Fable 5.1 on key agentic benchmarks at 60% cheaper API price - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcml5V2NScmlDMmg0VXdZR3AyXzJlTHlzRnJ5S05mMHNxQ2ZjSmwwV2tVcWx5RXE4V3JJWWh3MXlKdXdlNno4MVAwaGdXcVVJYm9TNGx5bWgxZjM1dm1VR0ppRGNsRTVZc1UwVkJuRmIwLTFoYnJkUE9sU0taS3Z2dVd6X1VwMEc3SVlJNDhyWWtSMGdlRC01VGQ0bngtWDhLY2ZzSUU3SWFJcnNSRldWdnVHejRKdV9GOEhOUzNiUFFHQmd4Mko0ZjctT0k0STJzVm93?oc=5",
+          "source": "VentureBeat",
+          "date": "2026-09-22"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9059343434343434,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9333333333333333,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.9122807017543859,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.5810000000000001,
+          "effort": "max"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "TasteVal compute vs human baseline",
+          "score": "43%",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRTJOVWwtRjY4YVRLYUUzallING1FUnZGOFV2WmdraF9IWF96Vmdqc3Jsb2duWjF2X2IwLUdxWkhpUXNtMGR3eUl5UG9oNFVickxkR0JWZFF1cjQ?oc=5",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "glm-5-5",
+      "name": "GLM-5.5",
+      "company": "Zhipu AI",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-15",
+      "summary": "Z.AI's GLM-5.5 is reportedly delayed due to chip curbs.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GLM-5.5 reportedly runs late as US chip curbs reach the rental counter - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9JZEt3NEZXQzVjTk84cVdzQWhhcnhkSDI0VEI2NzNoODFKbEhCbm0wZkVEMlBWcEtBSnVLRTM1anpfRE0z?oc=5",
+          "source": "Digg",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA) - Seeking Alpha",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
+          "source": "Seeking Alpha",
+          "date": "2026-11-26"
+        },
+        {
+          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWRVOF9yWlloWV9LRVlrYkhlTHNXaDJsZ3ZPZFlOOEdHbnZHR1I5am5keGZJY2pjZFEzWWJya1JBejVpTWFNbkFOUURqcjdiM0hkX3N0R0c1YVpNcDV0VDBSNEJUVHhuYVU0UHQxQlJpaTBXdnBfY0RZVWdyLXRPelpHUHNQUGRSVTN5aV9URl9hODJYbHV1dFZTV000bDVIZGRXZ0hnM2YwRVFLcWFYaFdTb1RfMUszWkVLUUlFNjFvUXYwY1liZlgyWFFVOUN6VkgyZWR4dWU4cTcwQ0NfXzlkQXkydw?oc=5",
+          "source": "TradingView",
+          "date": "2026-11-26"
+        }
+      ]
+    },
     {
       "id": "gpt-6-3",
       "name": "GPT-6.3",
@@ -61,185 +372,151 @@
           "date": "2026-12-14"
         },
         {
-          "title": "OpenAI unveils GPT-6.3 Astra with improved professional and video capabilities - Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE55R21McTRod3hxVy1NVldpQmFSX2JibnpmMmdtaC1JbGk1REJoNElCQ0t4aXJjVnZic3pDeHhKMDZBYXpqS2Jud1Jtb1UwbDlJM2liWmU0TE00WEtwVHc2aV9qN1ZrdWdRejZnZlo2eC1sV3NjcGFlQlJB0gGOAUFVX3lxTFBrU2YzZDF1NVMxdzZNMkdPQ2E3LU4tbjhjLVRaV2hObHEwcU4tQVJMSjhNN0ZkVzl1M0hybWtwR0ZTcTNPNU94TUJTVTRPZ2dXM2xSV0RERDM2VXlfYlc0QnBRUkF6R0FnTTlDcEY0aDJyckdTSElHUnlZLVh2dmQ2SndTdUV2NHNxam54Y1E?oc=5",
-          "source": "Chosunbiz",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "OpenAI Releases GPT-6.3 Astra: 67.3% on Terminal-Bench 4.1 at Same Price - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTnFNbGNLdUFfMXNjV2Y2Zk1ZbHFkZkJ6SHdlVExDSTl5OUpySWQ2TDRSRXdReXkxS3l6eUFGUTluS3dreDNRTEhGOTRzLWQwR1lmTjJhMk5UQ3pfZm9GbDJUU0R5MnlGMVk5b0JGSTZ5aVdoSk5NbTVwa3RIRXI1ZNIBgAFBVV95cUxPTnFNbGNLdUFfMXNjV2Y2Zk1ZbHFkZkJ6SHdlVExDSTl5OUpySWQ2TDRSRXdReXkxS3l6eUFGUTluS3dreDNRTEhGOTRzLWQwR1lmTjJhMk5UQ3pfZm9GbDJUU0R5MnlGMVk5b0JGSTZ5aVdoSk5NbTVwa3RIRXI1ZA?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "OpenAI launches GPT-6.3 Astra with ability to work autonomously for a day - Business Standard",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPT0ZrUmtWb0lxZVhNeDl4SVBoMWVzVTFEcnZ0bTlNbERrZGxCY3N4VVVLaGkxdVpPRk1UdUhXQWlDZV8xbG5rYnFtcm4xVmRYZmtVcl8xVmFSVWx1ZnNuaENDbFN6VFMyajdGWW1iYnJFZm1QcG16SjdBWGNSNVlZbXlWNGdhYjB2ZlcxQlJ4TG1hTF91RFp3VkxpOWsxdDhneHJNb2VJdVZLaUpJRWlqOG9TME9KbDRzNnFld3A2WTR2dXJkOUxObTY3T09qclgzUk5VRm1TY0lwVHFuT0xBUjN2ek1vS0HSAecBQVVfeXFMT09Ga1JrVm9JcWVYTXg5eElQaDFlc1UxRHJ2dG05TWxEa2RsQmNzeFVVS2hpMXVaT0ZNVHVIV0FpQ2VfMWxua2JxbXJuMVZkWGZrVXJfMVZhUlVsdWZzbmhDQ2xTelRTMmo3RlltYmJyRWZtUHBteko3QVhjUjVZWW15VjRnYWIwdmZXMUJSeExtYUxfdURad1ZMaTlrMXQ4Z3hyTW9lSXVWS2lKSUVpajhvUzBPSmw0czZxZXdwNlk0dnVyZDlMTm02N09PanJYM1JOVUZtU2NJcFRxbk9MQVIzdnpNb0tB?oc=5",
-          "source": "Business Standard",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "OpenAI releases GPT-6.3 Astra that can work on one task for a day - 3News",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ySElMZldBV1Q1dkNLdTBzMFZfMFNUR2lrQWJla0xTRUIzT0hOc0RPYzhZaUZaQlpmSWU5N1doSlQxVXR3WFNnVDdEdjZOZ2Zsa1NEQ1dMOFhnYmM2d2lTUGN6dHZGMFpuZmZjR1JWYm9GOXUtMXc?oc=5",
-          "source": "3News",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "OpenAI Unveils GPT-6.3 Astra As It Seeks To Keep Pace With Anthropic - Deccan Chronicle",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0c9IBvwFBVV95cUxOVEVQbG1wRTdydHhTTGpOZGFoUXcyODB0QWQwTUJRU2MyS2JFcGsta1Q5bHRTZ3ZMLXpORTBwclEzNnJ5ZkhuSUhiUmxONjVfbTVxekNCcEFMbk5rVEZNVlhZbGxUVTZSYW93TFRvNWFnempVRGp1WjREcmVEV3E1a1MxWXoxMk45NFdCV3RHUXJvc3hNampVM3QtRUMtMmo0cVltd3B2UjEwMEFLajJmcnZoOHY1TDF0bHpBWVl0cw?oc=5",
-          "source": "Deccan Chronicle",
-          "date": "2026-12-13"
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4-1",
-      "name": "DeepSeek-V4.1",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-12-14",
-      "summary": "DeepSeek V4.1 Pro compared against Claude Opus 5.5.",
-      "specs": {
-        "params": "552B",
-        "context": null,
-        "modalities": [
-          "text"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "DeepSeek V4.1-Flash-1214 Launches: Jointly Trained on Nvidia and Ascend 950DT, Agent Capabilities Leap Forward - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1fUERCMUluSDM2ak5zU1V2LXFxbUdXOFVqSFVSUk4wdzhlakFEdUkycTAtVW1Oay0zUTIyWW1jeVM0NGdkT19HOWVHdXVJMGlNSllFT0QxNlVhX1Y3TXhwcVJIbUhEc2VRb3NHR1M2VVZiLXQ4OUE?oc=5",
-          "source": "BigGo Finance",
+          "title": "OpenAI Launches GPT-6.3 Astra, a New ChatGPT Model That Can Understand Audio and Video - VOI.ID",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4weGs1STVyQ1VONmFscFU0NUNYVVZ5d3dSUXcyMDh5Z2RhSkVURENoNk8zNWZJbzN3dk1nOVNfSmYxY3pWS0xLMWVSMA?oc=5",
+          "source": "VOI.ID",
           "date": "2026-12-14"
         },
         {
-          "title": "DeepSeek V4.1-Flash document analysis API - Dynamic Business",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOaGV6S1ZNMkU0X2t6SW56MWhSRFhrNVNEcDg3TlRtWHRzY2F3dU9LYUxON2d5TTdFNERrbThsc2ZjUERneHRPYWxLWWUyaWg1Qm5hbHhwNjZNemV0bE5YRUNWbFZHWEc5WmNWTksyUmMzYTU4Z0dWZmhmYV92a1NYU3RhMzIxZnAyNEtv?oc=5",
-          "source": "Dynamic Business",
-          "date": "2026-12-08"
+          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMEp2WVYtYVMwbWFhNjl0d2xaSDlFVjJUOElUcTAxT2taZlJJOW9PaEVFMjhwSG82Y2RpUmxrLVVxSGRWYXpSUXliNkFoM0NNWnVQWXc5c2FheWtHNlk4Uld3SFZBY2s0YjRWRGd4cDkzMlpYQ0lVT0RFa3ZlZnpBV1U4eThSR3NDUExkRk90aURYRkdHNURzdmdfU1djTE1lUy1qelJndWJqcXBFXzU0a3dpbk5Lb0lQOU1zOTdPLVZkVHJ1MktEU0psajZnOG5KNThWelg0aU5KRG56N1FCdtIB5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1djR0UUV0VWxOS012WE5wZ3I2VnF1WVFTUUctOUpNM3M0ajB0V2lIVnppTzNIcWgyOTZGaWo1Yk91eUpGZUZHS1dseXp1dTZ1djNES2M3ZXF0aUJ1ekVTVDR4Q0VIWWhzQ1Y0SEZsbHNzZXo0SHhhY09fbTVqemx2WG8?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-12-14"
         },
         {
-          "title": "SubQ Savant vs DeepSeek V4.1 Pro: Only One Has Shipped - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYTg?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
+          "title": "GPT-6.3 Astra: OpenAI Introduces Audio, Video, and 24-Hour Mode - Basic Tutorials",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXozZndMWlg0SFZ6S0VIc2dyY2VnSjJZU3dnYXlQbkVvc3JFV2N3YlRaNC14UDhJWWc0M2o1MG1rMkZwMXotRWJ3bHRCc3kwa2ZyanRXRE5WczB4Yjk3bTBjVWlxRGtPZjBZTC1lMGgxYVhYNUFQSkFYTzJQdWhKRUdpeVg1UzZsdHQ3ZHNfd0FVSHRUQlNLM21B?oc=5",
+          "source": "Basic Tutorials",
+          "date": "2026-12-14"
         },
         {
-          "title": "MiniMax M4 vs DeepSeek V4.1 Pro: Only One Has a Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UDVVMHF4bEZnWEp6MUFBOGdqT2wwbXNqekF1QzRZRkRjZU9TOS1UQk9BdHlJcGN2VzJJa24ycDIxY2p3SDA3a1RhaDk0V2RsM2ZNMmEyaDRHbk5rY2sya1RkLTlXQ1VsNnBwX1ZqQQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-03"
+          "title": "OpenAI Reportedly Targets First-Half 2027 IPO as GPT-6.3 Astra Launches Early - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOQTByQnFISXB1WXN0NTBHZjN5SHNzV3UtSUVFb3lmOW9qV1R2QmwzY3E0QkVyaTZhMlVUQ3EzSnVJQVBWUHlZeUVONU9MRTIxdkpnMGR6alRvbnZSSWREYWZYbzhfSUxBR1BZVHZTTEx2VnhuS2JsOGVCdkhrMUVJS1VwNHRLbnFNSVd2cS1yVWZQR1M0ZTNXQVg1dzB4RXNqN0hKVTViYTB1R3BLSkc2c2tNNm9SRHE5WmEyUWdBNERNdkVSOHJqSk5ZX182T1doTTRnMzNwaw?oc=5",
+          "source": "TradingView",
+          "date": "2026-12-14"
         },
         {
-          "title": "Looped DeepSeek 4.1 arrives, a 552B model that runs on a Mac - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2piSUNadk8tY01PQzMtSm5RVDUtU1pVSDJMTVA4WUxEV1U3V2RrSGJfT2F0a1hwLXBlVlo5djRVNW9lSFlGamJlMzJvelhtWGlBQ3dfNFB3c3k2MC00Z3NuNUUtQnFZdWMzZFhkU1IxUlZVNzVUSER0Q2JuM1hMM0ZTa1o3OE1MTHB3aWRRQ0pPdw?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-10-25"
+          "title": "OpenAI unveils GPT-6.3 Astra with advanced audio, video analysis capabilities - Anadolu Ajansı",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbzZiM1N0d1Q1Y1N2VHdEYUFDY2ZxTjZMS2hJcmZLNEdHUzRPSGwwX3gxcUthYzlkMXRHdGlsaEc4aTU0TVBBOV94ZWZtWWY5U3E5MmFSTVNiNXJLeTdEVlMtblBVMTlaSlpxeXR2dGpaMDBQbU16ZkQwNDUyREY5VTJJamxOVkNoWENTSVFDOFlfWVY1QjIwc25Yc0NfVVg4X0hqUkdDYzJFOXhGb2lDallEbFU5MjRuY2lMTHBfdmE2U3NDWnc?oc=5",
+          "source": "Anadolu Ajansı",
+          "date": "2026-12-14"
         }
       ]
     },
     {
-      "id": "gemini-4",
-      "name": "Gemini 4",
-      "company": "Google",
+      "id": "claude-fable-5-2",
+      "name": "Claude Fable 5.2",
+      "company": "Anthropic",
       "status": "released",
       "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-12-13",
-      "summary": "Wall Street reacts to Google's Gemini 4 release.",
+      "first_seen": "2026-11-09",
+      "last_seen": "2026-12-14",
+      "summary": "Anthropic introduced Claude Fable 5.2.",
       "specs": {
         "params": null,
         "context": null,
-        "modalities": [
-          "audio",
-          "video"
-        ],
+        "modalities": null,
         "open_weights": null
       },
       "by": "claude",
       "sources": [
         {
-          "title": "Google's Gemini 4 Neon Processes 100 Trillion API Tokens Within Three Weeks of Launch - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fYkZLeGx2d1ZrSmtBalUtSkR3cE92Uk5VWnIzQkFYYTBCWlRGaDJhT0l3eXRsNzNsQUlsWnhHdDd4Ql8wNGlKODNnZnNtTHpsdlVoTW9FQW9wRVZvdmUtVDVQeEtGa1k2VjZfeVFDWXhtMjBFclJGRnZxTzE?oc=5",
-          "source": "Wisevoter",
-          "date": "2026-12-13"
+          "title": "OpenAI launches GPT-6.3 Astra, matching Claude Fable 5.2 in intelligence at a fraction of the cost and runtime - Marketing4eCommerce",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGtWLWp4Qk9UZU9TVnA3N1pzUVZucndJYkVobmdFeUhGaTA5X1FhdnlmLVBlRHNQNk5vZFpKNTFFb3NKREVkaXZ0RHdjdzRJYjc5blRJX0laV1ZxTEFPQXhZMHNwdFgyelZ4WkVXb01zUmFFamhEUF9GTGVRNFlSeA?oc=5",
+          "source": "Marketing4eCommerce",
+          "date": "2026-12-14"
         },
         {
-          "title": "Google rolls out Gemini 4 in Notebook to AI subscribers, touting fewer hallucinations - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAyZmdLUm1fSGFQa0d4bmhUdmJMWnhRUlF3eTBTbWlIV21kZ1BMVHhRc1hCMzYtQ1I5OEVGOTc4b0M3c3U4c0xZWHR6SmdXNkpNWHgyYzRmcUh2SmdMaXBzOXVTTmNZZ1JaQ1JUMA?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-12"
+          "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-05"
         },
         {
-          "title": "Google Cloud Adds Gemini 4 Argon: Major Next-Gen AI Launch Imminent - nokiapoweruser.com",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBlOUd1cC1EUFQ2N25WcGIwWjZyVDQyOXpjUUNiZW9CdjY2a0plbEVoUlhlem9DUmVKUkp6a0w4cEFGZjhqR094eVNYcmNTUVdOM0NwbEZGaTZ1REVzQklJWk5yRzFtVWoyM3I5bEF3UEk5MmVlWnN6NlJDZUI?oc=5",
-          "source": "nokiapoweruser.com",
-          "date": "2026-12-12"
+          "title": "Claude Fable 5.2 and Mythos 5.2: Benchmarks and Pricing - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeElxa0JKY3NHc1ljYXpMNHBtc1F6bk9rTUZSS2x0b3U4YnM3TW9nR0RHckZ5RmFSSmxiUi04MTJlWGpLSTlpaG96YXZRQQ?oc=5",
+          "source": "Fello AI",
+          "date": "2026-12-05"
         },
         {
-          "title": "Google Teases Gemini 4 as Gemini 3.5 Pro Faces Delays: Can It Catch OpenAI and Anthropic? - Nokiapoweruser",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTZidjlHSUFVM3RzRWhrcHRmUDk3QTNweUc2aENqdVRSNzRMd0d4T0xMcmVqbFk2TW84NGJaeWtsMFBJYV9FREVETWhXNHY1ZmtnZVJlN3NwVkU1NmdGX2U0dks0Z2FMcjJLd1BJakhtSlZSSVhLb1ZiaWZraVZVTUFJaw?oc=5",
-          "source": "Nokiapoweruser",
-          "date": "2026-12-12"
+          "title": "Arena’s new 3D leaderboard puts Claude Fable 5.2 out front - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6SFFZUzNuMnYySDMwRkh1ekdOalVTM1M0d0RqazU3bU9ZM0h0bjdnanRsUUJ1ZjBFM2tVeW1SaTNTQQ?oc=5",
+          "source": "Digg",
+          "date": "2026-12-05"
         },
         {
-          "title": "GOOGL Stock Rises After Gemini 4 Argon Launch, But JPMorgan Says Google Must Reclaim AI Leadership - Stocktwits",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcjJSRG9ZOEhRSERuWlJZSUFBNTZnaEVMNlBmMDJjemhZMFRaNkk5TUwyZG9FXzY2MmZFRXQ3QmhuTU1xV05lYUYwSjZOUURIZkYwUm1MbGMwOG9iMl9FSnVqdzVUZjUtQjMteW91VW9VTjIwQnZ2Nlg4Z3FvSmhSUERuSVNIZF9ENS0yNXlyU2Q2MXFiQ3A0SlFraUpFZEpFM1Iwb3U1SWNwSDluTjc2NHVXMktWMHM?oc=5",
-          "source": "Stocktwits",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Gemini 4 Live, 4 Live Translate tools launched - Deccan Herald",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdlZCVW53Tnp3cGZUYUhSMzVkT2oxSHRVZ1h3Q0hSYmR6RUhQMlpPQWFjTGk5aXpYNW5abFBIeDdLc0xOM1prY01KODUwZ1RwbnhuMWJqOXJFRFpodDFHbVRfUHJ2RnJ4RzNBRVJTWDI1UXJqOXBxNGFuMXB1R2p5X2JXQV9XdGw5cEJDVmQtaEo0YUQzYzg0SVM5ZklIc1BUZGZGdzJpQVZ6WlNFNXVDYzQwaXFFeHJISzU0T05TcXpjUQ?oc=5",
-          "source": "Deccan Herald",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Z9IBkgFBVV95cUxOaHpOemxOQWJTMGFNbzJyS09GaVd5SjhBWUFUMzBNdkN5c1Y1WC0zaTBwS3BtQ1dkOG5HbllEQUdjdThVN1Y2RGd1R3ItM3FrcEVOMHUzX0FUNEJuZzV5LUFaVVZWdjNCUE82ajNWY21PSGRHU25ZdF9LRDZZNExBWWFKaU5IQkdxWTBSY2N0cDl0Zw?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Google Releases Gemini 4 Live and Live Translate With 0.39s Voice Latency - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOQk41VWlMb1JManlDSktPNlAwU0kwQU5FTUpTdTM1bndYQVl3ZVd1T21GLTBXdDdBNG1XaHdaUTlOWmFMNFdiMDRYVnlWbU12bXFZY0p3U0htZHhKc2NINVFUaVFwVDJIaEdDb3c5a21TWllTY2ZnQXJ1bzFhckE2djVmNVhVcWNHeVVuc1kyeTZtcUlXWk5TWDJR0gGaAUFVX3lxTE5CTjVVaUxvUkxqeUNKS082UDBTSTBBTkVNSlN1MzVud1hBWXdlV3VPbUYtMFd0N0E0bVdod1pROU5aYUw0V2IwNFhWeVZtTXZtcVljSndTSG1keEpzY0g1UVRpUXBUMkhoR0NvdzlrbVNaWVNjZmdBcnVvMWFyQTZ2NWY1WFVxY0d5VW5zWTJ5Nm1xSVdaTlNYMlE?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Legora and Google Cloud Bring Gemini 4 Models and Workspace Integration to Legal Teams - Legora",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTl9GWU9qT0V0cHlyaFptZDh5cml4MHdNbGRzWFVhb1MxMWV3OHJRcnNGODhGdzk5TGhyUnQwNjRmWkZ0VGR4VHY1S2Q3MmJ4Ml9xR2J1b2xXenRSM05aNDA1S3E4ejFFbnRwUDZGbm9taTNMSFRwYTZkUjZJOWw2TVYzYzVmLVllZnFieU1TOWplOERCc2VhQVZnTjM0bmhnMk5pYTBWT2tXcVhEb0pPYTBjN04?oc=5",
-          "source": "Legora",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Google’s Gemini 4 API blocks more harmful requests than OpenAI’s - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFB3VUxTdnN4SW1qNXg1dk12cUNBN1IwWmYwOXZZcEdJZjV3dVZiNGlzbnNRaEo1b281TjdCWVMySkxUeWs0Zld5UXlRelBxRi1BdUVUYzlyWENieUJxU1hYU2Y2bmlQWmhYaHNUZXBlSGZ2RndrRUdVVnhTTQ?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Gemini 4: Google Launches Faster AI Voice, Real-Time Translation in 70+ Languages and Live Video Assistance - theopenpress.in",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbnJKWDBVQm52SzFLeFpVcndaNVlxV1NiLWZHLUQ3UEVJSko4YWRNRUhibnZwdng4ajU0ak1DaG1IZXZ2NkM2cVpXT0daMmdSMVVxekJKWlZWLVc1VnJSQVdDN2xNRWNqSTdoOGZCc3RVelJuWE5LNWk5bVdIU1VxZTJEQm81V2lHYjNpbnJR?oc=5",
-          "source": "theopenpress.in",
+          "title": "After OpenAI, Anthropic Shares Pre-training Loss (Perplexity) Data, Suggests There Are 2 Unreleased Models Better Than Fable 5.2 - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa2dhVEFPbTJLcGROWlJwUTNsSWUwVDMyeURXS29tQkQ0VkFyY0JCUUNEYzFoeDJWRUo1eDVTaW43SmJHeTEyODlVUXdXX0JGV2t0MGE0SzRjY2NuendfblRTcmxwNWl2UHRMNTE2enRVdFVsUS1MeENMbFNBa2poUlRlRG5mRUxiaEdfVm4wYk5DVklPSFZxb1VCMzQ5ZDlhbWM2TF9DZk01VTJfOENhd09xM3pNeTFvNEFNaXhwYXc0MjhRaDBxUzBCWjZDMUp1TUUwTlRBLXFlM2xyTUx3al95cFRXUQ?oc=5",
+          "source": "OfficeChai",
           "date": "2026-12-04"
         },
         {
-          "title": "Gemini 4 Post-Training: Rubrics, Hard Tasks, Dogfood - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNazlXM0hZaWVoeWZENF8yVXNjWWNDcW1XcFNtS1BKa3Y1dndPQ2piQ1FJNmdXTVVSay1DZTZHUDZBZEJQTlJFVEttT2NzdkV2UVVGeFJDa0hwck05Y3BKYjA2aXREejNKQ1AzYjNyTzFMSTlOcXJxMmVmeFBsaHlpc3lSWmY5b18yOE8xdzA1UWRBVEx6emVQbEJoZWRHUQ?oc=5",
-          "source": "explainx.ai",
+          "title": "Anthropic’s Claude Fable 5.2 Scores 41.3% on Coding Benchmark - www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZHFyYVBLZ09VZkY3MHNWanVxSjJacFFTU1RsdU1FSERxSjlYY1JSOWE0dDJvQkkxMjJGVk5jTGFyRmJ5TnlaR0Y0MWxFaGMyVmlkcXNBckpsbEU?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Anthropic Launches Claude Fable 5.2 for Coding - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNlVuWVpIQnh4T2kzTVpKT0FvclJPMGQzRFluM2tuamkxbzFFamJOaE5FUDloTDAyMVVPakp6TDRVbFpDczV0c1U1VlNNWFFnVWZJQm5UY095SVlISjlkT0tpRGhhTl80X3RZRDFaOFF4YlNaQWdEdkdhWG01Y0U?oc=5",
+          "source": "Wisevoter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Benchmark of 90+ LLMs in Finance: Claude Fable 5.2 & Gemini 4 Carbon - AIMultiple",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XcXN4ZHFIekduam1tOUEweEd1aEhjUjFwODlORmVWdTVOVXAwUjY1UTAtNldYZ1Y2clFtbE0wbXBid1JOMV9JN3Fn?oc=5",
+          "source": "AIMultiple",
           "date": "2026-12-02"
+        },
+        {
+          "title": "OpenAI Beats Anthropic’s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field - TIKR.com",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMlJwcW9UWTQtUzM5ZkhRVmM4T0labjdLaTduZ3BacThkZ1FIRGdNNEJfbnpIM2lIZTlfUWRsR3V2YldiS05QWGtfZzRXdFhVRWttel8tVnBCNlhrYUUtckIzNnJUTGlTd0xOTnNUQjQyTmhHYTJLRlhxOFZFMDlMZ3ZKMkZfbXo0TnNUZ1hJU21HcDEzbFdtS3FQc01SOFdNR2YteGFyQmRRQ1d6b2NmckRjRTdnVmNuWW1JckpIVkNwNG5TMXBWcms3dW55UzVKLWgtOUlPQ1RXS1M2N25BMWpzemdaUUE?oc=5",
+          "source": "TIKR.com",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "The TechBeat: Claude Fable 5.2: Why Anthropic's Most Expensive Model Can End Up the Cheapest (11/30/2026) - HackerNoon",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xV0pJYUVraElUTW1Pb2VKS2NEV1lIekc3b1lqWW5JcHJ3bVp4MUhJTWpCMS15X1pIYk5ORTlzTDdZSVJ2Y0lTM01VbnA3WDNZY1plaQ?oc=5",
+          "source": "HackerNoon",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Claude Fable 5.2 solves two open problems in the physics of black holes - Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUGhIZlEzczZ3OTFxcjBiRFJLUDhrZjhGM1hKRHdQWnYzV05NQUh0Y19Nb2d6WHlQNWR6UkZmWEp0YlE4endwZXJTdVNwUmN3LXQxUU5MaTFaQldqZkZNZjFHZWNiZFN6LV9UdQ?oc=5",
+          "source": "Anthropic",
+          "date": "2026-11-17"
+        },
+        {
+          "title": "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeFlfNU82UGVDdk9qRlBDUDRhaFJBVlF3RmhOU2labVZFcFJaMHRySHVuSmY5cjdJbmQ3SjJBR1Z1UEc4WG1pWXVJTi1ER21YQ3JaaUZpVDhVVk1iOS1EVFR2bWE3djE5S25TZmZseVhQV21BaWJtU1czbzFMR0IwUU5adG9FVGhYdktMaVp4WkRBeTN5?oc=5",
+          "source": "The Decoder",
+          "date": "2026-11-15"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9387626262626263,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9375,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.9508771929824561,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.613,
+          "effort": "max"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "Coding benchmark",
+          "score": "41.3%",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZHFyYVBLZ09VZkY3MHNWanVxSjJacFFTU1RsdU1FSERxSjlYY1JSOWE0dDJvQkkxMjJGVk5jTGFyRmJ5TnlaR0Y0MWxFaGMyVmlkcXNBckpsbEU?oc=5",
+          "date": "2026-12-04"
         }
       ]
     },
@@ -1636,111 +1913,6 @@
       ]
     },
     {
-      "id": "claude-opus-5-5",
-      "name": "Claude Opus 5.5",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-08",
-      "summary": "Anthropic released Claude Opus 5.5.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Claude Opus 5.5 Uses 43% of Human Baseline Compute in TasteVal - www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRTJOVWwtRjY4YVRLYUUzallING1FUnZGOFV2WmdraF9IWF96Vmdqc3Jsb2duWjF2X2IwLUdxWkhpUXNtMGR3eUl5UG9oNFVickxkR0JWZFF1cjQ?oc=5",
-          "source": "www.tokenpost.com",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
-          "source": "OpenTools",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Anthropic Launches Mythos 5.2 And Opus 5.5 On AWS GovCloud - Dataconomy",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPNkdUUVpYcE41UU5uM2JTeTVzSmNLQkFaQ1hVRThuSENlcG9yTmhYYTJlanUyODE4OF9MQzVkVTZlV2VTRnJOajZsQ3B0anpXRnFtaHhlOTFfR2FtOGw1b3RkcE1PMG80MWRMWWhaOEp6cDVXMG9iSjFXd2hwcUZSeGR5SlJCN1ZZY2pmWU1wQ29vaC1Wc2c?oc=5",
-          "source": "Dataconomy",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Gemini 4 Neon and Opus 5.5 jailbreak, a viral X prompt and no proof - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUFFnU1l0bVZfbTBDN3dFR2pGc05abGlxZ2N2Z2N1bVF6enQ2RF9RX0pDc2NsbnlZd19qZkh2NXBIV2tFcmpiVFEwTk9mWktNd3l3NXFPbkRSWlcyb0prWHR1aEhxeTZIek50a24tSXNsRGlfS3l4Q294QS1ncU44cTQ2eUtheVBVM2EwdEJsbXBwa29YOGZTLW1tTjc2TGM?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
-          "source": "Cointribune",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
-          "source": "ForkLog",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-10-25"
-        },
-        {
-          "title": "Claude Opus 5.5 and Claude Sonnet 5.5 are now available in Google Antigravity - Google Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYlRVVVRvR21CSnQ3QUFkSkZBcWZhSmk4UTEzZmJlbU1PZ0k5cWFUTjg3TDBkdkdpdzJ6bU9TUGREdjQxZ2dxTllMODNMYTdlUVNJbDZ5bmFUMHNGNzhFby1MQ3ZNbUp0UVJLX3N5aHJmaDlKS1YteVIya1V3ZFBmOGxHWGNuWTFoQ1FjVTZTVHI2bTRvUU04ek44SmUyLUdjZEhTdk02WTlDOF9UUFVMRlkya2dPSDk4RUdn?oc=5",
-          "source": "Google Cloud",
-          "date": "2026-10-20"
-        },
-        {
-          "title": "Anthropic releases Claude Opus 5.5 and OpenAI counters with two cheaper GPT-6 models - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNQTJMZ1lvVFRqajJaWF9udFJqNTktMWJMeE4xemx4S1R1S2xXT21uNnVBV2JJMkY0WXJ4YjZsdFBUbUpjWG1iYjZQRFFzWkhleDdkTTl3eGNOOGJhTW1IRmhucjZaX1hQbnZyWjhDdmVfUEt4RU5pTDBIV1lKb3ZyYmN4Nm9qLU1aaTZZLW1sVWhGY0dkb0trUDM3TE1pNnI0Mm9KZk5YQm1wT2Q2NnFLcURRZDAyVGtMaWdjX1h3?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-09-22"
-        },
-        {
-          "title": "Anthropic releases Claude Opus 5.5, beating Fable 5.1 on key agentic benchmarks at 60% cheaper API price - VentureBeat",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQcml5V2NScmlDMmg0VXdZR3AyXzJlTHlzRnJ5S05mMHNxQ2ZjSmwwV2tVcWx5RXE4V3JJWWh3MXlKdXdlNno4MVAwaGdXcVVJYm9TNGx5bWgxZjM1dm1VR0ppRGNsRTVZc1UwVkJuRmIwLTFoYnJkUE9sU0taS3Z2dVd6X1VwMEc3SVlJNDhyWWtSMGdlRC01VGQ0bngtWDhLY2ZzSUU3SWFJcnNSRldWdnVHejRKdV9GOEhOUzNiUFFHQmd4Mko0ZjctT0k0STJzVm93?oc=5",
-          "source": "VentureBeat",
-          "date": "2026-09-22"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9059343434343434,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.9333333333333333,
-          "effort": "high"
-        },
-        "fmath": {
-          "score": 0.9122807017543859,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.5810000000000001,
-          "effort": "max"
-        }
-      },
-      "benchmarks": [
-        {
-          "name": "TasteVal compute vs human baseline",
-          "score": "43%",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5RRTJOVWwtRjY4YVRLYUUzallING1FUnZGOFV2WmdraF9IWF96Vmdqc3Jsb2duWjF2X2IwLUdxWkhpUXNtMGR3eUl5UG9oNFVickxkR0JWZFF1cjQ?oc=5",
-          "date": "2026-12-08"
-        }
-      ]
-    },
-    {
       "id": "claude-sonnet-5-5",
       "name": "Claude Sonnet 5.5",
       "company": "Anthropic",
@@ -2772,7 +2944,17 @@
           "source": "OrcaRouter",
           "date": "2026-12-06"
         }
-      ]
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9652777777777778,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9438596491228071,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "deepseek-frontier-models",
@@ -5248,123 +5430,6 @@
           "score": "0.39 seconds",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQ3MxY2o3QWcxS2M1emZGcUMzc2tkUmE4QmRqU3FGTmJKeS1SdVI3OTRVVm82T0taRW83VXZfb0IyQS1FYnlEQ0N0X0tGV012YzFYQzk2VFdXeWxPU20tbjExX1R2Qk4taDVpaGd5SUlBRFdOVElBQW9GLTBOQVA4Mk1EaWhCYmM3RWV1Ujh1RUdhTWZVVTZYLUNrWU9SUG5Dbmd4T2dQUVM4RFV3Mkw2U3hOUWpnNXNmd080?oc=5",
           "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "claude-fable-5-2",
-      "name": "Claude Fable 5.2",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-09",
-      "last_seen": "2026-12-05",
-      "summary": "Anthropic introduced Claude Fable 5.2.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Unreleased Claude 6.9 Points Above Fable 5.2: What It Means - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNaDNLU2N3S3RNN3dyQ0F1VTdGV3BMOG5IMHJMYnFuZGxjendxYVA3aVdraUxqZ3c3aUNaNEVoN2hBVXNXVm00Nmo2c25CS2pjMDctdGtkTTN0UExyN0hXWFdlaFdWUmhSUV9UUFY0UjJrV2J3VXl6ZXkzV25SQWc0Vw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Claude Fable 5.2 and Mythos 5.2: Benchmarks and Pricing - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE1KeElxa0JKY3NHc1ljYXpMNHBtc1F6bk9rTUZSS2x0b3U4YnM3TW9nR0RHckZ5RmFSSmxiUi04MTJlWGpLSTlpaG96YXZRQQ?oc=5",
-          "source": "Fello AI",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Arena’s new 3D leaderboard puts Claude Fable 5.2 out front - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFB6SFFZUzNuMnYySDMwRkh1ekdOalVTM1M0d0RqazU3bU9ZM0h0bjdnanRsUUJ1ZjBFM2tVeW1SaTNTQQ?oc=5",
-          "source": "Digg",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "After OpenAI, Anthropic Shares Pre-training Loss (Perplexity) Data, Suggests There Are 2 Unreleased Models Better Than Fable 5.2 - OfficeChai",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQa2dhVEFPbTJLcGROWlJwUTNsSWUwVDMyeURXS29tQkQ0VkFyY0JCUUNEYzFoeDJWRUo1eDVTaW43SmJHeTEyODlVUXdXX0JGV2t0MGE0SzRjY2NuendfblRTcmxwNWl2UHRMNTE2enRVdFVsUS1MeENMbFNBa2poUlRlRG5mRUxiaEdfVm4wYk5DVklPSFZxb1VCMzQ5ZDlhbWM2TF9DZk01VTJfOENhd09xM3pNeTFvNEFNaXhwYXc0MjhRaDBxUzBCWjZDMUp1TUUwTlRBLXFlM2xyTUx3al95cFRXUQ?oc=5",
-          "source": "OfficeChai",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Anthropic’s Claude Fable 5.2 Scores 41.3% on Coding Benchmark - www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZHFyYVBLZ09VZkY3MHNWanVxSjJacFFTU1RsdU1FSERxSjlYY1JSOWE0dDJvQkkxMjJGVk5jTGFyRmJ5TnlaR0Y0MWxFaGMyVmlkcXNBckpsbEU?oc=5",
-          "source": "www.tokenpost.com",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Anthropic Launches Claude Fable 5.2 for Coding - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBNNlVuWVpIQnh4T2kzTVpKT0FvclJPMGQzRFluM2tuamkxbzFFamJOaE5FUDloTDAyMVVPakp6TDRVbFpDczV0c1U1VlNNWFFnVWZJQm5UY095SVlISjlkT0tpRGhhTl80X3RZRDFaOFF4YlNaQWdEdkdhWG01Y0U?oc=5",
-          "source": "Wisevoter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Benchmark of 90+ LLMs in Finance: Claude Fable 5.2 & Gemini 4 Carbon - AIMultiple",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1XcXN4ZHFIekduam1tOUEweEd1aEhjUjFwODlORmVWdTVOVXAwUjY1UTAtNldYZ1Y2clFtbE0wbXBid1JOMV9JN3Fn?oc=5",
-          "source": "AIMultiple",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "OpenAI Beats Anthropic’s Claude Fable 5.2 on Legal Tasks at 14x Lower Cost, per SemiAnalysis. Google Leads the Field - TIKR.com",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMlJwcW9UWTQtUzM5ZkhRVmM4T0labjdLaTduZ3BacThkZ1FIRGdNNEJfbnpIM2lIZTlfUWRsR3V2YldiS05QWGtfZzRXdFhVRWttel8tVnBCNlhrYUUtckIzNnJUTGlTd0xOTnNUQjQyTmhHYTJLRlhxOFZFMDlMZ3ZKMkZfbXo0TnNUZ1hJU21HcDEzbFdtS3FQc01SOFdNR2YteGFyQmRRQ1d6b2NmckRjRTdnVmNuWW1JckpIVkNwNG5TMXBWcms3dW55UzVKLWgtOUlPQ1RXS1M2N25BMWpzemdaUUE?oc=5",
-          "source": "TIKR.com",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "The TechBeat: Claude Fable 5.2: Why Anthropic's Most Expensive Model Can End Up the Cheapest (11/30/2026) - HackerNoon",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE8xV0pJYUVraElUTW1Pb2VKS2NEV1lIekc3b1lqWW5JcHJ3bVp4MUhJTWpCMS15X1pIYk5ORTlzTDdZSVJ2Y0lTM01VbnA3WDNZY1plaQ?oc=5",
-          "source": "HackerNoon",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Claude Fable 5.2 solves two open problems in the physics of black holes - Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZUGhIZlEzczZ3OTFxcjBiRFJLUDhrZjhGM1hKRHdQWnYzV05NQUh0Y19Nb2d6WHlQNWR6UkZmWEp0YlE4endwZXJTdVNwUmN3LXQxUU5MaTFaQldqZkZNZjFHZWNiZFN6LV9UdQ?oc=5",
-          "source": "Anthropic",
-          "date": "2026-11-17"
-        },
-        {
-          "title": "Anthropic's Claude Fable 5.2 doesn't generate images, it paints them - The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPeFlfNU82UGVDdk9qRlBDUDRhaFJBVlF3RmhOU2labVZFcFJaMHRySHVuSmY5cjdJbmQ3SjJBR1Z1UEc4WG1pWXVJTi1ER21YQ3JaaUZpVDhVVk1iOS1EVFR2bWE3djE5S25TZmZseVhQV21BaWJtU1czbzFMR0IwUU5adG9FVGhYdktMaVp4WkRBeTN5?oc=5",
-          "source": "The Decoder",
-          "date": "2026-11-15"
-        },
-        {
-          "title": "Anthropic Launches Claude Fable 5.2 and Mythos 5.2: Same Model, Different Safeguards - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUEFkZldsTU1xajRBVjJIN2xHZ3hNQUZCWFg2T09NVEUwYWdEdUl3MW1rV21PcEc4UVo1X1k5Vkp5ZVR1Y1RIeHgwWFl6MTV4SF9UMUhjNkVHUWp1bm9kS0xIV2dSWTlxUTBjQTUxQlRlQmc0eGFvSEN1Z1BhNERVdTUyQkItZ2l0aS0tQU03NNIBjwFBVV95cUxQUEFkZldsTU1xajRBVjJIN2xHZ3hNQUZCWFg2T09NVEUwYWdEdUl3MW1rV21PcEc4UVo1X1k5Vkp5ZVR1Y1RIeHgwWFl6MTV4SF9UMUhjNkVHUWp1bm9kS0xIV2dSWTlxUTBjQTUxQlRlQmc0eGFvSEN1Z1BhNERVdTUyQkItZ2l0aS0tQU03NA?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-11-10"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9387626262626263,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.9375,
-          "effort": "xhigh"
-        },
-        "fmath": {
-          "score": 0.9508771929824561,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.613,
-          "effort": "max"
-        }
-      },
-      "benchmarks": [
-        {
-          "name": "Coding benchmark",
-          "score": "41.3%",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44ZHFyYVBLZ09VZkY3MHNWanVxSjJacFFTU1RsdU1FSERxSjlYY1JSOWE0dDJvQkkxMjJGVk5jTGFyRmJ5TnlaR0Y0MWxFaGMyVmlkcXNBckpsbEU?oc=5",
-          "date": "2026-12-04"
         }
       ]
     },
@@ -8819,37 +8884,6 @@
       ]
     },
     {
-      "id": "glm-5-5",
-      "name": "GLM-5.5",
-      "company": "Zhipu AI",
-      "status": "rumored",
-      "confidence": "medium",
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-11-26",
-      "summary": "Z.AI's GLM-5.5 is reportedly delayed due to chip curbs.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns (KWEB:NYSEARCA) - Seeking Alpha",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQTVNJd0hUUjVtdnRKOFJSWXJIZ3M5RDNwUEJtT3hFdnM4RmRTaGJCZGJ1dFlYNnMwZm5ZRE9kajRKUnF1Z1NxMjdNMzRQdWdVUW9VWW5IUGN6WHpCSGZnX3hudmtWUk1sWFJMQ1VPSlp0bmZIM3hyOTJma094Q1djdU1WWGNmVlVwZThXS1ZLT1FvcmttVzB6eWZDSS1Xc2NSdThzdEprRWM?oc=5",
-          "source": "Seeking Alpha",
-          "date": "2026-11-26"
-        },
-        {
-          "title": "Z.AI reportedly lags on GLM-5.5 model after chip curbs; Moonshot warns - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPMWRVOF9yWlloWV9LRVlrYkhlTHNXaDJsZ3ZPZFlOOEdHbnZHR1I5am5keGZJY2pjZFEzWWJya1JBejVpTWFNbkFOUURqcjdiM0hkX3N0R0c1YVpNcDV0VDBSNEJUVHhuYVU0UHQxQlJpaTBXdnBfY0RZVWdyLXRPelpHUHNQUGRSVTN5aV9URl9hODJYbHV1dFZTV000bDVIZGRXZ0hnM2YwRVFLcWFYaFdTb1RfMUszWkVLUUlFNjFvUXYwY1liZlgyWFFVOUN6VkgyZWR4dWU4cTcwQ0NfXzlkQXkydw?oc=5",
-          "source": "TradingView",
-          "date": "2026-11-26"
-        }
-      ]
-    },
-    {
       "id": "gemini-5",
       "name": "Gemini 5",
       "company": "Google",
@@ -10248,43 +10282,6 @@
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDc3TmlnRWZkSEI3SUlHS1dLMHZkRWJ3SkxIUkE1bGl2RjA0SWh3dEtCV0ptbWlrQ0dJV2cwUUpvQ0xuMTN2TC1zTm9waVdyeUV6REV1eXBhZVpCOWwySm9iRFJ1Z2dEVm90RXJIUnpUWW1HV2Q0OTREaWJEX0xicjBiOWw?oc=5",
           "source": "HackerNoon",
           "date": "2026-09-17"
-        }
-      ]
-    },
-    {
-      "id": "gemini-3-8-live-extended-thinking",
-      "name": "Gemini 3.8 Live Extended Thinking",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-15",
-      "last_seen": "2026-09-15",
-      "summary": "Google introduced Gemini 3.8 Live Extended Thinking.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNZTNBTjVVXzE2ZXpJdkoxcHo2cTNVVG1pZEs0dXhMU0d4dnNzcU5iZWppYkJMeVpCeWZVQ3dKSzVzZXNoeTltY3RJaXJtckQ2LXZnWlpGQ1V4Yi1HZUdjdFdPMUFua18weUpTazgweFp5YnlVTjB2RVJiTnVFMllTUThtQVlrT3liYnd1dmhfUGxiRHZOb3pub1dGR3pXbk9UMnZzV1hZdF96UUVLcTdWanZVc2YtaGtkZXNzY1ZCQQ?oc=5",
-          "source": "blog.google",
-          "date": "2026-09-15"
-        },
-        {
-          "title": "Introducing Gemini 3.8 Live and 3.8 Live Extended Thinking",
-          "url": "https://deepmind.google/blog/introducing-gemini-3-8-live-and-3-8-live-extended-thinking/",
-          "source": "Google DeepMind",
-          "date": "2026-09-15"
-        },
-        {
-          "title": "Gemini 3.8 Live and 3.8 Live Extended Thinking",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
-          "source": "Hacker News",
-          "date": "2026-09-15"
         }
       ]
     }
