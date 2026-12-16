@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:40:13.935Z",
+  "updated": "2026-12-16T21:10:49.618Z",
   "models": [
     {
       "id": "gpt-6-3",
@@ -22,6 +22,18 @@
           "title": "GPT-6.3 Astra reportedly reads lips, keystrokes and shredded papers - News9live",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPek1pd3lyTVNRNlJQUFNzOXc0MThVZ2k3bXJNaHlxbTZzd19pZlZFMGZSd1FRdUJLWGFQZUJsV1NlYzdiOGZDR1hDbm1pVVdZVFF2VGhWal9zOVVId3dubklBVHMxaWpNekQwUXN0STVyYmhYUXMwYkwtRlptdnczSG16bndfMnpRT0RlMkpMZXFVM1ZZcVJ5bGw4VC1COFBRTVpESWl5UXE1ZTRyMk91LWptRUlab0ZOQkRQVFpSMkwwU2U4SURmWjQycVZtdUlsSVVwNzV0cETSAd4BQVVfeXFMT2tvcWY0MUJJNEozd2doalp0WkQyMkh2TUlWN3ZyQ25pRzZrcDJTRmkzbVlGSEFHcDVSbjV4eVY0Zjd3bXdKWWFyTUVwWHExN2NsVGlneHdEZ1RiOUxnVDluWGZ0VVloRXc4X1NWajNTRnI4MFBMbHJ6T3dsTDNxNkpPLUNhb1FINGdRWEFRd3ZpSW1KOExBVVcwV2MxMk8xbVN3MDFyY25rRXJiNGN4emw2Z1FGNVR5Z3ktRDZsRVVFWW1MVk5DVWZTMm00bTI3VFFLUXl4TEVFY25KblFB?oc=5",
           "source": "News9live",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Is Your Privacy at Risk? GPT-6.3 Astra Reportedly Guesses PINs and Deciphers Handwriting - International Business Times UK",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdnlBVWpTSjVTbkZLRDhzZUJtV2FQSlhpYzVNa21aLWlUc1pDU3lnRHdHbHJGeTZ6dnVpTmJmOGktQ2cyd1RRMTVOcTZWRzFnYUhZNWw5MU9YNkFrZ2VUS0doY3BQZ3BDUmlQUnVtblYwSWp6NV9PNkRGOVR4enBpemlrWE0?oc=5",
+          "source": "International Business Times UK",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "OpenAI Strengthens Market Position Following Successful GPT-6.3 Astra Launch - hi-Tech.ua",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUjN5a0ljMExNaGZyZWtjNUFBRUczd2I4Z0tUTE9uOV9xZEZwWnE1M3IzamlKUTU2OUJNQ2tOZGVUREx5dTNRSVUxaXZXOW00bjM1Z0NHNE5zWVM5VFhEbHhTV0EtdnhUSGY2S0h3VTV5Mm11OVdXODFEMUlXZXVhX2c5R1d3NGpZSnU2YUx6T01qX1JaaE9yTkZiR0pLUHN6?oc=5",
+          "source": "hi-Tech.ua",
           "date": "2026-12-16"
         },
         {
@@ -77,18 +89,55 @@
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4weGs1STVyQ1VONmFscFU0NUNYVVZ5d3dSUXcyMDh5Z2RhSkVURENoNk8zNWZJbzN3dk1nOVNfSmYxY3pWS0xLMWVSMA?oc=5",
           "source": "VOI.ID",
           "date": "2026-12-14"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-3",
+      "name": "Nemotron 3",
+      "company": "NVIDIA",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-16",
+      "summary": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Nvidia Nemotron 3.5 Decision Ships; Model Card Warns Confidence Is Not Probability of Correctness - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSUZwcXc5QkQxYlZGcnJ3QkdWLW9hYzhoaWNMUEVqOUhWMXlrLTctVVBfNmpxcmtlYnFVSEJ3YndOZy1MWFVwQ0d0V2Vadnh4bVBzQVp5czl0YWJieEVUU2RJQjRERlNNQXBZUGF6YnR3dHJRS2lrMUdDMFBxTldoR0MzMGZldnlfUm9DeFZ0N1NTUEp3b2d6THJkSEpjSmh1Q28wUUpGcWlYQzVlUzFOeTRwZmVxdlBycWlCWHMzdGJQYUc5T09xd3Y2OUtmTV9CZlY1N0JEWGNhUG1m?oc=5",
+          "source": "Tech Times",
+          "date": "2026-12-16"
         },
         {
-          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMEp2WVYtYVMwbWFhNjl0d2xaSDlFVjJUOElUcTAxT2taZlJJOW9PaEVFMjhwSG82Y2RpUmxrLVVxSGRWYXpSUXliNkFoM0NNWnVQWXc5c2FheWtHNlk4Uld3SFZBY2s0YjRWRGd4cDkzMlpYQ0lVT0RFa3ZlZnpBV1U4eThSR3NDUExkRk90aURYRkdHNURzdmdfU1djTE1lUy1qelJndWJqcXBFXzU0a3dpbk5Lb0lQOU1zOTdPLVZkVHJ1MktEU0psajZnOG5KNThWelg0aU5KRG56N1FCdtIB5wFBVV95cUxPVGU0M1N0ME5kc2ZQblVnekFXWlRldTJJTnNOYU01TVBtYzB1UGxKV1NHYXFUdl95bHdCN3pNVS1fWndwZnhjdGFqeVhIdVhOa09seDFfblV2bWZqXzVZU0JaZmxhRjJSYTRxTDg1djR0UUV0VWxOS012WE5wZ3I2VnF1WVFTUUctOUpNM3M0ajB0V2lIVnppTzNIcWgyOTZGaWo1Yk91eUpGZUZHS1dseXp1dTZ1djNES2M3ZXF0aUJ1ekVTVDR4Q0VIWWhzQ1Y0SEZsbHNzZXo0SHhhY09fbTVqemx2WG8?oc=5",
-          "source": "The Indian Express",
-          "date": "2026-12-14"
+          "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0haMGw2bkE3cWtRZEg5LUpMSHdTeC1OQThmbXJaWUlzaFp5YzFuSXVhbFdDQm4tU2FoZjVleFdlM3daUDRCT3BuRS1nRVNWT1RNM2FraFp2emZobUJ5UHlvejNvUWN2dVdlWUVvdDNjeFJUVlJtUW1fNUxVX1dFLXVaQ3RINkNNbDdF0gGLAUFVX3lxTFBvSFowbDZuQTdxa1FkSDktSkxId1N4LU5BOGZtclpZSXNoWnljMW5JdWFsV0NCbi1TYWhmNWV4V2Uzd1pQNEJPcG5FLWdFU1ZPVE0zYWtoWnZ6ZmhtQnlQeW96M29RY3Z1V2VZRW90M2N4UlRWUm1RbV81TFVfV0UtdVpDdEg2Q01sN0U?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-16"
         },
         {
-          "title": "GPT-6.3 Astra: OpenAI Introduces Audio, Video, and 24-Hour Mode - Basic Tutorials",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQLXozZndMWlg0SFZ6S0VIc2dyY2VnSjJZU3dnYXlQbkVvc3JFV2N3YlRaNC14UDhJWWc0M2o1MG1rMkZwMXotRWJ3bHRCc3kwa2ZyanRXRE5WczB4Yjk3bTBjVWlxRGtPZjBZTC1lMGgxYVhYNUFQSkFYTzJQdWhKRUdpeVg1UzZsdHQ3ZHNfd0FVSHRUQlNLM21B?oc=5",
-          "source": "Basic Tutorials",
-          "date": "2026-12-14"
+          "title": "Nvidia Ships Nemotron 3.5 Decision, Warns Confidence Is Not a Probability of Correctness - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTkU4VzFKd05GYVdObUowcVNmOE5xNHpoOC1ob2FFTHkycFoyWVB0cFFiSTYwOWI0dXNOaEZGU1E3OXdTbzM0bUhUdW5Yb3hiZEd4aV9wVlpMQjl2V210RlRRUTVERDRUR05IZkl3Tmw?oc=5",
+          "source": "International Business Times",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjB3bS1SRWlBZ2tBT1VEMFNQa1ItU2haSkg2Q1RwSEhBMjhxOUk1NzEzT21ETE4tbmQtOXJzazh4bGUyblZTTmw5T2RDdTg4N2h4U1BOb2RlTHdrOGxrckQ3VWNjQnQxOEJSNmcxNzVjT3dLbHB2WlhjVnBhSGQ3YW9lTzE2REdCc2lrVGg2ai1fRU0?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Nvidia releases Nemotron 3.5 Decision, an open model built to pick answers - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1VBMEpXbFVMSzJCS2ZGdjBwVUVteE9zdkR6TV9ReVlEV1FqdnpFcFpBaEdVWGxucFRUV054dS1UVFRta3NFd2p1TTVQV3pMdDNSMkltYWp2eDh3Q09ENnYzRlNST194LVZ1THVSSjh5a2lqTEh3LXJ1djlyRzItaWFULVltRUlhTDhCZUFVVzBYN2E2cWNtdTg4M3hkWlZLT0JoMW5vckJQQ0lNbVo5UXl3?oc=5",
+          "source": "Business Upturn",
+          "date": "2026-12-15"
         }
       ]
     },
@@ -467,37 +516,6 @@
           "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5NQmtBRDB2czl3NkQxemV2aENTMS1EOGJsOGwxT3laTG1BeDdHSFh0ZER4XzNnR3lac050WVlTS1A4UXh4d3p1MjhNOHAtdm05LVE5MURZMk1SeXc?oc=5",
           "source": "www.tokenpost.com",
           "date": "2026-12-02"
-        }
-      ]
-    },
-    {
-      "id": "nemotron-3",
-      "name": "Nemotron 3",
-      "company": "NVIDIA",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-15",
-      "summary": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "rules",
-      "sources": [
-        {
-          "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjB3bS1SRWlBZ2tBT1VEMFNQa1ItU2haSkg2Q1RwSEhBMjhxOUk1NzEzT21ETE4tbmQtOXJzazh4bGUyblZTTmw5T2RDdTg4N2h4U1BOb2RlTHdrOGxrckQ3VWNjQnQxOEJSNmcxNzVjT3dLbHB2WlhjVnBhSGQ3YW9lTzE2REdCc2lrVGg2ai1fRU0?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Nvidia releases Nemotron 3.5 Decision, an open model built to pick answers - Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1VBMEpXbFVMSzJCS2ZGdjBwVUVteE9zdkR6TV9ReVlEV1FqdnpFcFpBaEdVWGxucFRUV054dS1UVFRta3NFd2p1TTVQV3pMdDNSMkltYWp2eDh3Q09ENnYzRlNST194LVZ1THVSSjh5a2lqTEh3LXJ1djlyRzItaWFULVltRUlhTDhCZUFVVzBYN2E2cWNtdTg4M3hkWlZLT0JoMW5vckJQQ0lNbVo5UXl3?oc=5",
-          "source": "Business Upturn",
-          "date": "2026-12-15"
         }
       ]
     },
