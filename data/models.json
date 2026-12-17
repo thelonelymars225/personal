@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T21:10:49.618Z",
+  "updated": "2026-12-17T06:01:43.201Z",
   "models": [
     {
       "id": "gpt-6-3",
@@ -34,6 +34,12 @@
           "title": "OpenAI Strengthens Market Position Following Successful GPT-6.3 Astra Launch - hi-Tech.ua",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUjN5a0ljMExNaGZyZWtjNUFBRUczd2I4Z0tUTE9uOV9xZEZwWnE1M3IzamlKUTU2OUJNQ2tOZGVUREx5dTNRSVUxaXZXOW00bjM1Z0NHNE5zWVM5VFhEbHhTV0EtdnhUSGY2S0h3VTV5Mm11OVdXODFEMUlXZXVhX2c5R1d3NGpZSnU2YUx6T01qX1JaaE9yTkZiR0pLUHN6?oc=5",
           "source": "hi-Tech.ua",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "OpenAI Unveils GPT-6.3 Astra: A Faster, Smarter AI Partner for Complex Work - SD Times",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVdBNzVrVEF6SDBQRE5GUzdETlRPd3VXOGZtTWRaQVNSOGwxMlU5TWhudk90RF8wUlZxMUxMTnYyaG5DYUEyUnBIWVliWmQ5Y2dMeGRLbVhFSVZZWmRCUFA0R0VjOXhLalV4WlBGTXh4cWdObkJWUWEtLTc5U0QtSXQ5Wi03ZS1xYkg5cUNTTzNkNTFIQ2lEa0NGMmd5QQ?oc=5",
+          "source": "SD Times",
           "date": "2026-12-16"
         },
         {
@@ -82,12 +88,6 @@
           "title": "OpenAI unveils GPT-6.3 Astra with advanced audio, video analysis capabilities - Anadolu Ajansı",
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3prcnR4cHdCMVdZTHZyRlRYemo5blptZmp5M3ZzOXRVRW16aU02MzZjaDNnTUtFZ2RTVEVLYkliY0M1VnRUU1R6Tk9nUEpJX1dyMVZ0V1pnMzM0M0N4UGNaUnFwRFdsb1A3MWNRRVdmQ0RWc1NqTFREVGQ4dTg1THR5YTg0ZWNoWTY4MGFmdDlMQVRZTF9fTWJ2VnZCX2hDX0l0Wmt5Vl9ldHVWOEtHd0pTcjhUZUhTMUNWR0lWRmY?oc=5",
           "source": "Anadolu Ajansı",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "OpenAI Launches GPT-6.3 Astra, a New ChatGPT Model That Can Understand Audio and Video - VOI.ID",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4weGs1STVyQ1VONmFscFU0NUNYVVZ5d3dSUXcyMDh5Z2RhSkVURENoNk8zNWZJbzN3dk1nOVNfSmYxY3pWS0xLMWVSMA?oc=5",
-          "source": "VOI.ID",
           "date": "2026-12-14"
         }
       ]
@@ -10332,33 +10332,6 @@
           "url": "https://cactuscompute.com/needle",
           "source": "Hacker News",
           "date": "2026-09-18"
-        }
-      ]
-    },
-    {
-      "id": "grok-voice-realtime",
-      "name": "Grok Voice Realtime",
-      "company": "xAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-17",
-      "last_seen": "2026-09-17",
-      "summary": "xAI's audio-to-audio realtime voice model.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "audio"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Grok Voice Realtime: xAI’s Audio-to-Audio Model Explained - HackerNoon",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNMDc3TmlnRWZkSEI3SUlHS1dLMHZkRWJ3SkxIUkE1bGl2RjA0SWh3dEtCV0ptbWlrQ0dJV2cwUUpvQ0xuMTN2TC1zTm9waVdyeUV6REV1eXBhZVpCOWwySm9iRFJ1Z2dEVm90RXJIUnpUWW1HV2Q0OTREaWJEX0xicjBiOWw?oc=5",
-          "source": "HackerNoon",
-          "date": "2026-09-17"
         }
       ]
     }
