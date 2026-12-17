@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:20:19.533Z",
+  "updated": "2026-12-17T22:12:51.693Z",
   "models": [
     {
       "id": "nemotron-3",
@@ -22,6 +22,12 @@
           "title": "Nvidia Launches Nemotron 3.5 Decision to Cut AI Agent Latency and Compute Costs - eWeek",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMEJ6VllBRWwzTDVNakV6eDFHQXJ0Qkl0MjNVbm81TjdmX2lGUUxsU2Rrb1BQc0tNWlRXRkdKWm1yZUo2ZVYxcUM4LU9JNFdXOEdQZkFPckgxcGNqU01acGcwOC02bWRzcDNQbzh1aVlPNTZn?oc=5",
           "source": "eWeek",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Nvidia Releases Open-weight Nemotron 3.5 Decision Model - Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDBURlBqYlpiaThNYkMyQVN2YWQ2bGdBVzh1TkZnQXRWd00ydkZRTHBCRDJWNEoyRllaRy1BVzFaYXRmdVBDX1ZjQllDZldXbEJaWl9lZ2lTR3hwdnh2V293ZW8wZFNZcVJBQXRfNW5DOGdqRlZfUldTSUtlQXhUU1c1LUpYVEtqcS1PM2ZZZmJFYnM?oc=5",
+          "source": "Dataconomy",
           "date": "2026-12-17"
         },
         {
@@ -63,7 +69,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-17",
       "summary": "GPT-6.3 release watch: What Amp’s model strings show",
       "specs": {
         "params": null,
@@ -73,6 +79,12 @@
       },
       "by": "claude",
       "sources": [
+        {
+          "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+          "source": "WSJ",
+          "date": "2026-12-17"
+        },
         {
           "title": "GPT-6.3 Astra reportedly reads lips, keystrokes and shredded papers - News9live",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPek1pd3lyTVNRNlJQUFNzOXc0MThVZ2k3bXJNaHlxbTZzd19pZlZFMGZSd1FRdUJLWGFQZUJsV1NlYzdiOGZDR1hDbm1pVVdZVFF2VGhWal9zOVVId3dubklBVHMxaWpNekQwUXN0STVyYmhYUXMwYkwtRlptdnczSG16bndfMnpRT0RlMkpMZXFVM1ZZcVJ5bGw4VC1COFBRTVpESWl5UXE1ZTRyMk91LWptRUlab0ZOQkRQVFpSMkwwU2U4SURmWjQycVZtdUlsSVVwNzV0cETSAd4BQVVfeXFMT2tvcWY0MUJJNEozd2doalp0WkQyMkh2TUlWN3ZyQ25pRzZrcDJTRmkzbVlGSEFHcDVSbjV4eVY0Zjd3bXdKWWFyTUVwWHExN2NsVGlneHdEZ1RiOUxnVDluWGZ0VVloRXc4X1NWajNTRnI4MFBMbHJ6T3dsTDNxNkpPLUNhb1FINGdRWEFRd3ZpSW1KOExBVVcwV2MxMk8xbVN3MDFyY25rRXJiNGN4emw2Z1FGNVR5Z3ktRDZsRVVFWW1MVk5DVWZTMm00bTI3VFFLUXl4TEVFY25KblFB?oc=5",
@@ -138,12 +150,6 @@
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPenplM0ZOUHlUbXVZbnd2bTZ5dVJaUlV0Qy1SdWY3UF95WThISEc1NDR0bUxDTW5ZU05KZTROV2ZlTGhFSmV4SE5KMmE2WGE0ajlWUHZsX1JwcVJhaEdsVlZESXdtRVQ4M25IWjlNeDk3LUE1QmNySjM4WXlLOHcwRW5VNk9TUGFXdUxtQTBB?oc=5",
           "source": "EdTech Innovation Hub",
           "date": "2026-12-14"
-        },
-        {
-          "title": "OpenAI unveils GPT-6.3 Astra with advanced audio, video analysis capabilities - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3prcnR4cHdCMVdZTHZyRlRYemo5blptZmp5M3ZzOXRVRW16aU02MzZjaDNnTUtFZ2RTVEVLYkliY0M1VnRUU1R6Tk9nUEpJX1dyMVZ0V1pnMzM0M0N4UGNaUnFwRFdsb1A3MWNRRVdmQ0RWc1NqTFREVGQ4dTg1THR5YTg0ZWNoWTY4MGFmdDlMQVRZTF9fTWJ2VnZCX2hDX0l0Wmt5Vl9ldHVWOEtHd0pTcjhUZUhTMUNWR0lWRmY?oc=5",
-          "source": "Anadolu Ajansı",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -154,7 +160,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-10-25",
-      "last_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
       "summary": "DeepSeek V4.1 Pro compared against Claude Opus 5.5.",
       "specs": {
         "params": "552B",
@@ -166,6 +172,18 @@
       },
       "by": "claude",
       "sources": [
+        {
+          "title": "Together AI says DeepSeek V4.1 Flash 1017 Fast is now available - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBPa3ZSVGlwQlZTeWh3QVNUZ0NSTGNRdU5GdC1PcC1oZ3htamxMQTZkSDF1RThuTUhwTHJnajhxdTZVUQ?oc=5",
+          "source": "Digg",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - IndyStar",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
+          "source": "IndyStar",
+          "date": "2026-12-17"
+        },
         {
           "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214 - Buttondown",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5",
@@ -225,6 +243,116 @@
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
           "source": "OrcaRouter",
           "date": "2026-10-25"
+        }
+      ]
+    },
+    {
+      "id": "qwen-4",
+      "name": "Qwen 4",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-17",
+      "summary": "Alibaba's Qwen 4 is presented as on-device AI with cutting-edge intelligence.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Granite Switch 4.2 Preview vs Qwen 4 35B A3B: Scored or Not? - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNX3dXWDN1SXZmcDlPVzdfalZjNENtMjRjSV93Nm1TWjFLd29xOGtGYWZlcUZvUENRcUdVT3l6MU1YdTFfY3cxUHktaUtTSGhWc0M2LTE1aHVZbGdoZE9jVGhoM19MLTBqT09WcDE2OXdoc25vSkRDZXNITEFhWl9UWg?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Qwen 4 Matches Opus 5.5 on Accuracy but Runs Slower - Wisevoter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yRVluMmpGWmZEdm00Qi1SZGd6SWRyZFJhWlVta1RJZ1NqSmcxSEVRanZaOVZMbGNkRG40S2t0Ty04WFpiTDdpSkpDSnNEb3ZIbG0yMHlaOFdmLWdLQ1JaMlVreVIwTGgyTnBaa0NFQnQyUGdEYTVKcjZn?oc=5",
+          "source": "Wisevoter",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95alhMNGU2ZDVRcXlPZUEtS0Z5aEk2dEpJRTY5ZVBibFg0Tmg5RHRkSERUYTZhNE1zdEdsU3c3NUFrbzdoZk1NRHR6emlfVk1fY2hOVE02TGpJcGhBaUdrbVBPNnpMNTdSSWFkVkU0RFhROS03Qnc?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Qwen 4 release dates, models, pricing and tests - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZlV1ZmUzR1ZoeEZlTWpZaWFBUmxmcE5PeG5Nb3RYYjB3TGp0NTNpYUtMRXVnS3JPMUNtbmx6NnRLX3o3SXdhVWl5dE4tcXJCYmg4dWctbTAxLTN2MlE?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+          "url": "https://huggingface.co/blog/qwen4",
+          "source": "Hugging Face",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Alibaba releases its first open-weight Qwen4 model, The New Stack reports - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GS1VnbFFFLWVpdVhvUDA3WTNFc09IakdnMkRiRldGdmZKZHhqNnd0TU9kODRmMG9GY1RsTlMwMFo4dHA3?oc=5",
+          "source": "Digg",
+          "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "mistral-5",
+      "name": "Mistral 5",
+      "company": "Mistral",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2026-12-17",
+      "summary": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
+      "specs": {
+        "params": null,
+        "context": "1M",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaU93amNWajNmeXZLS3FIaFNSRU1vVFVlcjlvWVl6UTZlX0FmT2FBTHNQRVI5bUtTZm9aQ2k4S2ZsQjB3VkJwaE5mZ3F0VGVZRHE5ZHFIaW5VOUlGa2VGZW1UZ3l1NU52TkZUSjI4QkpPc0dYTm1EdjlTLVFtTmtQNXlGMzIzbndPQUp3bEt1VUswdEk?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral 5. Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "Mistral",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral Releases NemoChonk, Mistral 5 Flash and Nano as Open Weights - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3BKS2Joa1A5V05Ma0JZbUwxaDhLUFROR3E2NVFkRkxmTlBodVJqb1lGVzVqb3B2VkY3RWphM3dFV1o5QUUyT1ZFTFpuX3k4TTlDZlJoMWFiSkV3NUNyWlVlU2I3U0lvZjBldEp5eTdSNnQ1aUJ0U2pkWGowRFlRNGRfMUx6NDZpclN1Y3poUzQ?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-12-17"
         }
       ]
     },
@@ -2626,55 +2754,6 @@
       ]
     },
     {
-      "id": "qwen-4",
-      "name": "Qwen 4",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-07",
-      "summary": "Alibaba's Qwen 4 is presented as on-device AI with cutting-edge intelligence.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Qwen 4 Matches Opus 5.5 on Accuracy but Runs Slower - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4yRVluMmpGWmZEdm00Qi1SZGd6SWRyZFJhWlVta1RJZ1NqSmcxSEVRanZaOVZMbGNkRG40S2t0Ty04WFpiTDdpSkpDSnNEb3ZIbG0yMHlaOFdmLWdLQ1JaMlVreVIwTGgyTnBaa0NFQnQyUGdEYTVKcjZn?oc=5",
-          "source": "Wisevoter",
-          "date": "2026-12-07"
-        },
-        {
-          "title": "Alibaba's Free Qwen4 Model Runs on 24 GB of VRAM, Nearing Larger Local AI - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE95alhMNGU2ZDVRcXlPZUEtS0Z5aEk2dEpJRTY5ZVBibFg0Tmg5RHRkSERUYTZhNE1zdEdsU3c3NUFrbzdoZk1NRHR6emlfVk1fY2hOVE02TGpJcGhBaUdrbVBPNnpMNTdSSWFkVkU0RFhROS03Qnc?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Qwen 4 release dates, models, pricing and tests - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1PZlV1ZmUzR1ZoeEZlTWpZaWFBUmxmcE5PeG5Nb3RYYjB3TGp0NTNpYUtMRXVnS3JPMUNtbmx6NnRLX3o3SXdhVWl5dE4tcXJCYmg4dWctbTAxLTN2MlE?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-12-05"
-        },
-        {
-          "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-          "url": "https://huggingface.co/blog/qwen4",
-          "source": "Hugging Face",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Alibaba releases its first open-weight Qwen4 model, The New Stack reports - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GS1VnbFFFLWVpdVhvUDA3WTNFc09IakdnMkRiRldGdmZKZHhqNnd0TU9kODRmMG9GY1RsTlMwMFo4dHA3?oc=5",
-          "source": "Digg",
-          "date": "2026-12-04"
-        }
-      ]
-    },
-    {
       "id": "gpt-6-2-astra",
       "name": "GPT-6.2 Astra",
       "company": "OpenAI",
@@ -3027,6 +3106,10 @@
       "scores": {
         "gpqa": {
           "score": 0.9652777777777778,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9583333333333335,
           "effort": "max"
         },
         "fmath": {
