@@ -1,6 +1,61 @@
 {
-  "updated": "2026-12-17T06:01:43.201Z",
+  "updated": "2026-12-17T13:20:19.533Z",
   "models": [
+    {
+      "id": "nemotron-3",
+      "name": "Nemotron 3",
+      "company": "NVIDIA",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-17",
+      "summary": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Nvidia Launches Nemotron 3.5 Decision to Cut AI Agent Latency and Compute Costs - eWeek",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMEJ6VllBRWwzTDVNakV6eDFHQXJ0Qkl0MjNVbm81TjdmX2lGUUxsU2Rrb1BQc0tNWlRXRkdKWm1yZUo2ZVYxcUM4LU9JNFdXOEdQZkFPckgxcGNqU01acGcwOC02bWRzcDNQbzh1aVlPNTZn?oc=5",
+          "source": "eWeek",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Nvidia Nemotron 3.5 Decision Ships; Model Card Warns Confidence Is Not Probability of Correctness - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSUZwcXc5QkQxYlZGcnJ3QkdWLW9hYzhoaWNMUEVqOUhWMXlrLTctVVBfNmpxcmtlYnFVSEJ3YndOZy1MWFVwQ0d0V2Vadnh4bVBzQVp5czl0YWJieEVUU2RJQjRERlNNQXBZUGF6YnR3dHJRS2lrMUdDMFBxTldoR0MzMGZldnlfUm9DeFZ0N1NTUEp3b2d6THJkSEpjSmh1Q28wUUpGcWlYQzVlUzFOeTRwZmVxdlBycWlCWHMzdGJQYUc5T09xd3Y2OUtmTV9CZlY1N0JEWGNhUG1m?oc=5",
+          "source": "Tech Times",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0haMGw2bkE3cWtRZEg5LUpMSHdTeC1OQThmbXJaWUlzaFp5YzFuSXVhbFdDQm4tU2FoZjVleFdlM3daUDRCT3BuRS1nRVNWT1RNM2FraFp2emZobUJ5UHlvejNvUWN2dVdlWUVvdDNjeFJUVlJtUW1fNUxVX1dFLXVaQ3RINkNNbDdF0gGLAUFVX3lxTFBvSFowbDZuQTdxa1FkSDktSkxId1N4LU5BOGZtclpZSXNoWnljMW5JdWFsV0NCbi1TYWhmNWV4V2Uzd1pQNEJPcG5FLWdFU1ZPVE0zYWtoWnZ6ZmhtQnlQeW96M29RY3Z1V2VZRW90M2N4UlRWUm1RbV81TFVfV0UtdVpDdEg2Q01sN0U?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Nvidia Ships Nemotron 3.5 Decision, Warns Confidence Is Not a Probability of Correctness - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTkU4VzFKd05GYVdObUowcVNmOE5xNHpoOC1ob2FFTHkycFoyWVB0cFFiSTYwOWI0dXNOaEZGU1E3OXdTbzM0bUhUdW5Yb3hiZEd4aV9wVlpMQjl2V210RlRRUTVERDRUR05IZkl3Tmw?oc=5",
+          "source": "International Business Times",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjB3bS1SRWlBZ2tBT1VEMFNQa1ItU2haSkg2Q1RwSEhBMjhxOUk1NzEzT21ETE4tbmQtOXJzazh4bGUyblZTTmw5T2RDdTg4N2h4U1BOb2RlTHdrOGxrckQ3VWNjQnQxOEJSNmcxNzVjT3dLbHB2WlhjVnBhSGQ3YW9lTzE2REdCc2lrVGg2ai1fRU0?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Nvidia releases Nemotron 3.5 Decision, an open model built to pick answers - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1VBMEpXbFVMSzJCS2ZGdjBwVUVteE9zdkR6TV9ReVlEV1FqdnpFcFpBaEdVWGxucFRUV054dS1UVFRta3NFd2p1TTVQV3pMdDNSMkltYWp2eDh3Q09ENnYzRlNST194LVZ1THVSSjh5a2lqTEh3LXJ1djlyRzItaWFULVltRUlhTDhCZUFVVzBYN2E2cWNtdTg4M3hkWlZLT0JoMW5vckJQQ0lNbVo5UXl3?oc=5",
+          "source": "Business Upturn",
+          "date": "2026-12-15"
+        }
+      ]
+    },
     {
       "id": "gpt-6-3",
       "name": "GPT-6.3",
@@ -89,55 +144,6 @@
           "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb3prcnR4cHdCMVdZTHZyRlRYemo5blptZmp5M3ZzOXRVRW16aU02MzZjaDNnTUtFZ2RTVEVLYkliY0M1VnRUU1R6Tk9nUEpJX1dyMVZ0V1pnMzM0M0N4UGNaUnFwRFdsb1A3MWNRRVdmQ0RWc1NqTFREVGQ4dTg1THR5YTg0ZWNoWTY4MGFmdDlMQVRZTF9fTWJ2VnZCX2hDX0l0Wmt5Vl9ldHVWOEtHd0pTcjhUZUhTMUNWR0lWRmY?oc=5",
           "source": "Anadolu Ajansı",
           "date": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "id": "nemotron-3",
-      "name": "Nemotron 3",
-      "company": "NVIDIA",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-16",
-      "summary": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "rules",
-      "sources": [
-        {
-          "title": "Nvidia Nemotron 3.5 Decision Ships; Model Card Warns Confidence Is Not Probability of Correctness - Tech Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSUZwcXc5QkQxYlZGcnJ3QkdWLW9hYzhoaWNMUEVqOUhWMXlrLTctVVBfNmpxcmtlYnFVSEJ3YndOZy1MWFVwQ0d0V2Vadnh4bVBzQVp5czl0YWJieEVUU2RJQjRERlNNQXBZUGF6YnR3dHJRS2lrMUdDMFBxTldoR0MzMGZldnlfUm9DeFZ0N1NTUEp3b2d6THJkSEpjSmh1Q28wUUpGcWlYQzVlUzFOeTRwZmVxdlBycWlCWHMzdGJQYUc5T09xd3Y2OUtmTV9CZlY1N0JEWGNhUG1m?oc=5",
-          "source": "Tech Times",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0haMGw2bkE3cWtRZEg5LUpMSHdTeC1OQThmbXJaWUlzaFp5YzFuSXVhbFdDQm4tU2FoZjVleFdlM3daUDRCT3BuRS1nRVNWT1RNM2FraFp2emZobUJ5UHlvejNvUWN2dVdlWUVvdDNjeFJUVlJtUW1fNUxVX1dFLXVaQ3RINkNNbDdF0gGLAUFVX3lxTFBvSFowbDZuQTdxa1FkSDktSkxId1N4LU5BOGZtclpZSXNoWnljMW5JdWFsV0NCbi1TYWhmNWV4V2Uzd1pQNEJPcG5FLWdFU1ZPVE0zYWtoWnZ6ZmhtQnlQeW96M29RY3Z1V2VZRW90M2N4UlRWUm1RbV81TFVfV0UtdVpDdEg2Q01sN0U?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Nvidia Ships Nemotron 3.5 Decision, Warns Confidence Is Not a Probability of Correctness - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTkU4VzFKd05GYVdObUowcVNmOE5xNHpoOC1ob2FFTHkycFoyWVB0cFFiSTYwOWI0dXNOaEZGU1E3OXdTbzM0bUhUdW5Yb3hiZEd4aV9wVlpMQjl2V210RlRRUTVERDRUR05IZkl3Tmw?oc=5",
-          "source": "International Business Times",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjB3bS1SRWlBZ2tBT1VEMFNQa1ItU2haSkg2Q1RwSEhBMjhxOUk1NzEzT21ETE4tbmQtOXJzazh4bGUyblZTTmw5T2RDdTg4N2h4U1BOb2RlTHdrOGxrckQ3VWNjQnQxOEJSNmcxNzVjT3dLbHB2WlhjVnBhSGQ3YW9lTzE2REdCc2lrVGg2ai1fRU0?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Nvidia releases Nemotron 3.5 Decision, an open model built to pick answers - Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1VBMEpXbFVMSzJCS2ZGdjBwVUVteE9zdkR6TV9ReVlEV1FqdnpFcFpBaEdVWGxucFRUV054dS1UVFRta3NFd2p1TTVQV3pMdDNSMkltYWp2eDh3Q09ENnYzRlNST194LVZ1THVSSjh5a2lqTEh3LXJ1djlyRzItaWFULVltRUlhTDhCZUFVVzBYN2E2cWNtdTg4M3hkWlZLT0JoMW5vckJQQ0lNbVo5UXl3?oc=5",
-          "source": "Business Upturn",
-          "date": "2026-12-15"
         }
       ]
     },

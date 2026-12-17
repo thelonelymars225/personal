@@ -1,6 +1,68 @@
 {
-  "updated": "2026-12-17T06:01:43.201Z",
+  "updated": "2026-12-17T13:20:19.533Z",
   "items": [
+    {
+      "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch - Hardware Busters",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
+      "source": "Hardware Busters",
+      "date": "2026-12-17T10:21:47.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WG",
+      "tags": [],
+      "models": [
+        "deepseek-v4-1",
+        "qwen4"
+      ]
+    },
+    {
+      "title": "Nvidia Launches Nemotron 3.5 Decision to Cut AI Agent Latency and Compute Costs - eWeek",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMEJ6VllBRWwzTDVNakV6eDFHQXJ0Qkl0MjNVbm81TjdmX2lGUUxsU2Rrb1BQc0tNWlRXRkdKWm1yZUo2ZVYxcUM4LU9JNFdXOEdQZkFPckgxcGNqU01acGcwOC02bWRzcDNQbzh1aVlPNTZn?oc=5",
+      "source": "eWeek",
+      "date": "2026-12-17T10:15:41.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMEJ6VllBRWwzTDVNakV6eDFHQXJ0Qkl0MjNVbm81TjdmX2lGUUxsU2Rrb1BQc0tNWlRXRkdKWm1yZUo2ZVYxcUM4LU9JNFdXOEdQZkFPckgxcGNqU01acGcwOC02bWRzcDNQbzh1aV",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "nemotron-3"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra vs Grok 4.5: the scoreboard is blank - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HeWszeUU3cTVPaldZUXJDaEhfYTBsMFZFMV9CRGczUWgtRGNFNGVZOE9xWl9LNExyZ0llSEtteVJwYWV0eG1QcDFfblRmQU9DSlF2UGx4ZHlwQklWZkEteHJwVUFwYlU?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-17T08:54:26.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5HeWszeUU3cTVPaldZUXJDaEhfYTBsMFZFMV9CRGczUWgtRGNFNGVZOE9xWl9LNExyZ0llSEtteVJwYWV0eG1QcDFfblRmQU9DSlF2UGx4ZHlwQklWZkEteHJwVUFwYlU?oc=5\" targ",
+      "tags": [],
+      "models": [
+        "gpt-6-3",
+        "grok-4-5"
+      ]
+    },
+    {
+      "title": "GPT-6.3 Astra vs Mistral Large 4: 38 Points, Open Weights - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4tbldxTmc3M05lWVhSWXFoZnAyOFJyT0NONEFCRmtHWC05ZGxyc2JPdkFjX1MxSmdLLVg0TzVKaWFQQ0VjUnNpVE1WalNUM1NxbzUyTFNmekYxcDVVZ3ZvWll1dWRmbmJOSWpMX3B0dTY?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-17T08:52:21.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTE4tbldxTmc3M05lWVhSWXFoZnAyOFJyT0NONEFCRmtHWC05ZGxyc2JPdkFjX1MxSmdLLVg0TzVKaWFQQ0VjUnNpVE1WalNUM1NxbzUyTFNmekYxcDVVZ3ZvWll1dWRmbmJOSWpMX3B0dT",
+      "tags": [
+        "open-weights"
+      ],
+      "models": [
+        "gpt-6-3",
+        "mistral-large-4"
+      ]
+    },
+    {
+      "title": "What is GPT-6.3 Astra? Inside OpenAI's viral AI model raising privacy and security concerns - MEAWW News",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDNHVVB2VGMwMWpPcXRJc0FIZGhSZVAyMjR0NEhLRFByNDA0NnVyaV9pUnd5TXhLZVhhd3lyVHV0SEE0bTk5QVRVRXRwTnVFeVFMM0hOTFR6VkIwTVhIQU91SG5GSlJlNTdWNFQxcVRDSFhfYkJrekpwNDYwYXVRd3dkako3UFBVOHFWelhoai11UVdVWmFZWWl5XzRDaFFFSlFSSXRPbmd3WjQwVDR6M2N3?oc=5",
+      "source": "MEAWW News",
+      "date": "2026-12-17T07:48:43.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxNZDNHVVB2VGMwMWpPcXRJc0FIZGhSZVAyMjR0NEhLRFByNDA0NnVyaV9pUnd5TXhLZVhhd3lyVHV0SEE0bTk5QVRVRXRwTnVFeVFMM0hOTFR6VkIwTVhIQU91SG5GSlJlNTdWNFQxcV",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
     {
       "title": "MiniMax M4 Undercuts Claude Mythos 5 on API Pricing - cwibc.co.id",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41eEZuZTU4NU9oTWFZbW5RYUVfYmp6WVVnYmIweXRBME1rVWZqeGVpQ0xramM1bk9yZ2FVaTBOTHYxOVBfLTJya0RhY1RMSkhxeUV4ZmprWW41WThqRnRTaV9lQnpHUQ?oc=5",
@@ -31,6 +93,55 @@
       "source": "Times Now",
       "date": "2026-12-17T04:36:24.000Z",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMihAJBVV95cUxQN1FHc2lZNkJjY3YtVDh3a1NfeFp4RWxkZXJLWFlRMXdkZFZqSmw1VEJZQmRqbWIweGdvYV9lR2szUkdadU91ekF1LWZxa3MteEg1aFlZT3F1Y2xBNkJYNjV3eXAwM1NZdmNlUmRFdz",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
+      ]
+    },
+    {
+      "title": "d3.1-nano vs Qwen 3.8: A 2B Scorer Against a 27B Writer - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wc0NUeFhxZDM5MTZLUGl3S0M0YUtxWE1YNlJJQkFVaFV2eUlmZXpZMmwwZzJqejZZVlNSZXYzdnVmQnBFdFJyUlpZdTl2N2w2WTZOVFB2U1ZuZ0lmRDZtTjl3?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-17T03:42:07.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE9wc0NUeFhxZDM5MTZLUGl3S0M0YUtxWE1YNlJJQkFVaFV2eUlmZXpZMmwwZzJqejZZVlNSZXYzdnVmQnBFdFJyUlpZdTl2N2w2WTZOVFB2U1ZuZ0lmRDZtTjl3?oc=5\" target=\"_bl",
+      "tags": [],
+      "models": []
+    },
+    {
+      "title": "Clef 2 vs Qwen 3.8: A New Backbone and Two Contracts - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE85XzZJZlVJNFZ4R2R1Rzh6S3hjZ3ljblp0SWNGRGNlLThwVGZZZ3VxY0xrM3c2dk9lVkwtcFJnQWdYLTlGZnhMTG4wbzJJXzZBNkl1Wl9MbE9uX2JqcUE?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-17T03:39:38.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiXkFVX3lxTE85XzZJZlVJNFZ4R2R1Rzh6S3hjZ3ljblp0SWNGRGNlLThwVGZZZ3VxY0xrM3c2dk9lVkwtcFJnQWdYLTlGZnhMTG4wbzJJXzZBNkl1Wl9MbE9uX2JqcUE?oc=5\" target=\"_blank\">",
+      "tags": [],
+      "models": []
+    },
+    {
+      "title": "NV-ReaSyn-142M-v3 vs Qwen 3.8: A Role, Not a Rival - OrcaRouter",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZnh2Wk9Ya3ZwWVhSaVpPdnduclRKNUEtUld6MGllcTJLRGw0Y3lQNnN2R2VpcHRRV05FWDFab3Fid3lCNi1nUm1PTnI0d1RCS1ZxWTVxMlJvRzVqYWxyRy13MXhKc3lGSm13TQ?oc=5",
+      "source": "OrcaRouter",
+      "date": "2026-12-17T01:35:22.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBpZnh2Wk9Ya3ZwWVhSaVpPdnduclRKNUEtUld6MGllcTJLRGw0Y3lQNnN2R2VpcHRRV05FWDFab3Fid3lCNi1nUm1PTnI0d1RCS1ZxWTVxMlJvRzVqYWxyRy13MXhKc3lGSm13TQ?oc=",
+      "tags": [],
+      "models": []
+    },
+    {
+      "title": "Sabi-Noema-1.5: 27B Open Model vs GPT-6 Luna (2026) - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOV3VBRVVqVnhwOW9QamxZVWZ4YW5DclpaaldFZ2JneGpuNGRFdHR2VU5PbW5Uem03WmhwWldWUGNQS01xanJyS1dVb2t3NWFyQUtnblRXNTVDVEQwcW9EQVhmY0RPM2NKWktjRmxWVWhKYjhVSWxVZUtva0pSUWVWc21UWllhZUpGMWNkZi0wVTREMEhBaGs5ZVVFYzVCWktITFR1QTd6NkZTb2FmUWhiblMycUdqaDFtUGhndUNuNU1wRDNh?oc=5",
+      "source": "explainx.ai",
+      "date": "2026-12-17T00:00:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxOV3VBRVVqVnhwOW9QamxZVWZ4YW5DclpaaldFZ2JneGpuNGRFdHR2VU5PbW5Uem03WmhwWldWUGNQS01xanJyS1dVb2t3NWFyQUtnblRXNTVDVEQwcW9EQVhmY0RPM2NKWktjRmxWVW",
+      "tags": [],
+      "models": [
+        "gpt-6"
+      ]
+    },
+    {
+      "title": "From Reading Lips to Guessing PINs: GPT-6.3 Astra Is Getting Creepy - Decrypt",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2pKdzhVMDlGbjBpSWw3Wk5aaVAweWFMT1d4Z0VCQUNnc013VUQtNVhORG83MEh3a0dPamx0dm1jTUZqY3o1bzBVaVJzY0IzZHpvcGZyc2JDT0JWX3JXOVhCeHg0ZzNYWHFydmFuSHZOempEZ1d2cXRYTkU5TE54ZDllQ3ZSeTR2?oc=5",
+      "source": "Decrypt",
+      "date": "2026-12-16T22:15:02.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY2pKdzhVMDlGbjBpSWw3Wk5aaVAweWFMT1d4Z0VCQUNnc013VUQtNVhORG83MEh3a0dPamx0dm1jTUZqY3o1bzBVaVJzY0IzZHpvcGZyc2JDT0JWX3JXOVhCeHg0ZzNYWHFydmFuSH",
       "tags": [],
       "models": [
         "gpt-6-3"
@@ -231,6 +342,17 @@
       ],
       "models": [
         "nemotron-3"
+      ]
+    },
+    {
+      "title": "OpenAI GPT 6.3 model can crack your phones password and PIN in minutes: Are you safe - Digit",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXRSY3hQOXRIaFVBNjZBTU5hNlI3X2xqd2hxVDdkanBTR25YWDkySUhWUXA3UHZHS2wyVlZZenkzZ1RCMXBoV3FRREZraUs1VkpRY01WdWptTks5UmhSdTZRTEMtUlRlbmp5V3VSenpRRTdSbmcyNFBPcmRQUUpkUHRjYTlmbUc3UUQ2c3NkYUk1TUZHSnJ5LURJV21ZNW9SYmNlR3hxNk9JYlNITE1yOHQ5RUFRM05jWGk3ZjN4c9IBxgFBVV95cUxPNU85NHlPZXFNZEg5bkVsMldwM05KQ2JRSVZMTVRxUUNXd09ma1JnR2xLMjdEYVZSMXdjdW9aQl9jV0U5RElpT09OZk1yNVpsVTI0b3pjNG00bEhPX1JnMGxlWGlQNEx3b3pYV1h5bWhvOGFYWWhUb2d6SWs0OGxzWDFrcnJyV1FhRUdXRHFDOWlqWEFfbThyMGlhZzhHaklFNzBtR1dzWlZPeFZrS1lYMkxkUDZLVmdVMF96MmZ2cGVla2hoUVE?oc=5",
+      "source": "Digit",
+      "date": "2026-12-16T11:53:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivwFBVV95cUxOMXRSY3hQOXRIaFVBNjZBTU5hNlI3X2xqd2hxVDdkanBTR25YWDkySUhWUXA3UHZHS2wyVlZZenkzZ1RCMXBoV3FRREZraUs1VkpRY01WdWptTks5UmhSdTZRTEMtUlRlbmp5V3VSen",
+      "tags": [],
+      "models": [
+        "gpt-6-3"
       ]
     },
     {
@@ -4576,141 +4698,6 @@
       ],
       "models": [
         "qwen4"
-      ]
-    },
-    {
-      "title": "Alibaba Launches Qwen4 Model With Lower Memory and AI Costs - Demokratis.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NkFzU2lMVG5VcmpHc2tvYWNRWHFBd0Uyd29TcVd2MWd5RXFCa2lJeWNhbTIyMVEyZHJVWFI0ZldrZE9LS2Y5MU0xUWlTUWFyMTBhTXp4ZXVvNkV0am1IWlZrWWc3NzA?oc=5",
-      "source": "Demokratis.co.id",
-      "date": "2026-12-09T00:04:42.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NkFzU2lMVG5VcmpHc2tvYWNRWHFBd0Uyd29TcVd2MWd5RXFCa2lJeWNhbTIyMVEyZHJVWFI0ZldrZE9LS2Y5MU0xUWlTUWFyMTBhTXp4ZXVvNkV0am1IWlZrWWc3NzA?oc=5\" targ",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "qwen4"
-      ]
-    },
-    {
-      "title": "Alibaba Releases Qwen4 AI Model With Lower Hardware Costs - cwibc.co.id",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vVVpqWkh4Y191U3kyYWFkZkxBYlg1ajh3eWpqaTdZdkNMQ19kWEhpdzFsdE1lZVJYczFEZXIwWW5ZVTZqbnVqb3NVQ2kwZTc3cHh2TXV1ZXpDWGtZZGhkUzRzQQ?oc=5",
-      "source": "cwibc.co.id",
-      "date": "2026-12-09T00:04:38.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vVVpqWkh4Y191U3kyYWFkZkxBYlg1ajh3eWpqaTdZdkNMQ19kWEhpdzFsdE1lZVJYczFEZXIwWW5ZVTZqbnVqb3NVQ2kwZTc3cHh2TXV1ZXpDWGtZZGhkUzRzQQ?oc=5\" target=\"_",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "qwen4"
-      ]
-    },
-    {
-      "title": "Alibaba Releases Qwen4 Model for Lower-Cost Local AI - Peradaban.id",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXy13V0swcWMwSnlCMXJOb3hQQklHaHVSOXZKbXdLamtyclhYQ2tHNmdSeFpXTzluYzNJMU5QQkpaSVFxQWVzX3p5S1JtT2s3cC11ZDFFdG92VnUxR28xeld3?oc=5",
-      "source": "Peradaban.id",
-      "date": "2026-12-09T00:01:30.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXy13V0swcWMwSnlCMXJOb3hQQklHaHVSOXZKbXdLamtyclhYQ2tHNmdSeFpXTzluYzNJMU5QQkpaSVFxQWVzX3p5S1JtT2s3cC11ZDFFdG92VnUxR28xeld3?oc=5\" target=\"_bl",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "qwen4"
-      ]
-    },
-    {
-      "title": "Qwen 4: 57 billion parameters offload 20 billion - El-Balad.com",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vUEFTQ0lKa2lJWnlmclNNMU5Pbm9ScXJKLWpwYXZ0OFRkM3NOU091QlBOZ3BNd1diWGs1SnFmbWZlLW5UNVlwTA?oc=5",
-      "source": "El-Balad.com",
-      "date": "2026-12-08T23:57:30.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiSEFVX3lxTE9vUEFTQ0lKa2lJWnlmclNNMU5Pbm9ScXJKLWpwYXZ0OFRkM3NOU091QlBOZ3BNd1diWGs1SnFmbWZlLW5UNVlwTA?oc=5\" target=\"_blank\">Qwen 4: 57 billion parameters",
-      "tags": [],
-      "models": [
-        "qwen-4"
-      ]
-    },
-    {
-      "title": "Google’s Nano Banana 3 image model launches with more precise editing tools - SiliconANGLE",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUy1ieXFOd0pyRmtlQ19GQ3o5OF85RGk2ZTlWbks3NW1vZVJtS0luQkZna2otcUtnTDI2MDRLS0ExbW9QZ3p4VTZ3ZlpvQUV2ZTh0TjZtXzRnZWNnd2hRYWRDZGFaZl80QWxXQkkya1k3X09lWHZsOVhhSTl4ak5PWkJNa3BLQmlJQjA2YmloRUY0c2lRbTVDeVhOWlhjT1Bp?oc=5",
-      "source": "SiliconANGLE",
-      "date": "2026-12-08T23:30:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNUy1ieXFOd0pyRmtlQ19GQ3o5OF85RGk2ZTlWbks3NW1vZVJtS0luQkZna2otcUtnTDI2MDRLS0ExbW9QZ3p4VTZ3ZlpvQUV2ZTh0TjZtXzRnZWNnd2hRYWRDZGFaZl80QWxXQkkya1",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "nano-banana-3"
-      ]
-    },
-    {
-      "title": "Google Releases Nano Banana 3, an Image Model Built for Layer-Based Editing and Transparent Backgrounds - Glitchwire",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEhNYjZzZzVGbElSRXFXa0ZQbE0tWG9neE96VFFJcUpkbjh6UDRjMkN6TFB0ZzYwRXFvd1pUdm82NHVNazFUaVI4NE1IM1RvenM2bjR5cDRxaDNSTzJzWXBhRTB3NzQ3UHFqTnNCdnJZSGJYWDVOdWRFT3JmRnhyS1ZHYnMtNGM1cFBjZW9Yc3VES0U?oc=5",
-      "source": "Glitchwire",
-      "date": "2026-12-08T23:26:03.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikwFBVV95cUxOWEhNYjZzZzVGbElSRXFXa0ZQbE0tWG9neE96VFFJcUpkbjh6UDRjMkN6TFB0ZzYwRXFvd1pUdm82NHVNazFUaVI4NE1IM1RvenM2bjR5cDRxaDNSTzJzWXBhRTB3NzQ3UHFqTnNCdn",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "nano-banana-3"
-      ]
-    },
-    {
-      "title": "Google Launches Nano Banana 3 With Editable Layers - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmxCOFJReHBzYjNZazBwMXNUclVybGNORGlNREVxMWNidF9TdGd2UG1rTG43Q09tTzhrZ0Jjb3l6QW5aSjc1blJkMDg1YVVKVERoUEIyT1Nfb1hUalE1VzVtYzdqbHdUZWxFQndQeXJzTFhiVXlkM0NTR1NZanY3NnJ1WUJVWDNCUFNlRA?oc=5",
-      "source": "The Defiant",
-      "date": "2026-12-08T23:18:56.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxNZmxCOFJReHBzYjNZazBwMXNUclVybGNORGlNREVxMWNidF9TdGd2UG1rTG43Q09tTzhrZ0Jjb3l6QW5aSjc1blJkMDg1YVVKVERoUEIyT1Nfb1hUalE1VzVtYzdqbHdUZWxFQndQeX",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "nano-banana-3"
-      ]
-    },
-    {
-      "title": "Google DeepMind's Gemini Nano Banana 3 takes second place in Arena's multi-image editing rankings - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5NMXBfWE4zeFpOVGZnWjJmSWNWVVVKTWk5Qmhla052NTJyT21OR2lvVDFUVDhfTF9jZW10RmpORUJnUHFmcGJLdVRORjVjQ3lQb2c5d2huNmZSdGlXbjN5MHFyOGhlZnJfeVBzUDBEZkQzQy15QmkwbnljMA?oc=5",
-      "source": "Crypto Briefing",
-      "date": "2026-12-08T23:11:02.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTE5NMXBfWE4zeFpOVGZnWjJmSWNWVVVKTWk5Qmhla052NTJyT21OR2lvVDFUVDhfTF9jZW10RmpORUJnUHFmcGJLdVRORjVjQ3lQb2c5d2huNmZSdGlXbjN5MHFyOGhlZnJfeVBzUDBEZk",
-      "tags": [],
-      "models": [
-        "nano-banana-3"
-      ]
-    },
-    {
-      "title": "Nano Banana 3: Live in Gemini, Still Missing From Docs - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBlX2VyMmxSRlByYmltbUMyLW8xSkR0UFdiZ1YxRldsMk1ITklnZ1g5ZHZYNW45N1NBTktfT1N4ak5HRDdmeTVuVHhnS1ltQ05iU1Vaa1YzdUd3em5BdWI2cUxUOFZKb1FLaW1ibG8zcTM?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-08T22:28:17.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMicEFVX3lxTFBlX2VyMmxSRlByYmltbUMyLW8xSkR0UFdiZ1YxRldsMk1ITklnZ1g5ZHZYNW45N1NBTktfT1N4ak5HRDdmeTVuVHhnS1ltQ05iU1Vaa1YzdUd3em5BdWI2cUxUOFZKb1FLaW1ibG8zcT",
-      "tags": [],
-      "models": [
-        "nano-banana-3"
-      ]
-    },
-    {
-      "title": "GPT-6.3 release watch: What Amp’s model strings show - Kingy AI",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5",
-      "source": "Kingy AI",
-      "date": "2026-12-08T21:44:58.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiV0FVX3lxTE5FazZTRGpKakZ5MG96VVRJamZ5eEV5U0lXejdrNVZLYlgwQ0VSbksxVHdOaUNaYTUwM250QmhUcEdrYzVCNFNqb191VVh1eG5UN1FfYmVGRQ?oc=5\" target=\"_blank\">GPT-6.3 r",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "Claude Sonnet 4.6 retirement: dates, plans, what to do - NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkFJeWR5MFdiUWRlaW9yRTZCbkUwam4xMDJQemM5OVNwamJpQzFUbUFPbnlUa2t6M3VpUjV4V1dfbFlPQ0RNWFpDRVRSMHgyMmtpRnRmYk45NE43TXppbl94UlNGUll4ckRMeFRHdUw2aFpNN2dmNjVWeTNMVndqc19KSXcybzg1MUp3TnhJM2lCTVAzTnc?oc=5",
-      "source": "NeoTeo",
-      "date": "2026-12-08T21:16:34.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMilgFBVV95cUxPbkFJeWR5MFdiUWRlaW9yRTZCbkUwam4xMDJQemM5OVNwamJpQzFUbUFPbnlUa2t6M3VpUjV4V1dfbFlPQ0RNWFpDRVRSMHgyMmtpRnRmYk45NE43TXppbl94UlNGUll4ckRMeFRHdU",
-      "tags": [],
-      "models": [
-        "claude-sonnet-4-6"
       ]
     }
   ]
