@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T22:12:51.693Z",
+  "updated": "2026-12-18T05:31:47.795Z",
   "models": [
     {
       "id": "nemotron-3",
@@ -8,7 +8,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-15",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "summary": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
       "specs": {
         "params": null,
@@ -18,6 +18,12 @@
       },
       "by": "rules",
       "sources": [
+        {
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face",
+          "date": "2026-12-18"
+        },
         {
           "title": "Nvidia Launches Nemotron 3.5 Decision to Cut AI Agent Latency and Compute Costs - eWeek",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMEJ6VllBRWwzTDVNakV6eDFHQXJ0Qkl0MjNVbm81TjdmX2lGUUxsU2Rrb1BQc0tNWlRXRkdKWm1yZUo2ZVYxcUM4LU9JNFdXOEdQZkFPckgxcGNqU01acGcwOC02bWRzcDNQbzh1aVlPNTZn?oc=5",
@@ -69,7 +75,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-17",
+      "last_seen": "2026-12-18",
       "summary": "GPT-6.3 release watch: What Amp’s model strings show",
       "specs": {
         "params": null,
@@ -154,6 +160,244 @@
       ]
     },
     {
+      "id": "mistral-5",
+      "name": "Mistral 5",
+      "company": "Mistral",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-18",
+      "summary": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
+      "specs": {
+        "params": null,
+        "context": "1M",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Mistral 5 Debuts With 40% of Its Predecessor's Parameters, Lifting First-Try Dev Task Success From 60% to 77% - XenoSpectrum",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CNXl5WjNxMHFVbXEyNlhHSXZrUmtVWS1HXzRUcWpsZEpOVWlkV2RrWGFFZ0xveElsY0VoTXJWUFV0aTBONS1PY3JiNUdENXRNMlZZT3VLRHJxTWgtYTdMS182V2xXQXZPeWgyZHptV1c?oc=5",
+          "source": "XenoSpectrum",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Nano Preview: 6.7B Active, 36 on AA vs Qwen - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXRhaExnWWs0TWZiN0ROS2x5cHVxdnNnRHVoWDRCRHQ5NmZydUxpZVBhMzF4U0pWTDdIQnpxLWZVOEZ2RGw4SzU0d0h2V292T2kwRUxnbVl2OGNrR3FhYXdjRzJualBxdHhlbzdNdWc0TTRXM2tYWktJWlhrY2lQU1k4dVRsU3RlZDVYZVVoMmd6V19jZEE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Nano Preview vs Mistral 5 Nano: Same Model - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yWXd2ak1lQktqMjJTcVpmVHJ4el9JdnVVOEZIc1JHNFM3YUNzS2Y0YU43dHJwRnZKUHRJM3pBZnlXbFJUWndVT2JsN1BKVGt3dEpPWFk2cHZGQi1fbDNXekFrYTdlYWFVVWJlY2JoZzQ3dG4teUh6QjdWMA?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Is Out: Flash and Nano Preview Specs & Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15OC16bW9adzZYN0Ztby1lbXJlWFdhX1E5QkV1WV8zYTFSVUlDUmlCRm9JazE4U25ydG5mRGs3OGw1MnRCdVRSU184SS1tRnFWSkdJeG1LaHBzWTUzSVp4NVppd2hvOXdSUnFr?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Previews Nano and Flash Open Weights - remio",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaldONWttY3R1MGZEZHI0SXlwc1VvOUFWVm11LTZ3YWJ4RnQtbUpWbzNpZHp2RE5UWEZKYWE0ZjRBemd3ZUF4OGhWYkFXckxDVkR1RFVkZm91VmR1WkRpSGZOYUcxb2ZrU2xrbk9idTBzcE5lSkpyaHNGTV9aZXVDZk9R?oc=5",
+          "source": "remio",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral Releases Mistral 5 Nano and Flash Open-Weight AI Models - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlJEVDdZVnkyMHR1RVp3akRFNExpd215aXl4YzJsWnhSUThLOVhRTElJd3ZwcTdLS2xzR3g4Skxpb0xhcHVpV01NRl81UC1Jd3ZxR3RuQXVfbVFfMmJqaUNUa1dzTFFwSkZYaHlETzFxQnE4TzlobFpRWWdpenZZZDJidUZ2Q0h4Wi05dUVtLVl1c0dHUE9zWVAtV21JTG85QnBDaGJfM015NGpfakFuMVFaVnJ3VmdEbzNKSGxTT0NFVWRkdVFfLUltUjRFcER0cldLR0o0RHhQbUg1?oc=5",
+          "source": "UrduPoint",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaU93amNWajNmeXZLS3FIaFNSRU1vVFVlcjlvWVl6UTZlX0FmT2FBTHNQRVI5bUtTZm9aQ2k4S2ZsQjB3VkJwaE5mZ3F0VGVZRHE5ZHFIaW5VOUlGa2VGZW1UZ3l1NU52TkZUSjI4QkpPc0dYTm1EdjlTLVFtTmtQNXlGMzIzbndPQUp3bEt1VUswdEk?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral 5. Nano and Flash",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "source": "Mistral",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral Releases NemoChonk, Mistral 5 Flash and Nano as Open Weights - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3BKS2Joa1A5V05Ma0JZbUwxaDhLUFROR3E2NVFkRkxmTlBodVJqb1lGVzVqb3B2VkY3RWphM3dFV1o5QUUyT1ZFTFpuX3k4TTlDZlJoMWFiSkV3NUNyWlVlU2I3U0lvZjBldEp5eTdSNnQ1aUJ0U2pkWGowRFlRNGRfMUx6NDZpclN1Y3poUzQ?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "grok-4-8",
+      "name": "Grok 4.8",
+      "company": "xAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-13",
+      "last_seen": "2026-12-18",
+      "summary": "Musk admitted Grok 4.8 trails Claude Opus 5.5.",
+      "specs": {
+        "params": "2.5T",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Musk Sets Grok 4.8 Launch for Next Week and Grok 4.9 for Later - www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pamZNbHh2T20xWTZweWUyVlRLb3lXVHZ3N0kySDB2LU90dVl5M191Q1pQcUF2V29qZ3BVclIteENDZk5CdGdWSThYR1VQUDZMaDNQbFJyb1Y4ZmM?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Elon Musk Previews Grok Release Cadence: Grok 4.8 Due Next Week, Grok 4.9 to Follow in Three to Four Weeks - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scWRHU1liSkRQdUtqUmhTZi1rUEFYS2pQQmNrNms1VUJ0czVWX3R5M3haNFJPWmZLVUdieDY5RDNITDllRWtLekxpNVhhQ05VQWV1bktnUWhrLXdHNnBkeXg5TkdOZDM0YnNiVXhpbUtWaXhhSmc?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Grok 4.8 teaser hints at December 9 release date - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+          "source": "TestingCatalog AI News",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Step 5 vs Grok 4.8: Why the Callable Grok Still Loses - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMFRsU1hnMkIzSmdQNkplQ1g5MmJJeXZidk1wSllWMVgxckhzTzFPcUVNVzVOSGRYejgxdEUydkNXeTBfaEtwbGZHdVNDS1phVVRBY0Y2WE5RTXFJSGc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8 - NextBigFuture.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXRpU0VNcno2OHNyb19sWjNaUXlSSi1wX2xEU1R3VnZ1a2xJM0NvM3pNandPeGQyaE81aGt0LWxVMW9WSGRXbTJtT0tkLXJGdmt3RS1wUTJzZzN0T0laYlJjeldKODJibnBOSVJDOXZRYWN6NmZ2T1pIa2xNV2NNYlVha21ZM1VUaVVLNUFyaXRJVjRiOVdOVnFIRVp3dw?oc=5",
+          "source": "NextBigFuture.com",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
+          "source": "Cointribune",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
+          "source": "ForkLog",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Grok 4.8 Soft Rollout: RL Done, Bot Test This Week - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sd0NHX18yTmN5NEROSGJ3Skctd3dqTEMzU0ZUSkhGSzZRanVkbDJnTi1rbVFLLUMyZjAzNGZIQzZlNWh1QXpBV0ZKdmkwbGNXZm1hb0cyT1RRY1hmZkdqOS1FOHBNRktHYmxhVEJRSGZpNWRrTGJZbGo1UHJvZw?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-11-10"
+        },
+        {
+          "title": "Grok 4.8: Five Weeks Past Deadline, Still No Model ID - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kNENOWFpJaE52QkZPQWoybjNqdFd0UzVONEwyeXFBdTQzUXlQTFlCcXlOWWpQUDJTLVFSYXpNNk1LSzRsbTFPa294SXZBREpiaE90bndENA?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "Grok 4.8: 2.5T Params, C++ Stack, RL Next (Sept 2026) - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHJINDBKMVd6TzQtNEVpUXBxU2RtdXRrMVNMY25LemVZVzFLb1ZGYVBrOW0yUVFKWHgxTERDTVd0QVpfMlB2aGpzY215Q0hNUVVGMlZScm1jWlFCb2VKT3M3NVRJVXZSRVNXb19HbzB0b0dZV21yWGlLWDFJTE1CX3lGd25DZGVY?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "Elon Musk Shelves Grok 4.7 and Unveils Grok 4.8 Instead - Startup Fortune",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUdVOUVmenA3VV85YXRySXI2MUJ1M010WVFGaGhaZDZBSzBORUNPTzAtQTY4dC0wZXFFam1MY0hRa3lyZ3R0b1lMWHIzREhpNGhZd0RZZDhLb2d1OVlvOFJiQWRCTUxGVG0yTWVJeS1uT2VzaTlZWWt5MXVYSkRYTHFlV3lKUHZV?oc=5",
+          "source": "Startup Fortune",
+          "date": "2026-09-13"
+        }
+      ]
+    },
+    {
+      "id": "grok-4-9",
+      "name": "Grok 4.9",
+      "company": "xAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "summary": "Musk Sets Grok 4.8 Launch for Next Week and Grok 4.9 for Later",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Musk Sets Grok 4.8 Launch for Next Week and Grok 4.9 for Later - www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pamZNbHh2T20xWTZweWUyVlRLb3lXVHZ3N0kySDB2LU90dVl5M191Q1pQcUF2V29qZ3BVclIteENDZk5CdGdWSThYR1VQUDZMaDNQbFJyb1Y4ZmM?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Elon Musk Previews Grok Release Cadence: Grok 4.8 Due Next Week, Grok 4.9 to Follow in Three to Four Weeks - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scWRHU1liSkRQdUtqUmhTZi1rUEFYS2pQQmNrNms1VUJ0czVWX3R5M3haNFJPWmZLVUdieDY5RDNITDllRWtLekxpNVhhQ05VQWV1bktnUWhrLXdHNnBkeXg5TkdOZDM0YnNiVXhpbUtWaXhhSmc?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4",
+      "name": "Claude Opus 4",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "summary": "Ex-Anthropic safety lead Mrinank Sharma alleges under oath that safety bar was lowered before Claude Opus 4 launch: Here is what it means",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Ex-Anthropic safety lead Mrinank Sharma alleges under oath that safety bar was lowered before Claude Opus 4 launch: Here is what it means - Education Times",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNTThzQ3pPcDBsMlQ1cGJZWjJacHZUSkU3R0R6OGl0ZENYNVpONEc5TFpNUHIyR0ZzNUxWZF8zbjg0Y2ZnZkNpRGdWbzg5Y054M1FtRUVWd1d2U245THBjZmNRTGhUS1J3V1FVVEZ0S2RkOUxHVDJCSXI0MERoRHdVQ2o1LXRTbW9EZjBSNHVoTmY0ZDJtX3NsVEVlNTFsUUt3Y04xM3ltb3ozakFLa0NEZXIxNm9ucHdLaFg2Q0hreUtVTnJmY3pudl9SaVVlWXZfR3EzOXlBN2xqampPbjhESUlqSUw2VjcwR2dCMF9SSVBUdDRvdUNycFNQaGxVZHpSakFKZnhBMW53VTNzV1dEeFVQVjZzSmlNVXBLUXI1WXA2aDlkQTdYZTVR0gGvAkFVX3lxTFBpdmJWbEFMTnlITFZIUmVQeHhaVG5XQ3VJaktuMFhRSmxJQUZnWTFDV1J3MGViVGpFTXJmdl9OS1hMYktSc2x1NS1TeXBjZDRvOFFLYUZtdFVIVTk5WjR6Z0lOQjJweTRMdVp6b3BndkxrOXd4dklOTUtzQlRIT0ZyZ1BCWHMwR1hISS03VEw0Z1dPV2ZnQlByTDU5MlNtXzlZZWVFVkpuSk5hd3V0WnZ3V1d3UlJvZWVuRzdmQk1sTmt0Ni1KS2F5eGFNV1JzZDltb3JWQk1Td2pUOVRsN2RwQl9SZGtqeWl6M0ttN0IyNU1FZlp5OGRQQ24xQy15VmNnNllVdU1KVVFnTVJQQmY0dDRJdDctODl3dXV0YmtxVnhWdzhSbFkwQWQ5OTZrUQ?oc=5",
+          "source": "Education Times",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "deepseek-v4-1",
       "name": "DeepSeek-V4.1",
       "company": "DeepSeek",
@@ -182,6 +426,12 @@
           "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - IndyStar",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQVUZpbndqdVBnd1A4OXpPdk12ZWMzUTMzY3RQMDNvSDc1Nnd4MWpTa3VONjduVm95OGpFell3MUdwZTRNVkxKVm82eW96VDJvaDhtYi1oTUtRS2t1UUpGTlJFTzJ5dTFBcGVGeVZWdEtzT24wZGcxeWJPLTktSnhBNFBwc1loOUxnemF6SFp6NHJkYjFLQ2I2Xy1rTVhNeGdUc0loV3JHSlprLVpXbjNDcHE0dWtOTDVXOS14WkI3eDJJT2tPaGIxZHNTMXMwUnNZTElN?oc=5",
           "source": "IndyStar",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - MetroWest Daily News",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
+          "source": "MetroWest Daily News",
           "date": "2026-12-17"
         },
         {
@@ -237,12 +487,6 @@
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2piSUNadk8tY01PQzMtSm5RVDUtU1pVSDJMTVA4WUxEV1U3V2RrSGJfT2F0a1hwLXBlVlo5djRVNW9lSFlGamJlMzJvelhtWGlBQ3dfNFB3c3k2MC00Z3NuNUUtQnFZdWMzZFhkU1IxUlZVNzVUSER0Q2JuM1hMM0ZTa1o3OE1MTHB3aWRRQ0pPdw?oc=5",
           "source": "Pasquale Pillitteri",
           "date": "2026-12-02"
-        },
-        {
-          "title": "Claude Opus 5.5 vs DeepSeek V4.1 Pro: One Model, One Name - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE83bEFBTFNmbmZldFRKQzl2RTg2dGowemxhdGl2dldia1haTVZETFVZTFgyWVR3cWtDb2hyMjFTQnE2VTVnTzVjbk1jVEw2YjNyLXk2ZTM3UTUtZ2VPR3JSNl9wZVpEdkhSLVdtSlJ3OVJ5bEdoNWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-10-25"
         }
       ]
     },
@@ -298,61 +542,6 @@
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GS1VnbFFFLWVpdVhvUDA3WTNFc09IakdnMkRiRldGdmZKZHhqNnd0TU9kODRmMG9GY1RsTlMwMFo4dHA3?oc=5",
           "source": "Digg",
           "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "id": "mistral-5",
-      "name": "Mistral 5",
-      "company": "Mistral",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "summary": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
-      "specs": {
-        "params": null,
-        "context": "1M",
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "rules",
-      "sources": [
-        {
-          "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaU93amNWajNmeXZLS3FIaFNSRU1vVFVlcjlvWVl6UTZlX0FmT2FBTHNQRVI5bUtTZm9aQ2k4S2ZsQjB3VkJwaE5mZ3F0VGVZRHE5ZHFIaW5VOUlGa2VGZW1UZ3l1NU52TkZUSjI4QkpPc0dYTm1EdjlTLVFtTmtQNXlGMzIzbndPQUp3bEt1VUswdEk?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral 5. Nano and Flash",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "source": "Mistral",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral Releases NemoChonk, Mistral 5 Flash and Nano as Open Weights - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3BKS2Joa1A5V05Ma0JZbUwxaDhLUFROR3E2NVFkRkxmTlBodVJqb1lGVzVqb3B2VkY3RWphM3dFV1o5QUUyT1ZFTFpuX3k4TTlDZlJoMWFiSkV3NUNyWlVlU2I3U0lvZjBldEp5eTdSNnQ1aUJ0U2pkWGowRFlRNGRfMUx6NDZpclN1Y3poUzQ?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-12-17"
         }
       ]
     },
@@ -4845,85 +5034,6 @@
           "effort": "xhigh"
         }
       }
-    },
-    {
-      "id": "grok-4-8",
-      "name": "Grok 4.8",
-      "company": "xAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-13",
-      "last_seen": "2026-12-06",
-      "summary": "Musk admitted Grok 4.8 trails Claude Opus 5.5.",
-      "specs": {
-        "params": "2.5T",
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Grok 4.8 teaser hints at December 9 release date - TestingCatalog AI News",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
-          "source": "TestingCatalog AI News",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Step 5 vs Grok 4.8: Why the Callable Grok Still Loses - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMFRsU1hnMkIzSmdQNkplQ1g5MmJJeXZidk1wSllWMVgxckhzTzFPcUVNVzVOSGRYejgxdEUydkNXeTBfaEtwbGZHdVNDS1phVVRBY0Y2WE5RTXFJSGc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-01"
-        },
-        {
-          "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8 - NextBigFuture.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXRpU0VNcno2OHNyb19sWjNaUXlSSi1wX2xEU1R3VnZ1a2xJM0NvM3pNandPeGQyaE81aGt0LWxVMW9WSGRXbTJtT0tkLXJGdmt3RS1wUTJzZzN0T0laYlJjeldKODJibnBOSVJDOXZRYWN6NmZ2T1pIa2xNV2NNYlVha21ZM1VUaVVLNUFyaXRJVjRiOVdOVnFIRVp3dw?oc=5",
-          "source": "NextBigFuture.com",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
-          "source": "Cointribune",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
-          "source": "ForkLog",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Grok 4.8 Soft Rollout: RL Done, Bot Test This Week - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sd0NHX18yTmN5NEROSGJ3Skctd3dqTEMzU0ZUSkhGSzZRanVkbDJnTi1rbVFLLUMyZjAzNGZIQzZlNWh1QXpBV0ZKdmkwbGNXZm1hb0cyT1RRY1hmZkdqOS1FOHBNRktHYmxhVEJRSGZpNWRrTGJZbGo1UHJvZw?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Grok 4.8: Five Weeks Past Deadline, Still No Model ID - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kNENOWFpJaE52QkZPQWoybjNqdFd0UzVONEwyeXFBdTQzUXlQTFlCcXlOWWpQUDJTLVFSYXpNNk1LSzRsbTFPa294SXZBREpiaE90bndENA?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-09-14"
-        },
-        {
-          "title": "Grok 4.8: 2.5T Params, C++ Stack, RL Next (Sept 2026) - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHJINDBKMVd6TzQtNEVpUXBxU2RtdXRrMVNMY25LemVZVzFLb1ZGYVBrOW0yUVFKWHgxTERDTVd0QVpfMlB2aGpzY215Q0hNUVVGMlZScm1jWlFCb2VKT3M3NVRJVXZSRVNXb19HbzB0b0dZV21yWGlLWDFJTE1CX3lGd25DZGVY?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-09-14"
-        },
-        {
-          "title": "Elon Musk Shelves Grok 4.7 and Unveils Grok 4.8 Instead - Startup Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUdVOUVmenA3VV85YXRySXI2MUJ1M010WVFGaGhaZDZBSzBORUNPTzAtQTY4dC0wZXFFam1MY0hRa3lyZ3R0b1lMWHIzREhpNGhZd0RZZDhLb2d1OVlvOFJiQWRCTUxGVG0yTWVJeS1uT2VzaTlZWWt5MXVYSkRYTHFlV3lKUHZV?oc=5",
-          "source": "Startup Fortune",
-          "date": "2026-09-13"
-        }
-      ]
     },
     {
       "id": "sov-omni-1-mini",
@@ -10396,31 +10506,6 @@
           "url": "https://github.com/trycua/cua",
           "source": "Hacker News",
           "date": "2026-09-19"
-        }
-      ]
-    },
-    {
-      "id": "cactus-needle-3",
-      "name": "Cactus Needle 3",
-      "company": "Cactus",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-18",
-      "summary": "8-29MB automation models claimed to match DeepSeek V4 Flash.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Show HN: Cactus Needle 3: 8-29MB automation models can match DeepSeek V4 Flash",
-          "url": "https://cactuscompute.com/needle",
-          "source": "Hacker News",
-          "date": "2026-09-18"
         }
       ]
     }
