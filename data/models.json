@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T05:31:47.795Z",
+  "updated": "2026-12-18T12:56:23.204Z",
   "models": [
     {
       "id": "nemotron-3",
@@ -169,7 +169,7 @@
       "last_seen": "2026-12-18",
       "summary": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
       "specs": {
-        "params": null,
+        "params": "422B",
         "context": "1M",
         "modalities": null,
         "open_weights": true
@@ -213,39 +213,39 @@
           "date": "2026-12-18"
         },
         {
+          "title": "Preview versions of the high-performance open-weight models 'Mistral 5 Flash' and 'Mistral 5 Nano' have appeared, and Strata developers have confirmed support for them, stating that they offer performance comparable to Claude Haiku 5.5. - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85QW1nZjVMLWhwaUdMV0xjSWJXMVI0cm5XVE1qdVR3M0dtb3NpZXdpYjFLd2lrTHZxM2paX3ZoREJLSzFnOWRxYVF4NWFsYU1YdzhZQko5ZHhLYnpsdDloSFppcmtCUlBvRV9hREY4clE?oc=5",
+          "source": "GIGAZINE",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Nano and Flash open-weight AI models unveiled with 95B and 422B parameters - FoneArena.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wc0lyMDVtYnZ4SDZGSm5iUUUxUEN3N19MVnM1Y2lfNTFPTGZVSTE0YTBPTS1ZbE9POVV3N1NJbUtKNUhxcV9wbHU5Z0g5Qmt0MXU2R0NFSnFWVGdoVUMwUkktYnRMblF1MkY1OTZ3T3PSAXZBVV95cUxOSEM2aEJyNnVrcUN2SXktcGVCdkctZ0diSjU2dEFMNnVMWFF3OVF0dWczYXVJQTZnbzV0TWtNRlRWUWdGa2c3NDZGSE9MZUZmQXVHa29TSVJNTGRHNVVCbzl1R0xoRWx3ekJMdDZvR1RFVFF1aDhR?oc=5",
+          "source": "FoneArena.com",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3lOMXJCYUlIR253U195YmFSWXFKRjQ0Z29MWGZBZGRibm9mT3FwUHVLZ28xc0hPc3hTUlB1OUVERFpIT3Q3ZDh0ZWp6RTNoaWFrODZoZGVha0stQnpoYkhiemRhaFFiemYwRUJ1bDhCc0hNbGZ1WDRrRl9qa0p4ME9zUk1HX2ZLQnFRTUZQbE5oT1QwTkQyTFFpYnRjcUx6bTdqc2pqQ0dWTGFGd2dZUE52Wl9pRnJhMUhnY1FpcUF6R0I2dDlNSjZ5aTlPS1c3VWc4VHoxVE5VTTRpYVZ3aEcxbjJtWU12RnhpQkVR0gH0AUFVX3lxTE5yM0VzampLQ0hhYXAzYjBsMXNucVk4aTByTXIwWTN5NG5CTGN4SFVDVGF3d3dfWDE2N0xRRWQ5LUhGNkt3MXNGeHdxQ3B3ZVNldVpaNTI4bW9XRXBfcHB6ZWpqYTF6QWNQbGZpaFIyOWZKaVhia3JUeGhLcEhXZGlzUGJxMkpmVFBqdWNNbXBhcVdQcXlVTUZNNXdfVEsyMzJnZXdOTkh4RnMwREV1TVdOUHFEUi1pXzc0d19oVVh5YktCSWZ0TDVsd1NDZ3VTR21YLXo5QUJaQXFoOGtkWUpacVJqSGdneGNlNy1oZm9wcUxHdHI?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Flash Preview Lands One Point Behind DeepSeek in Independent Test at Similar Task Cost - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMVNPd3h1eG5YNi1MU1JCNTYzbF9jZlJNOXdwOG0tZ3Z3eHVjWnZLLXhaTVQ2U1NRYWwyQ21MZHB0c3hfQURMRHcwcGVUR0ZydDB6Zk01SWZJaElYMTBtNmdKOGppajJUZkJsM3JwUFZhM21MRDdVckN3UjhKSUlXM1dRLUJmOW9yVVZtNTVBNXUyT1A4ay1NYzRvREZTUEdVQ3NCdENVLTZmd1hPanZKMi1sODRqbmoyOUxHb2RGY29BdTJjX0VJOXZVajZJMDdsRW1pS0o0U2VESzZrZ3c?oc=5",
+          "source": "Tech Times",
+          "date": "2026-12-18"
+        },
+        {
           "title": "Mistral 5 Flash and Nano: Listed, Not Announced Yet - explainx.ai",
           "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPVUR1MjUxenFjaHdaWjdETTMtN1RDMFVPdUdySlEtQXE5Q0E3U2VVeGdsY1dxa2ZsYzVuQy1fN3lncDlXU0ZfWXpJX0Vzak9aMk5jQ2NQVVNJakxtNzRhbXVuZERBaUdEOE9LY0Nwdjl5ZGZ1dGh1MUx0SnZLdEpmZENNLUZ4cElaNzRydzg0NlliRDNmNzVwc1lxVXJsem5vSWRaLUtELTB6NTJzUVZ5U1VVLWxEX0prR3lFOVBZTXdaYXRpY05HSG5wV181OG9hdnh2MWdrQlI?oc=5",
           "source": "explainx.ai",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral 5 Debuts With Open-Weight Nano and Flash Models - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQaU93amNWajNmeXZLS3FIaFNSRU1vVFVlcjlvWVl6UTZlX0FmT2FBTHNQRVI5bUtTZm9aQ2k4S2ZsQjB3VkJwaE5mZ3F0VGVZRHE5ZHFIaW5VOUlGa2VGZW1UZ3l1NU52TkZUSjI4QkpPc0dYTm1EdjlTLVFtTmtQNXlGMzIzbndPQUp3bEt1VUswdEk?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral 5. Nano and Flash",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "source": "Mistral",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral releases open-weight Mistral 5 Flash and Nano with 1M-token context - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOczNoSlBIbzdtQXJ0VjB1RmNoZHFqVlR1UEZlM2drTE1ySm9oa1kzbkI5UmN6YlRKNHRFMEdJRjFxclI2bHgwWC1meVZwQjQ2VFFrVHAydGQ1dkx4LW14VUp0VVBEUTRIbEZ2amNqSUlIZnExajRRVnBwY1Nib2oxTElXTUl2V0prc0JaMGtCamc3UmtEbGpUTjJYT2w?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral Releases NemoChonk, Mistral 5 Flash and Nano as Open Weights - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPX3BKS2Joa1A5V05Ma0JZbUwxaDhLUFROR3E2NVFkRkxmTlBodVJqb1lGVzVqb3B2VkY3RWphM3dFV1o5QUUyT1ZFTFpuX3k4TTlDZlJoMWFiSkV3NUNyWlVlU2I3U0lvZjBldEp5eTdSNnQ1aUJ0U2pkWGowRFlRNGRfMUx6NDZpclN1Y3poUzQ?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Mistral announces Nano and Flash, the first two Mistral 5 AI family models - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNbFlZLUdIdWgwV2o4bzEwelFHcGVyOUFjM2otNzJnZXVyWHV3ZjhKZ0paQUtfMS1wMW9kMGxjdlFEY1VSM3cxNHUwVjlXbC0wd3Jwb1piOC1Pc0thRkxIUzNKS2IweTVyeVNGV3dRdEJLUnhURFFPbWdqSjlyLV95N1ZIQmVNcXZNemE1YnZpS3B0YTN4bDdYYlB4ZElraGtsR29jNGk4U3gtRkRWbVE0?oc=5",
-          "source": "SiliconANGLE",
           "date": "2026-12-17"
         }
       ]
@@ -277,6 +277,12 @@
           "title": "Elon Musk Previews Grok Release Cadence: Grok 4.8 Due Next Week, Grok 4.9 to Follow in Three to Four Weeks - BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scWRHU1liSkRQdUtqUmhTZi1rUEFYS2pQQmNrNms1VUJ0czVWX3R5M3haNFJPWmZLVUdieDY5RDNITDllRWtLekxpNVhhQ05VQWV1bktnUWhrLXdHNnBkeXg5TkdOZDM0YnNiVXhpbUtWaXhhSmc?oc=5",
           "source": "BigGo Finance",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Elon Musk Announces Grok 4.8 Will Be Released Next Week, with 4.9 Expected in Three to Four Weeks - TechRitual",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CRV8zVkdlYXdDa01kRzJRQzllLWhYTXdDY2NaWkNTM05GNTZQYkFkZ1VaUENZOXc0WTg5c3FOVmdJNktZUG80ZTlXSmZJeWtlLWlnbWs3UEFFaDN6LVhuYldR?oc=5",
+          "source": "TechRitual",
           "date": "2026-12-18"
         },
         {
@@ -332,12 +338,6 @@
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQaHJINDBKMVd6TzQtNEVpUXBxU2RtdXRrMVNMY25LemVZVzFLb1ZGYVBrOW0yUVFKWHgxTERDTVd0QVpfMlB2aGpzY215Q0hNUVVGMlZScm1jWlFCb2VKT3M3NVRJVXZSRVNXb19HbzB0b0dZV21yWGlLWDFJTE1CX3lGd25DZGVY?oc=5",
           "source": "explainx.ai",
           "date": "2026-09-14"
-        },
-        {
-          "title": "Elon Musk Shelves Grok 4.7 and Unveils Grok 4.8 Instead - Startup Fortune",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWUdVOUVmenA3VV85YXRySXI2MUJ1M010WVFGaGhaZDZBSzBORUNPTzAtQTY4dC0wZXFFam1MY0hRa3lyZ3R0b1lMWHIzREhpNGhZd0RZZDhLb2d1OVlvOFJiQWRCTUxGVG0yTWVJeS1uT2VzaTlZWWt5MXVYSkRYTHFlV3lKUHZV?oc=5",
-          "source": "Startup Fortune",
-          "date": "2026-09-13"
         }
       ]
     },
@@ -398,6 +398,79 @@
       ]
     },
     {
+      "id": "claude-haiku-5-5",
+      "name": "Claude Haiku 5.5",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-07",
+      "last_seen": "2026-12-18",
+      "summary": "Anthropic launched its third Claude 5.5 model ahead of a planned IPO.",
+      "specs": {
+        "params": null,
+        "context": "1M",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Preview versions of the high-performance open-weight models 'Mistral 5 Flash' and 'Mistral 5 Nano' have appeared, and Strata developers have confirmed support for them, stating that they offer performance comparable to Claude Haiku 5.5. - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85QW1nZjVMLWhwaUdMV0xjSWJXMVI0cm5XVE1qdVR3M0dtb3NpZXdpYjFLd2lrTHZxM2paX3ZoREJLSzFnOWRxYVF4NWFsYU1YdzhZQko5ZHhLYnpsdDloSFppcmtCUlBvRV9hREY4clE?oc=5",
+          "source": "GIGAZINE",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Anthropic launches third Claude 5.5 model, expanding AI lineup before planned IPO - Reuters",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbENadk1Lcm1iLUZOd0hYSmRZLWJHLTd0YjAwTExuMVozWW9McllnVWJuTHdPY3ZfRWJwVGdzMmpVaHhvODVVMkFMd0U0ejdyRjQxcEJMVzRqcTJqbWVaLXI5QnM1ckRSYmZVYjlBR2NqRTZaaW42QjFZMC00ZmxKOF9Fal9EODV2dEZnb1BPUDBlSFJrRDVtWkNLTWhacE04b3dyemlvckZTR3JmR0xONmxGb19hNU1tWFJMcVlJajNYUQ?oc=5",
+          "source": "Reuters",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "Introducing Claude Haiku 5.5 - Anthropic",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MUNId0d0TmJZUzNMVGwtcU5ZX0ZGYnlwZFVlRUxaM2tndlktanQwR3Z5OWJvMVRhWlNsVkhlWEpzY3pMY0M5Wl9DWkptZmlMYUtleA?oc=5",
+          "source": "Anthropic",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "Anthropic Releases Claude Haiku 5.5: A Small Model With 1M Context Priced at $0.10 per Million Input Tokens - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ004TDgwUFlDTU9VcE12Rl9IZDRVR0VNREdxdWQ0dTNnRlpQbmNVa25uZGhDN2FNTklfVENRZFN6cmpFWU1jdEwtV2VMcDV2Y2lCMDFLbXQwSThrRHRQaTdjZDEzQm03Rnhhc1BybEt2VEVUT0t2UUZmZ1MyMEVEX09ZV01UMXhxNFVldnBacWlGd3ZwUXlRaklsb0ttNlFnRm9zbExWM0Z5Qld4TnV2OHduaDZ4NWVsR3VONDZ0eDhXT25MejRuQk1oTF84RVItT0JvOTlHazhBdFlUeGRz0gHfAUFVX3lxTE1DTThMODBQWUNNT1VwTXZGX0hkNFVHRU1ER3F1ZDR1M2dGWlBuY1Vrbm5kaEM3YU1OSV9UQ1FkU3pyakVZTWN0TC1XZUxwNXZjaUIwMUttdDBJOGtEdFBpN2NkMTNCbTdGeGFzUHJsS3ZURVRPS3ZRRmZnUzIwRURfT1lXTVQxeHE0VWV2cFpxaUZ3dnBReVFqSWxvS202UWdGb3NsTFYzRnlCV3hOdXY4d25oNng1ZWxHdU40NnR4OFdPbkx6NG5CTWhMXzhFUi1PQm85OUdrOEF0WVR4ZHM?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "Anthropic releases Claude Haiku 5.5 small model and halves Sonnet 5.5 cache read prices - SiliconANGLE",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0pNOFU1Vk9OTXVjSnhQY1hqUWtIWGZSbWYtTUFTRTRhcE9qYUlaNklFbkdfaXBvVFllbnhFUHNSZVFvazFEMkdSOVYyR2toa3RuNC1tMjR2WWNSSHVmZGhxay1kbnlqZU50cUxxSDlMbjdFV1Q0NG1oMWZNVEQ5SW1Xcnp6a2R6UW1kQkUxU1E1UFAtRnRMTzhieFo4bUprNERRckpneXJ4ZUY0bklRUm9xSmtPNWJMV3g5bnY5WUk5QQ?oc=5",
+          "source": "SiliconANGLE",
+          "date": "2026-10-07"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8964646464646465,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.6125,
+          "effort": "xhigh"
+        },
+        "fmath": {
+          "score": 0.7508771929824561,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.484,
+          "effort": "max"
+        }
+      }
+    },
+    {
       "id": "deepseek-v4-1",
       "name": "DeepSeek-V4.1",
       "company": "DeepSeek",
@@ -432,6 +505,12 @@
           "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - MetroWest Daily News",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQOUJnTC1BVF9oN0hZRmpDek9wWHhfUHBHTy1yNjZqZmRRUmlsXzcybDlfTHFTbHBHSlFRMEN6VHFiVUxYTkdpOGpUcFlNMXdfV2FETHJRTGxTVzV3b0UzLWljQmVqWGNHMnl1emVETHhTSlRZQ2lybzN6MDRETW9OY1FHcjJxYVU1c1lWTUlaWDMzV09xd0Q4bUtLWTVTQ2p0VHBDdEhwbzR3YWtyZmgtM2FBNXhGVkEyd3QwZkVtRTVGWnRENUE5U2dVaFBQbWI3aFNlWmNHZkljb2FsYW1MNg?oc=5",
           "source": "MetroWest Daily News",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - Akron Beacon Journal",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPVVlBeV8tV3hJZHN0NG9xelJFalpmYWJJM0h0Vmd1VE01WWpZaE5BY3lyeTBOc2lYZ3JUMWdBa3o1SmpBa3pwVkxxTW1EUzF2aXNEOXhGQWlydTljSDJOUm5nMW5QRE9jME5SUlFGOXdDVmNiMWhvLUZwMHRwaE1UTmNEaDRadE5MNkhqSXNaVEg3TXJHeXVLa3BkSmc3cDFmeUEtYzlOb1ZyUEpFRFJ3NFpFcDc1cjgtdWs0azJodTNLM3pQZ2xiWU5Oam1LX3FBTU5SRnZEdTBrUQ?oc=5",
+          "source": "Akron Beacon Journal",
           "date": "2026-12-17"
         },
         {
@@ -481,12 +560,6 @@
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UDVVMHF4bEZnWEp6MUFBOGdqT2wwbXNqekF1QzRZRkRjZU9TOS1UQk9BdHlJcGN2VzJJa24ycDIxY2p3SDA3a1RhaDk0V2RsM2ZNMmEyaDRHbk5rY2sya1RkLTlXQ1VsNnBwX1ZqQQ?oc=5",
           "source": "OrcaRouter",
           "date": "2026-12-03"
-        },
-        {
-          "title": "Looped DeepSeek 4.1 arrives, a 552B model that runs on a Mac - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQT2piSUNadk8tY01PQzMtSm5RVDUtU1pVSDJMTVA4WUxEV1U3V2RrSGJfT2F0a1hwLXBlVlo5djRVNW9lSFlGamJlMzJvelhtWGlBQ3dfNFB3c3k2MC00Z3NuNUUtQnFZdWMzZFhkU1IxUlZVNzVUSER0Q2JuM1hMM0ZTa1o3OE1MTHB3aWRRQ0pPdw?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-02"
         }
       ]
     },
@@ -4513,73 +4586,6 @@
         },
         "fmath": {
           "score": 0.9087719298245615,
-          "effort": "max"
-        }
-      }
-    },
-    {
-      "id": "claude-haiku-5-5",
-      "name": "Claude Haiku 5.5",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-07",
-      "last_seen": "2026-12-06",
-      "summary": "Anthropic launched its third Claude 5.5 model ahead of a planned IPO.",
-      "specs": {
-        "params": null,
-        "context": "1M",
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Which Claude model should you use? Fable 5.2 vs Opus 5.5 vs Sonnet 5.5 vs Haiku 5.5, with prices and cost per task - OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9pUTdqNEtuUlJiZ0hacVQtQjA3MXpQWW50QlFKX2JzVU1NZ080clIzb0pTRlg0b0dWNUxscU9NNjJza2hRcXpLZzJFNVRpS3VRNV9ya3FlWTRmUVd5cjMwS2VFMEhyN25mdEJCRmVUTGkxcXFXbGFR?oc=5",
-          "source": "OpenTools",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "Anthropic launches third Claude 5.5 model, expanding AI lineup before planned IPO - Reuters",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbENadk1Lcm1iLUZOd0hYSmRZLWJHLTd0YjAwTExuMVozWW9McllnVWJuTHdPY3ZfRWJwVGdzMmpVaHhvODVVMkFMd0U0ejdyRjQxcEJMVzRqcTJqbWVaLXI5QnM1ckRSYmZVYjlBR2NqRTZaaW42QjFZMC00ZmxKOF9Fal9EODV2dEZnb1BPUDBlSFJrRDVtWkNLTWhacE04b3dyemlvckZTR3JmR0xONmxGb19hNU1tWFJMcVlJajNYUQ?oc=5",
-          "source": "Reuters",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "Introducing Claude Haiku 5.5 - Anthropic",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE94MUNId0d0TmJZUzNMVGwtcU5ZX0ZGYnlwZFVlRUxaM2tndlktanQwR3Z5OWJvMVRhWlNsVkhlWEpzY3pMY0M5Wl9DWkptZmlMYUtleA?oc=5",
-          "source": "Anthropic",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "Anthropic Releases Claude Haiku 5.5: A Small Model With 1M Context Priced at $0.10 per Million Input Tokens - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNQ004TDgwUFlDTU9VcE12Rl9IZDRVR0VNREdxdWQ0dTNnRlpQbmNVa25uZGhDN2FNTklfVENRZFN6cmpFWU1jdEwtV2VMcDV2Y2lCMDFLbXQwSThrRHRQaTdjZDEzQm03Rnhhc1BybEt2VEVUT0t2UUZmZ1MyMEVEX09ZV01UMXhxNFVldnBacWlGd3ZwUXlRaklsb0ttNlFnRm9zbExWM0Z5Qld4TnV2OHduaDZ4NWVsR3VONDZ0eDhXT25MejRuQk1oTF84RVItT0JvOTlHazhBdFlUeGRz0gHfAUFVX3lxTE1DTThMODBQWUNNT1VwTXZGX0hkNFVHRU1ER3F1ZDR1M2dGWlBuY1Vrbm5kaEM3YU1OSV9UQ1FkU3pyakVZTWN0TC1XZUxwNXZjaUIwMUttdDBJOGtEdFBpN2NkMTNCbTdGeGFzUHJsS3ZURVRPS3ZRRmZnUzIwRURfT1lXTVQxeHE0VWV2cFpxaUZ3dnBReVFqSWxvS202UWdGb3NsTFYzRnlCV3hOdXY4d25oNng1ZWxHdU40NnR4OFdPbkx6NG5CTWhMXzhFUi1PQm85OUdrOEF0WVR4ZHM?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "Anthropic releases Claude Haiku 5.5 small model and halves Sonnet 5.5 cache read prices - SiliconANGLE",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNV0pNOFU1Vk9OTXVjSnhQY1hqUWtIWGZSbWYtTUFTRTRhcE9qYUlaNklFbkdfaXBvVFllbnhFUHNSZVFvazFEMkdSOVYyR2toa3RuNC1tMjR2WWNSSHVmZGhxay1kbnlqZU50cUxxSDlMbjdFV1Q0NG1oMWZNVEQ5SW1Xcnp6a2R6UW1kQkUxU1E1UFAtRnRMTzhieFo4bUprNERRckpneXJ4ZUY0bklRUm9xSmtPNWJMV3g5bnY5WUk5QQ?oc=5",
-          "source": "SiliconANGLE",
-          "date": "2026-10-07"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.8964646464646465,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.6125,
-          "effort": "xhigh"
-        },
-        "fmath": {
-          "score": 0.7508771929824561,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.484,
           "effort": "max"
         }
       }
