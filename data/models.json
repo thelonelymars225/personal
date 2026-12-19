@@ -1,6 +1,159 @@
 {
-  "updated": "2026-12-19T05:23:31.175Z",
+  "updated": "2026-12-19T12:25:09.535Z",
   "models": [
+    {
+      "id": "mistral-5",
+      "name": "Mistral 5",
+      "company": "Mistral",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-19",
+      "summary": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
+      "specs": {
+        "params": "422B",
+        "context": "1M",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia - CASRAI",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVBX1psbU92ZUM2UUpIVUN5dzBhcjNoTmhWTlNUdFlvQVVLeXFQZUItMFB2SlNqUWJYWktIUVRpQjRSRU1zb0xQOU82NWRpM2VCa1BJcGZFc2M4eDZPdUh0cWJCRWNRSDhaX2NKNHBHOGFmR3UzeUVMYVZFdHBwWFJTOA?oc=5",
+          "source": "CASRAI",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Mistral 5 Debuts With 40% of Its Predecessor's Parameters, Lifting First-Try Dev Task Success From 60% to 77% - XenoSpectrum",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CNXl5WjNxMHFVbXEyNlhHSXZrUmtVWS1HXzRUcWpsZEpOVWlkV2RrWGFFZ0xveElsY0VoTXJWUFV0aTBONS1PY3JiNUdENXRNMlZZT3VLRHJxTWgtYTdMS182V2xXQXZPeWgyZHptV1c?oc=5",
+          "source": "XenoSpectrum",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Nano Preview: 6.7B Active, 36 on AA vs Qwen - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXRhaExnWWs0TWZiN0ROS2x5cHVxdnNnRHVoWDRCRHQ5NmZydUxpZVBhMzF4U0pWTDdIQnpxLWZVOEZ2RGw4SzU0d0h2V292T2kwRUxnbVl2OGNrR3FhYXdjRzJualBxdHhlbzdNdWc0TTRXM2tYWktJWlhrY2lQU1k4dVRsU3RlZDVYZVVoMmd6V19jZEE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Nano Preview vs Mistral 5 Nano: Same Model - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yWXd2ak1lQktqMjJTcVpmVHJ4el9JdnVVOEZIc1JHNFM3YUNzS2Y0YU43dHJwRnZKUHRJM3pBZnlXbFJUWndVT2JsN1BKVGt3dEpPWFk2cHZGQi1fbDNXekFrYTdlYWFVVWJlY2JoZzQ3dG4teUh6QjdWMA?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Is Out: Flash and Nano Preview Specs & Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15OC16bW9adzZYN0Ztby1lbXJlWFdhX1E5QkV1WV8zYTFSVUlDUmlCRm9JazE4U25ydG5mRGs3OGw1MnRCdVRSU184SS1tRnFWSkdJeG1LaHBzWTUzSVp4NVppd2hvOXdSUnFr?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Previews Nano and Flash Open Weights - remio",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaldONWttY3R1MGZEZHI0SXlwc1VvOUFWVm11LTZ3YWJ4RnQtbUpWbzNpZHp2RE5UWEZKYWE0ZjRBemd3ZUF4OGhWYkFXckxDVkR1RFVkZm91VmR1WkRpSGZOYUcxb2ZrU2xrbk9idTBzcE5lSkpyaHNGTV9aZXVDZk9R?oc=5",
+          "source": "remio",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral Releases Mistral 5 Nano and Flash Open-Weight AI Models - UrduPoint",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlJEVDdZVnkyMHR1RVp3akRFNExpd215aXl4YzJsWnhSUThLOVhRTElJd3ZwcTdLS2xzR3g4Skxpb0xhcHVpV01NRl81UC1Jd3ZxR3RuQXVfbVFfMmJqaUNUa1dzTFFwSkZYaHlETzFxQnE4TzlobFpRWWdpenZZZDJidUZ2Q0h4Wi05dUVtLVl1c0dHUE9zWVAtV21JTG85QnBDaGJfM015NGpfakFuMVFaVnJ3VmdEbzNKSGxTT0NFVWRkdVFfLUltUjRFcER0cldLR0o0RHhQbUg1?oc=5",
+          "source": "UrduPoint",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Preview versions of the high-performance open-weight models 'Mistral 5 Flash' and 'Mistral 5 Nano' have appeared, and Strata developers have confirmed support for them, stating that they offer performance comparable to Claude Haiku 5.5. - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85QW1nZjVMLWhwaUdMV0xjSWJXMVI0cm5XVE1qdVR3M0dtb3NpZXdpYjFLd2lrTHZxM2paX3ZoREJLSzFnOWRxYVF4NWFsYU1YdzhZQko5ZHhLYnpsdDloSFppcmtCUlBvRV9hREY4clE?oc=5",
+          "source": "GIGAZINE",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Nano and Flash open-weight AI models unveiled with 95B and 422B parameters - FoneArena.com",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wc0lyMDVtYnZ4SDZGSm5iUUUxUEN3N19MVnM1Y2lfNTFPTGZVSTE0YTBPTS1ZbE9POVV3N1NJbUtKNUhxcV9wbHU5Z0g5Qmt0MXU2R0NFSnFWVGdoVUMwUkktYnRMblF1MkY1OTZ3T3PSAXZBVV95cUxOSEM2aEJyNnVrcUN2SXktcGVCdkctZ0diSjU2dEFMNnVMWFF3OVF0dWczYXVJQTZnbzV0TWtNRlRWUWdGa2c3NDZGSE9MZUZmQXVHa29TSVJNTGRHNVVCbzl1R0xoRWx3ekJMdDZvR1RFVFF1aDhR?oc=5",
+          "source": "FoneArena.com",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3lOMXJCYUlIR253U195YmFSWXFKRjQ0Z29MWGZBZGRibm9mT3FwUHVLZ28xc0hPc3hTUlB1OUVERFpIT3Q3ZDh0ZWp6RTNoaWFrODZoZGVha0stQnpoYkhiemRhaFFiemYwRUJ1bDhCc0hNbGZ1WDRrRl9qa0p4ME9zUk1HX2ZLQnFRTUZQbE5oT1QwTkQyTFFpYnRjcUx6bTdqc2pqQ0dWTGFGd2dZUE52Wl9pRnJhMUhnY1FpcUF6R0I2dDlNSjZ5aTlPS1c3VWc4VHoxVE5VTTRpYVZ3aEcxbjJtWU12RnhpQkVR0gH0AUFVX3lxTE5yM0VzampLQ0hhYXAzYjBsMXNucVk4aTByTXIwWTN5NG5CTGN4SFVDVGF3d3dfWDE2N0xRRWQ5LUhGNkt3MXNGeHdxQ3B3ZVNldVpaNTI4bW9XRXBfcHB6ZWpqYTF6QWNQbGZpaFIyOWZKaVhia3JUeGhLcEhXZGlzUGJxMkpmVFBqdWNNbXBhcVdQcXlVTUZNNXdfVEsyMzJnZXdOTkh4RnMwREV1TVdOUHFEUi1pXzc0d19oVVh5YktCSWZ0TDVsd1NDZ3VTR21YLXo5QUJaQXFoOGtkWUpacVJqSGdneGNlNy1oZm9wcUxHdHI?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Mistral 5 Flash Preview Lands One Point Behind DeepSeek in Independent Test at Similar Task Cost - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMVNPd3h1eG5YNi1MU1JCNTYzbF9jZlJNOXdwOG0tZ3Z3eHVjWnZLLXhaTVQ2U1NRYWwyQ21MZHB0c3hfQURMRHcwcGVUR0ZydDB6Zk01SWZJaElYMTBtNmdKOGppajJUZkJsM3JwUFZhM21MRDdVckN3UjhKSUlXM1dRLUJmOW9yVVZtNTVBNXUyT1A4ay1NYzRvREZTUEdVQ3NCdENVLTZmd1hPanZKMi1sODRqbmoyOUxHb2RGY29BdTJjX0VJOXZVajZJMDdsRW1pS0o0U2VESzZrZ3c?oc=5",
+          "source": "Tech Times",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-4",
+      "name": "Claude Opus 4",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
+      "summary": "Ex-Anthropic safety lead Mrinank Sharma alleges under oath that safety bar was lowered before Claude Opus 4 launch: Here is what it means",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Former Anthropic researcher alleges security rules weakened days before Claude Opus 4 release - Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNb21vMW1SSlVHaEZKM0g4YnV1RnNXNnNLRHVkWjhmNHdKT1lKSi0teWo2c0J1VmJPMlMyYmlrZUpzMXNtX1RxUXhISnZxWHBWbXdyQloxTlQtQm5VNWlwdTktRXZCQ3g5OGlSSFVVdm1RUWhxZENCT2t6ckEzTjFpOXlpR3luZHZmNzZTbENUZXNGRkk3RXgtc1ctMWRTT004aFR5Q0I2QmFmNC1MVWxtMXM2WFYxZm5YMm5pTi12UnNFMk1WQUE?oc=5",
+          "source": "Superpower Daily",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Ex-Anthropic safety lead Mrinank Sharma alleges under oath that safety bar was lowered before Claude Opus 4 launch: Here is what it means - Education Times",
+          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNTThzQ3pPcDBsMlQ1cGJZWjJacHZUSkU3R0R6OGl0ZENYNVpONEc5TFpNUHIyR0ZzNUxWZF8zbjg0Y2ZnZkNpRGdWbzg5Y054M1FtRUVWd1d2U245THBjZmNRTGhUS1J3V1FVVEZ0S2RkOUxHVDJCSXI0MERoRHdVQ2o1LXRTbW9EZjBSNHVoTmY0ZDJtX3NsVEVlNTFsUUt3Y04xM3ltb3ozakFLa0NEZXIxNm9ucHdLaFg2Q0hreUtVTnJmY3pudl9SaVVlWXZfR3EzOXlBN2xqampPbjhESUlqSUw2VjcwR2dCMF9SSVBUdDRvdUNycFNQaGxVZHpSakFKZnhBMW53VTNzV1dEeFVQVjZzSmlNVXBLUXI1WXA2aDlkQTdYZTVR0gGvAkFVX3lxTFBpdmJWbEFMTnlITFZIUmVQeHhaVG5XQ3VJaktuMFhRSmxJQUZnWTFDV1J3MGViVGpFTXJmdl9OS1hMYktSc2x1NS1TeXBjZDRvOFFLYUZtdFVIVTk5WjR6Z0lOQjJweTRMdVp6b3BndkxrOXd4dklOTUtzQlRIT0ZyZ1BCWHMwR1hISS03VEw0Z1dPV2ZnQlByTDU5MlNtXzlZZWVFVkpuSk5hd3V0WnZ3V1d3UlJvZWVuRzdmQk1sTmt0Ni1KS2F5eGFNV1JzZDltb3JWQk1Td2pUOVRsN2RwQl9SZGtqeWl6M0ttN0IyNU1FZlp5OGRQQ24xQy15VmNnNllVdU1KVVFnTVJQQmY0dDRJdDctODl3dXV0YmtxVnhWdzhSbFkwQWQ5OTZrUQ?oc=5",
+          "source": "Education Times",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-cascade-3",
+      "name": "Nemotron Cascade-3",
+      "company": "NVIDIA",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-19",
+      "last_seen": "2026-12-19",
+      "summary": "Nvidia releases open Nemotron Cascade-3, a 3B-active coding agent model",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Nvidia releases open Nemotron Cascade-3, a 3B-active coding agent model - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOaWV0bTZ4NFNaVHRPeFQ0aU5pTlUyQjdOeFFXdHNyMVRQUFZzdVA4SUx3ZlJFc3E0dWtuUjg1NGpEVFZIUF9VYW90UkxDN0E5cU5JWjY0Y3hjRVBGZmowNmxnZ21oUURBWFVFOTU2Y01nYmNsMzcxRy1Cc19EYXhuQ1hib1RlNXNnWDRkT0ZYS3ZHY0N4WkE?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Nvidia releases Nemotron Cascade 3, a 30B model with OpenMDW license - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTDFjTHFCUGRaVjY1NnRDdzFIWThjSnZGZ2Z3QUpYS1BZdVU2MkJZV2dZREN4RkFzV3JGM0JvSjJjdi11aEVlRDJ6QUZTYWpuZWVnZDlGMjNIaHo4bWZiVklUaUQxUVhaMzU4cnpRb0psVlg3bnJCLVJHV19OZW1BS2NyODZ4WlltblRpcWd4TU5JQmxaMVl1dXZyd0c?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-19"
+        }
+      ]
+    },
     {
       "id": "nemotron-3",
       "name": "Nemotron 3",
@@ -98,9 +251,21 @@
           "date": "2026-12-18"
         },
         {
+          "title": "OpenAI’s new GPT-6.3 Astra fails to stop 29.3% of the time in safety tests — and ChatGPT’s latest AI can reportedly read shredded documents and guess phone PINs - Tom's Guide",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbDRNY2NmTmhFaTRheWFSaGJ0Tk1LS1pnTmxCMXJEZF94WldRZnFqb09OWjhSYzV0bm5NcnZ0dTBZUnZtenlYU2tNNl9OYnhvOVhSQm9qbWtBRHpsTmJvakRvTHhDSndiQ3Q4SHNkUWJJdXVMeUJsMmJVWl9aMV9rSmlDU3pzcy0tX0VDUmdURkVxemUtVzhsYzJnY1VZanNuSUVYbTlpOUFFMVlteGdRRlhMZmNFOGtFeGVKQTBrdU5aRFBFbG1IMkFZT3A3c1NGYmJCVWRxTlQwVWM5WjJRcHZNcllrLTRWRTF1R3hYM3hUTk9FZU5BTVZ3RWFQSGxzTF9uaWhPaHpqcGh4a2NWeERuX2hSeUkz?oc=5",
+          "source": "Tom's Guide",
+          "date": "2026-12-18"
+        },
+        {
           "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
           "source": "WSJ",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iNW9yaVZscVl6MUZCUEctMTBfY29vem1KYUxNeXdmaGo2SjBqSjBUZlFoazc1dmk0TG9zTUZTYnRzOFlFeHhPa21UX1NQV0NRNFAtXzI1YTdJRXpMYV85WF9TdkJGeXlUU0JkeEFmeWgtZUlhS1V2RzkzUktCU1k?oc=5",
+          "source": "Crypto Briefing",
           "date": "2026-12-17"
         },
         {
@@ -128,6 +293,12 @@
           "date": "2026-12-16"
         },
         {
+          "title": "OpenAI's GPT-6.3 Astra reportedly cracks hidden smartphone passcodes in four out of five tests - Windows Report",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTV2cG50WjMxYkhob1U2eUN4M2JqMDBSLW9Fcjg0djNEUlg1SzNvUXIwOXlYV2NJUnhCc295UTdiWnN1cnF3ZWdNSTRhMnpxZ0tiOTBISnZoeEF4OFdHVUlFRHJLemItN1FkQmsxSkk1SXdtTWFwQTd1MUpaMkl3Mk82UG81S3RSbkhNRmxsdnhPSHR4ZzVteHpVZ3VVMllveVZMa2NIeXBEb0hSMTljMXBLbTYxTnl1WG1CSg?oc=5",
+          "source": "Windows Report",
+          "date": "2026-12-16"
+        },
+        {
           "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI - Fortune",
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2RUVrUDI3cXVLN3g0bkpmX3RXNkduM0p3THJFd3ljU2ZRY1pucE5mb2ZfaW84RmFGWC1YWXZtc0pKMlFn?oc=5",
           "source": "Fortune",
@@ -144,115 +315,6 @@
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
           "source": "Mashable",
           "date": "2026-12-14"
-        },
-        {
-          "title": "OpenAI's implied valuation rebounds to $1.4T after GPT-6.3 Astra launch - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdEdZZkhtYkk0SndOS2V4RzRNTHV1U0VTWHVTd2szYUM0TDVqMWItdExsWE1rNXV1V19NaHZkLU1KeVhPSldxb1JOdWZ0c2VQLVBPY1ROMnQ2ZHZPc0xqX3FaQXFfc3pzUFpEZFBZMWRWc2VaS0dJMXoyVVd1YW1BMEJiU0NPWGFzRFkzR09veDRPQUItRXl2cTBRTjl3WmpSY3g0a2RmM0M0WEFQUXREWU9XTkV1ZDZDbFNfZk96WVRqdTdQRjBOdl9DZXVDQQ?oc=5",
-          "source": "TradingView",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "OpenAI Releases GPT-6.3 Astra; Hong Kong Physical AI Stocks Rally, Innovusion Jumps Over 14% - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5VRzFjaUpCVzZ0Ylhyak5oNHVoTEI1RXdWNy1CcjdLYkUyTUhITFdCd3ViMXFMYndxTi1DNlluOHFCa2tLZE1fVmlRUTF4ejFjUWlCZjZZcDlqWnpGdTBSVndwZk1JYm1EYi0yaTlXVEt4SmZfRFE?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "OpenAI unveils GPT-6.3 Astra as it seeks to keep pace with Anthropic - The Hindu",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPN2lWSWlCemN6VUZQdXoyVEhlb2lyYkR4d01udUp4alB6VXBJbjJoN3Utc0NFWEh1b0k0ZDVLV281Sy1NMDA5eUtUNlJBcGNyMEQxRi1EUFIwVloyR2o1ZkRhRXNTLVBnN01PTWdvRTlPS2NlTHctMG0wdVVlMG4yemNaWE5GNDJrOS03bUxPNFA5X0VidDA3cXoySlZuQlE0SEt6Q0dWYUpIaXBXcEJJZWlqaFJ6bEt3VlNYUk1pRzh6QkdGdTVXTjRJV2FYeVFfaWJJ0gHTAUFVX3lxTE83aVZJaUJ6Y3pVRlB1ejJUSGVvaXJiRHh3TW51SnhqUHpVcEluMmg3dS1zQ0VYSHVvSTRkNUtXbzVLLU0wMDl5S1Q2UkFwY3IwRDFGLURQUjBWWjJHajVmRGFFc1MtUGc3TU9NZ29FOU9LY2VMdy0wbTB1VWUwbjJ6Y1pYTkY0Mms5LTdtTE80UDlfRWJ0MDdxejJKVm5CUTRIS3pDR1ZhSkhpcFdwQkllaWpoUnpsS3dWU1hSTWlHOHpCR0Z1NVdONElXYVh5UV9pYkk?oc=5",
-          "source": "The Hindu",
-          "date": "2026-12-14"
-        }
-      ]
-    },
-    {
-      "id": "mistral-5",
-      "name": "Mistral 5",
-      "company": "Mistral",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-18",
-      "summary": "Mistral 5 Debuts With Open-Weight Nano and Flash Models",
-      "specs": {
-        "params": "422B",
-        "context": "1M",
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "rules",
-      "sources": [
-        {
-          "title": "Mistral 5 Debuts With 40% of Its Predecessor's Parameters, Lifting First-Try Dev Task Success From 60% to 77% - XenoSpectrum",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CNXl5WjNxMHFVbXEyNlhHSXZrUmtVWS1HXzRUcWpsZEpOVWlkV2RrWGFFZ0xveElsY0VoTXJWUFV0aTBONS1PY3JiNUdENXRNMlZZT3VLRHJxTWgtYTdMS182V2xXQXZPeWgyZHptV1c?oc=5",
-          "source": "XenoSpectrum",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Nano Preview: 6.7B Active, 36 on AA vs Qwen - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQVXRhaExnWWs0TWZiN0ROS2x5cHVxdnNnRHVoWDRCRHQ5NmZydUxpZVBhMzF4U0pWTDdIQnpxLWZVOEZ2RGw4SzU0d0h2V292T2kwRUxnbVl2OGNrR3FhYXdjRzJualBxdHhlbzdNdWc0TTRXM2tYWktJWlhrY2lQU1k4dVRsU3RlZDVYZVVoMmd6V19jZEE?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Nano Preview vs Mistral 5 Nano: Same Model - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1yWXd2ak1lQktqMjJTcVpmVHJ4el9JdnVVOEZIc1JHNFM3YUNzS2Y0YU43dHJwRnZKUHRJM3pBZnlXbFJUWndVT2JsN1BKVGt3dEpPWFk2cHZGQi1fbDNXekFrYTdlYWFVVWJlY2JoZzQ3dG4teUh6QjdWMA?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Is Out: Flash and Nano Preview Specs & Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15OC16bW9adzZYN0Ztby1lbXJlWFdhX1E5QkV1WV8zYTFSVUlDUmlCRm9JazE4U25ydG5mRGs3OGw1MnRCdVRSU184SS1tRnFWSkdJeG1LaHBzWTUzSVp4NVppd2hvOXdSUnFr?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Previews Nano and Flash Open Weights - remio",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNaldONWttY3R1MGZEZHI0SXlwc1VvOUFWVm11LTZ3YWJ4RnQtbUpWbzNpZHp2RE5UWEZKYWE0ZjRBemd3ZUF4OGhWYkFXckxDVkR1RFVkZm91VmR1WkRpSGZOYUcxb2ZrU2xrbk9idTBzcE5lSkpyaHNGTV9aZXVDZk9R?oc=5",
-          "source": "remio",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral Releases Mistral 5 Nano and Flash Open-Weight AI Models - UrduPoint",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNRlJEVDdZVnkyMHR1RVp3akRFNExpd215aXl4YzJsWnhSUThLOVhRTElJd3ZwcTdLS2xzR3g4Skxpb0xhcHVpV01NRl81UC1Jd3ZxR3RuQXVfbVFfMmJqaUNUa1dzTFFwSkZYaHlETzFxQnE4TzlobFpRWWdpenZZZDJidUZ2Q0h4Wi05dUVtLVl1c0dHUE9zWVAtV21JTG85QnBDaGJfM015NGpfakFuMVFaVnJ3VmdEbzNKSGxTT0NFVWRkdVFfLUltUjRFcER0cldLR0o0RHhQbUg1?oc=5",
-          "source": "UrduPoint",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Preview versions of the high-performance open-weight models 'Mistral 5 Flash' and 'Mistral 5 Nano' have appeared, and Strata developers have confirmed support for them, stating that they offer performance comparable to Claude Haiku 5.5. - GIGAZINE",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE85QW1nZjVMLWhwaUdMV0xjSWJXMVI0cm5XVE1qdVR3M0dtb3NpZXdpYjFLd2lrTHZxM2paX3ZoREJLSzFnOWRxYVF4NWFsYU1YdzhZQko5ZHhLYnpsdDloSFppcmtCUlBvRV9hREY4clE?oc=5",
-          "source": "GIGAZINE",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Nano and Flash open-weight AI models unveiled with 95B and 422B parameters - FoneArena.com",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE4wc0lyMDVtYnZ4SDZGSm5iUUUxUEN3N19MVnM1Y2lfNTFPTGZVSTE0YTBPTS1ZbE9POVV3N1NJbUtKNUhxcV9wbHU5Z0g5Qmt0MXU2R0NFSnFWVGdoVUMwUkktYnRMblF1MkY1OTZ3T3PSAXZBVV95cUxOSEM2aEJyNnVrcUN2SXktcGVCdkctZ0diSjU2dEFMNnVMWFF3OVF0dWczYXVJQTZnbzV0TWtNRlRWUWdGa2c3NDZGSE9MZUZmQXVHa29TSVJNTGRHNVVCbzl1R0xoRWx3ekJMdDZvR1RFVFF1aDhR?oc=5",
-          "source": "FoneArena.com",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral AI Releases Mistral 5 Flash and Nano Open-Weight MoE Models - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllid9IBgwFBVV95cUxQNTlLWWc5NWw0ZzNQdjNIbUxJZTA0ektNZmFHNS0xbnMtZ09FMjYzZXBvdzV1X3Z5TXFNc1JLNmxfLVNGT3dPWVcxWHRSZmxqNExCdDRZVjdtbnpZa3lES0tWWTMyNXVwYmNadGZ2WTJtYlE5a3BGVkl2eW5ld3FqZllidw?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3lOMXJCYUlIR253U195YmFSWXFKRjQ0Z29MWGZBZGRibm9mT3FwUHVLZ28xc0hPc3hTUlB1OUVERFpIT3Q3ZDh0ZWp6RTNoaWFrODZoZGVha0stQnpoYkhiemRhaFFiemYwRUJ1bDhCc0hNbGZ1WDRrRl9qa0p4ME9zUk1HX2ZLQnFRTUZQbE5oT1QwTkQyTFFpYnRjcUx6bTdqc2pqQ0dWTGFGd2dZUE52Wl9pRnJhMUhnY1FpcUF6R0I2dDlNSjZ5aTlPS1c3VWc4VHoxVE5VTTRpYVZ3aEcxbjJtWU12RnhpQkVR0gH0AUFVX3lxTE5yM0VzampLQ0hhYXAzYjBsMXNucVk4aTByTXIwWTN5NG5CTGN4SFVDVGF3d3dfWDE2N0xRRWQ5LUhGNkt3MXNGeHdxQ3B3ZVNldVpaNTI4bW9XRXBfcHB6ZWpqYTF6QWNQbGZpaFIyOWZKaVhia3JUeGhLcEhXZGlzUGJxMkpmVFBqdWNNbXBhcVdQcXlVTUZNNXdfVEsyMzJnZXdOTkh4RnMwREV1TVdOUHFEUi1pXzc0d19oVVh5YktCSWZ0TDVsd1NDZ3VTR21YLXo5QUJaQXFoOGtkWUpacVJqSGdneGNlNy1oZm9wcUxHdHI?oc=5",
-          "source": "The Indian Express",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Flash Preview Lands One Point Behind DeepSeek in Independent Test at Similar Task Cost - Tech Times",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMVNPd3h1eG5YNi1MU1JCNTYzbF9jZlJNOXdwOG0tZ3Z3eHVjWnZLLXhaTVQ2U1NRYWwyQ21MZHB0c3hfQURMRHcwcGVUR0ZydDB6Zk01SWZJaElYMTBtNmdKOGppajJUZkJsM3JwUFZhM21MRDdVckN3UjhKSUlXM1dRLUJmOW9yVVZtNTVBNXUyT1A4ay1NYzRvREZTUEdVQ3NCdENVLTZmd1hPanZKMi1sODRqbmoyOUxHb2RGY29BdTJjX0VJOXZVajZJMDdsRW1pS0o0U2VESzZrZ3c?oc=5",
-          "source": "Tech Times",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Nano and Flash Arrive as Open-Weight Previews Built With Nvidia - Technology Org",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObkVEM04yMDJpSm53amdDSEFGR3BuLV8wTVU5cUlNdnk5ZFZtSnFwb0stNjkxd1kxOVlPeGRqVm1kOVg5WUNCMl9jd1RNT29QcHVyMHFPbl9PQ25DR2tBdnJHX1ZmQU1HeFQ2cjBkcnZFNlF4TV9LMm9sZnRIMDI3M0JuVWxQZVY1Q2ZCcnNSVXNOdTFKbm1wRkhFYw?oc=5",
-          "source": "Technology Org",
-          "date": "2026-12-18"
         }
       ]
     },
@@ -380,31 +442,6 @@
           "title": "Grok 4.8 Ships Next Week, Grok 4.9 in 3-4 Weeks - shattered.io",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVpBQVdidS1ST1hDck4ycE9qTkQyVzdiakVfVDk4NzBKenZYRWpfUHBVckk0ZDdySGpHWkdlaUxoV0ZSNkhBTDJnMzJ5Q0R5WjRfRmEwcGMtN2lGYkJEdTE1RmhvLU5JZFlqazFkT2xmMmtoM0VrUFlJcFhWVnQ5c3dPRHg?oc=5",
           "source": "shattered.io",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "id": "claude-opus-4",
-      "name": "Claude Opus 4",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-18",
-      "last_seen": "2026-12-18",
-      "summary": "Ex-Anthropic safety lead Mrinank Sharma alleges under oath that safety bar was lowered before Claude Opus 4 launch: Here is what it means",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "rules",
-      "sources": [
-        {
-          "title": "Ex-Anthropic safety lead Mrinank Sharma alleges under oath that safety bar was lowered before Claude Opus 4 launch: Here is what it means - Education Times",
-          "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNTThzQ3pPcDBsMlQ1cGJZWjJacHZUSkU3R0R6OGl0ZENYNVpONEc5TFpNUHIyR0ZzNUxWZF8zbjg0Y2ZnZkNpRGdWbzg5Y054M1FtRUVWd1d2U245THBjZmNRTGhUS1J3V1FVVEZ0S2RkOUxHVDJCSXI0MERoRHdVQ2o1LXRTbW9EZjBSNHVoTmY0ZDJtX3NsVEVlNTFsUUt3Y04xM3ltb3ozakFLa0NEZXIxNm9ucHdLaFg2Q0hreUtVTnJmY3pudl9SaVVlWXZfR3EzOXlBN2xqampPbjhESUlqSUw2VjcwR2dCMF9SSVBUdDRvdUNycFNQaGxVZHpSakFKZnhBMW53VTNzV1dEeFVQVjZzSmlNVXBLUXI1WXA2aDlkQTdYZTVR0gGvAkFVX3lxTFBpdmJWbEFMTnlITFZIUmVQeHhaVG5XQ3VJaktuMFhRSmxJQUZnWTFDV1J3MGViVGpFTXJmdl9OS1hMYktSc2x1NS1TeXBjZDRvOFFLYUZtdFVIVTk5WjR6Z0lOQjJweTRMdVp6b3BndkxrOXd4dklOTUtzQlRIT0ZyZ1BCWHMwR1hISS03VEw0Z1dPV2ZnQlByTDU5MlNtXzlZZWVFVkpuSk5hd3V0WnZ3V1d3UlJvZWVuRzdmQk1sTmt0Ni1KS2F5eGFNV1JzZDltb3JWQk1Td2pUOVRsN2RwQl9SZGtqeWl6M0ttN0IyNU1FZlp5OGRQQ24xQy15VmNnNllVdU1KVVFnTVJQQmY0dDRJdDctODl3dXV0YmtxVnhWdzhSbFkwQWQ5OTZrUQ?oc=5",
-          "source": "Education Times",
           "date": "2026-12-18"
         }
       ]
@@ -674,6 +711,56 @@
           "score": "710 tokens per second",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
           "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "claude-5-5",
+      "name": "Claude 5.5",
+      "company": "Anthropic",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "summary": "Kimi K3.1 Pro Reportedly Ties Claude 5.5",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Kimi K3.1 Pro Reportedly Ties Claude 5.5 - remio",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50NnhLb1VaN2RvZFFpa3ZlT1VfeGs4TTRiVU1jS0JZZFJVMEZyelpadW5fNUVsWERZQ2J6bEs2LWRKRnhCdnJLLTRJdjlTSWg2UmtpUnFJaENkbXRTWlZjeVhvTFNMQk13aU50aHpHci10ajF3U3hoY1N3?oc=5",
+          "source": "remio",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3-1",
+      "name": "Kimi K3.1",
+      "company": "Moonshot AI",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-12-18",
+      "last_seen": "2026-12-18",
+      "summary": "Kimi K3.1 Pro Reportedly Ties Claude 5.5",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "rules",
+      "sources": [
+        {
+          "title": "Kimi K3.1 Pro Reportedly Ties Claude 5.5 - remio",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50NnhLb1VaN2RvZFFpa3ZlT1VfeGs4TTRiVU1jS0JZZFJVMEZyelpadW5fNUVsWERZQ2J6bEs2LWRKRnhCdnJLLTRJdjlTSWg2UmtpUnFJaENkbXRTWlZjeVhvTFNMQk13aU50aHpHci10ajF3U3hoY1N3?oc=5",
+          "source": "remio",
+          "date": "2026-12-18"
         }
       ]
     },
