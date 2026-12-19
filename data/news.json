@@ -1,11 +1,69 @@
 {
-  "updated": "2026-12-18T22:07:33.243Z",
+  "updated": "2026-12-19T05:23:31.175Z",
   "items": [
+    {
+      "title": "Tokedex Adds GPT-6.3 Astra and DeepSeek V4.1 Flash 1214 - remio",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGV6Y0poVmdMLWlxTmQzRGF3Yko3dC1CRUNRMndvMGdsdUYwQndfcjhvY191M2ZIdUd0RXpiTVU3NUVRTVZnS1U3aFFFbkhLWUNLclRNWnhhTWRCUEg5cWlRQmNwN0lic2kyYzYweVBkZGZiYkVxSjJtNTNjdzZwUllESTMtRnk5M0RyWE13?oc=5",
+      "source": "remio",
+      "date": "2026-12-19T04:00:57.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijgFBVV95cUxOSGV6Y0poVmdMLWlxTmQzRGF3Yko3dC1CRUNRMndvMGdsdUYwQndfcjhvY191M2ZIdUd0RXpiTVU3NUVRTVZnS1U3aFFFbkhLWUNLclRNWnhhTWRCUEg5cWlRQmNwN0lic2kyYzYweV",
+      "tags": [],
+      "models": [
+        "gpt-6-3",
+        "deepseek-v4-1"
+      ]
+    },
+    {
+      "title": "Mistral 5 Flash reaches Agent Arena Index Pareto frontier with 1,162 points - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHblVzZzFPUlFCTkRHb2l6UjUzZ0tTeFNBV2xuc2p2dDVGMFpCc0dOSG5pWmZraUlmYURPX3pxTXp4VlljRnpPTlhBSlpqZk05TWxYWkl2V21fQ1k2WGFROENoQmhzcVhJSVJIVEhVYklUeEdsZTR3OFg1dw?oc=5",
+      "source": "Crypto Briefing",
+      "date": "2026-12-18T23:43:11.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBHblVzZzFPUlFCTkRHb2l6UjUzZ0tTeFNBV2xuc2p2dDVGMFpCc0dOSG5pWmZraUlmYURPX3pxTXp4VlljRnpPTlhBSlpqZk05TWxYWkl2V21fQ1k2WGFROENoQmhzcVhJSVJIVEhVYk",
+      "tags": [],
+      "models": [
+        "mistral-5"
+      ]
+    },
+    {
+      "title": "AMD Enables Local DeepSeek V4.1 Flash on Ryzen AI Max PRO 400 Series - www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE11T0xrQnFBM3ptbzRGaVRKZlAxTjZWYjFmU0tVckRGUTBYckpIaERxX3B6VmE3U0NrTzJqdHRsTkRURUhaTFNCbXVmR0xBbEhyME5vUVlmVnJMZWc?oc=5",
+      "source": "www.tokenpost.com",
+      "date": "2026-12-18T22:21:33.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE11T0xrQnFBM3ptbzRGaVRKZlAxTjZWYjFmU0tVckRGUTBYckpIaERxX3B6VmE3U0NrTzJqdHRsTkRURUhaTFNCbXVmR0xBbEhyME5vUVlmVnJMZWc?oc=5\" target=\"_blank\">AMD ",
+      "tags": [],
+      "models": [
+        "deepseek-v4-1"
+      ]
+    },
+    {
+      "title": "AMD Enables Local DeepSeek V4.1 Flash on Ryzen AI Max PRO 400 Series - Blockchain News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE41S284WC10bm1pSzFJVGdSRjRpR3BJMnZPU2Z2Y0xldkFJdW15Vks5ZTRkMkZ1d3Jlb2NZeFR3VGRXcHVoNFBVcEQwcjVVWm5WY1dST2RNc0NiczBrUVB4ZThxZUJfQ3NCYXpJQWpGRDJGdlZhR1dnUQ?oc=5",
+      "source": "Blockchain News",
+      "date": "2026-12-18T22:17:00.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMieEFVX3lxTE41S284WC10bm1pSzFJVGdSRjRpR3BJMnZPU2Z2Y0xldkFJdW15Vks5ZTRkMkZ1d3Jlb2NZeFR3VGRXcHVoNFBVcEQwcjVVWm5WY1dST2RNc0NiczBrUVB4ZThxZUJfQ3NCYXpJQWpGRD",
+      "tags": [],
+      "models": [
+        "deepseek-v4-1"
+      ]
+    },
+    {
+      "title": "OpenAI Skydive, Mistral 5 and All the Other AI Releases From This Week - CNET",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObTk0VGtVdDJDdElzZEVrYzNjTWxFSktLVlB4Y2NBQll0eFBzWHlYdlk4SnFZOVdRVXFsdUFUNnppZTlOUHRkWGRUQkxORXU2aWxFMnlMbHJQWWduR0pWdVRUVXZqZFNIajJsMDc4UGw2QUdPSUhLaW1IUGxVc2RVU1BZMHNDLWgxcmNUeUQxRllaOXpkMmctazJNVQ?oc=5",
+      "source": "CNET",
+      "date": "2026-12-18T22:13:58.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMimwFBVV95cUxObTk0VGtVdDJDdElzZEVrYzNjTWxFSktLVlB4Y2NBQll0eFBzWHlYdlk4SnFZOVdRVXFsdUFUNnppZTlOUHRkWGRUQkxORXU2aWxFMnlMbHJQWWduR0pWdVRUVXZqZFNIajJsMDc4UG",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "mistral-5"
+      ]
+    },
     {
       "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries - The Defiant",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnp5Qy1mTjlWUGlWLU0tT2pXaVFLQUxoNERxem1rOFdMbWlvMmVlVHhWUGY1dVpGLW5rQkFZUXpfTGRabEoxWVdhUDdfOTNxeDVHelBjOTluTk1aZlNsa2hzTmVRT2FIOGF4SXF4X2t1cWcxdTlHb0pxZ051X1RXRmd3ZU1BYkJJS1c1azFxQQ?oc=5",
       "source": "The Defiant",
-      "date": "2026-12-18T21:10:57.000Z",
+      "date": "2026-12-18T22:04:53.000Z",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnp5Qy1mTjlWUGlWLU0tT2pXaVFLQUxoNERxem1rOFdMbWlvMmVlVHhWUGY1dVpGLW5rQkFZUXpfTGRabEoxWVdhUDdfOTNxeDVHelBjOTluTk1aZlNsa2hzTmVRT2FIOGF4SXF4X2",
       "tags": [],
       "models": [
@@ -24,7 +82,7 @@
       ]
     },
     {
-      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B) (chonk.cpp)",
+      "title": "Show HN: 107.9 tok/s on one RTX 3090 with Mistral 5 Nano (95B)",
       "url": "https://github.com/V3sr/chonk.cpp",
       "source": "Hacker News",
       "date": "2026-12-18T19:57:18Z",
@@ -81,6 +139,17 @@
       "tags": [],
       "models": [
         "nemotron-3"
+      ]
+    },
+    {
+      "title": "Google’s Gemini Helium Costs 50% Less Than Gemini 4 Neon - FourWeekMBA",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNR2p2T1BJRjNMdDJtNlJ0Ml9VcHhDWUR3OVV5MkdMbVlkQlR1QkhZSXRGbWVXUlRSR1o1MkRFNWNleGNIZTNhZ0xKS0pnQ19QZ1pndllKZ29BekMtZDdZY1FKb3ZHZkwyRnlRSTRFeXdhcHVrZkpXTEk1YTlQOUtBOUIzWXVveXhGMlE?oc=5",
+      "source": "FourWeekMBA",
+      "date": "2026-12-18T16:41:16.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxNR2p2T1BJRjNMdDJtNlJ0Ml9VcHhDWUR3OVV5MkdMbVlkQlR1QkhZSXRGbWVXUlRSR1o1MkRFNWNleGNIZTNhZ0xKS0pnQ19QZ1pndllKZ29BekMtZDdZY1FKb3ZHZkwyRnlRSTRFeX",
+      "tags": [],
+      "models": [
+        "gemini-4"
       ]
     },
     {
@@ -283,6 +352,19 @@
       "tags": [
         "release",
         "open-weights"
+      ],
+      "models": [
+        "mistral-5"
+      ]
+    },
+    {
+      "title": "Mistral 5 Unveils NemoChonks: 95B-Parameter Nano Model Runs on a Single GPU - VOCO News",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBuRHJrdWtWdWNrSGk3M2k3dzh4Q1g3NTMwSmpSd1ZSZmNfVkhnYnM5UDRkNkpVcDRSRkh1V3gzVi1qd2x0ckRsTERVcHVKSzhlRFdrdzJhY0ZRUFZjWlR1MW9VcDZxdUd1czloSDNtajd5bkc2Z2NxQ1Nvcw?oc=5",
+      "source": "VOCO News",
+      "date": "2026-12-18T07:55:25.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMie0FVX3lxTFBuRHJrdWtWdWNrSGk3M2k3dzh4Q1g3NTMwSmpSd1ZSZmNfVkhnYnM5UDRkNkpVcDRSRkh1V3gzVi1qd2x0ckRsTERVcHVKSzhlRFdrdzJhY0ZRUFZjWlR1MW9VcDZxdUd1czloSDNtaj",
+      "tags": [
+        "announcement"
       ],
       "models": [
         "mistral-5"
@@ -727,6 +809,19 @@
       "tags": [],
       "models": [
         "mistral-5"
+      ]
+    },
+    {
+      "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - The Detroit News",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
+      "source": "The Detroit News",
+      "date": "2026-12-17T21:12:04.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqST",
+      "tags": [
+        "release"
+      ],
+      "models": [
+        "deepseek-v4-1"
       ]
     },
     {
@@ -4663,104 +4758,6 @@
       "source": "Thurrott.com",
       "date": "2026-12-11T21:16:14.000Z",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxQalJ5VHZGVXN5VEpBN3BhRVduZEY4cnJfaXMwY2NnZV9uX2gyVWplZjc5eTJkbm5mamlDX1BTeE83S2I4YXJVRnFINVRjZ0REUUdHdTdqR2pjaEY5dmRoNlE4cVRBYUkwZ281NHFfa0",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "source": "Hacker News",
-      "date": "2026-12-11T21:12:51Z",
-      "snippet": "",
-      "tags": [],
-      "models": [
-        "gpt-6-3",
-        "claude-fable-5-2"
-      ]
-    },
-    {
-      "title": "How to use GPT-6.3 Astra in ChatGPT and Codex, and how to turn on persistent mode - Nacionale",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnNnN1MzQmFPQmN0LWwybW5UWkFsdEQ0ampSQmFLSHd5ZEc1X2tMcjBlZ0diNkVPeVQwc0lKb3k4N0FCUGhFS1I1MHdHMEV6SWg0VkEzMFN2RncyMUhkR19Bb2V4ZXRTQkQteUl6UkFQRThIc0wtUUs2QTJuLUtVUkQyNGpQNGhEY083U3pNaldvRVozSUg5Q2hGN0duTWNNOFQxM2JqUQ?oc=5",
-      "source": "Nacionale",
-      "date": "2026-12-11T21:12:44.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMipwFBVV95cUxQcnNnN1MzQmFPQmN0LWwybW5UWkFsdEQ0ampSQmFLSHd5ZEc1X2tMcjBlZ0diNkVPeVQwc0lKb3k4N0FCUGhFS1I1MHdHMEV6SWg0VkEzMFN2RncyMUhkR19Bb2V4ZXRTQkQteUl6Uk",
-      "tags": [],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "OpenAI’s GPT-6.3 Astra can now hear and see, then work alone for up to 24 hours - Interesting Engineering",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjBsTS1wblpvMmFfRHJzTVVlOWF6d1E0N0Q5QksxdWdINDZzUmd1Y1MyeWFNbGhYQ29GWm5YY0QyYkladEprNEllVFBMN0g1bEIxTzZ3NUNHUmJkSVNNa1U4VmVMVVcyUzgtTEZiRVJyMWJZdmhHV250X25Ma0tiYVVEVG04Zy12N0p6d3kxQQ?oc=5",
-      "source": "Interesting Engineering",
-      "date": "2026-12-11T21:07:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxPMjBsTS1wblpvMmFfRHJzTVVlOWF6d1E0N0Q5QksxdWdINDZzUmd1Y1MyeWFNbGhYQ29GWm5YY0QyYkladEprNEllVFBMN0g1bEIxTzZ3NUNHUmJkSVNNa1U4VmVMVVcyUzgtTEZiRV",
-      "tags": [],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "OpenAI Launches GPT-6.3 Astra After Users Express Disappointment With Previous Model - International Business Times",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1wT0w4WXBBWDhmU3lYLUpNSHN4T1JVa0EtSTQ1UzNVUjZpSmpJWHJrQUpGeXhyQi1ZU3dwaFhfTEVLRVQ0RDJLclhrRVAtZldjRmFySUVIMjJlYzVOdFFwR2hDcHVOZ0tZS1BsWUJEcWxFSzBj?oc=5",
-      "source": "International Business Times",
-      "date": "2026-12-11T21:05:41.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE1wT0w4WXBBWDhmU3lYLUpNSHN4T1JVa0EtSTQ1UzNVUjZpSmpJWHJrQUpGeXhyQi1ZU3dwaFhfTEVLRVQ0RDJLclhrRVAtZldjRmFySUVIMjJlYzVOdFFwR2hDcHVOZ0tZS1BsWUJEcW",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship - MacRumors",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpdXZpaW9XZzdJckpBV0x6aWhEMVg2QnpHTXhYek5rWlFZdEw5UmgtN1UxWmJiMEUwRmdSb24wdzJpRTdDNkFhV3FNcU1IcWYxTVMwNlM2ek1oUGswUFN1eGZiYXU3ZzZHc0E?oc=5",
-      "source": "MacRumors",
-      "date": "2026-12-11T20:57:16.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiakFVX3lxTFBpdXZpaW9XZzdJckpBV0x6aWhEMVg2QnpHTXhYek5rWlFZdEw5UmgtN1UxWmJiMEUwRmdSb24wdzJpRTdDNkFhV3FNcU1IcWYxTVMwNlM2ek1oUGswUFN1eGZiYXU3ZzZHc0E?oc=5\" ",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra vs Grok 4.8: Only One Is Shipping Today - OrcaRouter",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WMDN2Qk1YZ050THJGNGpKMGlybVBXM2ZQTmlmaFMxcWgzUzEwZFQxTmxHcU40c0NIc1hZc2FBMWZrQmFSZmhWWVlnSGRyYjkwV29qdWNNcmwwRVVRWGVF?oc=5",
-      "source": "OrcaRouter",
-      "date": "2026-12-11T20:56:58.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiX0FVX3lxTE1WMDN2Qk1YZ050THJGNGpKMGlybVBXM2ZQTmlmaFMxcWgzUzEwZFQxTmxHcU40c0NIc1hZc2FBMWZrQmFSZmhWWVlnSGRyYjkwV29qdWNNcmwwRVVRWGVF?oc=5\" target=\"_blank\"",
-      "tags": [],
-      "models": [
-        "gpt-6-3",
-        "grok-4-8"
-      ]
-    },
-    {
-      "title": "OpenAI rolls out latest Astra AI model with advanced features after mixed response to GPT-6.2 | World News - Hindustan Times",
-      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkRFSlh2VUsxT2cyTFVNT1JzRTRBeS1rVDIwU3h5dWZoTHZlY1ktNXVXV0dlbE94TnI5UTgyRGFObG1FaGpQb0xlRnBES3hUYkU0WFRKSVA3bElvYWZHVjNCb3V1Qm5acHJKRTJrTldrdDVfdXUyanp1RTFkMDlIc3R0d20yOFpocjFsNmlubWdqSzdKVlZOYUYweTV4Zm1KM19UWTZqeVNKN3lIaVRqYnZGM0J1YVcyYUp2Q1k4UmdtNHgtSmowYjd2UDE3Q2c0ZlNIN3l3TU00WjBWeU15WWNOUG5qdERiZEHSAe8BQVVfeXFMTTNQTHVSdGRZZmtKYVpWdVVsc2twTk5qd3B0VjVsQ1NrUlhIaDdiLUZ6dGR3WUJ5U1Bra3dqdWdiLVRVQ21YamV6S0lPcmExbWtjbV9pWWRmUEQ0VGZvNmlOZG44akdJWXJSVVhxYlVPbDA4eGVLNFdOeDNDc0JEUFRXcUxZYmRZSkc0bDZFYU5oSm54LXVJQjRfSDc1ajlqWGhqYUVmTHpKUkxaTGR6cjRaN1hVeUtmZzVYWnIwR0xFdUI4QnhNb1NSM0ZvbEtRYm9maVhVYmlhSmNqd0trM2lzMHZrTVo1MW1zQjRVbms?oc=5",
-      "source": "Hindustan Times",
-      "date": "2026-12-11T20:54:24.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6gFBVV95cUxQNkRFSlh2VUsxT2cyTFVNT1JzRTRBeS1rVDIwU3h5dWZoTHZlY1ktNXVXV0dlbE94TnI5UTgyRGFObG1FaGpQb0xlRnBES3hUYkU0WFRKSVA3bElvYWZHVjNCb3V1Qm5acHJKRTJrTl",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-2"
-      ]
-    },
-    {
-      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode - The Decoder",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0lGeHM3ZFladE9tdF95enp2OHpCREdSZ0ZjajVOMUJKcnB6OGRFMFBuWEQ1emk0bFJZR1RlRGJYNVBGSGF4NGlhdEZNNDVrcmJyV2M2Xw?oc=5",
-      "source": "The Decoder",
-      "date": "2026-12-11T20:45:53.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOc0ZXbDJ2S3VTT3BoemRHbjFvS2JucGR0emVnRVFwWEp6amUwWUlVLWNKdmVBQm85VllMYnlmTDZwRFpFQ0wtODlQUE1tLTA3MkpMVUNDdnpySF9lSDVTcjRfd1VLdFBlLXRMeUFzT0",
       "tags": [
         "release"
       ],

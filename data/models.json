@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T22:07:33.243Z",
+  "updated": "2026-12-19T05:23:31.175Z",
   "models": [
     {
       "id": "nemotron-3",
@@ -721,6 +721,12 @@
           "date": "2026-12-17"
         },
         {
+          "title": "Protoface Launches DeepSeek V4.1 Flash 1214 API With Lower Pricing for Coding Agents - The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSzlKa2ZIRzRNbU5HUjM5MnRlaC1HWGxWRno4ekNSVjlBb3NxYjNadThKNHVyNERXQWoycXMzd1NlQjdKODByWUwyNW14Sk82bURLcmxKenZLZ09vTl9KMDBEQ1ZkZVRNSGk3aGtqSTBWenNTWXNNRFA0eS0yWFp4dGhPdXZwQmhHUmg5ck1rMFpxWHhTTzN0V1gwODBaVlRMQzlZWFV2N3IxTDdSOTV3d3VGY2FNaXVsNEhIczRaSXh1c3FxUFBjQWlZUFVTOHRtYzZHSWpoTQ?oc=5",
+          "source": "The Detroit News",
+          "date": "2026-12-17"
+        },
+        {
           "title": "DeepSeek releases DeepSeek-V4.1-Flash-1214 - Buttondown",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOSnZjX3l4RGhCUlZzbGRnU2JTdkZ0V0JFWFVuNWhwb2FQUUY5bnBSYVV1Z3BESmhXWjBZN253OGRZWUVMWElkVHBTV2dFOGxuZS1raS1VSDNtUEVPSjd6SXlfVFFVX05Ec01sbFRCSGxDWW9od3UzY0NJcWNDZUhmODZfTl9DZGZxWnRWX0kwTHE?oc=5",
           "source": "Buttondown",
@@ -761,12 +767,6 @@
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oZHJSR1U4SmNMUWMyTUNjdmRibkM1NnFaejlJVXB4RGpabUEzR3kxUmhHUzhwNmgyQklkbHdLSmdmYTBDZk12ZlQweEN2SXdZU2pPTkdDN0V0ZXhDVzNxMkhCVFRBNmhkNUxzbmFJYTg?oc=5",
           "source": "OrcaRouter",
           "date": "2026-12-04"
-        },
-        {
-          "title": "MiniMax M4 vs DeepSeek V4.1 Pro: Only One Has a Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE43UDVVMHF4bEZnWEp6MUFBOGdqT2wwbXNqekF1QzRZRkRjZU9TOS1UQk9BdHlJcGN2VzJJa24ycDIxY2p3SDA3a1RhaDk0V2RsM2ZNMmEyaDRHbk5rY2sya1RkLTlXQ1VsNnBwX1ZqQQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-03"
         }
       ]
     },
@@ -10457,77 +10457,6 @@
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBBT2thNDFaSmFGTjdLMjhXOGJJTkhxTVR0UXRpc2JrZE1oSGxmcVhDczdYTG5Vc2hEQUxSQzRrZWlsdDFCOFFFWmZCNnNhSDNVWjNZWmVTT1MyNUtmeE53YW1HbDVGVUQ4aEVDbWprQnFSMHExUTlZTzlwVHk2UWc?oc=5",
           "source": "Aikido Security",
           "date": "2026-09-21"
-        }
-      ]
-    },
-    {
-      "id": "grok-voice-transcribe-2-0",
-      "name": "Grok Voice Transcribe 2.0",
-      "company": "xAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-18",
-      "last_seen": "2026-09-19",
-      "summary": "xAI released a speech-to-text model.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "audio",
-          "text"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Grok Voice Transcribe 2.0: Pricing, Benchmarks (2026) - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5NTGVDdVdrNGJGMFhLMVpEaG4yRnV1bmFobFhNV1gzRGtFeFhpZEhKdDc2WFhBZmZHQm9PYVAyd3g0ZFVZdTY0dkt0M2VjUlpvWUtPSzM3UzRMdFBDa2ItVTlxTGVqbU42bzB4WQ?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-09-19"
-        },
-        {
-          "title": "xAI Releases Grok Voice Transcribe 2.0 Speech-to-Text Model - Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOcWZxZV9hUFJxMGQ5ZHVCTjZmc1ZURlVzeEtnd01YMG1hNmE1aTR4VFVwTUlldk81aGZ6NTBKQ3piSFgxYjZoSllCX1BpUzc4ZFJ0aFRDZzlBYWd4RnlPUEtIenlfN3hfbjZiODBwREk2dG00UHhheGhucWlTSUlFQWkzd0JPU2Vt?oc=5",
-          "source": "Unite.AI",
-          "date": "2026-09-18"
-        },
-        {
-          "title": "Introducing Grok Voice Transcribe 2.0 - xAI",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9lZWRVcElUVVNQOE9Pc0NOMVI2SUVSTmVwMFUwS1dGdXdKZnl3d2RlSHljZFp3blk3Tmx3TXpvSHRFQ1RFYTcxdFpCRE5SZVZVdlRB?oc=5",
-          "source": "xAI",
-          "date": "2026-09-18"
-        },
-        {
-          "title": "SpaceXAI Releases Grok Voice Transcribe 2.0: A Speech-to-Text API Claiming 2x Accuracy Over 1.0 at $0.10 per Hour - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVnNWdXhDcTZuQmY5N3lKU0tBQ3BBdG9LMVRSOUpQM1FWaVNCLURPUnIwN3BtdTFCY2MzdV9sNm0wYkh2cVFBOFhpNThGQUNfR0VudktscU5ORFptWmhJM1pjRUVXSzRVLXlJTWF5dTVQUWNSdHo4WU5KeE1UMDBrZzg5VVBRR2FOR094OdIBjAFBVV95cUxPVnNWdXhDcTZuQmY5N3lKU0tBQ3BBdG9LMVRSOUpQM1FWaVNCLURPUnIwN3BtdTFCY2MzdV9sNm0wYkh2cVFBOFhpNThGQUNfR0VudktscU5ORFptWmhJM1pjRUVXSzRVLXlJTWF5dTVQUWNSdHo4WU5KeE1UMDBrZzg5VVBRR2FOR094OQ?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-09-18"
-        }
-      ]
-    },
-    {
-      "id": "cua-s1",
-      "name": "CUA-S1",
-      "company": "CUA-S1",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-19",
-      "last_seen": "2026-09-19",
-      "summary": "A System One model for computer use.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Show HN: CUA-S1 – A System One Model for Computer Use",
-          "url": "https://github.com/trycua/cua",
-          "source": "Hacker News",
-          "date": "2026-09-19"
         }
       ]
     }
