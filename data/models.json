@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T12:25:09.535Z",
+  "updated": "2026-12-19T21:26:24.282Z",
   "models": [
     {
       "id": "mistral-5",
@@ -155,6 +155,158 @@
       ]
     },
     {
+      "id": "qwen4",
+      "name": "Qwen4",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-04",
+      "last_seen": "2026-12-19",
+      "summary": "Alibaba released an open Qwen4 model with a million-token context.",
+      "specs": {
+        "params": "57 billion",
+        "context": "1M tokens",
+        "modalities": [
+          "multimodal"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Alibaba releases open-weight Qwen4-35B-A3B; Unsloth ships quantized builds - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1uMXJVeWQyR1BVSVFlQzhhemZ1dHQ2cUVXNjJVY0EzUjNNV3NTTnZlVGd4R0RzMGdFOExFX2RnbzZwdw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Meta Open-Sources 30B Model Muse Glimmer 1.5, Runs on a Single RTX 5090, Intelligence Index Beats Qwen4 - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9LNTZDSnJSV0ZKb2VZbFpfS25LVm1PSTJqbE9wY3FLVDdyVVJhclZMSFI4NE1uTkMzQ3NzWHU4U1k2Q1N6WXUwczFGUmtTdEtjaGwtWnVES0xCdG54QkxnSG5nN0tteHh3c0d4bzBnQkF3Y3huaFE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+          "source": "Hugging Face",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Qwen4-35B-A3B: Launches, Pricing, Benchmarks and Updates - Superpower Daily",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04NzhFX19oczZkUldoS04yN1ZwSnhkV3hnVDNoQTJuR0ZUX3JLeHlXSFVPRThESW0yRG5CclFTc0VjRDdvN0tyakxwVEV5d1lURl9GWm9Xd2RhMnls?oc=5",
+          "source": "Superpower Daily",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Qwen4 35B A3B Abliteration Triggers Sub-Two-Hour Uncensored Open-Weight Releases and Local Agent Security Risks + Video - Howl.Link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByUHRFcnhuVFlhdXItRWRDdDFNbHN3R3JwUGc4T1ZCZVVQbG1KNGx5QzllTkNESUZ1R1RB?oc=5",
+          "source": "Howl.Link",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Cloudflare releases Clef 2, an open decision model on Qwen4 and Workers AI - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORTNLRjU4ZmFjTm9wQVQycDl0X2p5RkNoNXRacFZESUdPV09lSFIyYnFUUVVXS3Z2RFFaZTUxTkRuRFFwWENGMFFOYmtGTGstX2Q0ZUQ5T0NoTzlyY3gyTGJiUU9Uc09BQVJSRklJUEg0OVRJT21BUDFTOXdkc2NzQ2pCZEl2aFMxckpHS2NmMXFaSHNudWl4SkVKczc?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Alibaba Releases Qwen4 Model for Lower-Cost Local AI - Peradaban.id",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXy13V0swcWMwSnlCMXJOb3hQQklHaHVSOXZKbXdLamtyclhYQ2tHNmdSeFpXTzluYzNJMU5QQkpaSVFxQWVzX3p5S1JtT2s3cC11ZDFFdG92VnUxR28xeld3?oc=5",
+          "source": "Peradaban.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Releases Qwen4 AI Model With Lower Hardware Costs - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vVVpqWkh4Y191U3kyYWFkZkxBYlg1ajh3eWpqaTdZdkNMQ19kWEhpdzFsdE1lZVJYczFEZXIwWW5ZVTZqbnVqb3NVQ2kwZTc3cHh2TXV1ZXpDWGtZZGhkUzRzQQ?oc=5",
+          "source": "cwibc.co.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Launches Qwen4 Model With Lower Memory and AI Costs - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NkFzU2lMVG5VcmpHc2tvYWNRWHFBd0Uyd29TcVd2MWd5RXFCa2lJeWNhbTIyMVEyZHJVWFI0ZldrZE9LS2Y5MU0xUWlTUWFyMTBhTXp4ZXVvNkV0am1IWlZrWWc3NzA?oc=5",
+          "source": "Demokratis.co.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Releases Qwen4 Model for Lower Memory AI Systems - SuaraGarut.ID",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEQTBrS0xpdWMzcVZseDJYMTZMU3NVeE1NelE3b2xnOW9TR0lYZTJ1TGp2ZVo4STZoYUItanQwMnRDTEk0WFowbXNkaFNBX0pWYlU3UThIakhFRkpBdmFxbm5GMA?oc=5",
+          "source": "SuaraGarut.ID",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba Launches Qwen4 Model Designed to Cut AI Memory and Hardware Costs - gadget.qoo10.co.id",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGs5MHM4VXFCLWdlVzZUOUNLWmpzallORTJ6X3AyS2xyYmtGazNWWURBdy0zM2NtX256cG40N0tMbGhXYzRyTWIyanZlZFFOWkJ4WVZueU1Wblpid2JXczhTZl9QT0lwbVJ6WlR3eFh2b1dxUmR4QjVhWmp6RVZFR2N6RHZJdXFYSWdMQXE5b0xkdw?oc=5",
+          "source": "gadget.qoo10.co.id",
+          "date": "2026-12-09"
+        },
+        {
+          "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on modest hardware - Tom's Hardware",
+          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5",
+          "source": "Tom's Hardware",
+          "date": "2026-12-08"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Throughput on RTX 5090",
+          "score": "710 tokens per second",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
+          "date": "2026-12-08"
+        }
+      ]
+    },
+    {
+      "id": "gemini-3-7-flash",
+      "name": "Gemini 3.7 Flash",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-30",
+      "last_seen": "2026-12-19",
+      "summary": "Google launched Gemini 3.7 Flash with fast coding at half the price.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "New AI model 'Gemini 3.7 Flash' launched to automate software coding and professional tasks - TechPana",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFBTWURhd3pDVU95dkktU05oblNycHQzNWdtREw3elRxUW94Tnh5Uk5MUWpPV3ZlOEc5bXpvLUhQc19FRFB6Vmc0OUFHQ2V5Wk9zbU4tUzRZV3N5Q1NZRGpBOEQ3MW9rZWhVS0QyeWFfeWNGdw?oc=5",
+          "source": "TechPana",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Gemini 3.7 Flash groundwork spotted as 3.5 Pro waits - Tbreak UAE",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54RWZ1NVZLM2UxaXVQVG9SUzg1c21DWmVDNmQ4Vm9QbHpzUTNnMldSbzBnaHRDYlBzemtsdmJ1R3RHRjB0anl1SmdhMjZrczdzZDFzc0F1WU5DUlczbUZCMlB5dnI?oc=5",
+          "source": "Tbreak UAE",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Google Launches Gemini 3.7 Flash: Super-Fast Coding and Half the Price - آي-فون إسلام",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTVoWExpWFNWOG9GLWJyc1hzNnFiX3hpNGU3OGhLbDI4djlHaWdjYTNESF9tV0c0YllGbFJ0ajdRbXdtTkFwVU5aNEJNZ3FwMU5KWUFTZnRSUXp6d1pGTXlELVlBTzk2ZElFNjJuUVZKZWtPYk04RnVlZnFZR1lnUlg0aUFaNVZYbzJSUzU1ZkpTaGhRVzRJNXhJeVFDb1pkNVlmSE1DNVJvOGlRYmthd0U0eHlyYlNxQ1pBNg?oc=5",
+          "source": "آي-فون إسلام",
+          "date": "2026-11-30"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9482323232323232,
+          "effort": "high"
+        },
+        "arc2": {
+          "score": 0.8458333333333333,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.7157894736842105,
+          "effort": "high"
+        }
+      }
+    },
+    {
       "id": "nemotron-3",
       "name": "Nemotron 3",
       "company": "NVIDIA",
@@ -257,6 +409,18 @@
           "date": "2026-12-18"
         },
         {
+          "title": "From shredded Epstein files to hidden PINs: What GPT-6.3 Astra can reportedly recover - Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFJ3YzYxcmlyXzBIbi1aendCR3R5TDRONFJvQU9Vc0V2NVJ2WXZPTHRsWFl2UXhwNjFscFh1akpmd3dpczBSaDZWREk2bDVwZE9nT2NETVVlQk0xeS1BbzZvbG0wOWlVdFBhQmlWUF83eE5DTEpQY3BhSGt6MUVoQk50RWluQkdLRGo2bzRxYTh2bDhiRF9qcVk0Y3ljdkthNnc?oc=5",
+          "source": "Interesting Engineering",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra With Stronger Coding, Native Video Understanding and Persistent Mode - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDNVMG9idHlxS1NhZlJhdThRdjU4Tm9yNXZsRi1DLTRpY1RRSXhTbzQ5akxnclpoQVgyc0JtenhCdGgyUEt4WVNoVlNRUVo1RG9KSHlnVW1zWDFlQ0V4YkFrMzRzc1hEZjNLaVFhYmY5dTdyQk1sc3BXT1lvTXVNbmNQbFZtQWhSSzJKSGh4ODFMa2pGc3J2MlotaHBwMnNGa3ZlaFF5a1UxREdnWlJHbFpIN3Frbm1Sd08yN2phTUx3WDIzMGVtVldrcXJsUQ?oc=5",
+          "source": "BBN Times",
+          "date": "2026-12-18"
+        },
+        {
           "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
           "source": "WSJ",
@@ -303,18 +467,6 @@
           "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2RUVrUDI3cXVLN3g0bkpmX3RXNkduM0p3THJFd3ljU2ZRY1pucE5mb2ZfaW84RmFGWC1YWXZtc0pKMlFn?oc=5",
           "source": "Fortune",
           "date": "2026-12-15"
-        },
-        {
-          "title": "OpenAI Launches GPT-6.3 Astra With Triple Subscriber Usage as Business Revenue Misses Target by 42% - Latin Times",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZGM3bVUzaWNEOWxMcmUyQi1MMmRDNEVDdThvdXhGcmlybEJ2MURseEF2c0p0QlRUcFdVTnZaMnprN3lyUE5XUFMwY09NMEVHNnJ4RnhNdThwNkVKNkRzVVk0ZTM3VVFKdzdZRE1nbUtRd0JrYVFIOWhQUTVmSjVhM3pB?oc=5",
-          "source": "Latin Times",
-          "date": "2026-12-14"
-        },
-        {
-          "title": "OpenAI releases GPT-6.3 Astra - Mashable",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE53N0JNNHROeUJLZzRCSEstUGNDa0xGVVZpQUhfejZtOFd0NXZfQTZjYjBQTWNlSVhabGtacERsWkdPQzJvMHhHNUVnczk2ZHlCZGhVUGdSLUdpblZGWXBZVFdOT1hrQQ?oc=5",
-          "source": "Mashable",
-          "date": "2026-12-14"
         }
       ]
     },
@@ -614,107 +766,6 @@
       ]
     },
     {
-      "id": "qwen4",
-      "name": "Qwen4",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-04",
-      "last_seen": "2026-12-18",
-      "summary": "Alibaba released an open Qwen4 model with a million-token context.",
-      "specs": {
-        "params": "57 billion",
-        "context": "1M tokens",
-        "modalities": [
-          "multimodal"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-          "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-          "source": "Hugging Face",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Qwen4-35B-A3B: Launches, Pricing, Benchmarks and Updates - Superpower Daily",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE04NzhFX19oczZkUldoS04yN1ZwSnhkV3hnVDNoQTJuR0ZUX3JLeHlXSFVPRThESW0yRG5CclFTc0VjRDdvN0tyakxwVEV5d1lURl9GWm9Xd2RhMnls?oc=5",
-          "source": "Superpower Daily",
-          "date": "2026-12-13"
-        },
-        {
-          "title": "Qwen4 35B A3B Abliteration Triggers Sub-Two-Hour Uncensored Open-Weight Releases and Local Agent Security Risks + Video - Howl.Link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFByUHRFcnhuVFlhdXItRWRDdDFNbHN3R3JwUGc4T1ZCZVVQbG1KNGx5QzllTkNESUZ1R1RB?oc=5",
-          "source": "Howl.Link",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "Cloudflare releases Clef 2, an open decision model on Qwen4 and Workers AI - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxORTNLRjU4ZmFjTm9wQVQycDl0X2p5RkNoNXRacFZESUdPV09lSFIyYnFUUVVXS3Z2RFFaZTUxTkRuRFFwWENGMFFOYmtGTGstX2Q0ZUQ5T0NoTzlyY3gyTGJiUU9Uc09BQVJSRklJUEg0OVRJT21BUDFTOXdkc2NzQ2pCZEl2aFMxckpHS2NmMXFaSHNudWl4SkVKczc?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-12"
-        },
-        {
-          "title": "Alibaba Releases Qwen4 Model for Lower-Cost Local AI - Peradaban.id",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1LXy13V0swcWMwSnlCMXJOb3hQQklHaHVSOXZKbXdLamtyclhYQ2tHNmdSeFpXTzluYzNJMU5QQkpaSVFxQWVzX3p5S1JtT2s3cC11ZDFFdG92VnUxR28xeld3?oc=5",
-          "source": "Peradaban.id",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Alibaba Releases Qwen4 AI Model With Lower Hardware Costs - cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vVVpqWkh4Y191U3kyYWFkZkxBYlg1ajh3eWpqaTdZdkNMQ19kWEhpdzFsdE1lZVJYczFEZXIwWW5ZVTZqbnVqb3NVQ2kwZTc3cHh2TXV1ZXpDWGtZZGhkUzRzQQ?oc=5",
-          "source": "cwibc.co.id",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Alibaba Launches Qwen4 Model With Lower Memory and AI Costs - Demokratis.co.id",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE81NkFzU2lMVG5VcmpHc2tvYWNRWHFBd0Uyd29TcVd2MWd5RXFCa2lJeWNhbTIyMVEyZHJVWFI0ZldrZE9LS2Y5MU0xUWlTUWFyMTBhTXp4ZXVvNkV0am1IWlZrWWc3NzA?oc=5",
-          "source": "Demokratis.co.id",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Alibaba Releases Qwen4 Model for Lower Memory AI Systems - SuaraGarut.ID",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBEQTBrS0xpdWMzcVZseDJYMTZMU3NVeE1NelE3b2xnOW9TR0lYZTJ1TGp2ZVo4STZoYUItanQwMnRDTEk0WFowbXNkaFNBX0pWYlU3UThIakhFRkpBdmFxbm5GMA?oc=5",
-          "source": "SuaraGarut.ID",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Alibaba Launches Qwen4 Model Designed to Cut AI Memory and Hardware Costs - gadget.qoo10.co.id",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVGs5MHM4VXFCLWdlVzZUOUNLWmpzallORTJ6X3AyS2xyYmtGazNWWURBdy0zM2NtX256cG40N0tMbGhXYzRyTWIyanZlZFFOWkJ4WVZueU1Wblpid2JXczhTZl9QT0lwbVJ6WlR3eFh2b1dxUmR4QjVhWmp6RVZFR2N6RHZJdXFYSWdMQXE5b0xkdw?oc=5",
-          "source": "gadget.qoo10.co.id",
-          "date": "2026-12-09"
-        },
-        {
-          "title": "Alibaba’s latest Qwen 4 model lowers the barrier for local AI by offloading 20 billion parameters to an SSD or RAM — n-gram lookup table allows 57 billion parameter model to fit on modest hardware - Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMi9wJBVV95cUxOVEN1aXpjazd3Tl9mRFBXZnlPZDFnTXRwQndZQlNDSlNiM1NjNHJOcS0xUkFDVS1jMzFta3Vuc2VVZlVTbTdpY3djV1pKd081cGxvMzVxeUpPYlR0d1IxNDRsUEdQMUluYUtTQk5lbWNHX3BISk0xWjI0Y0FscFR1d2QxcC0xejc0QnFVMFNVakpyQVgzdl81VmZrT0ZkSU9aeDBKOXpxeWxKVGdjSm0zTzZPRWVMSk1CckppbTdJcFR1WDRDSEpNT2RIVFlLUDlMaGhaV1NwTVdMLVBTSF9nbk8tck9OZ0JsaUR0WXJzdGgzRHN0OVNyblhTUzFXTW9rdjRLN0FWamNldF9XR2lfcGhKWS14WVVlYXRNUXBoTkFwSENSeW96SWhSdFEtU0FlMXVqT2FRY3F1OHo4YW1DYlJLaVg4dWllc1BNeVZ3WFByTU5vV01kSzVCOUNITGg3VHl6MWxMV0lCajJSdzhGVUNrZEVKcGc?oc=5",
-          "source": "Tom's Hardware",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Alibaba’s Qwen4 Model Runs 57B Parameters On Modest Hardware - Dataconomy",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNkQ3NXIzX2lGMWo4elJ1cmY3T1Y1R2tybUhiZTZpVklIU0JOOENMVXR2SGpSVXZtWm42ejZDSk1id0tUQVZqUnVvUHlraHFMbTcxR2ozLU1Ycnk1TWFnRWRPcWtuSWgxTE9QUFdnX2pEeUVEQjhnVHBmbk9RZ3BvOTdJSnhCV0Iza3hqb1FYWi1LLXRic0NRWnVn?oc=5",
-          "source": "Dataconomy",
-          "date": "2026-12-08"
-        },
-        {
-          "title": "Alibaba’s free Qwen4 model hits 710 tokens per second on an RTX 5090 - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-08"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Throughput on RTX 5090",
-          "score": "710 tokens per second",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1xZEpZeWlkeTZvZU13eUtNbkFXOERFdGM5dmtremthRjMtYlBKRTY1M3lIUi03TGgxbHhhdXFOQTdEd3NMVk5RS1ByYzdRRmtleVN0YWxjMW1UU2dicGk5UlZ1UXp6V19STlZtRFBR?oc=5",
-          "date": "2026-12-08"
-        }
-      ]
-    },
-    {
       "id": "claude-5-5",
       "name": "Claude 5.5",
       "company": "Anthropic",
@@ -909,6 +960,49 @@
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GS1VnbFFFLWVpdVhvUDA3WTNFc09IakdnMkRiRldGdmZKZHhqNnd0TU9kODRmMG9GY1RsTlMwMFo4dHA3?oc=5",
           "source": "Digg",
           "date": "2026-12-04"
+        }
+      ]
+    },
+    {
+      "id": "grok-5",
+      "name": "Grok 5",
+      "company": "xAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-14",
+      "last_seen": "2026-12-16",
+      "summary": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Grok 5: Is It Out Yet? What xAI Has Confirmed So Far - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBrendPVkxxcG1LSzJSUkpscks4b1VGeXlOOGV6N0FXN3hLY3hpRzMwQ1B4eExzM2o1REw5RHdMX0hpVHc?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Grok 5 Emerges As Musk’s AGI Target While AI Safety Warnings Intensify - Yellow.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBONUdUZWZ5WXMtOTJKLVJLU0hhLVV2a2pYemM0aUNScU40cmkyaEtHdktvdnhMM2dpbUhoMk5LNDRlLWJOX0tmY0hqemFmQ3V2VHBaM1dXS09nS2Rrdmtn?oc=5",
+          "source": "Yellow.com",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "Musk Says Grok 5 Will Be xAI's First AGI Model, Even as He Backs AI Slowdown Calls - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92VkEyREZzcUlSdk9QVkNtSkpneVVueV85cUtWa1dycllLb0oxMlNXM1loSS1Za1pNVEFWdm1fSkhNWFJnemZSTWFmb0M5cFZoY1pYR3NlYkoybWdpekdGMjFQQ3JOaWUzbVp2WWZfU3pPLUptV3c?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough - BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaHlTQnRiRm82eWFiNzJwbDRMREVDWWZ1bWxxZUpQNmxwVGN6dlpET3RWeVF3QzlsYXhWUHRzbWdYNzlRR0JpM183Um9WLU1SS2JZOXR4WXVTZmFvRjFZ?oc=5",
+          "source": "BeInCrypto",
+          "date": "2026-09-14"
         }
       ]
     },
@@ -7258,51 +7352,6 @@
       }
     },
     {
-      "id": "gemini-3-7-flash",
-      "name": "Gemini 3.7 Flash",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-30",
-      "last_seen": "2026-12-04",
-      "summary": "Google launched Gemini 3.7 Flash with fast coding at half the price.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Gemini 3.7 Flash groundwork spotted as 3.5 Pro waits - Tbreak UAE",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE54RWZ1NVZLM2UxaXVQVG9SUzg1c21DWmVDNmQ4Vm9QbHpzUTNnMldSbzBnaHRDYlBzemtsdmJ1R3RHRjB0anl1SmdhMjZrczdzZDFzc0F1WU5DUlczbUZCMlB5dnI?oc=5",
-          "source": "Tbreak UAE",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "Google Launches Gemini 3.7 Flash: Super-Fast Coding and Half the Price - آي-فون إسلام",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTVoWExpWFNWOG9GLWJyc1hzNnFiX3hpNGU3OGhLbDI4djlHaWdjYTNESF9tV0c0YllGbFJ0ajdRbXdtTkFwVU5aNEJNZ3FwMU5KWUFTZnRSUXp6d1pGTXlELVlBTzk2ZElFNjJuUVZKZWtPYk04RnVlZnFZR1lnUlg0aUFaNVZYbzJSUzU1ZkpTaGhRVzRJNXhJeVFDb1pkNVlmSE1DNVJvOGlRYmthd0U0eHlyYlNxQ1pBNg?oc=5",
-          "source": "آي-فون إسلام",
-          "date": "2026-11-30"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9482323232323232,
-          "effort": "high"
-        },
-        "arc2": {
-          "score": 0.8458333333333333,
-          "effort": "high"
-        },
-        "fmath": {
-          "score": 0.7157894736842105,
-          "effort": "high"
-        }
-      }
-    },
-    {
       "id": "ash",
       "name": "Ash",
       "company": "Unknown",
@@ -9402,49 +9451,6 @@
           "url": "https://huggingface.co/blog/rumble-2-flash",
           "source": "Hugging Face",
           "date": "2026-11-18"
-        }
-      ]
-    },
-    {
-      "id": "grok-5",
-      "name": "Grok 5",
-      "company": "xAI",
-      "status": "rumored",
-      "confidence": "medium",
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-11-12",
-      "summary": "Musk positions Grok 5 as his AGI target.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Grok 5: Is It Out Yet? What xAI Has Confirmed So Far - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBrendPVkxxcG1LSzJSUkpscks4b1VGeXlOOGV6N0FXN3hLY3hpRzMwQ1B4eExzM2o1REw5RHdMX0hpVHc?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Grok 5 Emerges As Musk’s AGI Target While AI Safety Warnings Intensify - Yellow.com",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBONUdUZWZ5WXMtOTJKLVJLU0hhLVV2a2pYemM0aUNScU40cmkyaEtHdktvdnhMM2dpbUhoMk5LNDRlLWJOX0tmY0hqemFmQ3V2VHBaM1dXS09nS2Rrdmtn?oc=5",
-          "source": "Yellow.com",
-          "date": "2026-09-14"
-        },
-        {
-          "title": "Musk Says Grok 5 Will Be xAI's First AGI Model, Even as He Backs AI Slowdown Calls - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92VkEyREZzcUlSdk9QVkNtSkpneVVueV85cUtWa1dycllLb0oxMlNXM1loSS1Za1pNVEFWdm1fSkhNWFJnemZSTWFmb0M5cFZoY1pYR3NlYkoybWdpekdGMjFQQ3JOaWUzbVp2WWZfU3pPLUptV3c?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-09-14"
-        },
-        {
-          "title": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough - BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaHlTQnRiRm82eWFiNzJwbDRMREVDWWZ1bWxxZUpQNmxwVGN6dlpET3RWeVF3QzlsYXhWUHRzbWdYNzlRR0JpM183Um9WLU1SS2JZOXR4WXVTZmFvRjFZ?oc=5",
-          "source": "BeInCrypto",
-          "date": "2026-09-14"
         }
       ]
     },
