@@ -1,6 +1,97 @@
 {
-  "updated": "2026-12-19T21:26:24.282Z",
+  "updated": "2026-12-20T05:13:46.345Z",
   "models": [
+    {
+      "id": "grok-4-8",
+      "name": "Grok 4.8",
+      "company": "xAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-13",
+      "last_seen": "2026-12-20",
+      "summary": "Musk admitted Grok 4.8 trails Claude Opus 5.5.",
+      "specs": {
+        "params": "2.5T",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Elon Musk Says Grok 4.8 Will Launch Next Week as Usage Limits Become Tied to Data Training - Hokanews",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeldRS1IyUUZidUlUd2VWNEMzMUZNR3ktNDRBUUx2ZUZYcVkzeE0wckl0VmNtOC1ZWGdFU2hlZm0tSHJIc01SZDltcnp4V3E2eDNaVFFTcVRFUWpYM05FeWk1ck1KZDh2WFB1OHN3RW5HSzRFQ0hJSUVVRzJjdE5YS0JhOA?oc=5",
+          "source": "Hokanews",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "Musk Sets Grok 4.8 Launch for Next Week and Grok 4.9 for Later - www.tokenpost.com",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pamZNbHh2T20xWTZweWUyVlRLb3lXVHZ3N0kySDB2LU90dVl5M191Q1pQcUF2V29qZ3BVclIteENDZk5CdGdWSThYR1VQUDZMaDNQbFJyb1Y4ZmM?oc=5",
+          "source": "www.tokenpost.com",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Elon Musk Previews Grok Release Cadence: Grok 4.8 Due Next Week, Grok 4.9 to Follow in Three to Four Weeks - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scWRHU1liSkRQdUtqUmhTZi1rUEFYS2pQQmNrNms1VUJ0czVWX3R5M3haNFJPWmZLVUdieDY5RDNITDllRWtLekxpNVhhQ05VQWV1bktnUWhrLXdHNnBkeXg5TkdOZDM0YnNiVXhpbUtWaXhhSmc?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Elon Musk Announces Grok 4.8 Will Be Released Next Week, with 4.9 Expected in Three to Four Weeks - TechRitual",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CRV8zVkdlYXdDa01kRzJRQzllLWhYTXdDY2NaWkNTM05GNTZQYkFkZ1VaUENZOXc0WTg5c3FOVmdJNktZUG80ZTlXSmZJeWtlLWlnbWs3UEFFaDN6LVhuYldR?oc=5",
+          "source": "TechRitual",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Grok 4.8 Ships Next Week, Grok 4.9 in 3-4 Weeks - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVpBQVdidS1ST1hDck4ycE9qTkQyVzdiakVfVDk4NzBKenZYRWpfUHBVckk0ZDdySGpHWkdlaUxoV0ZSNkhBTDJnMzJ5Q0R5WjRfRmEwcGMtN2lGYkJEdTE1RmhvLU5JZFlqazFkT2xmMmtoM0VrUFlJcFhWVnQ5c3dPRHg?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Grok 4.8 teaser hints at December 9 release date - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
+          "source": "TestingCatalog AI News",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Step 5 vs Grok 4.8: Why the Callable Grok Still Loses - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMFRsU1hnMkIzSmdQNkplQ1g5MmJJeXZidk1wSllWMVgxckhzTzFPcUVNVzVOSGRYejgxdEUydkNXeTBfaEtwbGZHdVNDS1phVVRBY0Y2WE5RTXFJSGc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8 - NextBigFuture.com",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXRpU0VNcno2OHNyb19sWjNaUXlSSi1wX2xEU1R3VnZ1a2xJM0NvM3pNandPeGQyaE81aGt0LWxVMW9WSGRXbTJtT0tkLXJGdmt3RS1wUTJzZzN0T0laYlJjeldKODJibnBOSVJDOXZRYWN6NmZ2T1pIa2xNV2NNYlVha21ZM1VUaVVLNUFyaXRJVjRiOVdOVnFIRVp3dw?oc=5",
+          "source": "NextBigFuture.com",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
+          "source": "Cointribune",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
+          "source": "ForkLog",
+          "date": "2026-11-11"
+        },
+        {
+          "title": "Grok 4.8 Soft Rollout: RL Done, Bot Test This Week - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sd0NHX18yTmN5NEROSGJ3Skctd3dqTEMzU0ZUSkhGSzZRanVkbDJnTi1rbVFLLUMyZjAzNGZIQzZlNWh1QXpBV0ZKdmkwbGNXZm1hb0cyT1RRY1hmZkdqOS1FOHBNRktHYmxhVEJRSGZpNWRrTGJZbGo1UHJvZw?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-11-10"
+        }
+      ]
+    },
     {
       "id": "mistral-5",
       "name": "Mistral 5",
@@ -22,6 +113,12 @@
           "title": "Mistral releases open-weight Mistral 5 Nano and Flash AI models built with Nvidia - CASRAI",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVHVBX1psbU92ZUM2UUpIVUN5dzBhcjNoTmhWTlNUdFlvQVVLeXFQZUItMFB2SlNqUWJYWktIUVRpQjRSRU1zb0xQOU82NWRpM2VCa1BJcGZFc2M4eDZPdUh0cWJCRWNRSDhaX2NKNHBHOGFmR3UzeUVMYVZFdHBwWFJTOA?oc=5",
           "source": "CASRAI",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Mistral 5 Nano and Flash Arrive as Open-Weight Previews, and Nano Runs on a Single Hopper GPU - gHacks",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE90TGZLQ0VtV2VfdlhTNmw4WnliTE81alZjWDJXREJGZDItS2NBRkpvNE1CZXoxS043ZmRFdDBrZkJmUnpQZlVtQnpjT29XclY1ZDlhbGhPQXFkOXo0bFZwVTFpUjNDcUNOMndRNmt6NDdTVjJabVhiM29uZw?oc=5",
+          "source": "gHacks",
           "date": "2026-12-19"
         },
         {
@@ -82,12 +179,6 @@
           "title": "Mistral unveils 2 new AI models, Mistral 5 Nano and Flash, developed with Nvidia - The Indian Express",
           "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNa3lOMXJCYUlIR253U195YmFSWXFKRjQ0Z29MWGZBZGRibm9mT3FwUHVLZ28xc0hPc3hTUlB1OUVERFpIT3Q3ZDh0ZWp6RTNoaWFrODZoZGVha0stQnpoYkhiemRhaFFiemYwRUJ1bDhCc0hNbGZ1WDRrRl9qa0p4ME9zUk1HX2ZLQnFRTUZQbE5oT1QwTkQyTFFpYnRjcUx6bTdqc2pqQ0dWTGFGd2dZUE52Wl9pRnJhMUhnY1FpcUF6R0I2dDlNSjZ5aTlPS1c3VWc4VHoxVE5VTTRpYVZ3aEcxbjJtWU12RnhpQkVR0gH0AUFVX3lxTE5yM0VzampLQ0hhYXAzYjBsMXNucVk4aTByTXIwWTN5NG5CTGN4SFVDVGF3d3dfWDE2N0xRRWQ5LUhGNkt3MXNGeHdxQ3B3ZVNldVpaNTI4bW9XRXBfcHB6ZWpqYTF6QWNQbGZpaFIyOWZKaVhia3JUeGhLcEhXZGlzUGJxMkpmVFBqdWNNbXBhcVdQcXlVTUZNNXdfVEsyMzJnZXdOTkh4RnMwREV1TVdOUHFEUi1pXzc0d19oVVh5YktCSWZ0TDVsd1NDZ3VTR21YLXo5QUJaQXFoOGtkWUpacVJqSGdneGNlNy1oZm9wcUxHdHI?oc=5",
           "source": "The Indian Express",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Mistral 5 Flash Preview Lands One Point Behind DeepSeek in Independent Test at Similar Task Cost - Tech Times",
-          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPMVNPd3h1eG5YNi1MU1JCNTYzbF9jZlJNOXdwOG0tZ3Z3eHVjWnZLLXhaTVQ2U1NRYWwyQ21MZHB0c3hfQURMRHcwcGVUR0ZydDB6Zk01SWZJaElYMTBtNmdKOGppajJUZkJsM3JwUFZhM21MRDdVckN3UjhKSUlXM1dRLUJmOW9yVVZtNTVBNXUyT1A4ay1NYzRvREZTUEdVQ3NCdENVLTZmd1hPanZKMi1sODRqbmoyOUxHb2RGY29BdTJjX0VJOXZVajZJMDdsRW1pS0o0U2VESzZrZ3c?oc=5",
-          "source": "Tech Times",
           "date": "2026-12-18"
         }
       ]
@@ -307,86 +398,13 @@
       }
     },
     {
-      "id": "nemotron-3",
-      "name": "Nemotron 3",
-      "company": "NVIDIA",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-18",
-      "summary": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "rules",
-      "sources": [
-        {
-          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
-          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
-          "source": "Hugging Face",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Nvidia Launches Nemotron 3.5 Decision to Cut AI Agent Latency and Compute Costs - eWeek",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMEJ6VllBRWwzTDVNakV6eDFHQXJ0Qkl0MjNVbm81TjdmX2lGUUxsU2Rrb1BQc0tNWlRXRkdKWm1yZUo2ZVYxcUM4LU9JNFdXOEdQZkFPckgxcGNqU01acGcwOC02bWRzcDNQbzh1aVlPNTZn?oc=5",
-          "source": "eWeek",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Nvidia Releases Open-weight Nemotron 3.5 Decision Model - Dataconomy",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDBURlBqYlpiaThNYkMyQVN2YWQ2bGdBVzh1TkZnQXRWd00ydkZRTHBCRDJWNEoyRllaRy1BVzFaYXRmdVBDX1ZjQllDZldXbEJaWl9lZ2lTR3hwdnh2V293ZW8wZFNZcVJBQXRfNW5DOGdqRlZfUldTSUtlQXhUU1c1LUpYVEtqcS1PM2ZZZmJFYnM?oc=5",
-          "source": "Dataconomy",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Nvidia Nemotron 3.5 Decision Ships; Model Card Warns Confidence Is Not Probability of Correctness - Tech Times",
-          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSUZwcXc5QkQxYlZGcnJ3QkdWLW9hYzhoaWNMUEVqOUhWMXlrLTctVVBfNmpxcmtlYnFVSEJ3YndOZy1MWFVwQ0d0V2Vadnh4bVBzQVp5czl0YWJieEVUU2RJQjRERlNNQXBZUGF6YnR3dHJRS2lrMUdDMFBxTldoR0MzMGZldnlfUm9DeFZ0N1NTUEp3b2d6THJkSEpjSmh1Q28wUUpGcWlYQzVlUzFOeTRwZmVxdlBycWlCWHMzdGJQYUc5T09xd3Y2OUtmTV9CZlY1N0JEWGNhUG1m?oc=5",
-          "source": "Tech Times",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0haMGw2bkE3cWtRZEg5LUpMSHdTeC1OQThmbXJaWUlzaFp5YzFuSXVhbFdDQm4tU2FoZjVleFdlM3daUDRCT3BuRS1nRVNWT1RNM2FraFp2emZobUJ5UHlvejNvUWN2dVdlWUVvdDNjeFJUVlJtUW1fNUxVX1dFLXVaQ3RINkNNbDdF0gGLAUFVX3lxTFBvSFowbDZuQTdxa1FkSDktSkxId1N4LU5BOGZtclpZSXNoWnljMW5JdWFsV0NCbi1TYWhmNWV4V2Uzd1pQNEJPcG5FLWdFU1ZPVE0zYWtoWnZ6ZmhtQnlQeW96M29RY3Z1V2VZRW90M2N4UlRWUm1RbV81TFVfV0UtdVpDdEg2Q01sN0U?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Nvidia Ships Nemotron 3.5 Decision, Warns Confidence Is Not a Probability of Correctness - International Business Times",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTkU4VzFKd05GYVdObUowcVNmOE5xNHpoOC1ob2FFTHkycFoyWVB0cFFiSTYwOWI0dXNOaEZGU1E3OXdTbzM0bUhUdW5Yb3hiZEd4aV9wVlpMQjl2V210RlRRUTVERDRUR05IZkl3Tmw?oc=5",
-          "source": "International Business Times",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Nvidia releases Nemotron 3.5 Decision 8B - عرب هاردوير",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLckxWNVAyNnF1NzFENnB6emVTeHI1c0U0LXN1eGxQdlRxemdPZTRQdG12RUJITVRQZS16ZklUaFFjTW4tZWx1M2FKQnVaaDI4aVM1RHFoYVFzSlFSZU9oNVpZRXQ2UnhpUF9DQTF3?oc=5",
-          "source": "عرب هاردوير",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjB3bS1SRWlBZ2tBT1VEMFNQa1ItU2haSkg2Q1RwSEhBMjhxOUk1NzEzT21ETE4tbmQtOXJzazh4bGUyblZTTmw5T2RDdTg4N2h4U1BOb2RlTHdrOGxrckQ3VWNjQnQxOEJSNmcxNzVjT3dLbHB2WlhjVnBhSGQ3YW9lTzE2REdCc2lrVGg2ai1fRU0?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Nvidia releases Nemotron 3.5 Decision, an open model built to pick answers - Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1VBMEpXbFVMSzJCS2ZGdjBwVUVteE9zdkR6TV9ReVlEV1FqdnpFcFpBaEdVWGxucFRUV054dS1UVFRta3NFd2p1TTVQV3pMdDNSMkltYWp2eDh3Q09ENnYzRlNST194LVZ1THVSSjh5a2lqTEh3LXJ1djlyRzItaWFULVltRUlhTDhCZUFVVzBYN2E2cWNtdTg4M3hkWlZLT0JoMW5vckJQQ0lNbVo5UXl3?oc=5",
-          "source": "Business Upturn",
-          "date": "2026-12-15"
-        }
-      ]
-    },
-    {
       "id": "gpt-6-3",
       "name": "GPT-6.3",
       "company": "OpenAI",
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-07",
-      "last_seen": "2026-12-18",
+      "last_seen": "2026-12-19",
       "summary": "GPT-6.3 release watch: What Amp’s model strings show",
       "specs": {
         "params": null,
@@ -471,93 +489,75 @@
       ]
     },
     {
-      "id": "grok-4-8",
-      "name": "Grok 4.8",
-      "company": "xAI",
+      "id": "nemotron-3",
+      "name": "Nemotron 3",
+      "company": "NVIDIA",
       "status": "released",
       "confidence": null,
-      "first_seen": "2026-09-13",
+      "first_seen": "2026-12-15",
       "last_seen": "2026-12-18",
-      "summary": "Musk admitted Grok 4.8 trails Claude Opus 5.5.",
+      "summary": "Nvidia Releases Nemotron 3.5 Decision With Open Weights",
       "specs": {
-        "params": "2.5T",
+        "params": null,
         "context": null,
         "modalities": null,
-        "open_weights": null
+        "open_weights": true
       },
-      "by": "claude",
+      "by": "rules",
       "sources": [
         {
-          "title": "Musk Sets Grok 4.8 Launch for Next Week and Grok 4.9 for Later - www.tokenpost.com",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9pamZNbHh2T20xWTZweWUyVlRLb3lXVHZ3N0kySDB2LU90dVl5M191Q1pQcUF2V29qZ3BVclIteENDZk5CdGdWSThYR1VQUDZMaDNQbFJyb1Y4ZmM?oc=5",
-          "source": "www.tokenpost.com",
+          "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+          "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+          "source": "Hugging Face",
           "date": "2026-12-18"
         },
         {
-          "title": "Elon Musk Previews Grok Release Cadence: Grok 4.8 Due Next Week, Grok 4.9 to Follow in Three to Four Weeks - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1scWRHU1liSkRQdUtqUmhTZi1rUEFYS2pQQmNrNms1VUJ0czVWX3R5M3haNFJPWmZLVUdieDY5RDNITDllRWtLekxpNVhhQ05VQWV1bktnUWhrLXdHNnBkeXg5TkdOZDM0YnNiVXhpbUtWaXhhSmc?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-18"
+          "title": "Nvidia Launches Nemotron 3.5 Decision to Cut AI Agent Latency and Compute Costs - eWeek",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBGMEJ6VllBRWwzTDVNakV6eDFHQXJ0Qkl0MjNVbm81TjdmX2lGUUxsU2Rrb1BQc0tNWlRXRkdKWm1yZUo2ZVYxcUM4LU9JNFdXOEdQZkFPckgxcGNqU01acGcwOC02bWRzcDNQbzh1aVlPNTZn?oc=5",
+          "source": "eWeek",
+          "date": "2026-12-17"
         },
         {
-          "title": "Elon Musk Announces Grok 4.8 Will Be Released Next Week, with 4.9 Expected in Three to Four Weeks - TechRitual",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5CRV8zVkdlYXdDa01kRzJRQzllLWhYTXdDY2NaWkNTM05GNTZQYkFkZ1VaUENZOXc0WTg5c3FOVmdJNktZUG80ZTlXSmZJeWtlLWlnbWs3UEFFaDN6LVhuYldR?oc=5",
-          "source": "TechRitual",
-          "date": "2026-12-18"
+          "title": "Nvidia Releases Open-weight Nemotron 3.5 Decision Model - Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDBURlBqYlpiaThNYkMyQVN2YWQ2bGdBVzh1TkZnQXRWd00ydkZRTHBCRDJWNEoyRllaRy1BVzFaYXRmdVBDX1ZjQllDZldXbEJaWl9lZ2lTR3hwdnh2V293ZW8wZFNZcVJBQXRfNW5DOGdqRlZfUldTSUtlQXhUU1c1LUpYVEtqcS1PM2ZZZmJFYnM?oc=5",
+          "source": "Dataconomy",
+          "date": "2026-12-17"
         },
         {
-          "title": "Grok 4.8 Ships Next Week, Grok 4.9 in 3-4 Weeks - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVpBQVdidS1ST1hDck4ycE9qTkQyVzdiakVfVDk4NzBKenZYRWpfUHBVckk0ZDdySGpHWkdlaUxoV0ZSNkhBTDJnMzJ5Q0R5WjRfRmEwcGMtN2lGYkJEdTE1RmhvLU5JZFlqazFkT2xmMmtoM0VrUFlJcFhWVnQ5c3dPRHg?oc=5",
-          "source": "shattered.io",
-          "date": "2026-12-18"
+          "title": "Nvidia Nemotron 3.5 Decision Ships; Model Card Warns Confidence Is Not Probability of Correctness - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQSUZwcXc5QkQxYlZGcnJ3QkdWLW9hYzhoaWNMUEVqOUhWMXlrLTctVVBfNmpxcmtlYnFVSEJ3YndOZy1MWFVwQ0d0V2Vadnh4bVBzQVp5czl0YWJieEVUU2RJQjRERlNNQXBZUGF6YnR3dHJRS2lrMUdDMFBxTldoR0MzMGZldnlfUm9DeFZ0N1NTUEp3b2d6THJkSEpjSmh1Q28wUUpGcWlYQzVlUzFOeTRwZmVxdlBycWlCWHMzdGJQYUc5T09xd3Y2OUtmTV9CZlY1N0JEWGNhUG1m?oc=5",
+          "source": "Tech Times",
+          "date": "2026-12-16"
         },
         {
-          "title": "Grok 4.8 teaser hints at December 9 release date - TestingCatalog AI News",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOUMxTnRWZkVna3Y5MXhFMi1yLTd0RGNXWl94dDdrdEdJeTZoS2hPU1ljTkktV0tsYXhXek5NanYtMUJHWWRvMjEzMVloTlZwUm1zUWVIVXF2QUhQS1ZVWUhhc2hsdldUR0VvTWVSS1FleU9PejBjdWFwYjB4dlM4ZkNoVDNjS1k?oc=5",
-          "source": "TestingCatalog AI News",
-          "date": "2026-12-06"
+          "title": "NVIDIA Releases Nemotron 3.5 Decision, an Open 8B Model for AI Agents - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQb0haMGw2bkE3cWtRZEg5LUpMSHdTeC1OQThmbXJaWUlzaFp5YzFuSXVhbFdDQm4tU2FoZjVleFdlM3daUDRCT3BuRS1nRVNWT1RNM2FraFp2emZobUJ5UHlvejNvUWN2dVdlWUVvdDNjeFJUVlJtUW1fNUxVX1dFLXVaQ3RINkNNbDdF0gGLAUFVX3lxTFBvSFowbDZuQTdxa1FkSDktSkxId1N4LU5BOGZtclpZSXNoWnljMW5JdWFsV0NCbi1TYWhmNWV4V2Uzd1pQNEJPcG5FLWdFU1ZPVE0zYWtoWnZ6ZmhtQnlQeW96M29RY3Z1V2VZRW90M2N4UlRWUm1RbV81TFVfV0UtdVpDdEg2Q01sN0U?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-16"
         },
         {
-          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
+          "title": "Nvidia Ships Nemotron 3.5 Decision, Warns Confidence Is Not a Probability of Correctness - International Business Times",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAwTkU4VzFKd05GYVdObUowcVNmOE5xNHpoOC1ob2FFTHkycFoyWVB0cFFiSTYwOWI0dXNOaEZGU1E3OXdTbzM0bUhUdW5Yb3hiZEd4aV9wVlpMQjl2V210RlRRUTVERDRUR05IZkl3Tmw?oc=5",
+          "source": "International Business Times",
+          "date": "2026-12-16"
         },
         {
-          "title": "Step 5 vs Grok 4.8: Why the Callable Grok Still Loses - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMFRsU1hnMkIzSmdQNkplQ1g5MmJJeXZidk1wSllWMVgxckhzTzFPcUVNVzVOSGRYejgxdEUydkNXeTBfaEtwbGZHdVNDS1phVVRBY0Y2WE5RTXFJSGc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-01"
+          "title": "Nvidia releases Nemotron 3.5 Decision 8B - عرب هاردوير",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLckxWNVAyNnF1NzFENnB6emVTeHI1c0U0LXN1eGxQdlRxemdPZTRQdG12RUJITVRQZS16ZklUaFFjTW4tZWx1M2FKQnVaaDI4aVM1RHFoYVFzSlFSZU9oNVpZRXQ2UnhpUF9DQTF3?oc=5",
+          "source": "عرب هاردوير",
+          "date": "2026-12-16"
         },
         {
-          "title": "Smartest AI Won’t Win. Cheapest Tokens Will. See Grok 4.8 - NextBigFuture.com",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTXRpU0VNcno2OHNyb19sWjNaUXlSSi1wX2xEU1R3VnZ1a2xJM0NvM3pNandPeGQyaE81aGt0LWxVMW9WSGRXbTJtT0tkLXJGdmt3RS1wUTJzZzN0T0laYlJjeldKODJibnBOSVJDOXZRYWN6NmZ2T1pIa2xNV2NNYlVha21ZM1VUaVVLNUFyaXRJVjRiOVdOVnFIRVp3dw?oc=5",
-          "source": "NextBigFuture.com",
-          "date": "2026-11-30"
+          "title": "Nvidia Releases Nemotron 3.5 Decision With Open Weights - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZjB3bS1SRWlBZ2tBT1VEMFNQa1ItU2haSkg2Q1RwSEhBMjhxOUk1NzEzT21ETE4tbmQtOXJzazh4bGUyblZTTmw5T2RDdTg4N2h4U1BOb2RlTHdrOGxrckQ3VWNjQnQxOEJSNmcxNzVjT3dLbHB2WlhjVnBhSGQ3YW9lTzE2REdCc2lrVGg2ai1fRU0?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-15"
         },
         {
-          "title": "AI: Elon Musk Praises Claude Opus 5.5 and Admits Grok 4.8 Trails - Cointribune",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdncwTDFjdnBLamtfM2tQVGpHRTdRSkphdFk5ZEY2bDFPdmFpblhYTGpoRS1Yd2xZc2xYTnFKd29rNzFBN3lEamh5MHozNzlZY2ViOE93cFQxRGhGNnFFYnNudHQwTHVOVGV2SUVqaGljZWo3QkVqYlU4VU1DeWxjaG9mY09uSjBNTDJvRXlNN2U4TkdhS1A2bXdxMA?oc=5",
-          "source": "Cointribune",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Musk Calls Claude Opus 5.5 a Masterpiece, Admits Grok 4.8 Lagging Behind - ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVTJBUmpxaGxUQk9neDR1N05SVjA0WlF5LVFTTlIwSEllZlVYWUhrTHh0a1JDQzg2bWpVRm1OVEotTnBHdXlaeFBHb3ZCWWR4RzBpd01FMGVtNllQY0QxaUFKR1dUbGxmVGlITUJNc05aNU9WN0lEOHlka2x5bXNzOThLVVhtaGxkeEVZeVhCcU1LQVBORVczOS1Rbw?oc=5",
-          "source": "ForkLog",
-          "date": "2026-11-11"
-        },
-        {
-          "title": "Grok 4.8 Soft Rollout: RL Done, Bot Test This Week - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sd0NHX18yTmN5NEROSGJ3Skctd3dqTEMzU0ZUSkhGSzZRanVkbDJnTi1rbVFLLUMyZjAzNGZIQzZlNWh1QXpBV0ZKdmkwbGNXZm1hb0cyT1RRY1hmZkdqOS1FOHBNRktHYmxhVEJRSGZpNWRrTGJZbGo1UHJvZw?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-11-10"
-        },
-        {
-          "title": "Grok 4.8: Five Weeks Past Deadline, Still No Model ID - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9kNENOWFpJaE52QkZPQWoybjNqdFd0UzVONEwyeXFBdTQzUXlQTFlCcXlOWWpQUDJTLVFSYXpNNk1LSzRsbTFPa294SXZBREpiaE90bndENA?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-09-14"
+          "title": "Nvidia releases Nemotron 3.5 Decision, an open model built to pick answers - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOR1VBMEpXbFVMSzJCS2ZGdjBwVUVteE9zdkR6TV9ReVlEV1FqdnpFcFpBaEdVWGxucFRUV054dS1UVFRta3NFd2p1TTVQV3pMdDNSMkltYWp2eDh3Q09ENnYzRlNST194LVZ1THVSSjh5a2lqTEh3LXJ1djlyRzItaWFULVltRUlhTDhCZUFVVzBYN2E2cWNtdTg4M3hkWlZLT0JoMW5vckJQQ0lNbVo5UXl3?oc=5",
+          "source": "Business Upturn",
+          "date": "2026-12-15"
         }
       ]
     },
