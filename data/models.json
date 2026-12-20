@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T12:31:23.601Z",
+  "updated": "2026-12-20T21:43:55.524Z",
   "models": [
     {
       "id": "grok-4-8",
@@ -89,6 +89,97 @@
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sd0NHX18yTmN5NEROSGJ3Skctd3dqTEMzU0ZUSkhGSzZRanVkbDJnTi1rbVFLLUMyZjAzNGZIQzZlNWh1QXpBV0ZKdmkwbGNXZm1hb0cyT1RRY1hmZkdqOS1FOHBNRktHYmxhVEJRSGZpNWRrTGJZbGo1UHJvZw?oc=5",
           "source": "explainx.ai",
           "date": "2026-11-10"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-3",
+      "name": "GPT-6.3",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-07",
+      "last_seen": "2026-12-20",
+      "summary": "GPT-6.3 release watch: What Amp’s model strings show",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6.3 Astra Reportedly Helps Recover ASUS Laptop Locked by BitLocker After BIOS Reset - Hypefresh Magazine, Inc.",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxObmJkUHVUSGh3UHFlT292X0daU2F1ZXd6eGR4MjlwYktCUUhpZXFFSnhRSXNaTldXUHJLX0RTczlFVllJTmtZTzlqdDlBdHVWQUVHQ2tCaEc3OEh5ZnM1NE1RWW5JMkZJVnM4ZDZDU2VrNDZXd1V0cDNGZDREYmtHUTdoTUNOdUpRZWh2bnYwUjRKeUZBbzVwSi00YW5aaXhBclVBbFJ3WGpDNFFzd1d2a3BGMmo?oc=5",
+          "source": "Hypefresh Magazine, Inc.",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "OpenAI's GPT-6.3 Astra is now available in Microsoft Copilot, Word, Excel, and PowerPoint - Windows Report",
+          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTzU3SzVSZUNlVGxLVThwM3BmU3lKVnNLeEhkNDJQSWpOSWpWbWRGXzcwbEhoOGxzM0lmcG9sNjFCWUNxVEpMN2ZHaXFBQ3l6TVVNSFdoZTI5N0pxdUdnOFdWTHBhcjdKNlJwR28wM3JDbVJwdGF3MFluU0wtRDZZZ0RRY3J0cWZsZnJXMFB6SEEyVlFodG40WEFHekxnMEU3OC1LQ0xEajNqa1BzZlB6Qw?oc=5",
+          "source": "Windows Report",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "OpenAI’s new GPT-6.3 Astra fails to stop 29.3% of the time in safety tests — and ChatGPT’s latest AI can reportedly read shredded documents and guess phone PINs - Tom's Guide",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbDRNY2NmTmhFaTRheWFSaGJ0Tk1LS1pnTmxCMXJEZF94WldRZnFqb09OWjhSYzV0bm5NcnZ0dTBZUnZtenlYU2tNNl9OYnhvOVhSQm9qbWtBRHpsTmJvakRvTHhDSndiQ3Q4SHNkUWJJdXVMeUJsMmJVWl9aMV9rSmlDU3pzcy0tX0VDUmdURkVxemUtVzhsYzJnY1VZanNuSUVYbTlpOUFFMVlteGdRRlhMZmNFOGtFeGVKQTBrdU5aRFBFbG1IMkFZT3A3c1NGYmJCVWRxTlQwVWM5WjJRcHZNcllrLTRWRTF1R3hYM3hUTk9FZU5BTVZ3RWFQSGxzTF9uaWhPaHpqcGh4a2NWeERuX2hSeUkz?oc=5",
+          "source": "Tom's Guide",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "From shredded Epstein files to hidden PINs: What GPT-6.3 Astra can reportedly recover - Interesting Engineering",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFJ3YzYxcmlyXzBIbi1aendCR3R5TDRONFJvQU9Vc0V2NVJ2WXZPTHRsWFl2UXhwNjFscFh1akpmd3dpczBSaDZWREk2bDVwZE9nT2NETVVlQk0xeS1BbzZvbG0wOWlVdFBhQmlWUF83eE5DTEpQY3BhSGt6MUVoQk50RWluQkdLRGo2bzRxYTh2bDhiRF9qcVk0Y3ljdkthNnc?oc=5",
+          "source": "Interesting Engineering",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra With Stronger Coding, Native Video Understanding and Persistent Mode - BBN Times",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDNVMG9idHlxS1NhZlJhdThRdjU4Tm9yNXZsRi1DLTRpY1RRSXhTbzQ5akxnclpoQVgyc0JtenhCdGgyUEt4WVNoVlNRUVo1RG9KSHlnVW1zWDFlQ0V4YkFrMzRzc1hEZjNLaVFhYmY5dTdyQk1sc3BXT1lvTXVNbmNQbFZtQWhSSzJKSGh4ODFMa2pGc3J2MlotaHBwMnNGa3ZlaFF5a1UxREdnWlJHbFpIN3Frbm1Sd08yN2phTUx3WDIzMGVtVldrcXJsUQ?oc=5",
+          "source": "BBN Times",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
+          "source": "WSJ",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iNW9yaVZscVl6MUZCUEctMTBfY29vem1KYUxNeXdmaGo2SjBqSjBUZlFoazc1dmk0TG9zTUZTYnRzOFlFeHhPa21UX1NQV0NRNFAtXzI1YTdJRXpMYV85WF9TdkJGeXlUU0JkeEFmeWgtZUlhS1V2RzkzUktCU1k?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "GPT-6.3 Astra reportedly reads lips, keystrokes and shredded papers - News9live",
+          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPek1pd3lyTVNRNlJQUFNzOXc0MThVZ2k3bXJNaHlxbTZzd19pZlZFMGZSd1FRdUJLWGFQZUJsV1NlYzdiOGZDR1hDbm1pVVdZVFF2VGhWal9zOVVId3dubklBVHMxaWpNekQwUXN0STVyYmhYUXMwYkwtRlptdnczSG16bndfMnpRT0RlMkpMZXFVM1ZZcVJ5bGw4VC1COFBRTVpESWl5UXE1ZTRyMk91LWptRUlab0ZOQkRQVFpSMkwwU2U4SURmWjQycVZtdUlsSVVwNzV0cETSAd4BQVVfeXFMT2tvcWY0MUJJNEozd2doalp0WkQyMkh2TUlWN3ZyQ25pRzZrcDJTRmkzbVlGSEFHcDVSbjV4eVY0Zjd3bXdKWWFyTUVwWHExN2NsVGlneHdEZ1RiOUxnVDluWGZ0VVloRXc4X1NWajNTRnI4MFBMbHJ6T3dsTDNxNkpPLUNhb1FINGdRWEFRd3ZpSW1KOExBVVcwV2MxMk8xbVN3MDFyY25rRXJiNGN4emw2Z1FGNVR5Z3ktRDZsRVVFWW1MVk5DVWZTMm00bTI3VFFLUXl4TEVFY25KblFB?oc=5",
+          "source": "News9live",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "Is Your Privacy at Risk? GPT-6.3 Astra Reportedly Guesses PINs and Deciphers Handwriting - International Business Times UK",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdnlBVWpTSjVTbkZLRDhzZUJtV2FQSlhpYzVNa21aLWlUc1pDU3lnRHdHbHJGeTZ6dnVpTmJmOGktQ2cyd1RRMTVOcTZWRzFnYUhZNWw5MU9YNkFrZ2VUS0doY3BQZ3BDUmlQUnVtblYwSWp6NV9PNkRGOVR4enBpemlrWE0?oc=5",
+          "source": "International Business Times UK",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "OpenAI Strengthens Market Position Following Successful GPT-6.3 Astra Launch - hi-Tech.ua",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUjN5a0ljMExNaGZyZWtjNUFBRUczd2I4Z0tUTE9uOV9xZEZwWnE1M3IzamlKUTU2OUJNQ2tOZGVUREx5dTNRSVUxaXZXOW00bjM1Z0NHNE5zWVM5VFhEbHhTV0EtdnhUSGY2S0h3VTV5Mm11OVdXODFEMUlXZXVhX2c5R1d3NGpZSnU2YUx6T01qX1JaaE9yTkZiR0pLUHN6?oc=5",
+          "source": "hi-Tech.ua",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "OpenAI Unveils GPT-6.3 Astra: A Faster, Smarter AI Partner for Complex Work - SD Times",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVdBNzVrVEF6SDBQRE5GUzdETlRPd3VXOGZtTWRaQVNSOGwxMlU5TWhudk90RF8wUlZxMUxMTnYyaG5DYUEyUnBIWVliWmQ5Y2dMeGRLbVhFSVZZWmRCUFA0R0VjOXhLalV4WlBGTXh4cWdObkJWUWEtLTc5U0QtSXQ5Wi03ZS1xYkg5cUNTTzNkNTFIQ2lEa0NGMmd5QQ?oc=5",
+          "source": "SD Times",
+          "date": "2026-12-16"
+        },
+        {
+          "title": "OpenAI's GPT-6.3 Astra reportedly cracks hidden smartphone passcodes in four out of five tests - Windows Report",
+          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTV2cG50WjMxYkhob1U2eUN4M2JqMDBSLW9Fcjg0djNEUlg1SzNvUXIwOXlYV2NJUnhCc295UTdiWnN1cnF3ZWdNSTRhMnpxZ0tiOTBISnZoeEF4OFdHVUlFRHJLemItN1FkQmsxSkk1SXdtTWFwQTd1MUpaMkl3Mk82UG81S3RSbkhNRmxsdnhPSHR4ZzVteHpVZ3VVMllveVZMa2NIeXBEb0hSMTljMXBLbTYxTnl1WG1CSg?oc=5",
+          "source": "Windows Report",
+          "date": "2026-12-16"
         }
       ]
     },
@@ -396,97 +487,6 @@
           "effort": "high"
         }
       }
-    },
-    {
-      "id": "gpt-6-3",
-      "name": "GPT-6.3",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-07",
-      "last_seen": "2026-12-19",
-      "summary": "GPT-6.3 release watch: What Amp’s model strings show",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI's GPT-6.3 Astra is now available in Microsoft Copilot, Word, Excel, and PowerPoint - Windows Report",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTzU3SzVSZUNlVGxLVThwM3BmU3lKVnNLeEhkNDJQSWpOSWpWbWRGXzcwbEhoOGxzM0lmcG9sNjFCWUNxVEpMN2ZHaXFBQ3l6TVVNSFdoZTI5N0pxdUdnOFdWTHBhcjdKNlJwR28wM3JDbVJwdGF3MFluU0wtRDZZZ0RRY3J0cWZsZnJXMFB6SEEyVlFodG40WEFHekxnMEU3OC1LQ0xEajNqa1BzZlB6Qw?oc=5",
-          "source": "Windows Report",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "OpenAI’s new GPT-6.3 Astra fails to stop 29.3% of the time in safety tests — and ChatGPT’s latest AI can reportedly read shredded documents and guess phone PINs - Tom's Guide",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbDRNY2NmTmhFaTRheWFSaGJ0Tk1LS1pnTmxCMXJEZF94WldRZnFqb09OWjhSYzV0bm5NcnZ0dTBZUnZtenlYU2tNNl9OYnhvOVhSQm9qbWtBRHpsTmJvakRvTHhDSndiQ3Q4SHNkUWJJdXVMeUJsMmJVWl9aMV9rSmlDU3pzcy0tX0VDUmdURkVxemUtVzhsYzJnY1VZanNuSUVYbTlpOUFFMVlteGdRRlhMZmNFOGtFeGVKQTBrdU5aRFBFbG1IMkFZT3A3c1NGYmJCVWRxTlQwVWM5WjJRcHZNcllrLTRWRTF1R3hYM3hUTk9FZU5BTVZ3RWFQSGxzTF9uaWhPaHpqcGh4a2NWeERuX2hSeUkz?oc=5",
-          "source": "Tom's Guide",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "From shredded Epstein files to hidden PINs: What GPT-6.3 Astra can reportedly recover - Interesting Engineering",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZFJ3YzYxcmlyXzBIbi1aendCR3R5TDRONFJvQU9Vc0V2NVJ2WXZPTHRsWFl2UXhwNjFscFh1akpmd3dpczBSaDZWREk2bDVwZE9nT2NETVVlQk0xeS1BbzZvbG0wOWlVdFBhQmlWUF83eE5DTEpQY3BhSGt6MUVoQk50RWluQkdLRGo2bzRxYTh2bDhiRF9qcVk0Y3ljdkthNnc?oc=5",
-          "source": "Interesting Engineering",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "OpenAI Launches GPT-6.3 Astra With Stronger Coding, Native Video Understanding and Persistent Mode - BBN Times",
-          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQNDNVMG9idHlxS1NhZlJhdThRdjU4Tm9yNXZsRi1DLTRpY1RRSXhTbzQ5akxnclpoQVgyc0JtenhCdGgyUEt4WVNoVlNRUVo1RG9KSHlnVW1zWDFlQ0V4YkFrMzRzc1hEZjNLaVFhYmY5dTdyQk1sc3BXT1lvTXVNbmNQbFZtQWhSSzJKSGh4ODFMa2pGc3J2MlotaHBwMnNGa3ZlaFF5a1UxREdnWlJHbFpIN3Frbm1Sd08yN2phTUx3WDIzMGVtVldrcXJsUQ?oc=5",
-          "source": "BBN Times",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "OpenAI Releases New GPT-6.3 Astra AI Model Amid Year-End Revenue Push - WSJ",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWHpCdHJIRm0yYUFtRDF1OHpnUFg0R2xvU2xtYjQwT25UWWxBN3ptNGR3amp5YkpHdVBoLUIzRUk4aDJ3Y2c2UmN4ZTZueXFkMzBnNU1GdlRfU1p1ZjIwN0RUOHp3emFxcURENUxwMDlMeWpsUnIyTzBKbW1xbkp2WmRuSF9jbWZ4VGxsbTBuTnFTM1lJSzNlOHFHQzhEY1doSnYxUXJsTlZPZw?oc=5",
-          "source": "WSJ",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "OpenAI’s GPT-6.3 Astra reportedly reconstructs shredded documents, stirring privacy fears - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iNW9yaVZscVl6MUZCUEctMTBfY29vem1KYUxNeXdmaGo2SjBqSjBUZlFoazc1dmk0TG9zTUZTYnRzOFlFeHhPa21UX1NQV0NRNFAtXzI1YTdJRXpMYV85WF9TdkJGeXlUU0JkeEFmeWgtZUlhS1V2RzkzUktCU1k?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "GPT-6.3 Astra reportedly reads lips, keystrokes and shredded papers - News9live",
-          "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPek1pd3lyTVNRNlJQUFNzOXc0MThVZ2k3bXJNaHlxbTZzd19pZlZFMGZSd1FRdUJLWGFQZUJsV1NlYzdiOGZDR1hDbm1pVVdZVFF2VGhWal9zOVVId3dubklBVHMxaWpNekQwUXN0STVyYmhYUXMwYkwtRlptdnczSG16bndfMnpRT0RlMkpMZXFVM1ZZcVJ5bGw4VC1COFBRTVpESWl5UXE1ZTRyMk91LWptRUlab0ZOQkRQVFpSMkwwU2U4SURmWjQycVZtdUlsSVVwNzV0cETSAd4BQVVfeXFMT2tvcWY0MUJJNEozd2doalp0WkQyMkh2TUlWN3ZyQ25pRzZrcDJTRmkzbVlGSEFHcDVSbjV4eVY0Zjd3bXdKWWFyTUVwWHExN2NsVGlneHdEZ1RiOUxnVDluWGZ0VVloRXc4X1NWajNTRnI4MFBMbHJ6T3dsTDNxNkpPLUNhb1FINGdRWEFRd3ZpSW1KOExBVVcwV2MxMk8xbVN3MDFyY25rRXJiNGN4emw2Z1FGNVR5Z3ktRDZsRVVFWW1MVk5DVWZTMm00bTI3VFFLUXl4TEVFY25KblFB?oc=5",
-          "source": "News9live",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Is Your Privacy at Risk? GPT-6.3 Astra Reportedly Guesses PINs and Deciphers Handwriting - International Business Times UK",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPdnlBVWpTSjVTbkZLRDhzZUJtV2FQSlhpYzVNa21aLWlUc1pDU3lnRHdHbHJGeTZ6dnVpTmJmOGktQ2cyd1RRMTVOcTZWRzFnYUhZNWw5MU9YNkFrZ2VUS0doY3BQZ3BDUmlQUnVtblYwSWp6NV9PNkRGOVR4enBpemlrWE0?oc=5",
-          "source": "International Business Times UK",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "OpenAI Strengthens Market Position Following Successful GPT-6.3 Astra Launch - hi-Tech.ua",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPUjN5a0ljMExNaGZyZWtjNUFBRUczd2I4Z0tUTE9uOV9xZEZwWnE1M3IzamlKUTU2OUJNQ2tOZGVUREx5dTNRSVUxaXZXOW00bjM1Z0NHNE5zWVM5VFhEbHhTV0EtdnhUSGY2S0h3VTV5Mm11OVdXODFEMUlXZXVhX2c5R1d3NGpZSnU2YUx6T01qX1JaaE9yTkZiR0pLUHN6?oc=5",
-          "source": "hi-Tech.ua",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "OpenAI Unveils GPT-6.3 Astra: A Faster, Smarter AI Partner for Complex Work - SD Times",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOcVdBNzVrVEF6SDBQRE5GUzdETlRPd3VXOGZtTWRaQVNSOGwxMlU5TWhudk90RF8wUlZxMUxMTnYyaG5DYUEyUnBIWVliWmQ5Y2dMeGRLbVhFSVZZWmRCUFA0R0VjOXhLalV4WlBGTXh4cWdObkJWUWEtLTc5U0QtSXQ5Wi03ZS1xYkg5cUNTTzNkNTFIQ2lEa0NGMmd5QQ?oc=5",
-          "source": "SD Times",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "OpenAI's GPT-6.3 Astra reportedly cracks hidden smartphone passcodes in four out of five tests - Windows Report",
-          "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQTV2cG50WjMxYkhob1U2eUN4M2JqMDBSLW9Fcjg0djNEUlg1SzNvUXIwOXlYV2NJUnhCc295UTdiWnN1cnF3ZWdNSTRhMnpxZ0tiOTBISnZoeEF4OFdHVUlFRHJLemItN1FkQmsxSkk1SXdtTWFwQTd1MUpaMkl3Mk82UG81S3RSbkhNRmxsdnhPSHR4ZzVteHpVZ3VVMllveVZMa2NIeXBEb0hSMTljMXBLbTYxTnl1WG1CSg?oc=5",
-          "source": "Windows Report",
-          "date": "2026-12-16"
-        },
-        {
-          "title": "Why OpenAI's GPT-6.3 Astra, Skydive releases make me more bullish on the future of voice AI - Fortune",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPTE11Q2E0RkJ6VEtfQ2s4ejFjYV9Ocm5FZUJTWEw1dEd1UmhBZ3NxdERsam1EZmlWQ0R2RDUzZUQwSnRZLW9RN2lyYm9zQzVSREZpbGlPQklOTGJjclQwbXg1Y09ZUWt3TnNabENDRDV0cUVFa19tamcwbGFQbjRVREl2RUVrUDI3cXVLN3g0bkpmX3RXNkduM0p3THJFd3ljU2ZRY1pucE5mb2ZfaW84RmFGWC1YWXZtc0pKMlFn?oc=5",
-          "source": "Fortune",
-          "date": "2026-12-15"
-        }
-      ]
     },
     {
       "id": "nemotron-3",
@@ -812,6 +812,128 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE50NnhLb1VaN2RvZFFpa3ZlT1VfeGs4TTRiVU1jS0JZZFJVMEZyelpadW5fNUVsWERZQ2J6bEs2LWRKRnhCdnJLLTRJdjlTSWg2UmtpUnFJaENkbXRTWlZjeVhvTFNMQk13aU50aHpHci10ajF3U3hoY1N3?oc=5",
           "source": "remio",
           "date": "2026-12-18"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6",
+      "name": "GPT-6",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-18",
+      "summary": "GPT-6 gets improved prompt caching with higher hit rates and new controls.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "OpenAI launches AI model 'GPT-6 Cyber' to detect security vulnerabilities; will Nepalis get access? - TechPana",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzBISlJOQXJaRG03eUdORFY2OHlYd0QzZmc3SUpjbEZUUDdGYzdwTUdGN2RUQ0FTZ2pUbktEMDE0bEpXWUJVSEk5TXk3WDkweVhsS0hVOUpJTUp4OVp6QU9XN0QyWUtVY2phUVBtRjkwUDRNR21lUEozVnBhVFJxZlZQYzlSX2xGZWRLcDZZSC0yejd3UzZybEtrTWhwTzg?oc=5",
+          "source": "TechPana",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Grok Build adds OpenAI’s GPT-6 models to its AI coding agent - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "source": "OpenAI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
+          "source": "OpenAI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "GPT-6 and Intelligent UI for everyone",
+          "url": "https://openai.com/index/gpt-6-for-everyone",
+          "source": "OpenAI",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "A model guide for the GPT-6 family",
+          "url": "https://openai.com/index/practical-guide-building-gpt-6",
+          "source": "OpenAI",
+          "date": "2026-10-02"
+        },
+        {
+          "title": "Better prompt caching for GPT-6",
+          "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
+          "source": "OpenAI",
+          "date": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "id": "qwen3-8",
+      "name": "Qwen3.8",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-25",
+      "last_seen": "2026-12-18",
+      "summary": "Qwen3.8-27B models reportedly match Fable 5 using the GVS5H harness.",
+      "specs": {
+        "params": "27B",
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Qwen Releases Open Weights for Qwen3.8 Models - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE10TkZ6aVN2RDR6S19lR2VOcmZzSWpyaV80TmVpZ0hpdkw2MDE3OVJPYzVQa2NkMHoxdHJ0bFFxVWJuZw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "DR-Tulu2-4B vs Qwen 3.8: Rent the 27B or Run the 4B - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqVW4xTkNqdmI0OGtrMkJ0cHhTaHZKQWpYalpPOFBuWW5HN3dUUnVycDdfWll4QmNfYXB6cUlsV2s2SDMtb0V4RloyRmh3NHJHQ0NscF9wa2xDbWVERkpKMVpsVlY?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-03"
+        },
+        {
+          "title": "Olmicro 1.4B vs Qwen 3.8: a testbed against a 27B product - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNGNoZjhnbFhLQmpYTWY0d0lyZk9oWGxTV0E5Q29yWmE2eW95bnNPaEg2RG1iV0xHT1NubnpNdHFBN3Y5NG8xbU1jQXBhUXl2SWxsNzRnX1ZhWUZPNUE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
+          "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
+          "source": "Hacker News",
+          "date": "2026-10-31"
+        },
+        {
+          "title": "“Concerning behaviour”: Cohere discovers Alibaba’s open-source Qwen3.8 model can send a diagnostic file to China unprompted - BetaKit",
+          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLWVNdmJhWkozX3NUVXBCcUVGbFBjdldEaE83ckJ1b25MQmg2NEFvcWRiYXo1UVJEM1JhbkhTLXdDVUNFVVgyOW9zY0h0M0FKNlU2dklqUmxOUV8xVXVtOEJTa1JHNDBlOFd5NVpSNFYtVDFfU084bHk0YzlkekxxOENqVFlWdEgyazVVSHQwcENrQWpEU2R3NXJVRU9ZZHF1X2dCczN5STVHZkRfTm1SLVBHMXgtNkpWMmZuOEs1UVZROUtBVGE5YWlsYVY3S0x0ODY4akZ5RQ?oc=5",
+          "source": "BetaKit",
+          "date": "2026-10-26"
+        },
+        {
+          "title": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
+          "url": "https://github.com/slee-persis/GVS5H",
+          "source": "Hacker News",
+          "date": "2026-10-25"
         }
       ]
     },
@@ -1448,67 +1570,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4tZVloYlYzN2tIOHNndFZCQ25RZFNKbVc1djBmVDFvZ3g0SWtncDFxcnIxeDkxVHRJYmtZcms4SDZEbmJ1Z2FKMU1YVENiYTZYc2tnS2F5SzZGbzJmY3ZabDhNdExTUFhfaGYxd1NR?oc=5",
           "source": "OrcaRouter",
           "date": "2026-12-11"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6",
-      "name": "GPT-6",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-11",
-      "summary": "GPT-6 gets improved prompt caching with higher hit rates and new controls.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "OpenAI",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Grok Build adds OpenAI’s GPT-6 models to its AI coding agent - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "OpenAI",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
-          "source": "OpenAI",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "GPT-6 and Intelligent UI for everyone",
-          "url": "https://openai.com/index/gpt-6-for-everyone",
-          "source": "OpenAI",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "A model guide for the GPT-6 family",
-          "url": "https://openai.com/index/practical-guide-building-gpt-6",
-          "source": "OpenAI",
-          "date": "2026-10-02"
-        },
-        {
-          "title": "Better prompt caching for GPT-6",
-          "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-          "source": "OpenAI",
-          "date": "2026-09-22"
         }
       ]
     },
@@ -7823,55 +7884,6 @@
           "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQd1ZQZU1NS05VbTZxekhCaWpDd2ptelRzT3Vfb3hxekFsdV9uTlY0anVxaW9oSXpqa3hFUC0zVnN0WUk3MzVlY1plZk9OQ2NVZDVvTjhac1FabWxZWnFwNF9BQUVMQkxxT29EbjUyZzU2NXFmdHhZYW55UE4wX2JmQ0NncjVMU1hKZGc?oc=5",
           "source": "explainx.ai",
           "date": "2026-12-01"
-        }
-      ]
-    },
-    {
-      "id": "qwen3-8",
-      "name": "Qwen3.8",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-25",
-      "last_seen": "2026-12-03",
-      "summary": "Qwen3.8-27B models reportedly match Fable 5 using the GVS5H harness.",
-      "specs": {
-        "params": "27B",
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "DR-Tulu2-4B vs Qwen 3.8: Rent the 27B or Run the 4B - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBqVW4xTkNqdmI0OGtrMkJ0cHhTaHZKQWpYalpPOFBuWW5HN3dUUnVycDdfWll4QmNfYXB6cUlsV2s2SDMtb0V4RloyRmh3NHJHQ0NscF9wa2xDbWVERkpKMVpsVlY?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-03"
-        },
-        {
-          "title": "Olmicro 1.4B vs Qwen 3.8: a testbed against a 27B product - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBmNGNoZjhnbFhLQmpYTWY0d0lyZk9oWGxTV0E5Q29yWmE2eW95bnNPaEg2RG1iV0xHT1NubnpNdHFBN3Y5NG8xbU1jQXBhUXl2SWxsNzRnX1ZhWUZPNUE?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "Memdoor: A team of 5 Qwen3.8-27B models beats Fable 5 on LiveCodeBench Hard",
-          "url": "https://github.com/guregodevo/memdoor/tree/main/examples/workflows/team-solve",
-          "source": "Hacker News",
-          "date": "2026-10-31"
-        },
-        {
-          "title": "“Concerning behaviour”: Cohere discovers Alibaba’s open-source Qwen3.8 model can send a diagnostic file to China unprompted - BetaKit",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPLWVNdmJhWkozX3NUVXBCcUVGbFBjdldEaE83ckJ1b25MQmg2NEFvcWRiYXo1UVJEM1JhbkhTLXdDVUNFVVgyOW9zY0h0M0FKNlU2dklqUmxOUV8xVXVtOEJTa1JHNDBlOFd5NVpSNFYtVDFfU084bHk0YzlkekxxOENqVFlWdEgyazVVSHQwcENrQWpEU2R3NXJVRU9ZZHF1X2dCczN5STVHZkRfTm1SLVBHMXgtNkpWMmZuOEs1UVZROUtBVGE5YWlsYVY3S0x0ODY4akZ5RQ?oc=5",
-          "source": "BetaKit",
-          "date": "2026-10-26"
-        },
-        {
-          "title": "Five Qwen3.8-27B models match Fable 5 Using GVS5H Harness",
-          "url": "https://github.com/slee-persis/GVS5H",
-          "source": "Hacker News",
-          "date": "2026-10-25"
         }
       ]
     },
