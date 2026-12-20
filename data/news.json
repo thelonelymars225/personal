@@ -1,6 +1,39 @@
 {
-  "updated": "2026-12-20T05:13:46.345Z",
+  "updated": "2026-12-20T12:31:23.601Z",
   "items": [
+    {
+      "title": "AI models shipped this week: Gemini Helium, GPT-Live-1.2 and Mistral 5 - MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHQ5Sl9vX1lYQTVYelVLeDR2OTlkQmsyaTJjWVBPYUtIZzVJR1otSElseTlXeU96RDJxVlJndzNsMlRpQk1uMlpxcHl1WGF0cy1Bb3VpRV84LVBNejJBRDA2MmJTaG5VVzJicnU1SmdtT255YUYwd0Nmcjk5WEdGRkh2RHVXYkVLanc2Z3NuV0xDQQ?oc=5",
+      "source": "MLQ.ai",
+      "date": "2026-12-20T08:23:46.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMikgFBVV95cUxOdHQ5Sl9vX1lYQTVYelVLeDR2OTlkQmsyaTJjWVBPYUtIZzVJR1otSElseTlXeU96RDJxVlJndzNsMlRpQk1uMlpxcHl1WGF0cy1Bb3VpRV84LVBNejJBRDA2MmJTaG5VVzJicnU1Sm",
+      "tags": [],
+      "models": [
+        "mistral-5"
+      ]
+    },
+    {
+      "title": "Ultimate Gemini Model Comparison 2026: 2.5 to Gemini 4 - Fello AI",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zcWFFUUNFRmY3ZmJmTXVzMzJLRi1TVlY3LVhNekpjcXdmNWttbGtjOXVOV3VrNnlkWVo0MkhWNU9UeXlySEpKUXNRLV9UYkc5cU1zbVVsRTY4dG5IRUhENHgwTQ?oc=5",
+      "source": "Fello AI",
+      "date": "2026-12-20T07:38:55.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiY0FVX3lxTE4zcWFFUUNFRmY3ZmJmTXVzMzJLRi1TVlY3LVhNekpjcXdmNWttbGtjOXVOV3VrNnlkWVo0MkhWNU9UeXlySEpKUXNRLV9UYkc5cU1zbVVsRTY4dG5IRUhENHgwTQ?oc=5\" target=\"_",
+      "tags": [],
+      "models": [
+        "gemini-4"
+      ]
+    },
+    {
+      "title": "Qwen4-35B-A3B-Pi-LoRA: A Qwen Model Fine-Tuned for Coding Agents - HackerNoon",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2x6V01YR05SMlcycFhKSTZPRzRadVgzMl9aX1RPZWV4aVYtMkpoN0NsU1VvYVQ4LW5mVWh1Q2VYdVJUcXZESXlqWGxFVFgycVEtYzhvS2t6b25RaVRfUEQ1MjE4NkdqZFJSM0J1SmlIWEhoek4yUUc2RTRscjFvLUtvSWJfWV8zSFVGUDB6RQ?oc=5",
+      "source": "HackerNoon",
+      "date": "2026-12-20T06:00:51.000Z",
+      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2x6V01YR05SMlcycFhKSTZPRzRadVgzMl9aX1RPZWV4aVYtMkpoN0NsU1VvYVQ4LW5mVWh1Q2VYdVJUcXZESXlqWGxFVFgycVEtYzhvS2t6b25RaVRfUEQ1MjE4NkdqZFJSM0J1Sm",
+      "tags": [],
+      "models": [
+        "qwen4"
+      ]
+    },
     {
       "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
       "url": "https://compute.cheap/models/deepseek-v4-1-flash",
@@ -4713,45 +4746,6 @@
       "source": "TestingCatalog AI News",
       "date": "2026-12-12T09:34:34.000Z",
       "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiigFBVV95cUxOWXh4S3AyMWFZUDhhUTlRTU5fMkVyeUFFT0JOdGJQQnBCSjd5UUVicTVSR1J5NUhXSkFjVTNwRVZ3WGtoNnFDa0RPclVCOHFoRDY1aXlBNHpVeFlQZFRpVF90Y3JRR0VvUkJmWlFNSU",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "OpenAI Launches GPT-6.3 Astra as Bill Gates Warns of Weekly Cyberattacks by 2027 - Brave New Coin",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxONUlhSVl1cTE0cl9lTXpNaHR6cVhLT1pKYW5kb2JBS0hNLUZ6dzdYdUdrSmdwVW1ObmRGaHVKR09QcmVpZTUzVW5zTFR5aS1uYlY1MjRKYkVkYlV0MmliLTgyRVFkS3l2aW9DWGZYdEo4WGEwQjNyMUViN3RsRkZDaEtibGI0eFlsd3BRNTJIei1UcmhtMnpBd2gwcEJJdThVcDMwb0U0SDNGX3VjR0pfLVBkeks?oc=5",
-      "source": "Brave New Coin",
-      "date": "2026-12-12T09:32:50.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxONUlhSVl1cTE0cl9lTXpNaHR6cVhLT1pKYW5kb2JBS0hNLUZ6dzdYdUdrSmdwVW1ObmRGaHVKR09QcmVpZTUzVW5zTFR5aS1uYlY1MjRKYkVkYlV0MmliLTgyRVFkS3l2aW9DWGZYdE",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "OpenAI has released GPT-6.3 Astra. What can it do? - dev.ua",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iTkNYazRkTXJUcXg3VDhQUFpCU2JGYnVya3ctLXZwYmFtWmowbUNjbFZGZ2lrU0VCcGNEMHpTU1hRbjBZTFc0VlhWSF9Rd19ReFgtQmRkR0hBUQ?oc=5",
-      "source": "dev.ua",
-      "date": "2026-12-12T08:58:00.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE1iTkNYazRkTXJUcXg3VDhQUFpCU2JGYnVya3ctLXZwYmFtWmowbUNjbFZGZ2lrU0VCcGNEMHpTU1hRbjBZTFc0VlhWSF9Rd19ReFgtQmRkR0hBUQ?oc=5\" target=\"_blank\">OpenA",
-      "tags": [
-        "release"
-      ],
-      "models": [
-        "gpt-6-3"
-      ]
-    },
-    {
-      "title": "OpenAI launches GPT-6.3 Astra with video understanding and improved coding capabilities - India Today",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTNoZUZmLTVpQno1UnpEVWlPYlJhQk1PVkQtc1pHanBRUVF0NV8wdW14MUR6OTZZZjhsRjFlUFIycTFpZ3BXaGdMVTE1NG0yTWhhY3lQYWgyVTNvRmYwdWRCRjRGdmk1TUJJd2RUNmt6bWN1NlFMemI5SktwVHpHNzB5bzd5R0NIdEprZ3VhUW1GbGhNVmprdGFSWEp6cnRVazVVQi02SFFTcTQ2Nk1Nak1HdUFtRVhIWVJoamJyR3YtaHlUTk9uMXhfNlNmdktiY1F0SzZVMHo2LTBwS1hOVHBfTUhHMU4x0gHuAUFVX3lxTFBQM1FSVmhBYUI2TmFZR3pPMEwwcGdyN3loZHFuN1M2bENVMkFMWEM5NUlHdkJGT1NOaHlJRFZ2aUl6VXpoS2UtMDNoWXFtazZRSTZTTGtOV2xkQWhhZi1FUjNVLXpIbnlyZVJfN3otVC1fX2tzSTFvbmExRVJ6T3hESkozUU43blBNclV1WTZrdFlWTm05bkdXaHM5SGo1NU91NVFzWW80ZjA4b3U4SkhhUUtBMGI2WS15SnNYUm9IUDcxMGlMVzk5bU1fTDAzczRHX1pGUVZHaEpobWh6VmczcWdjZ201aDhVa2ZneUE?oc=5",
-      "source": "India Today",
-      "date": "2026-12-12T08:39:10.000Z",
-      "snippet": "<a href=\"https://news.google.com/rss/articles/CBMi6AFBVV95cUxQOTNoZUZmLTVpQno1UnpEVWlPYlJhQk1PVkQtc1pHanBRUVF0NV8wdW14MUR6OTZZZjhsRjFlUFIycTFpZ3BXaGdMVTE1NG0yTWhhY3lQYWgyVTNvRmYwdWRCRjRGdmk1TUJJd2RUNm",
       "tags": [
         "release"
       ],
