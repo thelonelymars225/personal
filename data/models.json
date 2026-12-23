@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T23:14:27.777Z",
+  "updated": "2026-12-23T06:11:38.427Z",
   "models": [
     {
       "id": "claude-5-6",
@@ -8,7 +8,7 @@
       "status": "released",
       "confidence": null,
       "first_seen": "2026-12-21",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "summary": "Anthropic launches Claude 5.6 with wider research blocks.",
       "specs": {
         "params": null,
@@ -18,6 +18,12 @@
       },
       "by": "claude",
       "sources": [
+        {
+          "title": "Anthropic releases Claude 5.6 models with revised AI safety constitution - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNV2lDNy11d1RtUlJIcFRFdnJVRERRMVJSRDNhZzAwRVA1STN5SUx6V1U4Tm9UYTl3Mmg0Y05iZTByMEtSWXo0SHlKWUltNE00T0pDT0M3MXFaMkllN0ZiU2lubHRIR2pxQXNoZS1Kb2t2LWdibEtHT0lSWUZhdG5LQmZhaGdqVHdjTE14R0tZVk5DZHdWN3JrYmc0NkJfeGZ3VDdoMUlNS09ORm1XQWlv0gG0AUFVX3lxTE9FanplaEh4STV6V3lMdVdSS1hoRGhSdDA1WjBVeWJrUUFWZlNOeWZLQ2I4MlM5M09GaThfWXg5U1h0Q09welM2QmRwcVI1bURhcV90YXdtTlQ2SXp3dW93c1VwQjJzZlB4SHVZNngzOEVHQ0QzdnUwUk50SURNREhCRXpidFBVU0xTSEw1NlR4bERJekJlRGJoWGpBaWVHMGVPaGpiMnRnWk16YlRoLUNTMEZGXw?oc=5",
+          "source": "TechGig",
+          "date": "2026-12-23"
+        },
         {
           "title": "Claude 5.6 Unveiled: Enhanced AI Capabilities & Expanded Safety Restricted Zones Explained - 36Kr",
           "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFA1dVQtM1plMkFwdE1WMU52UlFDWlNMRUlzYW9LVTR4X1IzMGN4VWpjMzFLQnhLTkcwVzd3VFVYVUlZOUtwcFM5M1R6cnRZOWlfdDdV?oc=5",
@@ -37,6 +43,12 @@
           "date": "2026-12-22"
         },
         {
+          "title": "Anthropic announced Claude 5.6 kills guaranteed JSON outputs and bills you when it fails - Notebookcheck",
+          "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNVRXem1KdFp1bkNBeXlFRWVtMDBvMjJkWFVPOExHeVlCM0RqZTZ1TTdKV1ZENjZ1S25CVmdWNVRIdmFWS2VmOUtVdHMyTWZlbktaTFBoYXpQQzY1dHJKRWphWHo4VTUySy1jd29BaDk0UUY1TnBULTk1M3RQdlR2Z0pNTjBnS0UweTBpcUp0UUM1ZkVYMHJ2NWNITVI5LTUtelRlYmhWYXo4MEM2eWVLaHRSZE1BOGNldEx0Zy1FLTlfOWt4dDFtZGtjQU1jdw?oc=5",
+          "source": "Notebookcheck",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Anthropic Launches Claude 5.6 With Wider Research Blocks - The Defiant",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMm9YN0EwRnpRWmNsZjZkUkh0bDE3YllwbGxlcV9qWWY3Ynd2bVNXUXhGNVg0SFNMd2VvZ3dVZGVLUW1iMkhEZHI2Q2lFaTRrVVdjLXl2ZzZTRkN5VUg0eGJ0M0h0M3NIRUdYRUhoeDdzZVh1VHZCOW0tRUhpMk16TVpEaDhtRUwyWFJJT1RwazN3XzJR?oc=5",
           "source": "The Defiant",
@@ -53,6 +65,156 @@
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQT3FQZmV1cFJBc0pmVjF6dFVxRm11TUlUaVV6WVdlV0xEYkdoajdCY19IaTFWb01hQV9jSGdua0tEWkV2anBBVFlBZGtTQ0YyTmZvTGlsQnVQMW1sZVp4X01RWF8xdzFodU03Q2dKSEFBT2hsM3RFNE1CS1oya1NjRFdsQ1pneEhhVThzWEpfUTVkM2Q2aUx5SnpUS2x1LUJmUXFkN1hpZVFBeENfOFE?oc=5",
           "source": "The Straits Times",
           "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-09",
+      "last_seen": "2026-12-23",
+      "summary": "DeepSeek launched its V4.1-Flash model.",
+      "specs": {
+        "params": "748B",
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0docVZLRHRGN3ZTa2Q0MmEzNjA3SzVmNHhEcTZxNy1ZUTIxZERsVjkyVkNEaFNVQkJlanJwN3ZoN2ljdzhFV0FRdmRjTHFlVVBHdDhhRXU1ZjVRR1ZvTUhfWDdTV2xjSzZBS2ctemxfTzlTTG1qTTQwY0RaUDkxR3dxLTlfTFZCZUdGOHpBTUZyT1BRX1k3MzBEa0huU0E2eW95VndUdFN5OHJfay1ZWVd4RXdVQ09BWkhsaHFLMmnSAcYBQVVfeXFMUEdwdE9HNXk2cHk5OURnTmhmdFRnR1FjaFJXbnBvLWZjemhYZjMwR0t6aXVnR1VOT1dyX3NEU1haUFVVcUhGa2oyS2ppUW11OUZQM0tqemVFdlNTa1lQNE9mMXQzdXUwSGh0SUp1VnotZWYzV1ZuWGRqcU51aEZDQTJ2VDFhRFNKaGN6UnFMLTRkUTRZUjRXbnhDOW1kTEJ2X1NyNE9OXzRTQjktLXdibzB3NEVKS3VXVUE0R1NwWXpwZWtueTJB?oc=5",
+          "source": "TechGig",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT - AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDl2cndtOUktdlhCbkxiYWJPakpsWUY1NmpjdE9yb3Jta25pb0xlX3VHdEE0UTZoN19CeVJZRTlHdGpNOFdHamxOSkJobUZ5ZE1maHNuTHdUeUM1SHpDclVWcjZZbVJNQVdaQy1nR1RfQjQ0NjI2d3ROVGoyQ1R2NTMyNDItTHA5a2g4XzF5Ui0?oc=5",
+          "source": "AI Weekly",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash Raises Cybersecurity Concerns After AI Hacking Benchmark Results - Hokanews - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45LUl3QkNTdDFJQUFIbW0tNnFiQ0cxUTVyZlY2UjZRbW9lWmprQmU1RnQ3MnExalRhc2w4?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash (249GB) Runs on a 12GB RTX 3060 at 6 Tokens per Second by Prefetching from SSD - XenoSpectrum",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14R0lYMUhkZUhfbDNoLU1BQmtvWnkxdU9zLWFOdE9Fc0x0QXJKQUc1S2RGeU41anc2bHd4VXRnbVZyT21PZml1Z3BkMzhCbXJOQnZkMUp3eERiOW1rNmxNc3haa1dzcmVtSExGSHNJdlEzRnM1?oc=5",
+          "source": "XenoSpectrum",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash tops CyberWarBench, hacking test networks for 23 cents - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGFQWFVHcVZUekZFTUpkelJPZkFfMVlCRlZ6cnZGYk1KU1dGUjhSRVR2ZS1zVmQwRHVtSXlHcWRMSC1sOXZoclUwM1NOeTBHTG9oaElWUnJVV0hLME02d3JISHViUlJsLW5kZVhiblNmRWphVVI0dzQycE43dGhlUFlRSzhKR0hOdHJmcDVHSmo3d2JKbnE4VUtMR1p6ZHExR240SlZGazRSS2M?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Venice offers uncensored DeepSeek V4.1 Flash variant on its private tier - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBZVNkNkpXcGtMY0dmeGd3TUJ3OV9FMUEyMnJmSFpNU2s4Y3pmWkUyQTJXTzFBMGtYSFVpa2ZZNGlyR2I3QUdlSmtjczVoc1h2TjZnRGVsVV9tcUNtRWw4WXd1VkpPbTVCbTg0SDJCSW80NU0?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash Cyber Claim: 5 Minutes, $0.25, Checked - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3ZpN1YweVc4M1RPNC1YU0tLOTdHWFFJclVHVE1nMzdzRm4yUFZXLVd0d1VtYU5iRVNyNWt4VVhlcTYweVhVQ21TUk9uRVIyNGhQLXpPdUs5LU5mRU5LMThKN2Jsa2thQmFTQ0RzRXFhVHV0VGRJcDhRWl9vM3NZVk9YNEhZM3pUc0QweU5ZRzE5X3M5MDhCWmIyQzUtNmRvOWtzLVJncFA4VkZzVDVQRGR1TTJXbzFydUZTdERUMTBnUk43S0cweVotQWFOanp2LUE?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash on Ryzen AI Max PRO: RAM, Speed, Cost - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZdlUzYTNCOUxEWEVldjcyOTJ0RnNCY0VnX1M0b2p2T2EwQzVKZ1FyNWo1anZXNEsyOFlv0gE7QVVfeXFMTVl2VTNhM0I5TERYRWV2NzI5MnRGc0JjRWdfUzRvanZPYTBDNUpnUXI1ajVqdlc0SzI4WW8?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Open-source Magnitude runs DeepSeek V4.1 Flash on a 12GB RTX 3060 - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDNoal9DYnBWSU5iX3V2cmFZUlR0ZUkwTWtETVhBamFoNFVuR2JFVUREWFVhY3J2ejZ2SGRzcGlGTmNpUVNseE1YNFU0Z3RaZjdURU1tRjZuZ3FDZHhmLURVVnFQWk1QcGlfTS1veEN4bXAtYWlJS2lfOTJXNmF3LVlkLXZIbWV4TWtWVkNXb21VbTNhaUk5QXln?oc=5",
+          "source": "news.lavx.hu",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Ling-3.2-flash vs DeepSeek V4.1 Flash: 29 vs 38 on One Board - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02S21CSUVHVVhFX2ZwVDZ3VGJmeTMzS003ZXFxYVhtbW9JZUtRR0lvTUhpblJTek5XaG1DTEVHWVFkRER1bWpGNGREZF9LTlFTUXd2a1RZWEQ4LTZFWmhHMV8wTFVkS1dFbmFTNGZCQ1RKdW5ubjg0?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "AMD Reports Up to 32 Tokens per Second for DeepSeek V4.1 Flash on Ryzen AI Max+ PRO 495 - Windows Forum",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
+          "source": "Windows Forum",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash abliterated API lists $0.0094 blended cost per million tokens - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFVSOV82b0tYUmVNYkM1SHBVTVVtZFUyRTdJV2VMUmpoc1UtTXJBbERGWXBIcVBnU1ZFVW56UkN6WElPRXZUYU4wbE4zSWJxVHlCcDlXWjdvZU9MczlJM1RPOURqQ2VwMmh4cnBIZm1pZUN4cHY1WVpqNXR1VG9XWnU2RTZCb3NkWTMyTHI4N2JrUFB6ZUV1Njdlb2cwOTFPS0lqYlV1TVQ1X2FmQXc?oc=5",
+          "source": "news.lavx.hu",
+          "date": "2026-12-20"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8983585858585859,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.7291666666666666,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.6736842105263158,
+          "effort": "max"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "Throughput",
+          "score": "32 tok/s",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Tokens per second",
+          "score": "500+",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak81eDVtT1FGYVhteXllYUJRU3Q2VjFNYktFSE1OVng5VUVsWXFXY1dtbVJHcE9vSS01aEtpX1k0WmJURkhyY3NHZDZLRHNrb3BNdEFzMWNfZGlFdUc4RlJUZ011NjNkQWFUY1Jpc2dmdndFWWZ4X2RacVBpX1MzTjV4THN6d0hZeU5CenlhY0VoWTBCOE5vR0xnNzlvTDR6WDJnY0pJRXFQMUczQlU2d3czLVNyZ9IBuwFBVV95cUxQUEpWcnl1R3JqU2hSNlJhOXV0MldwRmR5LXBEcm96YXYwRzNVZE9ZblVrS0FpcnJ0TF82RDVvbXNDRllPRXlOTFZmLU5Md3pWcUd4NHlpYnk2SnB5c3VpZEpPdHdINzFZaDhzTDhuUkRWQnJwTTJ1U25IOERDcXd4bEJtejBqOTljYUppY05lMFRadi1lUUhjYlVIWll4Zlo0eE5SMjRSa0RoZE5kMWRLaTJ3S0F6WUo5SkEw?oc=5",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Local inference speed",
+          "score": "12 tokens/s",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "anthropic-model-8",
+      "name": "Anthropic Model 8",
+      "company": "Anthropic",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-12-23",
+      "last_seen": "2026-12-23",
+      "summary": "Reportedly exposed, with claims of approaching recursive self-improvement and AI driving 51% of R&D.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Anthropic Model 8 Exposed: RSI Approaching Again, AI Drives 51% of R&D with Near Full Automation for Code Modification - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9CekFuYXJmYmxNdGNNMVpqMzlKU3o0OXpRTDRZNnk1T0w0eXU0Y3hCdWw1U2RERWRiLWQ5dkFUTUt6QUl6TWhfRnVHUzlKRmNJZnUw?oc=5",
+          "source": "36Kr",
+          "date": "2026-12-23"
         }
       ]
     },
@@ -281,131 +443,6 @@
       }
     },
     {
-      "id": "deepseek-v4-1-flash",
-      "name": "DeepSeek-V4.1-Flash",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-09",
-      "last_seen": "2026-12-22",
-      "summary": "DeepSeek launched its V4.1-Flash model.",
-      "specs": {
-        "params": "748B",
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT - AI Weekly",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDl2cndtOUktdlhCbkxiYWJPakpsWUY1NmpjdE9yb3Jta25pb0xlX3VHdEE0UTZoN19CeVJZRTlHdGpNOFdHamxOSkJobUZ5ZE1maHNuTHdUeUM1SHpDclVWcjZZbVJNQVdaQy1nR1RfQjQ0NjI2d3ROVGoyQ1R2NTMyNDItTHA5a2g4XzF5Ui0?oc=5",
-          "source": "AI Weekly",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash Raises Cybersecurity Concerns After AI Hacking Benchmark Results - Hokanews - Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45LUl3QkNTdDFJQUFIbW0tNnFiQ0cxUTVyZlY2UjZRbW9lWmprQmU1RnQ3MnExalRhc2w4?oc=5",
-          "source": "Howl.link",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash (249GB) Runs on a 12GB RTX 3060 at 6 Tokens per Second by Prefetching from SSD - XenoSpectrum",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14R0lYMUhkZUhfbDNoLU1BQmtvWnkxdU9zLWFOdE9Fc0x0QXJKQUc1S2RGeU41anc2bHd4VXRnbVZyT21PZml1Z3BkMzhCbXJOQnZkMUp3eERiOW1rNmxNc3haa1dzcmVtSExGSHNJdlEzRnM1?oc=5",
-          "source": "XenoSpectrum",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash tops CyberWarBench, hacking test networks for 23 cents - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGFQWFVHcVZUekZFTUpkelJPZkFfMVlCRlZ6cnZGYk1KU1dGUjhSRVR2ZS1zVmQwRHVtSXlHcWRMSC1sOXZoclUwM1NOeTBHTG9oaElWUnJVV0hLME02d3JISHViUlJsLW5kZVhiblNmRWphVVI0dzQycE43dGhlUFlRSzhKR0hOdHJmcDVHSmo3d2JKbnE4VUtMR1p6ZHExR240SlZGazRSS2M?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Venice offers uncensored DeepSeek V4.1 Flash variant on its private tier - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBZVNkNkpXcGtMY0dmeGd3TUJ3OV9FMUEyMnJmSFpNU2s4Y3pmWkUyQTJXTzFBMGtYSFVpa2ZZNGlyR2I3QUdlSmtjczVoc1h2TjZnRGVsVV9tcUNtRWw4WXd1VkpPbTVCbTg0SDJCSW80NU0?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash Cyber Claim: 5 Minutes, $0.25, Checked - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3ZpN1YweVc4M1RPNC1YU0tLOTdHWFFJclVHVE1nMzdzRm4yUFZXLVd0d1VtYU5iRVNyNWt4VVhlcTYweVhVQ21TUk9uRVIyNGhQLXpPdUs5LU5mRU5LMThKN2Jsa2thQmFTQ0RzRXFhVHV0VGRJcDhRWl9vM3NZVk9YNEhZM3pUc0QweU5ZRzE5X3M5MDhCWmIyQzUtNmRvOWtzLVJncFA4VkZzVDVQRGR1TTJXbzFydUZTdERUMTBnUk43S0cweVotQWFOanp2LUE?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash on Ryzen AI Max PRO: RAM, Speed, Cost - Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZdlUzYTNCOUxEWEVldjcyOTJ0RnNCY0VnX1M0b2p2T2EwQzVKZ1FyNWo1anZXNEsyOFlv0gE7QVVfeXFMTVl2VTNhM0I5TERYRWV2NzI5MnRGc0JjRWdfUzRvanZPYTBDNUpnUXI1ajVqdlc0SzI4WW8?oc=5",
-          "source": "Howl.link",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Open-source Magnitude runs DeepSeek V4.1 Flash on a 12GB RTX 3060 - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDNoal9DYnBWSU5iX3V2cmFZUlR0ZUkwTWtETVhBamFoNFVuR2JFVUREWFVhY3J2ejZ2SGRzcGlGTmNpUVNseE1YNFU0Z3RaZjdURU1tRjZuZ3FDZHhmLURVVnFQWk1QcGlfTS1veEN4bXAtYWlJS2lfOTJXNmF3LVlkLXZIbWV4TWtWVkNXb21VbTNhaUk5QXln?oc=5",
-          "source": "news.lavx.hu",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Ling-3.2-flash vs DeepSeek V4.1 Flash: 29 vs 38 on One Board - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE02S21CSUVHVVhFX2ZwVDZ3VGJmeTMzS003ZXFxYVhtbW9JZUtRR0lvTUhpblJTek5XaG1DTEVHWVFkRER1bWpGNGREZF9LTlFTUXd2a1RZWEQ4LTZFWmhHMV8wTFVkS1dFbmFTNGZCQ1RKdW5ubjg0?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "AMD Reports Up to 32 Tokens per Second for DeepSeek V4.1 Flash on Ryzen AI Max+ PRO 495 - Windows Forum",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
-          "source": "Windows Forum",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash abliterated API lists $0.0094 blended cost per million tokens - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRFVSOV82b0tYUmVNYkM1SHBVTVVtZFUyRTdJV2VMUmpoc1UtTXJBbERGWXBIcVBnU1ZFVW56UkN6WElPRXZUYU4wbE4zSWJxVHlCcDlXWjdvZU9MczlJM1RPOURqQ2VwMmh4cnBIZm1pZUN4cHY1WVpqNXR1VG9XWnU2RTZCb3NkWTMyTHI4N2JrUFB6ZUV1Njdlb2cwOTFPS0lqYlV1TVQ1X2FmQXc?oc=5",
-          "source": "news.lavx.hu",
-          "date": "2026-12-20"
-        },
-        {
-          "title": "DeepSeek 4.1 Flash runs on one RTX 3090 with Magnitude at 12 tokens/s - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-20"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.8983585858585859,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.7291666666666666,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.6736842105263158,
-          "effort": "max"
-        }
-      },
-      "benchmarks": [
-        {
-          "name": "Throughput",
-          "score": "32 tok/s",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "Tokens per second",
-          "score": "500+",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak81eDVtT1FGYVhteXllYUJRU3Q2VjFNYktFSE1OVng5VUVsWXFXY1dtbVJHcE9vSS01aEtpX1k0WmJURkhyY3NHZDZLRHNrb3BNdEFzMWNfZGlFdUc4RlJUZ011NjNkQWFUY1Jpc2dmdndFWWZ4X2RacVBpX1MzTjV4THN6d0hZeU5CenlhY0VoWTBCOE5vR0xnNzlvTDR6WDJnY0pJRXFQMUczQlU2d3czLVNyZ9IBuwFBVV95cUxQUEpWcnl1R3JqU2hSNlJhOXV0MldwRmR5LXBEcm96YXYwRzNVZE9ZblVrS0FpcnJ0TF82RDVvbXNDRllPRXlOTFZmLU5Md3pWcUd4NHlpYnk2SnB5c3VpZEpPdHdINzFZaDhzTDhuUkRWQnJwTTJ1U25IOERDcXd4bEJtejBqOTljYUppY05lMFRadi1lUUhjYlVIWll4Zlo0eE5SMjRSa0RoZE5kMWRLaTJ3S0F6WUo5SkEw?oc=5",
-          "date": "2026-12-15"
-        },
-        {
-          "name": "Local inference speed",
-          "score": "12 tokens/s",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
-          "date": "2026-12-20"
-        }
-      ]
-    },
-    {
       "id": "gpt-6-2-cyber",
       "name": "GPT-6.2 Cyber",
       "company": "OpenAI",
@@ -556,6 +593,12 @@
           "date": "2026-12-22"
         },
         {
+          "title": "Google’s Gemini Helium Ties Opus 5.5 for Less in Benchmark - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNOWo3S0lKZk1jZVF1Rml2U1dhV0NIeTVpU1BLS1dhTm1lOEdUVmdqTEROcHRjOE1oTUtsWXhiWTRqemxmTWxaRWlzdmFJd25obUR1djFSd09fOVU1aUpqZ0l0b09wM2lHcHJlZjZhclIzNUttaHNxWDhMSE1GUzZ6ZkhyUUw2ZzVrS2o1ZlJLSzYwQ0tpVW44?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Google unveils Gemini Helium for coding and high-volume AI tasks - Chosunbiz",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5OTld5SXBPR3ZQRnBpY2U5ckp1SW11cktVMk1RX1lORFhYZWdMdHBwcW5GSElBeDl4TXBXUDR2a3hRYi1TZlNIeHViS2NSdnNva1NReVR4akpBWFNFYVk5ZWlIRFJ3M2pfN2JPcDVoeWpoaFN2RTFyX3J30gGOAUFVX3lxTE9XWE5lX0dYRm5LUTBTMnZSeF93cGJsWXhxR1BJV2hoXzNOaXF6a3dSOFRoWEs2SWJBVWZPLVBZUjNrb0NMUUZHMzBQNlJoX1IzTUxEYmxPV09aZ1BnVkhUU1kzU192QnhSUW5JTE1LdEprbTBiakZqR21FcVVZT1FaVk9LcUhTdXpyazU2ZFE?oc=5",
           "source": "Chosunbiz",
@@ -577,12 +620,6 @@
           "title": "Google launches Gemini Helium AI model, reducing programming costs by 30%. - Vietnam.vn",
           "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPLV9xaE55UzJ1bEoxSE5aZ1pCckJIS1g3QnZvTjRieEZoUGxjZmd0TENPenhCSmZ1d09oTDNyd0l2djRSR3A3Tm9sdEw1UkNXQWdxQWplQ2RQUHlUNkpaQXdvQ1FlQW01R0czSGpMVDJFeFVfZ0ZxR2M2LWQ5eko2bzFXeGhXZXhMM1Fxby1jVEU5RkNw?oc=5",
           "source": "Vietnam.vn",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Google Gemini Helium Outperforms Predecessor in New Benchmarks - hi-Tech.ua",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPblMyYmlQOGluWmUyRHFoMFpuLXkwNG1aWlMxMURYeXVWWTF5NkxsNlo4VzFlTDZXN0psekZoa0ZBYkdVVkowOGJGR29WZFRybWdCOWkzUTg2UGFsREpWNWhOY2RtY2JQdDhra0RFOE9lMjlSQzM3SW1hZ0R0aTdBM0ZsVjVKTVRvN01qSzZuNA?oc=5",
-          "source": "hi-Tech.ua",
           "date": "2026-12-21"
         }
       ],
@@ -1159,6 +1196,12 @@
           "date": "2026-12-22"
         },
         {
+          "title": "OpenAI’s GPT-6.3-Astra Can Apparently Reconstruct Shredded Documents - CNET",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOMUJOSzRnN2Z1Y0l0NkVPWkp0TWRLQ2lkcko5c090V2lhcUNtZmVLcTZ4ckwwOTZObEJ5MDNoRWEwaGwza0JfbzRWT0hHMHBjclU5SzdhTVlnc3NxUy1LSVFlSi1WYlpGYmFPcVExUnpJSlRYSXp1eFZsb3RkU0lCMXNVQTRackQtNjJkYmhWdkYtUGlfbDJWZnhDRU5sWV9XeFE?oc=5",
+          "source": "CNET",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
           "url": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
           "source": "OpenAI",
@@ -1186,12 +1229,6 @@
           "title": "GPT-6.3 Astra vs Qwen 4 Max: 22 Points for 2.2x the Task Bill - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfdUkwNmpEbEpnenIzTFljNmN0M2thZERSbVlVNXlGSm42NGFxb0NzS3ZFVEl0dk5ZRG9CUno5enhyZUNVSEF2dGdTcTdpSTBwS1Z4bFc2WUt1Q2lOcGhnQjVwbk9Ka2ZsV1E?oc=5",
           "source": "OrcaRouter",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "I Tried GPT-6.3 Astra to See If It's Really the End of Privacy As We Know It - Lifehacker",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQN0szNzAyYUROVFRzS3ljcWpUbnlXTTRETTlhUVBIME9JT1NNaVVObDJMbjlaZ3AyY2pjUXFFYWVJdG1wT19MOWZtYmlTOVdUbTFVZU9pbmhiZmt6Sm5OQ2t6WVNxMEI1V05xM2oxRi16anBjaS1ac0E2MmZ4cmhFWDl3cDhoRWZMYlVWeV9QU3dlWGRrZ19jX1J2Wk9lOXFYd1E?oc=5",
-          "source": "Lifehacker",
           "date": "2026-12-21"
         }
       ],
@@ -1353,6 +1390,12 @@
           "date": "2026-12-22"
         },
         {
+          "title": "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdGhfU2pwb2hVNWx6bkNmeUp1ZHpUQ2ktQzk1ano5SzFCaHBibEZJZ1ZOcW53X1l4c09ESDBkUlhiX0lMaHd6bEk1VUFPZGZEbThpTG4zNkdlWXhGNE5yZXRqMDNhT0RyQ1N3RUpaMERaYU9x?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-22"
+        },
+        {
           "title": "DeepSeek V4.1 Flash 1214 logs 110 trillion tokens in first week on OpenRouter - news.lavx.hu",
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjh3T0R4TG1DWDZEUE56UDVLdW5HdXAwNEQ3UHV0SkFuNmZpbWIxd2ZlY2JxMVlzeUhZOVdYS0VUZlB5OEZiLVBJT3gtYXpZeHZsajZOczVDbVNoYjVvV0pjVmlzdjBMWGF1ME40RWJDWFVYR3R3RnNqZVExWERHWTFJVWlvY2NEZlVkWU1xVDVuM1dkejZrNlRuNzlkQ2pEZFJpRlVvdjBMdw?oc=5",
           "source": "news.lavx.hu",
@@ -1410,12 +1453,6 @@
           "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch - Hardware Busters",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
           "source": "Hardware Busters",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 May Write Code to Train Its Successor - Geeky Gadgets",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9WRG1FdXlsalVZR2hoNGR1RHYtOTZvYm03RlM4TE50ZEpJSTZueGVDVGNRY19KT2l0R1lRa1VjZFRFN0lWUVlHU1lHRWJYdEZoQ0dBNS1UaU1SMGpwSV9LdEtVQkFaRmpwVWQ1bGItSmU?oc=5",
-          "source": "Geeky Gadgets",
           "date": "2026-12-17"
         }
       ],
@@ -1525,6 +1562,12 @@
           "date": "2026-12-22"
         },
         {
+          "title": "Introducing Gemini Titanium, Google’s first cutting-edge AI model dedicated to cybersecurity - Il Sole 24 ORE",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQVNyZjhOZC0zcVVtTW9nWnpVV29BS1pZU1NiVFFsdWEzRFBpaDFENnZVQU14eVVmTzM1OGVDOXI1aTYwVk5NTmNjMktKUm5qYWpvYm1NOWlQeFlYLXlCRHc2c0d2Y0J1SmljOEtoNzNvbWMxbGN3UWE5ZG5SS1dxUXNBcHV1VHZGR2s2RDRISGw2ZDJjelVoY3VaV080OFdCWmxHbzFpSzFNUXdiNmdNeVpjN3BSU0RwWm8w?oc=5",
+          "source": "Il Sole 24 ORE",
+          "date": "2026-12-22"
+        },
+        {
           "title": "Weekly Recap: Alphabet launched Gemini Titanium and Google's AI content use faces EU probe - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNYmx2d243ZkxsWnJaLVpGWjNmWWJiOHNvbVZ4MHJtYUdCZ01PQW1Yalk2eWtoeEE0RWRNU3RNWlYwYy1QN0hWOUJHZUYtM3JhWE1XUkZjczJjWkZQbzZ3eU9YZHFTQ2RhZmlHdnVWZ2RrQVBtbldSVDRPTDZLT0tFTlJtMXNzWnNQckp1ZWVsSl82dDl5bnBsS25aV2M3YTdYaTZ5NW83dF9adVl4RURySlVtS1FuOWhLZ19OSmdWaFNCbmhlVjZtT2JURWNuclQtWVRNS291UXhfeDM5NFZ3a2ZLRjg3QQ?oc=5",
           "source": "TradingView",
@@ -1547,6 +1590,12 @@
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSllhLXJoVk1jZFF2UUxjR2psa1RydXFaRDZ6YXc1NDBXVFFWdm1zTEVFQnNISXhkUmVLZThqcTdCN3BWQzlmT25xcDJOcWtVYl9uTE5mbWtfemYySWtZYzljUXhrYzc0ZmRWYWxIZDZ0RkdZZFF1MnhqV21jTDJIcmFhVmtiX0s3U2J4bjZkQUtfMXpyNkFxMmRlbzhVVjVxS01DNEN4TzMxaEtp?oc=5",
           "source": "TechTarget",
           "date": "2026-12-21"
+        },
+        {
+          "title": "Google’s Gemini Titanium Finds 140 Chromium Flaws - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPWF9RYlpPTkhnb0ZWdlBzSlJKSkVkNUJLUXN0U2xXa3c3NUpOZnpMZTVIaUZoYnlUaU55d3FhV2lDVmpKZTVFTEViOE1jODlpS0dUd3RpX2JZcWZDUVFPVHFBWk1sNVNHQ2hUa1F2VjVmNFRfZThRanhaSjdiTkRYTmJJYjVZMFB4TnFMOF9kSUJsb1U?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-20"
         },
         {
           "title": "Google’s Gemini Titanium cybersecurity model tops key benchmarks - Crypto Briefing",
@@ -2494,6 +2543,125 @@
       ]
     },
     {
+      "id": "gemini-4",
+      "name": "Gemini 4",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-23",
+      "last_seen": "2026-12-22",
+      "summary": "Wall Street reacts to Google's Gemini 4 release.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "audio",
+          "video"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google Teases Gemini 4 While Gemini 3.5 Pro Remains Delayed - Nokiapoweruser",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUTZidjlHSUFVM3RzRWhrcHRmUDk3QTNweUc2aENqdVRSNzRMd0d4T0xMcmVqbFk2TW84NGJaeWtsMFBJYV9FREVETWhXNHY1ZmtnZVJlN3NwVkU1NmdGX2U0dks0Z2FMcjJLd1BJakhtSlZSSVhLb1ZiaWZraVZVTUFJaw?oc=5",
+          "source": "Nokiapoweruser",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Google To Launch Gemini Helium, Replacing Gemini 4 Hydrogen - Nasdaq",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5",
+          "source": "Nasdaq",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Google says Gemini 4 improved protein predictions and sped up scientific simulators - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RUWZCdFlMUW5FYXNjMHNiZFYyLWw5ZER0eXg2V0FyS0IxVG5JUC1XaE9QTGd5QlR2MndScmtRNEdZZw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Gemini 4 Helium begins rolling out in Gemini apps, TestingCatalog reports - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMnl1cHdsMzJRdkRxT2VDbjVvM0dpQW8zcWF0Rmw1cUFHWFNNcEVKS2RhMGhhVS1BOXBweGV2bGNnOWxyTDBaM2ZFN1d3YTk3cExNaFZ2UVliUFNfdDJYTmV5aFdVTGxiSGRjTUR0VDAxaVk?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Google launches Gemini 4 Helium on Gemini apps and APIs - TestingCatalog AI News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0NrQkozR1o2VmpqQ0Y5WkJNVUk1YzRBVEhYaEZGbnhDOG8yN0l5RHFEVEJtdGQ0NklablhiaGZQaU5tNHgyem5waHhuVDB2MkRlc1lSdGJmVHBJMkk5YTVQanFIa2dpZFlzY0NuYThqd2p4TGJTTmJ1ck9HVkx4RWdvRDBOakphWllFWlptVk0?oc=5",
+          "source": "TestingCatalog AI News",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Google launches free AI agent Gemini and updates Gemini Live voice mode based on Gemini 4 Live model - dev.ua",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVllhVXh1NV9WQUlXX0FDOUkzWGR0R0RKcy1GWno5U3IwQWxKckZ0OU0wNmRwU1B0dURGbjBEUEc2Z3ZNbUYzWTNoVkVtQUpxRWpfdUxFaG9JMEhPOVNVc1lPREtCUXFHd0tHMXd3QmFaSVU2d2Y4dW1KbHlNLW9YaVlmYV84b0Qtdm01UnNTQ1lnaHdVU2h2NkRLSGhjeEFidDk4QkNlZEZORThBNGtPZkJhTmwwVEZ2Q1l2aVg3SVU?oc=5",
+          "source": "dev.ua",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Fish Audio open-sources Realtime1-Mini, a voice agent that scores near Gemini 4 Live at $1.20 an hour - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG1NN3ZFcEdnWTg5WkFuak8tM2thcUtIRGw1VzlrSXRVWmNCZVZtMHdLTEhaSUJiLWJyR1hkVFVGSEY2VTZCcjdSRmJzMkQwSTFSc09hUEdOZFpyX29pX2U2UzQyVFJGU1pNRWR3c3c5VUltWkV2ZWMwZXlrOEtXVkg0ay1YOVZHZFNvX2FkR2xtRm10X1pWU2lZcjd0cmNqMnFqSEhB?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Google DeepMind exec says Gemini 4 could launch much earlier than year-end - scanx.trade",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVG1aX2xZZEpwZkoxbmJMSUtjNmtqQ1FBX002RDNKUDRlcUhuSWR0dXVpejVINXZDVkowaEt3clZtT3NUdUJES0ZLNkFTVl9GVnF5a1Fhdzk3ZEd6TUpJbkVSU19qamVMR3F1YXB6eG1ySXZXa01EbjJlZEhiaVppaFZxMm9RQTVmc2dmNkN4NlY4eE8xLUxHcnRCM2NFb2NuR2hBSUVKc2NDMHlfNzNON1BhMFJhcTVuc2U2QXkxNTM?oc=5",
+          "source": "scanx.trade",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+          "source": "Google AI Blog",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research - blog.google",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5",
+          "source": "blog.google",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "How Gemini 4 is helping scientists accelerate their research",
+          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+          "source": "Google DeepMind",
+          "date": "2026-12-15"
+        },
+        {
+          "title": "Google Says Gemini 4 Helped Prove Passive 3D Quantum Memory Is Possible, Boosted AlphaFold Accuracy And Sped Up 9 Of The 10 Most-Cited Science Codes - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS3B0SE5yd0VyVEp0YTRSRHFzeTNJR2tSYzluUE5pQ0I2b2JGb0FwZThVNjJmdmdyczZzZVRwTm44RnRZU19pNmM3WHJYb0JoWktPYkRMQ0g5WnVrVWVoTndzVFVYYUpVVU9PRThLV3BqQnVRaUlFR0Z4M0hWVVFMVEhqX0QxM0lobFFRNmlsQzFuOEdwT2UtVVh4RXRDTzZkX2RjcDNoaDgtSzJYRVhmTDdtU003aDc0RDhtQnJ0d2V3WmxVTnBOYllOcGpNUVkxbWFUVjJTUHRLX1hiNHJpQ0xGeUl5OUZOcEtKTndHMDd6UlVHNS1QdDdIMkFxSER4c2xJXw?oc=5",
+          "source": "OfficeChai",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3-2-flash-max",
+      "name": "Kimi K3.2 Flash (Max)",
+      "company": "Moonshot AI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-22",
+      "last_seen": "2026-12-22",
+      "summary": "Debuts as the top open-weight model in Arena's WebDev rankings.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Kimi K3.2 Flash (Max) debuts as top open-weight model in Arena’s WebDev rankings - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QYzlNcW9YQ1NvaFIxa3NaY0NrMXQzaW9vMzRtb09pZ3ZvQVMycVNJQUpnR2R0czRJTWVScWlJNlI1anNveF9yWnFxT3AzazFKNTFSNU81enJQSkVZQi1nXy13clJGd3FwdkVZ?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    {
       "id": "grok-4-8",
       "name": "Grok 4.8",
       "company": "xAI",
@@ -2834,100 +3002,6 @@
           "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1GS1VnbFFFLWVpdVhvUDA3WTNFc09IakdnMkRiRldGdmZKZHhqNnd0TU9kODRmMG9GY1RsTlMwMFo4dHA3?oc=5",
           "source": "Digg",
           "date": "2026-12-04"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4",
-      "name": "Gemini 4",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-12-21",
-      "summary": "Wall Street reacts to Google's Gemini 4 release.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "audio",
-          "video"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Google To Launch Gemini Helium, Replacing Gemini 4 Hydrogen - Nasdaq",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZ1plcHV4QnE4SzJ4RzFENTFhaHFjTjU1Q2hKQWVIUkRja0w4aTViVkpyMnpvQmtpc01IQVNFRXotaG0zX1lzU3ZEblZGN1AwNzZyWFVDSUQtOU9yMFVhTEg3Z1Bza3RmTTRkMmtEVldsOWJZdF9sQVVLcFpGVGh6R05pU3dWVFZTTExsQW1CY3o?oc=5",
-          "source": "Nasdaq",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Google says Gemini 4 improved protein predictions and sped up scientific simulators - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5RUWZCdFlMUW5FYXNjMHNiZFYyLWw5ZER0eXg2V0FyS0IxVG5JUC1XaE9QTGd5QlR2MndScmtRNEdZZw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Gemini 4 Helium begins rolling out in Gemini apps, TestingCatalog reports - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1nMnl1cHdsMzJRdkRxT2VDbjVvM0dpQW8zcWF0Rmw1cUFHWFNNcEVKS2RhMGhhVS1BOXBweGV2bGNnOWxyTDBaM2ZFN1d3YTk3cExNaFZ2UVliUFNfdDJYTmV5aFdVTGxiSGRjTUR0VDAxaVk?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Google launches Gemini 4 Helium on Gemini apps and APIs - TestingCatalog AI News",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQY0NrQkozR1o2VmpqQ0Y5WkJNVUk1YzRBVEhYaEZGbnhDOG8yN0l5RHFEVEJtdGQ0NklablhiaGZQaU5tNHgyem5waHhuVDB2MkRlc1lSdGJmVHBJMkk5YTVQanFIa2dpZFlzY0NuYThqd2p4TGJTTmJ1ck9HVkx4RWdvRDBOakphWllFWlptVk0?oc=5",
-          "source": "TestingCatalog AI News",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Google launches free AI agent Gemini and updates Gemini Live voice mode based on Gemini 4 Live model - dev.ua",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVllhVXh1NV9WQUlXX0FDOUkzWGR0R0RKcy1GWno5U3IwQWxKckZ0OU0wNmRwU1B0dURGbjBEUEc2Z3ZNbUYzWTNoVkVtQUpxRWpfdUxFaG9JMEhPOVNVc1lPREtCUXFHd0tHMXd3QmFaSVU2d2Y4dW1KbHlNLW9YaVlmYV84b0Qtdm01UnNTQ1lnaHdVU2h2NkRLSGhjeEFidDk4QkNlZEZORThBNGtPZkJhTmwwVEZ2Q1l2aVg3SVU?oc=5",
-          "source": "dev.ua",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Fish Audio open-sources Realtime1-Mini, a voice agent that scores near Gemini 4 Live at $1.20 an hour - OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOMG1NN3ZFcEdnWTg5WkFuak8tM2thcUtIRGw1VzlrSXRVWmNCZVZtMHdLTEhaSUJiLWJyR1hkVFVGSEY2VTZCcjdSRmJzMkQwSTFSc09hUEdOZFpyX29pX2U2UzQyVFJGU1pNRWR3c3c5VUltWkV2ZWMwZXlrOEtXVkg0ay1YOVZHZFNvX2FkR2xtRm10X1pWU2lZcjd0cmNqMnFqSEhB?oc=5",
-          "source": "OpenTools",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Google DeepMind exec says Gemini 4 could launch much earlier than year-end - scanx.trade",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVG1aX2xZZEpwZkoxbmJMSUtjNmtqQ1FBX002RDNKUDRlcUhuSWR0dXVpejVINXZDVkowaEt3clZtT3NUdUJES0ZLNkFTVl9GVnF5a1Fhdzk3ZEd6TUpJbkVSU19qamVMR3F1YXB6eG1ySXZXa01EbjJlZEhiaVppaFZxMm9RQTVmc2dmNkN4NlY4eE8xLUxHcnRCM2NFb2NuR2hBSUVKc2NDMHlfNzNON1BhMFJhcTVuc2U2QXkxNTM?oc=5",
-          "source": "scanx.trade",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-          "source": "Google AI Blog",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMHVHd0R4M1NjckVCc1VLWFFvUV92M3FwOUVnbEttYkdkV2E2Rm0xYVRDWEtIaVBvZE5yYy1OSl9aTXdLQWFnRzdlYnVfS2hWUC16MGVFN0RGU2w4ZUxIa184aUFFSElGUmxyeXFNTWxLZEwyamx6Sk44MURVeG5DZTd6WnY0dnlscm9CNC1qcU5ucFVTT21PTW00dG1GVlZqRE5KM095OA?oc=5",
-          "source": "blog.google",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "How Gemini 4 is helping scientists accelerate their research",
-          "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
-          "source": "Google DeepMind",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Google Says Gemini 4 Helped Prove Passive 3D Quantum Memory Is Possible, Boosted AlphaFold Accuracy And Sped Up 9 Of The 10 Most-Cited Science Codes - OfficeChai",
-          "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQS3B0SE5yd0VyVEp0YTRSRHFzeTNJR2tSYzluUE5pQ0I2b2JGb0FwZThVNjJmdmdyczZzZVRwTm44RnRZU19pNmM3WHJYb0JoWktPYkRMQ0g5WnVrVWVoTndzVFVYYUpVVU9PRThLV3BqQnVRaUlFR0Z4M0hWVVFMVEhqX0QxM0lobFFRNmlsQzFuOEdwT2UtVVh4RXRDTzZkX2RjcDNoaDgtSzJYRVhmTDdtU003aDc0RDhtQnJ0d2V3WmxVTnBOYllOcGpNUVkxbWFUVjJTUHRLX1hiNHJpQ0xGeUl5OUZOcEtKTndHMDd6UlVHNS1QdDdIMkFxSER4c2xJXw?oc=5",
-          "source": "OfficeChai",
-          "date": "2026-12-15"
-        },
-        {
-          "title": "Google's Gemini 4 Neon Processes 100 Trillion API Tokens Within Three Weeks of Launch - Wisevoter",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5fYkZLeGx2d1ZrSmtBalUtSkR3cE92Uk5VWnIzQkFYYTBCWlRGaDJhT0l3eXRsNzNsQUlsWnhHdDd4Ql8wNGlKODNnZnNtTHpsdlVoTW9FQW9wRVZvdmUtVDVQeEtGa1k2VjZfeVFDWXhtMjBFclJGRnZxTzE?oc=5",
-          "source": "Wisevoter",
-          "date": "2026-12-13"
         }
       ]
     },
@@ -5148,6 +5222,37 @@
           "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM2x6V01YR05SMlcycFhKSTZPRzRadVgzMl9aX1RPZWV4aVYtMkpoN0NsU1VvYVQ4LW5mVWh1Q2VYdVJUcXZESXlqWGxFVFgycVEtYzhvS2t6b25RaVRfUEQ1MjE4NkdqZFJSM0J1SmlIWEhoek4yUUc2RTRscjFvLUtvSWJfWV8zSFVGUDB6RQ?oc=5",
           "source": "HackerNoon",
           "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "hydrogen-1-0",
+      "name": "Hydrogen-1.0",
+      "company": "Deep Principle",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-02",
+      "last_seen": "2026-12-20",
+      "summary": "Deep Principle released a 753B open-weight model for scientific discovery.",
+      "specs": {
+        "params": "753B",
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google Opens Free Gemini Users to Hydrogen November 12 [2026] - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1obzZtdEk5M0JjclVsTUlFeU9ueGlGeEFwVmJ1OENGWHZQRlBiV3I5eUFtd3B4SEZsbGVWYy1LSDBYUlRselhDVjVYekZxcEc3YzFSdmRwYmNuV1lVbzEtNlRCcnl2dDhEQ1EwMFVrdw?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "Deep Principle Releases Hydrogen-1.0: A 753B Open-Weight Model for Scientific Discovery - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXNBX2JrMWJjbHVXRUZVVS1mME02S0lGWFNBYWFsaUZNcmF0alB5UWZmS3JNbGR1enBJZHdaelZmcXc2eXk3VXFJTFhqN09ibXhubHVocXc2VnA0blRta3JjUzc5dXZSWkhWQmF0dGx3WC1kUWhfUV9CU25aWVQtMFA2MEJjUy1xd3JNckdXaDNUbnNwa0g2cWdKZWs5d9IBngFBVV95cUxNeXNBX2JrMWJjbHVXRUZVVS1mME02S0lGWFNBYWFsaUZNcmF0alB5UWZmS3JNbGR1enBJZHdaelZmcXc2eXk3VXFJTFhqN09ibXhubHVocXc2VnA0blRta3JjUzc5dXZSWkhWQmF0dGx3WC1kUWhfUV9CU25aWVQtMFA2MEJjUy1xd3JNckdXaDNUbnNwa0g2cWdKZWs5dw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-11-02"
         }
       ]
     },
@@ -12932,31 +13037,6 @@
       ]
     },
     {
-      "id": "hydrogen-1-0",
-      "name": "Hydrogen-1.0",
-      "company": "Deep Principle",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-02",
-      "last_seen": "2026-11-02",
-      "summary": "Deep Principle released a 753B open-weight model for scientific discovery.",
-      "specs": {
-        "params": "753B",
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Deep Principle Releases Hydrogen-1.0: A 753B Open-Weight Model for Scientific Discovery - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNeXNBX2JrMWJjbHVXRUZVVS1mME02S0lGWFNBYWFsaUZNcmF0alB5UWZmS3JNbGR1enBJZHdaelZmcXc2eXk3VXFJTFhqN09ibXhubHVocXc2VnA0blRta3JjUzc5dXZSWkhWQmF0dGx3WC1kUWhfUV9CU25aWVQtMFA2MEJjUy1xd3JNckdXaDNUbnNwa0g2cWdKZWs5d9IBngFBVV95cUxNeXNBX2JrMWJjbHVXRUZVVS1mME02S0lGWFNBYWFsaUZNcmF0alB5UWZmS3JNbGR1enBJZHdaelZmcXc2eXk3VXFJTFhqN09ibXhubHVocXc2VnA0blRta3JjUzc5dXZSWkhWQmF0dGx3WC1kUWhfUV9CU25aWVQtMFA2MEJjUy1xd3JNckdXaDNUbnNwa0g2cWdKZWs5dw?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-11-02"
-        }
-      ]
-    },
-    {
       "id": "anyspeechrecognizer",
       "name": "AnySpeechRecognizer",
       "company": "Hugging Face",
@@ -13616,100 +13696,6 @@
           "effort": "max"
         }
       }
-    },
-    {
-      "id": "qwen-image-2-1",
-      "name": "Qwen Image 2.1",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-09-23",
-      "summary": "Alibaba's 7B open-weight Qwen Image 2.1 claims to beat Nano Banana 2.0.",
-      "specs": {
-        "params": "7B",
-        "context": null,
-        "modalities": [
-          "image"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Alibaba claims new Qwen Image 2.1 AI model beats Google Nano Banana 2.0 with minuscule 7B parameter model — benchmarks show open-weight contender is competitive with OpenAI and Meta image models - Tom's Hardware",
-          "url": "https://news.google.com/rss/articles/CBMi9gJBVV95cUxQYmZsbFl0SWdUX2Ytb1NjZ2tHV3NYSmZEb1pzUkozSUktWFhwSzAwUlY2a0c2VGVSY2dtNVJvYTFHV1FNOGpzYTVjTjRpS085SU9qQlk4UzRWdnYxX2Q3Ul9jMU54bVROOG9KLVZobW5xeWZNUVVHa1BMUkxTVTBubUtqSHF6Xzdrek5Mamtjd2xFelVNYUpjY1NtWUtyM0hubC12QTZrYmVuTnZidHM2cTYwSE1hMVZaZkhDYWYwNUhPTXJDa25EelZYSjNBX1JhYWRteERZSU9wR1htQ3RZWGIydVl2SnVlLWpKZ2M2V21SY1RVUDBfMm91dTZqRVRLemJLZzNTZDE3eVp5MVJvSzdObDNud0NHbXNva1lyTUhsY2k1X3Y0OVlhSHBWelZsbFpqOGRUd2FDeTNMalhwUjVBR2NRVHJGSG41WDdQUV9hRzVuRlJaclpvNEZnancwMGhnZlQyVy14X1lMcGJVOFpBeW5OUQ?oc=5",
-          "source": "Tom's Hardware",
-          "date": "2026-09-23"
-        }
-      ]
-    },
-    {
-      "id": "nemotron-3-diarization",
-      "name": "Nemotron 3 Diarization",
-      "company": "NVIDIA",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-09-23",
-      "summary": "NVIDIA released an open-weight 100M diarization model tracking 8 speakers in real time.",
-      "specs": {
-        "params": "100M",
-        "context": null,
-        "modalities": [
-          "audio"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "NVIDIA Releases Nemotron 3 Diarization: A 100M-Parameter Open-Weight Model That Tracks 8 Speakers in Real Time - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQRzFFblZPZjVTMUxwWEZGeDhvaE8wdjctclI1LTdaSjR4ZVZBQk9fTFcxSk1nRmU2VGV2dTRRSkdjVXQzaC02QmdSUFhUQWhRRFFOaXVzVkVBY1RIUm5lbjltOU5VYUxzYXRidHh6Y3V0aUx2bERnck54YmpZNVppcW00elBWd9IBhgFBVV95cUxQRzFFblZPZjVTMUxwWEZGeDhvaE8wdjctclI1LTdaSjR4ZVZBQk9fTFcxSk1nRmU2VGV2dTRRSkdjVXQzaC02QmdSUFhUQWhRRFFOaXVzVkVBY1RIUm5lbjltOU5VYUxzYXRidHh6Y3V0aUx2bERnck54YmpZNVppcW00elBWdw?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-09-23"
-        }
-      ]
-    },
-    {
-      "id": "gemini-3-8-tts",
-      "name": "Gemini 3.8 TTS",
-      "company": "Google",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-23",
-      "last_seen": "2026-09-23",
-      "summary": "Google launched Gemini 3.8 text-to-speech.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "text",
-          "audio"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Gemini 3.8 text-to-speech says hello - blog.google",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSWpTWDNZcWVYandkVlNIa1E5TWFsSG81NU5ST3Q1cGt1Z2xmUXdWRnEzb19zMjVfakoxdDNEVTlzdEJhUzFLanV2dlFaVTZ4a2RjRFMxTXlqUVpNaFFONVZzeGlHcnBwRTlWNlpMektVMlZ4RlJhVlN3X0k1NG0xSklibWpqLUVBUEJjSFVWOTZMWE1ZYllGMUVxbWlSV3c?oc=5",
-          "source": "blog.google",
-          "date": "2026-09-23"
-        },
-        {
-          "title": "Gemini 3.8 text-to-speech says hello",
-          "url": "https://deepmind.google/blog/say-hello-to-gemini-38-text-to-speech/",
-          "source": "Google DeepMind",
-          "date": "2026-09-23"
-        },
-        {
-          "title": "Gemini 3.8 text-to-speech",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/",
-          "source": "Hacker News",
-          "date": "2026-09-23"
-        }
-      ]
     }
   ]
 }
