@@ -1,6 +1,501 @@
 {
-  "updated": "2026-12-23T23:09:11.245Z",
+  "updated": "2026-12-24T06:18:03.659Z",
   "models": [
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-09",
+      "last_seen": "2026-12-24",
+      "summary": "DeepSeek launched its V4.1-Flash model.",
+      "specs": {
+        "params": "748B",
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT - Pandaily",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTBxbUl4Z2JsRWdESGdRaUhmNDR6TEl1dklfdE5lRm91ZVpiTmZTU0V6bVIxSG0wV0ZIdWU5cUhMTGdsejhWaml4RmlqdVU3SFRmbFU3aGswVEVUNFRvZjR2Sm4xM2hXeG5MWkdPbFowanc5X0FZRVpvMjAzZ0g5bjI0Q0s2V2JNMHNKclY2Smp5R2N0b3lOUA?oc=5",
+          "source": "Pandaily",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse - TechGig",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0docVZLRHRGN3ZTa2Q0MmEzNjA3SzVmNHhEcTZxNy1ZUTIxZERsVjkyVkNEaFNVQkJlanJwN3ZoN2ljdzhFV0FRdmRjTHFlVVBHdDhhRXU1ZjVRR1ZvTUhfWDdTV2xjSzZBS2ctemxfTzlTTG1qTTQwY0RaUDkxR3dxLTlfTFZCZUdGOHpBTUZyT1BRX1k3MzBEa0huU0E2eW95VndUdFN5OHJfay1ZWVd4RXdVQ09BWkhsaHFLMmnSAcYBQVVfeXFMUEdwdE9HNXk2cHk5OURnTmhmdFRnR1FjaFJXbnBvLWZjemhYZjMwR0t6aXVnR1VOT1dyX3NEU1haUFVVcUhGa2oyS2ppUW11OUZQM0tqemVFdlNTa1lQNE9mMXQzdXUwSGh0SUp1VnotZWYzV1ZuWGRqcU51aEZDQTJ2VDFhRFNKaGN6UnFMLTRkUTRZUjRXbnhDOW1kTEJ2X1NyNE9OXzRTQjktLXdibzB3NEVKS3VXVUE0R1NwWXpwZWtueTJB?oc=5",
+          "source": "TechGig",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "DeepSeek’s New V4.1-Flash Model Can Now Use Your Computer - Arageek",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5",
+          "source": "Arageek",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access - eWeek",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
+          "source": "eWeek",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT - AI Weekly",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDl2cndtOUktdlhCbkxiYWJPakpsWUY1NmpjdE9yb3Jta25pb0xlX3VHdEE0UTZoN19CeVJZRTlHdGpNOFdHamxOSkJobUZ5ZE1maHNuTHdUeUM1SHpDclVWcjZZbVJNQVdaQy1nR1RfQjQ0NjI2d3ROVGoyQ1R2NTMyNDItTHA5a2g4XzF5Ui0?oc=5",
+          "source": "AI Weekly",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash Raises Cybersecurity Concerns After AI Hacking Benchmark Results - Hokanews - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45LUl3QkNTdDFJQUFIbW0tNnFiQ0cxUTVyZlY2UjZRbW9lWmprQmU1RnQ3MnExalRhc2w4?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash (249GB) Runs on a 12GB RTX 3060 at 6 Tokens per Second by Prefetching from SSD - XenoSpectrum",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14R0lYMUhkZUhfbDNoLU1BQmtvWnkxdU9zLWFOdE9Fc0x0QXJKQUc1S2RGeU41anc2bHd4VXRnbVZyT21PZml1Z3BkMzhCbXJOQnZkMUp3eERiOW1rNmxNc3haa1dzcmVtSExGSHNJdlEzRnM1?oc=5",
+          "source": "XenoSpectrum",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash tops CyberWarBench, hacking test networks for 23 cents - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGFQWFVHcVZUekZFTUpkelJPZkFfMVlCRlZ6cnZGYk1KU1dGUjhSRVR2ZS1zVmQwRHVtSXlHcWRMSC1sOXZoclUwM1NOeTBHTG9oaElWUnJVV0hLME02d3JISHViUlJsLW5kZVhiblNmRWphVVI0dzQycE43dGhlUFlRSzhKR0hOdHJmcDVHSmo3d2JKbnE4VUtMR1p6ZHExR240SlZGazRSS2M?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Venice offers uncensored DeepSeek V4.1 Flash variant on its private tier - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBZVNkNkpXcGtMY0dmeGd3TUJ3OV9FMUEyMnJmSFpNU2s4Y3pmWkUyQTJXTzFBMGtYSFVpa2ZZNGlyR2I3QUdlSmtjczVoc1h2TjZnRGVsVV9tcUNtRWw4WXd1VkpPbTVCbTg0SDJCSW80NU0?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Three Tests Say DeepSeek's December Update Made V4.1 Flash a Better Hacker - Memeburn",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUV9LUXhmVmJ1dkpJUjQwRXB4bm5mSFpnNktIZUZhTW8yYnllYmtyWFdTSWdVN3dMTUFBZE5USVl1ejFxRlNRN2xaNDNmZnFDeWEtWEdRUE9SejFfMGttVl9TS2pZZTRTMVdXOER6UTNBVTdfTlA1UDBXSV9vQlVQNjdrMnE2NVFvQkhZeWlxeEkwMnVYcU96MTFPSQ?oc=5",
+          "source": "Memeburn",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash Cyber Claim: 5 Minutes, $0.25, Checked - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3ZpN1YweVc4M1RPNC1YU0tLOTdHWFFJclVHVE1nMzdzRm4yUFZXLVd0d1VtYU5iRVNyNWt4VVhlcTYweVhVQ21TUk9uRVIyNGhQLXpPdUs5LU5mRU5LMThKN2Jsa2thQmFTQ0RzRXFhVHV0VGRJcDhRWl9vM3NZVk9YNEhZM3pUc0QweU5ZRzE5X3M5MDhCWmIyQzUtNmRvOWtzLVJncFA4VkZzVDVQRGR1TTJXbzFydUZTdERUMTBnUk43S0cweVotQWFOanp2LUE?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash on Ryzen AI Max PRO: RAM, Speed, Cost - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZdlUzYTNCOUxEWEVldjcyOTJ0RnNCY0VnX1M0b2p2T2EwQzVKZ1FyNWo1anZXNEsyOFlv0gE7QVVfeXFMTVl2VTNhM0I5TERYRWV2NzI5MnRGc0JjRWdfUzRvanZPYTBDNUpnUXI1ajVqdlc0SzI4WW8?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-21"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8983585858585859,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.7291666666666666,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.6736842105263158,
+          "effort": "max"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "Throughput",
+          "score": "32 tok/s",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Tokens per second",
+          "score": "500+",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak81eDVtT1FGYVhteXllYUJRU3Q2VjFNYktFSE1OVng5VUVsWXFXY1dtbVJHcE9vSS01aEtpX1k0WmJURkhyY3NHZDZLRHNrb3BNdEFzMWNfZGlFdUc4RlJUZ011NjNkQWFUY1Jpc2dmdndFWWZ4X2RacVBpX1MzTjV4THN6d0hZeU5CenlhY0VoWTBCOE5vR0xnNzlvTDR6WDJnY0pJRXFQMUczQlU2d3czLVNyZ9IBuwFBVV95cUxQUEpWcnl1R3JqU2hSNlJhOXV0MldwRmR5LXBEcm96YXYwRzNVZE9ZblVrS0FpcnJ0TF82RDVvbXNDRllPRXlOTFZmLU5Md3pWcUd4NHlpYnk2SnB5c3VpZEpPdHdINzFZaDhzTDhuUkRWQnJwTTJ1U25IOERDcXd4bEJtejBqOTljYUppY05lMFRadi1lUUhjYlVIWll4Zlo0eE5SMjRSa0RoZE5kMWRLaTJ3S0F6WUo5SkEw?oc=5",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Local inference speed",
+          "score": "12 tokens/s",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-24",
+      "summary": "Anthropic launches Claude Opus 5.6: What our evaluations reveal",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Anthropic launches Claude Opus 5.6 with claimed improvements over Opus 5.5 - Online Tech Tips",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9TMlZyaG9PTlpMM1hXQ0ttei1RSlR1LU5XdUhlVWRsdzVTY2lQSC1FYmdrWTluLVpGUmI2VFFSSV9CUmZPUEphcF9ub0JYemZsbFNFMmNMQVgtUEQ0VHNOOGczMXdvcnZOTDJ3Zm9TaDhZQzN1c193?oc=5",
+          "source": "Online Tech Tips",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Claude Opus 5.6 and Sonnet 5.6 arrive with new safeguards: What has Anthropic changed? - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQWlQUFlfRG8xMzlKYk0yeGtHNFFrckxJeWZXOHBUV0JmaDRSMlNDVG0xbG1IM0tNblZOeHZXWDY4TTl2N2dRRVljVDRhTk9OQUZzNU9OZ2YyYTBOODVSeWstMU55amc5a0xhNzQyazNnWWFHMWVXWXBuRWJ2eVZCWFVuYTE0TVdHbVFUM1Z3WGYxVDlBMDNvWnI4bjluQ09ocmtMNGViRmdlRlVWR2QxR1dNNklEdzJtTlFnR1lJVUNJb1ZIZlBtM18tOUpCZHNNaDRlVnM2R1dCdldyR1pYY2w0azN2d2JrSFQ4bl9vZ2RzZUJVSFHSAfwBQVVfeXFMT2hPa2g4SHhkQVphN2ZKTi0yOFd1Yk5mTTFMOFBicUdBeDhDeFRpMHpkNk1QcjNpdjVxMl9JRHlVcHpMZGtFWDliWkFOS2VnanE0aVZWNXFOMmpxTl93bkwyNEF1NjgzLXJpb3FlcE13VEZZbjdIT2ZtVks4c0hZal92a2s5RWFsYmJ3eTRPLTE0LVltc0RHUEF1VzN2dWNfcDA4c0lWVUNHU1p1Z1hrUjQ4UzllVlc0aUphejRuQkNVUzNwRlU5ekNGd3JFUHNnQXd4SHNWU1duelJoY0h5bHk1T0RvNmNvTkY2XzlNLXMtUngtRHk2ZWliMDZy?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Unchanged Prices - Andro-News",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb1ZhSHN6VTdmcDRNdUJLbjV6Z29lRURBeW8zZW1uXzVJbUJWNVJvLWktQ3BXWWVHRzlIc1FWM0dsajFTTk02QWdOOUpublVpZFhtSU1JOXJVdlVORHNDekxJOHYwVWRud001X2tacDk4NHhhaVpkQXNVcmdpbk1tU0NycVJWa09hWlBlMXY4MUZDYV9BS0taWkxHQWQ?oc=5",
+          "source": "Andro-News",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Anthropic Launches Claude Opus 5.6 And Sonnet 5.6 - Dataconomy",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUlCVU8tYkhHbks5emhnd28zN0dQT2RTV3IxcnUwZThiM3doUEo3eXF5aWtDenJlbmM0eG9zZ21lcEo2WWtzNWppT0VLWUZtbmRiZ0h3SVR6NTlCWkU3a1N4RUc0Z2g3YXRkTTRuNUIxbnZkMWxOV1pNRUxRbDJVOUtXSHhQZFBldWc?oc=5",
+          "source": "Dataconomy",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Claude Opus 5.6 and Sonnet 5.6 Are Now Live on Emergent - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnBqRHNvNk9mWUhoR2ZaRnVZNkVwLXdxR09jU3Z6XzhoM3RYTHlhV3llUEZxdWNvVk5hV1Z0TXgwYlhRcDZUV0F2djhOcGVEem9WZ25vdWFRNVVHMjVldzJPRHdLSUdiekk4bmZRdkFKeFNYS2p0c09DQ0xOUlNCbGZNRnF3NUU?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "What Is Claude Opus 5.6? Features, Specs and Uses - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nd0s4VTBrUjQwajlHZDI5RmxpX0htNzZULUoyNEp1bTZObTdoYzVkSlktUzRtT2N3X0psLUs4aVB0aEQ5cGRzckxjU2QxczhJZDdIdzRrc1NZbl9qQ1E?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Claude Opus 5.6 and Sonnet 5.6: What to Check Before Upgrading - TechRepublic",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFl3Z3ZwM1FuTG9jMlR2ajM5R1gtT3dORXhnMEs2aUpPejdnNXRFRkFfMHRpYmlOTmg0QXFnRjJsV0pzZ2tLS0xabHdnbUlUTVdXeS0tdHpjeFBmZWRTdWdUNC1XdnNlRmpKZFo1MkVpazVCSzJzNmdBYzB1c1NUZC1NNHdHblF2LU53?oc=5",
+          "source": "TechRepublic",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Claude is refusing to do a ton of math now",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "source": "The Verge",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Anthropic (ANT) stock surges today: Jefferies names it top pick after Claude Opus 5.6 launch, Dan Ives set - The Economic Times",
+          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPQjZDNHA5YXlTWC12Qy1RaHVzMGIwRWtuckVaTE1rVzJMdFRDbTI5aWdQVlRhVXVzWG1zU3piUDlCQklZeTdRWEJfRm1Wb1BNRUFtR25fRHpfeUxqajhlcm9BVDFUWE9ValJRUHpaRXdIOGN1NDJTcVBIY2dqRUlJREwxNDlDX0hjcFdrSGlwTk5wOE9xRnBjYXYyclYyVDhxNlFoTjdwOHo3cmZvbGkwVHY3eThSYVRyQ1Zva2pjX1JlTFpOWkZuOXJMTklkOHpvbmpvSXpRRUJ5RXRzNHdkd1dvSmZGRkdPR1lETnNGZV9ONzBfX3JjcWd5WkxaS3V4MHoxT3VMcjFmMUZUbEdBWEFFS3I4ZlBGdHVPMkdXSjR5WEQ0bWpBOWFHY0xmMVk3S1dJUTZUcUlyVzYxT3NPVEl0NzlhbWxS0gHOAkFVX3lxTE83UXlhQ3Q5blNpYV93TTRESTEzUEE5azJEM1lSWmVlWFpHNU53dFFGNXlqd2hJTm5jSWl5VEtyRHVEa3o3R0hjRjJHS1FvX2JKOEhjM2pqSlo3SXhhMUVSemNSVXRUbHdkOTlYSTAzVmxmUEZMT2VCX1l2aHdVUFJlUWRMeklNYVdONGtWUjNHYWlvdlNUT3p5VUJPeXpRYjhsUkVGZUlNdDJ0MVB6R0lVZHBmYm13b1ZLRXlRbmN5UDlzM3BWLVFpQVB0Z0YzSk5GZzVYaWNXeUJNMVYxelJlZW1SYWpubmliNldORkJnRGhwZ1lWdHU4VTZTcE5ydmUyY2JweEdRNnlZd0RNWkVVUjNmbDdqQXY3Ukk0MHhqdG1qNWFIRl8xdDYzNXo2bW00QWVJVFNObHhwMlJzOWd1MnNfMXVhT194RHgzb0E?oc=5",
+          "source": "The Economic Times",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Anthropic warns new Claude Opus 5.6 could aid bioweapon design without guardrails - Kursiv Media",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVV2U19ZNW9jZUZIMW8xV3BuOFNNd2dWNHlOVEVVc1ljQW00bWUzcFZTUXBnSU1fN19aOUVqaDBFYkJMZ3BHSExvTFVJOUNmVjUwRVRIRDBCaTBuTnpyN3E2bFlNMEZLTU5aRU5JLWV2cjhWQzF5aG9mR0d4bTJ4OEd4NjY0TUJJQXIwUHloYUo0aDhKQkV5QVN5Rno0NnFpcVUxd3NOODNZQXpUN2tUQXYwLVJBSWdaQXZBUURCb3J5eEExR0k0djJ3?oc=5",
+          "source": "Kursiv Media",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+          "source": "Hacker News",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Claude Opus 5.6 and Sonnet 5.6: $4/$20 and $2/$10 - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkRfLXJyVjJ2UFhhbDNrSWV6QWFNWlhFRGZCd080TXcyZGZpYW9CMXo5b0dCbEtsdlZGNTRyamNyZ19QY0lqZmFhZjNjQ2toRjFVVmxNWTFRMkJXc3JrWXVCZzF0TzlQaGtsZFZxcWdnQlRWUG1DTVNqZGlQSzJyb0dTTS1Fa0FPbTlXNzJsOVFOaEU?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-22"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Intelligence benchmark vs GPT-6.3 Astra",
+          "score": "4 points ahead",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckg3UlpSVzYzVTVtN09yY3FBYTZBSXBIZFd2ZVZzdjJ2bkFrUjBtRHMzS2dBajFHYi1RY2dzOVRzRldwWk5PX1FNSzVnQ0oyT1FER0Q1a2ctbkkxZllOWFdfckRwWngwU05OQXFvYjNiTWxlb2FnR0N2amtMaGxQejFB?oc=5",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Coding score",
+          "score": "73.0%",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRldrd0RVb1Y1NE5nVkVUelJPM0JlZ0Fza1NXYWN6eHE3Y09PRVNjYmN0MHFoNk0wT1hDZHIwb1NWMWE1Mzhka040VEV2UmdBYnlNamlzYmhfZmUtNG14UUtSbTU4RGdiLWx1blUxMWxBMWVzUDZRREJ0SWVfZDJLUklXZUtzLS1nOUIwWXlaNEN6Qy02S25wbFdzbzRRVk1XemdSVGRQRVhkdEJ6RWIyS2JzUEd0U295eUppYTEzRm5EdEJQWWtSZ3YwN3RCYmZ4ZjVuYUl3?oc=5",
+          "date": "2026-12-22"
+        }
+      ],
+      "scores": {
+        "arc2": {
+          "score": 0.9541666666666667,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.639,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "gpt-ada",
+      "name": "GPT-Ada",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-24",
+      "summary": "OpenAI's GPT-Ada is reported to help physicists make progress on decades-old problems.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "OpenAI distributes free game made in just two weeks using new model Ada - 게임메카",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVlhKQWQ0OHJnU3FWNjVIdDRQTmNxRlJCRzhtbkxOWlVuODdmMHJvcUlwRUd6V0RKSWtDLU1vc1ZfMXVXY2VRNERzTzhZUlVCWVA2djNTNHg1MXRf?oc=5",
+          "source": "게임메카",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "OpenAI Launches GPT-Ada: First Time a General-Purpose Model Takes Over Robots as a \"Core Capability\" — Can Specialized Embodied Models Hold Their Ground? - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsMlRHWWdEekFqNTdWR0o4MlNYS3BCbzFrd3FzY1dpSldmMWYyUXBxdnBpSHpGeU03SERQenFscjNLVjVhWmdQakxlU0pKakZWTkxkXzJ3cENhVWtiV3JCcUFjcVItOWlRREFUdjA4dXpRMVp4R1E?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OpenAI Introduces GPT-Ada, An AI Model That Can Handle Days-Long Engineering Tasks Without Human Help - Mashable India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR3gtVTI3MUZ0cF9KRDJScVJfMlZVY2ZUcFNmNnQ2RjdaZ2ZReG1LTk1jQnpEbm9HNkdFaWxHM0Y5Z2FwM2ZDV3hIQTBvVUFwaFBHbUQyN1ZlLV9BRlo5UWVST1g3cFp4cV9NRTRNak5WWDZmSVRjUm81X0RIVDhFTVdXQWpaTGxNWnJ1OXp2Y3hfM1VBalNGbFR4YjdoaXJLLWlNbzlQVUhGY2JaTkIxMEpkTF9NdlF1TXlrdlB6d0hJeHlNMF9SV2JuVE9POElTRnc?oc=5",
+          "source": "Mashable India",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "What Is GPT-Ada? OpenAI’s New Model That Only a Few Companies Can Use - Medium",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlJuclRsc0ZDUzdJSXJheTVRRkdsejFGSEdYNFo1Vk5OalEzaEhOSnN5WmZFWWRRaWZzTGlfbVBzMzdPcFBGMmZmQmowNmpFZXplVlpfd3RVWkFIY0p3WlkzWVJENHU2dUZaRzM1QVZLZG5ic2FnOVMzbmhnNmZ2VWhLV2ZpczA3WTAwS3FORWd4MWhEclFiejVTamlGNnhQTzdfZEhqOGRENGVVeF9oYTIyUDNCY0E?oc=5",
+          "source": "Medium",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model - PPC Land",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONl9JU3dxS1UyOHdMSk13OHNEMWtRdjl4YXVrTmgzWjdlbFh3eUZDeHBCT1FpY25GcVQwSVE5bDJodnJUSVc5UjFMbXZnNUtfUGU5OTRJbERkaXJPOG9xWl9xSlRkMW5XcmMwamllNjZJalpuMy1FeHZUcWhwWFV6bFdqQThpeXFEMDVlSFAzaVc?oc=5",
+          "source": "PPC Land",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "What Is GPT-Ada? OpenAI’s New Model That Only a Few Companies Can Use - Medium",
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOamo0Y1JMakF6ZFJJQTFxa1RETEwzZ3Q1Q1JoQ3F4TV9QM0RvMHQtbm9mVmlvOTZyQkxXeDBjemdFLUxHam5EVHRIOV8tVVJtTFdEU3RnZFpVNi1SdjkwMlAxcUFJckJzLW5aeDdtUElFRVFkSzhJTkVXTnRIYm5Kcm43Ul95cVhHNW13eVB2ekp6UGQ1cDdDWnRoaXMtZmNSQnAtZzJ0MmxFVmoxZjhFNThEMWpEdUI1LXZZVkUwR2I?oc=5",
+          "source": "Medium",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OpenAI Voyager Opens GPT Ada - App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA3QWlGcDcya2RZM1g1RFdianR1TVdlLXVDSHdhSXY0S1BjdnFhdi1xMUhoU2w2aHFxNWIxVFp1SlhEM0RZS2dBUmRmZUcwVEJzdnFjMWhRYmx0djRMVXVkWWFaUTJ3RTd6cl9DLXZ1QQ?oc=5",
+          "source": "App Developer Magazine",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OpenAI Unveils GPT-Ada: The Specialized Model for Embodied Intelligence and Chip Design That Remains Unavailable Even for Paid Subscription Users - 36Kr",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uUm9xdDNxME1wWlVyekJkUlpoZFdlaGk3YmN0a193b2JZWHFRMWx5eno0YTVBWjVNcVY1ZDFLOFlNZ1M0dE9IazZlRnBQaUh0dmxB?oc=5",
+          "source": "36Kr",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "What is GPT-Ada, and can I use it? OpenAI's new model is invite-only through Voyager - Nacionale",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmpwaHBPU3djMkRYVi1ycWVLeXFaamhIR1Riajk3dmY3aVhvU3NKLVJTQmhybzdualRBbGhWb3hwTHY5U1VEYVh6ZF9JQkxsa1RERzJ6cG5XemdlV2gxTi0zOHZhMWU5ZGtydjh2VEp1WWpiTTRCMGtTMnhIdktCb20tdk1nYklMTDFTc0JOVGxzZFYxNGZDS3V1YVdPNTFMamRvZjlJWnRzdEpzcWFz?oc=5",
+          "source": "Nacionale",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "OpenAI announces 'GPT-Ada,' a model designed to accelerate scientific discovery, and launches 'OpenAI Voyager,' a cutting-edge model release program for researchers. - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Nd1ZFVy1ydHFIZ28wTlhYXzBpajdadmFiVEVTOUl6dW1kTUwyOE1zZ0h0ZDI1Qy1YTEhiOUt3SkYzRG1YQ2dPSXFQbUVHU0xuVlo5QXRMYm5XVmExSmNRLS1VVFRhdkZiY2czYk5oRUtVUQ?oc=5",
+          "source": "GIGAZINE",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "What is OpenAI’s new GPT-Ada model, and how does its Voyager partnership programme work? - The Indian Express",
+          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzE1dElXandmMVZ3cXdNaW9MaFpGdENXQ05OTjUxaUljSTdPbEN4VlVVQlRzdDBQMXktY0hzNzlFaVU4aHpGWWJTQllpeWdMMUhiRWF6TGlWY3U5U1U0cUxVQ1oyR09WczZ6eE8tMFVReDhwRV8weWprVUw4V0JFNEh5WlQzUVFPM1hfM0hmbGtObnRkd3J0VkRvRTVySWRINVp3M1NBTi1jUnNWZHVqeC1vY0I1NnpSTDEyNDg5OG5yUlFi0gHLAUFVX3lxTE55a3U5ZFkxcWQzLXhrVGJLM2JYdGl1TXBsU1VBV285dnRfR3ZhS3M2T2xyY2xHeURGZ1NPdFVsV1NVWHFSTVJZdHE2WDVPc1hXQkhpVWZETDY2UmdGb3lYX1JQVy1jTmN3UW9iSlpRbnZjM2IwOGo2NWdGTk1PNDAtRlZyNHVWVFpfWXlUV19QNldXNXdBalRWeU9SZzFlUDdYV0dwNExuRHc5TTVQVjBVeVBQQUJjRVBJMWFuMXdYUW1KakNjUmJCNEhz?oc=5",
+          "source": "The Indian Express",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "OpenAI GPT-Ada: New AI Model for Enterprise and Advanced Research - Electronics Media",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80U2U2emNNRDFwTGt0MWRjU0ZtNkZoTGpNa213OS1tV2hmSF8wdU5ESVBwRDI3SmhsQS1XckF3bjQ1S050b3lWaGJ1NmZ3NDc3SzJveHpoWjV5NjltUHZZWTZRRS11Vm9yZkJkNQ?oc=5",
+          "source": "Electronics Media",
+          "date": "2026-12-22"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9640151515151515,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9438596491228071,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "glm-5-4",
+      "name": "GLM-5.4",
+      "company": "Zhipu AI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-23",
+      "last_seen": "2026-12-24",
+      "summary": "GLM-5.4 is a coding-focused model and Zhipu's first loop transformer.",
+      "specs": {
+        "params": "754B",
+        "context": "1M tokens",
+        "modalities": [
+          "text",
+          "image"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "The high-performance AI model 'GLM-5.4' made in China will be released free of charge as an open-weight model. - GIGAZINE",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYQ1BZSFpjbjQ4UDQxSko2WDZWNUdsVl9tc0hHZVExaENVNHdBN0NIZGM4ZkxMaWwzRmU5NE84SXcwQlc3WFVoX2tFeDhRbmIxVlpMY0I5NVNXU3dkNjlTYzAyTjc1WmVfaW9BVGd1Zw?oc=5",
+          "source": "GIGAZINE",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Z.ai Releases GLM-5.4 Open Weights - remio",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE83dkU3Q3JXQXRXYUg4T0pMc0RPZzVZbXB6TUR3ajJrRkpBcXBhVkp0UGFvcDZzclNlTU9QSVpBTDJ3RXQ5NE1BNGk4cHFvTS03V1JGdmRsT2hyMjFrbGZNUkVuQWRIQnVfRnFtSHBOTGZidw?oc=5",
+          "source": "remio",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Z.ai releases open-source GLM-5.4 weights on Hugging Face - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCenR6ai16QWMta0V0TE4zM0pYQlZHWlJDRXRTb18ydms3QjdKZ2ptaklaMnNNNWRCTnFRUkdzaE9FWWJSZGM5V2I1RU5fZ0JkS2UxaVRsb2ZZRVk0cXFULU1ZRHZ0ZVJ4Rmh1c3VaSDJUbFBMbWln?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GLM-5.4 Weights Released",
+          "url": "https://huggingface.co/zai-org/GLM-5.4",
+          "source": "Hacker News",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Z.AI Open-Sources GLM 5.4, Its First Looped Transformer Model That It Says Matches 2-3 Trillion Parameter Models - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlVtQ0ZOTkdxRXZJS05iV3JjOXlEanlITFF5N291SGhQaW81aDc1NENIMDFvUndYUVhqRGxpX3oySWd1NFcxOGQ3VXNCNlRJOWZkTEFGOWdrcFViQnU1RkY3V1dJYTNUVU5kcC13bUJnWGlsQTBTaU5JUjY3N3BpMGM5TS10SWlFelBYcXBta28xUm1BLWxqVDZhQ2hiNXp1LTRuLS1WU3JHSVJoOFZSNzJ3RW8yYVNEN0xTLXZGVGNSOXpCTk9Gd2tBa0YwMDhiQVMwOA?oc=5",
+          "source": "OfficeChai",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Z.ai releases GLM-5.4 open weights for its 754B Loop Transformer, then lowers the license review threshold to $1B - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZEoya0c4aWpRWldXWTRqd2RzMWpyZVk0dElsdWZ1R0RITUtCSDF3X3JxNEwtRFpLNDlKckR0X2c0R1IxYWhORDhTQ2NoMHVNWURYSjdXRDV4MzZmMGhIbnZSdmVLYjNseVpSckRfN0dYMjYzSlhGZjkyM21URkV2OQ?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GLM-5.4 vs Claude, GPT, Gemini, Grok & DeepSeek (2026) - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5",
+          "source": "Fello AI",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "GLM 5.4: Z.ai’s Loop Transformer, Access and Real Cost - Fello AI",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qcVpqWDFvVGwtdUlaRVdfMWxTR1owMGhNZjJJNnd0ekh2TXNEcjIzYVhNNU9zeU1YamF5aFlrMDFvdw?oc=5",
+          "source": "Fello AI",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Mistral Cloud serves GLM-5.4 with two endpoints and only one is European - Foro3D",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFYMVo5aVcycXdKU3FpVk52MF9pNnhLcDBKRTZLX3h1Q2NOenF2SjVsS3hidXd5VEx3U3Z4TWxZcmt2eDBsSDlXQ0JGX05vVjQtei16UVJIZy1GWE5tZm1BUmo2NTN0aFRDWkhvVEttSEpZWU5Ia1p3MThzaWlseHVxUEwwb3h1ZUxBRnU5cm9LNk9CbnJ1SGJUVWwxcEo1ampSeDZIOU9GX0Vt?oc=5",
+          "source": "Foro3D",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "GLM-5.4 vs Gemini 4 Pro: The Model That Isn't There - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tZkFOTUYtRFJQRDRTWWtmMTFHT0FiXzRkMF9hZ1ZvVVBqTmZkY0hNbTJySHRZcElYbHRGakV6NGQteWo3ZUplTHdyUEtzVE1nQWNCZ1dVZTlpbG1GbnpVVDhCVko?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9053030303030303,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.6736842105263158,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "hy4-1-flash",
+      "name": "Hy4.1 Flash",
+      "company": "Tencent",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "summary": "Tencent released Hy4.1 Flash weights with vLLM support.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Tencent Releases Hy4.1 Flash Weights With vLLM Support - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcU5RQktzbkpiczVmVDB1aS1ad1h6dEVsTV9vTXRfRm11d0Nvb1NEVV96LXJlTXlyUkJsdGtaMVh3VnJxaElVQVJFVXZfaGFZLXlxN0ZwMHR6dEtnQ1pqVW50V0hONjJyTVh3Qk0wWDVUUFJvbnZtMDZqX1ZTU2RTREVMYWNZVVFZMEoydjVlb3Y4QQ?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "nemotron-dory2-0-4b",
+      "name": "Nemotron Dory2.0 4B",
+      "company": "NVIDIA",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-24",
+      "summary": "NVIDIA's looped 4B model Nemotron Dory2.0 is described as competitive with Gemma 4 26B and Qwen 3.6 35B.",
+      "specs": {
+        "params": "4B",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Nvidia Nemotron Dory2.0 4B: looped 4B competitive with Gemma 4 26B, Qwen 3.6 35B",
+          "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-Labs-Dory2.0-4B-GGUF",
+          "source": "Hacker News",
+          "date": "2026-12-24"
+        }
+      ]
+    },
     {
       "id": "claude-5-6",
       "name": "Claude 5.6",
@@ -87,131 +582,6 @@
       ]
     },
     {
-      "id": "deepseek-v4-1-flash",
-      "name": "DeepSeek-V4.1-Flash",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-09",
-      "last_seen": "2026-12-23",
-      "summary": "DeepSeek launched its V4.1-Flash model.",
-      "specs": {
-        "params": "748B",
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "DeepSeek V4.1 Flash tops CyberWarBench hacking benchmark as US frontier models refuse - TechGig",
-          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQY0docVZLRHRGN3ZTa2Q0MmEzNjA3SzVmNHhEcTZxNy1ZUTIxZERsVjkyVkNEaFNVQkJlanJwN3ZoN2ljdzhFV0FRdmRjTHFlVVBHdDhhRXU1ZjVRR1ZvTUhfWDdTV2xjSzZBS2ctemxfTzlTTG1qTTQwY0RaUDkxR3dxLTlfTFZCZUdGOHpBTUZyT1BRX1k3MzBEa0huU0E2eW95VndUdFN5OHJfay1ZWVd4RXdVQ09BWkhsaHFLMmnSAcYBQVVfeXFMUEdwdE9HNXk2cHk5OURnTmhmdFRnR1FjaFJXbnBvLWZjemhYZjMwR0t6aXVnR1VOT1dyX3NEU1haUFVVcUhGa2oyS2ppUW11OUZQM0tqemVFdlNTa1lQNE9mMXQzdXUwSGh0SUp1VnotZWYzV1ZuWGRqcU51aEZDQTJ2VDFhRFNKaGN6UnFMLTRkUTRZUjRXbnhDOW1kTEJ2X1NyNE9OXzRTQjktLXdibzB3NEVKS3VXVUE0R1NwWXpwZWtueTJB?oc=5",
-          "source": "TechGig",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "DeepSeek’s New V4.1-Flash Model Can Now Use Your Computer - Arageek",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNclR4NTZFTi1pNTh5djlMVVBDOEVtWENsNWpYaGpsX25YX2daZWZzY2x1aV9FaExDN2x3YTIyVTh2RXpJeEk1ZmxkY3hZdlpwSmQzNzkyTi1qS1hJazNwaXBYbzhRQW9ULUpaanB3TlhkcnZsdElkaEZILTlCRjR6V05kdDlLcVhuQW13?oc=5",
-          "source": "Arageek",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access - eWeek",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
-          "source": "eWeek",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "DeepSeek Trained V4.1-Flash on Nvidia and Huawei Ascend 950DT - AI Weekly",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDl2cndtOUktdlhCbkxiYWJPakpsWUY1NmpjdE9yb3Jta25pb0xlX3VHdEE0UTZoN19CeVJZRTlHdGpNOFdHamxOSkJobUZ5ZE1maHNuTHdUeUM1SHpDclVWcjZZbVJNQVdaQy1nR1RfQjQ0NjI2d3ROVGoyQ1R2NTMyNDItTHA5a2g4XzF5Ui0?oc=5",
-          "source": "AI Weekly",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash Raises Cybersecurity Concerns After AI Hacking Benchmark Results - Hokanews - Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE45LUl3QkNTdDFJQUFIbW0tNnFiQ0cxUTVyZlY2UjZRbW9lWmprQmU1RnQ3MnExalRhc2w4?oc=5",
-          "source": "Howl.link",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash (249GB) Runs on a 12GB RTX 3060 at 6 Tokens per Second by Prefetching from SSD - XenoSpectrum",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14R0lYMUhkZUhfbDNoLU1BQmtvWnkxdU9zLWFOdE9Fc0x0QXJKQUc1S2RGeU41anc2bHd4VXRnbVZyT21PZml1Z3BkMzhCbXJOQnZkMUp3eERiOW1rNmxNc3haa1dzcmVtSExGSHNJdlEzRnM1?oc=5",
-          "source": "XenoSpectrum",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash tops CyberWarBench, hacking test networks for 23 cents - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONGFQWFVHcVZUekZFTUpkelJPZkFfMVlCRlZ6cnZGYk1KU1dGUjhSRVR2ZS1zVmQwRHVtSXlHcWRMSC1sOXZoclUwM1NOeTBHTG9oaElWUnJVV0hLME02d3JISHViUlJsLW5kZVhiblNmRWphVVI0dzQycE43dGhlUFlRSzhKR0hOdHJmcDVHSmo3d2JKbnE4VUtMR1p6ZHExR240SlZGazRSS2M?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Venice offers uncensored DeepSeek V4.1 Flash variant on its private tier - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBZVNkNkpXcGtMY0dmeGd3TUJ3OV9FMUEyMnJmSFpNU2s4Y3pmWkUyQTJXTzFBMGtYSFVpa2ZZNGlyR2I3QUdlSmtjczVoc1h2TjZnRGVsVV9tcUNtRWw4WXd1VkpPbTVCbTg0SDJCSW80NU0?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Three Tests Say DeepSeek's December Update Made V4.1 Flash a Better Hacker - Memeburn",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNUV9LUXhmVmJ1dkpJUjQwRXB4bm5mSFpnNktIZUZhTW8yYnllYmtyWFdTSWdVN3dMTUFBZE5USVl1ejFxRlNRN2xaNDNmZnFDeWEtWEdRUE9SejFfMGttVl9TS2pZZTRTMVdXOER6UTNBVTdfTlA1UDBXSV9vQlVQNjdrMnE2NVFvQkhZeWlxeEkwMnVYcU96MTFPSQ?oc=5",
-          "source": "Memeburn",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash Cyber Claim: 5 Minutes, $0.25, Checked - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQM3ZpN1YweVc4M1RPNC1YU0tLOTdHWFFJclVHVE1nMzdzRm4yUFZXLVd0d1VtYU5iRVNyNWt4VVhlcTYweVhVQ21TUk9uRVIyNGhQLXpPdUs5LU5mRU5LMThKN2Jsa2thQmFTQ0RzRXFhVHV0VGRJcDhRWl9vM3NZVk9YNEhZM3pUc0QweU5ZRzE5X3M5MDhCWmIyQzUtNmRvOWtzLVJncFA4VkZzVDVQRGR1TTJXbzFydUZTdERUMTBnUk43S0cweVotQWFOanp2LUE?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash on Ryzen AI Max PRO: RAM, Speed, Cost - Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1ZdlUzYTNCOUxEWEVldjcyOTJ0RnNCY0VnX1M0b2p2T2EwQzVKZ1FyNWo1anZXNEsyOFlv0gE7QVVfeXFMTVl2VTNhM0I5TERYRWV2NzI5MnRGc0JjRWdfUzRvanZPYTBDNUpnUXI1ajVqdlc0SzI4WW8?oc=5",
-          "source": "Howl.link",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Open-source Magnitude runs DeepSeek V4.1 Flash on a 12GB RTX 3060 - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTDNoal9DYnBWSU5iX3V2cmFZUlR0ZUkwTWtETVhBamFoNFVuR2JFVUREWFVhY3J2ejZ2SGRzcGlGTmNpUVNseE1YNFU0Z3RaZjdURU1tRjZuZ3FDZHhmLURVVnFQWk1QcGlfTS1veEN4bXAtYWlJS2lfOTJXNmF3LVlkLXZIbWV4TWtWVkNXb21VbTNhaUk5QXln?oc=5",
-          "source": "news.lavx.hu",
-          "date": "2026-12-21"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.8983585858585859,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.7291666666666666,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.6736842105263158,
-          "effort": "max"
-        }
-      },
-      "benchmarks": [
-        {
-          "name": "Throughput",
-          "score": "32 tok/s",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "Tokens per second",
-          "score": "500+",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak81eDVtT1FGYVhteXllYUJRU3Q2VjFNYktFSE1OVng5VUVsWXFXY1dtbVJHcE9vSS01aEtpX1k0WmJURkhyY3NHZDZLRHNrb3BNdEFzMWNfZGlFdUc4RlJUZ011NjNkQWFUY1Jpc2dmdndFWWZ4X2RacVBpX1MzTjV4THN6d0hZeU5CenlhY0VoWTBCOE5vR0xnNzlvTDR6WDJnY0pJRXFQMUczQlU2d3czLVNyZ9IBuwFBVV95cUxQUEpWcnl1R3JqU2hSNlJhOXV0MldwRmR5LXBEcm96YXYwRzNVZE9ZblVrS0FpcnJ0TF82RDVvbXNDRllPRXlOTFZmLU5Md3pWcUd4NHlpYnk2SnB5c3VpZEpPdHdINzFZaDhzTDhuUkRWQnJwTTJ1U25IOERDcXd4bEJtejBqOTljYUppY05lMFRadi1lUUhjYlVIWll4Zlo0eE5SMjRSa0RoZE5kMWRLaTJ3S0F6WUo5SkEw?oc=5",
-          "date": "2026-12-15"
-        },
-        {
-          "name": "Local inference speed",
-          "score": "12 tokens/s",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
-          "date": "2026-12-20"
-        }
-      ]
-    },
-    {
       "id": "anthropic-model-8",
       "name": "Anthropic Model 8",
       "company": "Anthropic",
@@ -235,121 +605,6 @@
           "date": "2026-12-23"
         }
       ]
-    },
-    {
-      "id": "claude-opus-5-6",
-      "name": "Claude Opus 5.6",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-23",
-      "summary": "Anthropic launches Claude Opus 5.6: What our evaluations reveal",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Claude Opus 5.6 and Sonnet 5.6 arrive with new safeguards: What has Anthropic changed? - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxNQWlQUFlfRG8xMzlKYk0yeGtHNFFrckxJeWZXOHBUV0JmaDRSMlNDVG0xbG1IM0tNblZOeHZXWDY4TTl2N2dRRVljVDRhTk9OQUZzNU9OZ2YyYTBOODVSeWstMU55amc5a0xhNzQyazNnWWFHMWVXWXBuRWJ2eVZCWFVuYTE0TVdHbVFUM1Z3WGYxVDlBMDNvWnI4bjluQ09ocmtMNGViRmdlRlVWR2QxR1dNNklEdzJtTlFnR1lJVUNJb1ZIZlBtM18tOUpCZHNNaDRlVnM2R1dCdldyR1pYY2w0azN2d2JrSFQ4bl9vZ2RzZUJVSFHSAfwBQVVfeXFMT2hPa2g4SHhkQVphN2ZKTi0yOFd1Yk5mTTFMOFBicUdBeDhDeFRpMHpkNk1QcjNpdjVxMl9JRHlVcHpMZGtFWDliWkFOS2VnanE0aVZWNXFOMmpxTl93bkwyNEF1NjgzLXJpb3FlcE13VEZZbjdIT2ZtVks4c0hZal92a2s5RWFsYmJ3eTRPLTE0LVltc0RHUEF1VzN2dWNfcDA4c0lWVUNHU1p1Z1hrUjQ4UzllVlc0aUphejRuQkNVUzNwRlU5ekNGd3JFUHNnQXd4SHNWU1duelJoY0h5bHk1T0RvNmNvTkY2XzlNLXMtUngtRHk2ZWliMDZy?oc=5",
-          "source": "The Indian Express",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Anthropic Launches Claude Opus 5.6 and Sonnet 5.6 at Unchanged Prices - Andro-News",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNb1ZhSHN6VTdmcDRNdUJLbjV6Z29lRURBeW8zZW1uXzVJbUJWNVJvLWktQ3BXWWVHRzlIc1FWM0dsajFTTk02QWdOOUpublVpZFhtSU1JOXJVdlVORHNDekxJOHYwVWRud001X2tacDk4NHhhaVpkQXNVcmdpbk1tU0NycVJWa09hWlBlMXY4MUZDYV9BS0taWkxHQWQ?oc=5",
-          "source": "Andro-News",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Anthropic Launches Claude Opus 5.6 And Sonnet 5.6 - Dataconomy",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQYUlCVU8tYkhHbks5emhnd28zN0dQT2RTV3IxcnUwZThiM3doUEo3eXF5aWtDenJlbmM0eG9zZ21lcEo2WWtzNWppT0VLWUZtbmRiZ0h3SVR6NTlCWkU3a1N4RUc0Z2g3YXRkTTRuNUIxbnZkMWxOV1pNRUxRbDJVOUtXSHhQZFBldWc?oc=5",
-          "source": "Dataconomy",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Claude Opus 5.6 and Sonnet 5.6 Are Now Live on Emergent - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOWnBqRHNvNk9mWUhoR2ZaRnVZNkVwLXdxR09jU3Z6XzhoM3RYTHlhV3llUEZxdWNvVk5hV1Z0TXgwYlhRcDZUV0F2djhOcGVEem9WZ25vdWFRNVVHMjVldzJPRHdLSUdiekk4bmZRdkFKeFNYS2p0c09DQ0xOUlNCbGZNRnF3NUU?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "What Is Claude Opus 5.6? Features, Specs and Uses - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9nd0s4VTBrUjQwajlHZDI5RmxpX0htNzZULUoyNEp1bTZObTdoYzVkSlktUzRtT2N3X0psLUs4aVB0aEQ5cGRzckxjU2QxczhJZDdIdzRrc1NZbl9qQ1E?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Claude Opus 5.6 and Sonnet 5.6: What to Check Before Upgrading - TechRepublic",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQdFl3Z3ZwM1FuTG9jMlR2ajM5R1gtT3dORXhnMEs2aUpPejdnNXRFRkFfMHRpYmlOTmg0QXFnRjJsV0pzZ2tLS0xabHdnbUlUTVdXeS0tdHpjeFBmZWRTdWdUNC1XdnNlRmpKZFo1MkVpazVCSzJzNmdBYzB1c1NUZC1NNHdHblF2LU53?oc=5",
-          "source": "TechRepublic",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Claude is refusing to do a ton of math now",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "source": "The Verge",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Anthropic (ANT) stock surges today: Jefferies names it top pick after Claude Opus 5.6 launch, Dan Ives set - The Economic Times",
-          "url": "https://news.google.com/rss/articles/CBMiyAJBVV95cUxPQjZDNHA5YXlTWC12Qy1RaHVzMGIwRWtuckVaTE1rVzJMdFRDbTI5aWdQVlRhVXVzWG1zU3piUDlCQklZeTdRWEJfRm1Wb1BNRUFtR25fRHpfeUxqajhlcm9BVDFUWE9ValJRUHpaRXdIOGN1NDJTcVBIY2dqRUlJREwxNDlDX0hjcFdrSGlwTk5wOE9xRnBjYXYyclYyVDhxNlFoTjdwOHo3cmZvbGkwVHY3eThSYVRyQ1Zva2pjX1JlTFpOWkZuOXJMTklkOHpvbmpvSXpRRUJ5RXRzNHdkd1dvSmZGRkdPR1lETnNGZV9ONzBfX3JjcWd5WkxaS3V4MHoxT3VMcjFmMUZUbEdBWEFFS3I4ZlBGdHVPMkdXSjR5WEQ0bWpBOWFHY0xmMVk3S1dJUTZUcUlyVzYxT3NPVEl0NzlhbWxS0gHOAkFVX3lxTE83UXlhQ3Q5blNpYV93TTRESTEzUEE5azJEM1lSWmVlWFpHNU53dFFGNXlqd2hJTm5jSWl5VEtyRHVEa3o3R0hjRjJHS1FvX2JKOEhjM2pqSlo3SXhhMUVSemNSVXRUbHdkOTlYSTAzVmxmUEZMT2VCX1l2aHdVUFJlUWRMeklNYVdONGtWUjNHYWlvdlNUT3p5VUJPeXpRYjhsUkVGZUlNdDJ0MVB6R0lVZHBmYm13b1ZLRXlRbmN5UDlzM3BWLVFpQVB0Z0YzSk5GZzVYaWNXeUJNMVYxelJlZW1SYWpubmliNldORkJnRGhwZ1lWdHU4VTZTcE5ydmUyY2JweEdRNnlZd0RNWkVVUjNmbDdqQXY3Ukk0MHhqdG1qNWFIRl8xdDYzNXo2bW00QWVJVFNObHhwMlJzOWd1MnNfMXVhT194RHgzb0E?oc=5",
-          "source": "The Economic Times",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Anthropic warns new Claude Opus 5.6 could aid bioweapon design without guardrails - Kursiv Media",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOQVV2U19ZNW9jZUZIMW8xV3BuOFNNd2dWNHlOVEVVc1ljQW00bWUzcFZTUXBnSU1fN19aOUVqaDBFYkJMZ3BHSExvTFVJOUNmVjUwRVRIRDBCaTBuTnpyN3E2bFlNMEZLTU5aRU5JLWV2cjhWQzF5aG9mR0d4bTJ4OEd4NjY0TUJJQXIwUHloYUo0aDhKQkV5QVN5Rno0NnFpcVUxd3NOODNZQXpUN2tUQXYwLVJBSWdaQXZBUURCb3J5eEExR0k0djJ3?oc=5",
-          "source": "Kursiv Media",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
-          "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
-          "source": "Hacker News",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Claude Opus 5.6 and Sonnet 5.6: $4/$20 and $2/$10 - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPdkRfLXJyVjJ2UFhhbDNrSWV6QWFNWlhFRGZCd080TXcyZGZpYW9CMXo5b0dCbEtsdlZGNTRyamNyZ19QY0lqZmFhZjNjQ2toRjFVVmxNWTFRMkJXc3JrWXVCZzF0TzlQaGtsZFZxcWdnQlRWUG1DTVNqZGlQSzJyb0dTTS1Fa0FPbTlXNzJsOVFOaEU?oc=5",
-          "source": "shattered.io",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Anthropic unveils 2 new Claude AI models after delay over bioweapon risks - Anadolu Ajansı",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOdkllQ0pBaUlxaTBTZENPUFpsOUxpeU1jbTFzaWdVLXQ0Mmc2bFFWRW4wWHRxSGFhY2NZcHFKT010QVlVMm80czNnRG42c3NldDU5U3NRaDZfc0IwWldrbXM0QlE2Sjl3UFdLbjhNcDdIdVFLbEdrZ3ZiSFpUbWRqTkdJOVFmRmRtRVFaTldObE5XZHpBYndHTFloNE56Wm1TYXIyNHFzWUpMMzk3SVEweFB3?oc=5",
-          "source": "Anadolu Ajansı",
-          "date": "2026-12-22"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Intelligence benchmark vs GPT-6.3 Astra",
-          "score": "4 points ahead",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckg3UlpSVzYzVTVtN09yY3FBYTZBSXBIZFd2ZVZzdjJ2bkFrUjBtRHMzS2dBajFHYi1RY2dzOVRzRldwWk5PX1FNSzVnQ0oyT1FER0Q1a2ctbkkxZllOWFdfckRwWngwU05OQXFvYjNiTWxlb2FnR0N2amtMaGxQejFB?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "name": "Coding score",
-          "score": "73.0%",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRldrd0RVb1Y1NE5nVkVUelJPM0JlZ0Fza1NXYWN6eHE3Y09PRVNjYmN0MHFoNk0wT1hDZHIwb1NWMWE1Mzhka040VEV2UmdBYnlNamlzYmhfZmUtNG14UUtSbTU4RGdiLWx1blUxMWxBMWVzUDZRREJ0SWVfZDJLUklXZUtzLS1nOUIwWXlaNEN6Qy02S25wbFdzbzRRVk1XemdSVGRQRVhkdEJ6RWIyS2JzUEd0U295eUppYTEzRm5EdEJQWWtSZ3YwN3RCYmZ4ZjVuYUl3?oc=5",
-          "date": "2026-12-22"
-        }
-      ],
-      "scores": {
-        "arc2": {
-          "score": 0.9541666666666667,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.639,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "claude-sonnet-5-6",
@@ -657,107 +912,6 @@
         "fmath": {
           "score": 0.887719298245614,
           "effort": "xhigh"
-        }
-      }
-    },
-    {
-      "id": "gpt-ada",
-      "name": "GPT-Ada",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-23",
-      "summary": "OpenAI's GPT-Ada is reported to help physicists make progress on decades-old problems.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI Launches GPT-Ada: First Time a General-Purpose Model Takes Over Robots as a \"Core Capability\" — Can Specialized Embodied Models Hold Their Ground? - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsMlRHWWdEekFqNTdWR0o4MlNYS3BCbzFrd3FzY1dpSldmMWYyUXBxdnBpSHpGeU03SERQenFscjNLVjVhWmdQakxlU0pKakZWTkxkXzJ3cENhVWtiV3JCcUFjcVItOWlRREFUdjA4dXpRMVp4R1E?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "OpenAI Introduces GPT-Ada, An AI Model That Can Handle Days-Long Engineering Tasks Without Human Help - Mashable India",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR3gtVTI3MUZ0cF9KRDJScVJfMlZVY2ZUcFNmNnQ2RjdaZ2ZReG1LTk1jQnpEbm9HNkdFaWxHM0Y5Z2FwM2ZDV3hIQTBvVUFwaFBHbUQyN1ZlLV9BRlo5UWVST1g3cFp4cV9NRTRNak5WWDZmSVRjUm81X0RIVDhFTVdXQWpaTGxNWnJ1OXp2Y3hfM1VBalNGbFR4YjdoaXJLLWlNbzlQVUhGY2JaTkIxMEpkTF9NdlF1TXlrdlB6d0hJeHlNMF9SV2JuVE9POElTRnc?oc=5",
-          "source": "Mashable India",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "What Is GPT-Ada? OpenAI’s New Model That Only a Few Companies Can Use - Medium",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlJuclRsc0ZDUzdJSXJheTVRRkdsejFGSEdYNFo1Vk5OalEzaEhOSnN5WmZFWWRRaWZzTGlfbVBzMzdPcFBGMmZmQmowNmpFZXplVlpfd3RVWkFIY0p3WlkzWVJENHU2dUZaRzM1QVZLZG5ic2FnOVMzbmhnNmZ2VWhLV2ZpczA3WTAwS3FORWd4MWhEclFiejVTamlGNnhQTzdfZEhqOGRENGVVeF9oYTIyUDNCY0E?oc=5",
-          "source": "Medium",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "OpenAI rations GPT-Ada, but ChatGPT already has a Critical cyber model - PPC Land",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxONl9JU3dxS1UyOHdMSk13OHNEMWtRdjl4YXVrTmgzWjdlbFh3eUZDeHBCT1FpY25GcVQwSVE5bDJodnJUSVc5UjFMbXZnNUtfUGU5OTRJbERkaXJPOG9xWl9xSlRkMW5XcmMwamllNjZJalpuMy1FeHZUcWhwWFV6bFdqQThpeXFEMDVlSFAzaVc?oc=5",
-          "source": "PPC Land",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "OpenAI Unveils GPT-Ada: The Specialized Model for Embodied Intelligence and Chip Design That Remains Unavailable Even for Paid Subscription Users - 36Kr",
-          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5uUm9xdDNxME1wWlVyekJkUlpoZFdlaGk3YmN0a193b2JZWHFRMWx5eno0YTVBWjVNcVY1ZDFLOFlNZ1M0dE9IazZlRnBQaUh0dmxB?oc=5",
-          "source": "36Kr",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "What is GPT-Ada, and can I use it? OpenAI's new model is invite-only through Voyager - Nacionale",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOYmpwaHBPU3djMkRYVi1ycWVLeXFaamhIR1Riajk3dmY3aVhvU3NKLVJTQmhybzdualRBbGhWb3hwTHY5U1VEYVh6ZF9JQkxsa1RERzJ6cG5XemdlV2gxTi0zOHZhMWU5ZGtydjh2VEp1WWpiTTRCMGtTMnhIdktCb20tdk1nYklMTDFTc0JOVGxzZFYxNGZDS3V1YVdPNTFMamRvZjlJWnRzdEpzcWFz?oc=5",
-          "source": "Nacionale",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI announces 'GPT-Ada,' a model designed to accelerate scientific discovery, and launches 'OpenAI Voyager,' a cutting-edge model release program for researchers. - GIGAZINE",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1Nd1ZFVy1ydHFIZ28wTlhYXzBpajdadmFiVEVTOUl6dW1kTUwyOE1zZ0h0ZDI1Qy1YTEhiOUt3SkYzRG1YQ2dPSXFQbUVHU0xuVlo5QXRMYm5XVmExSmNRLS1VVFRhdkZiY2czYk5oRUtVUQ?oc=5",
-          "source": "GIGAZINE",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "What is OpenAI’s new GPT-Ada model, and how does its Voyager partnership programme work? - The Indian Express",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNRzE1dElXandmMVZ3cXdNaW9MaFpGdENXQ05OTjUxaUljSTdPbEN4VlVVQlRzdDBQMXktY0hzNzlFaVU4aHpGWWJTQllpeWdMMUhiRWF6TGlWY3U5U1U0cUxVQ1oyR09WczZ6eE8tMFVReDhwRV8weWprVUw4V0JFNEh5WlQzUVFPM1hfM0hmbGtObnRkd3J0VkRvRTVySWRINVp3M1NBTi1jUnNWZHVqeC1vY0I1NnpSTDEyNDg5OG5yUlFi0gHLAUFVX3lxTE55a3U5ZFkxcWQzLXhrVGJLM2JYdGl1TXBsU1VBV285dnRfR3ZhS3M2T2xyY2xHeURGZ1NPdFVsV1NVWHFSTVJZdHE2WDVPc1hXQkhpVWZETDY2UmdGb3lYX1JQVy1jTmN3UW9iSlpRbnZjM2IwOGo2NWdGTk1PNDAtRlZyNHVWVFpfWXlUV19QNldXNXdBalRWeU9SZzFlUDdYV0dwNExuRHc5TTVQVjBVeVBQQUJjRVBJMWFuMXdYUW1KakNjUmJCNEhz?oc=5",
-          "source": "The Indian Express",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI GPT-Ada: New AI Model for Enterprise and Advanced Research - Electronics Media",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE80U2U2emNNRDFwTGt0MWRjU0ZtNkZoTGpNa213OS1tV2hmSF8wdU5ESVBwRDI3SmhsQS1XckF3bjQ1S050b3lWaGJ1NmZ3NDc3SzJveHpoWjV5NjltUHZZWTZRRS11Vm9yZkJkNQ?oc=5",
-          "source": "Electronics Media",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI launches GPT-Ada, a new model you can only use by invitation - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOQ1JMSzg2TXFBSk5jNU9CMjhndXozcHhKc1M4TG5BV3hUcUlOSXQ0aC14M21NMk5BbXJ4Q0VkN3cxVUR5dkdIRWdJTjhDWk1WQU4yNlh4U1hpUk14c2pwcDRYLXVxOVFGMVVHZ3ZZbEhscE5WN29yUkxCYUE4cmtEZ3laeDRfYmcxOG1pLQ?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI Launches Voyager With GPT-Ada, Its New Frontier AI Model - The Mac Observer",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdFVmWXR4NDdqRWRfeXluUWhuS0VtSElSOWpzbUpEU0xqYUs3WWNmRlkyX28tSTBITEl5V2VEZVRaNk8wa0NHM0hGdVNVV29oLV9OdXF2ak9qWnVuYVU2QUluaGpPQmw2SW9WdTJndmlRRF84V2lYS1BiZ21NbmswaU14b3NnakN4eFhqMHVFNG5VLWtjckt2Nk0wTnU?oc=5",
-          "source": "The Mac Observer",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Anthropic Unveils Claude Opus 5.6 and Sonnet 5.6 with New Filters; OpenAI’s GPT-Ada Available Only to Partners - ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQNFdkTGFFcDRsaTRrdVpHX1VvRENtZGp1NnMwODN4ZnFpakxNNG5LaHA1VUF0U0wxelFCaTlnYnVnVXY3MGxZQ2NEdC16djRFXzViNGxSN2kxQlVsVFlZN1M0bzR2TEMzaERmbGo5VWdoZnBjN1ZsNnFSVGh0T1llb0VrTnluVEY0aVg2MXdKbXJUd1doc1FJUlpIenc4d0NTa0Zqd2FtbGFWVlV4dWlpZUFJR01BRXFIUFBVSnhlYzZhaFotNlVKVG5ZbV8?oc=5",
-          "source": "ForkLog",
-          "date": "2026-12-22"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9640151515151515,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.9438596491228071,
-          "effort": "max"
         }
       }
     },
@@ -1423,110 +1577,6 @@
       ]
     },
     {
-      "id": "glm-5-4",
-      "name": "GLM-5.4",
-      "company": "Zhipu AI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-23",
-      "last_seen": "2026-12-23",
-      "summary": "GLM-5.4 is a coding-focused model and Zhipu's first loop transformer.",
-      "specs": {
-        "params": "754B",
-        "context": "1M tokens",
-        "modalities": [
-          "text",
-          "image"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Z.ai releases open-source GLM-5.4 weights on Hugging Face - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBCenR6ai16QWMta0V0TE4zM0pYQlZHWlJDRXRTb18ydms3QjdKZ2ptaklaMnNNNWRCTnFRUkdzaE9FWWJSZGM5V2I1RU5fZ0JkS2UxaVRsb2ZZRVk0cXFULU1ZRHZ0ZVJ4Rmh1c3VaSDJUbFBMbWln?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "GLM-5.4 Weights Released",
-          "url": "https://huggingface.co/zai-org/GLM-5.4",
-          "source": "Hacker News",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Z.AI Open-Sources GLM 5.4, Its First Looped Transformer Model That It Says Matches 2-3 Trillion Parameter Models - OfficeChai",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMlVtQ0ZOTkdxRXZJS05iV3JjOXlEanlITFF5N291SGhQaW81aDc1NENIMDFvUndYUVhqRGxpX3oySWd1NFcxOGQ3VXNCNlRJOWZkTEFGOWdrcFViQnU1RkY3V1dJYTNUVU5kcC13bUJnWGlsQTBTaU5JUjY3N3BpMGM5TS10SWlFelBYcXBta28xUm1BLWxqVDZhQ2hiNXp1LTRuLS1WU3JHSVJoOFZSNzJ3RW8yYVNEN0xTLXZGVGNSOXpCTk9Gd2tBa0YwMDhiQVMwOA?oc=5",
-          "source": "OfficeChai",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Z.ai releases GLM-5.4 open weights for its 754B Loop Transformer, then lowers the license review threshold to $1B - OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNZEoya0c4aWpRWldXWTRqd2RzMWpyZVk0dElsdWZ1R0RITUtCSDF3X3JxNEwtRFpLNDlKckR0X2c0R1IxYWhORDhTQ2NoMHVNWURYSjdXRDV4MzZmMGhIbnZSdmVLYjNseVpSckRfN0dYMjYzSlhGZjkyM21URkV2OQ?oc=5",
-          "source": "OpenTools",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "GLM-5.4, Z.ai releases the weights of its 750 billion loop transformer - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVEFsR2pnblFLUTd6dlMyUERDTnRZV1gwNXc3VzlaRFI4dDZQMmN4ZDBnbUQyWXo1T0tra3BTWWJXcTNBQjlKVTVVUlhQcnRwTXlvRWhKakVyQVVSZlItdm8zdjJMNHZyYXkzUEM4eVpFS09KQ2VFeUJybmxlUEtjXzliOFkwTVpwM1o1WEdn?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "GLM-5.4 vs Claude, GPT, Gemini, Grok & DeepSeek (2026) - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTFBiYXd1aUcxZzNvWkN5cTVRa1pUOVQ5SFUyRDdVQkNWSy01SWNFeHkwT1Z2Sl9iSnROZFRLMTE0aTBkWlg0MWxkTnFNbEk?oc=5",
-          "source": "Fello AI",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "GLM 5.4: Z.ai’s Loop Transformer, Access and Real Cost - Fello AI",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1qcVpqWDFvVGwtdUlaRVdfMWxTR1owMGhNZjJJNnd0ekh2TXNEcjIzYVhNNU9zeU1YamF5aFlrMDFvdw?oc=5",
-          "source": "Fello AI",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Mistral Cloud serves GLM-5.4 with two endpoints and only one is European - Foro3D",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNcTFYMVo5aVcycXdKU3FpVk52MF9pNnhLcDBKRTZLX3h1Q2NOenF2SjVsS3hidXd5VEx3U3Z4TWxZcmt2eDBsSDlXQ0JGX05vVjQtei16UVJIZy1GWE5tZm1BUmo2NTN0aFRDWkhvVEttSEpZWU5Ia1p3MThzaWlseHVxUEwwb3h1ZUxBRnU5cm9LNk9CbnJ1SGJUVWwxcEo1ampSeDZIOU9GX0Vt?oc=5",
-          "source": "Foro3D",
-          "date": "2026-12-06"
-        },
-        {
-          "title": "GLM-5.4 vs Gemini 4 Pro: The Model That Isn't There - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0tZkFOTUYtRFJQRDRTWWtmMTFHT0FiXzRkMF9hZ1ZvVVBqTmZkY0hNbTJySHRZcElYbHRGakV6NGQteWo3ZUplTHdyUEtzVE1nQWNCZ1dVZTlpbG1GbnpVVDhCVko?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GLM-5.4 vs Grok 4.8: Still Not Released, Still Slipping - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBOZzF3YkdrVlo0bGFLcWVDcTRLRGltaXdTOFo0UW5jMUZrSldTc01RcWFxdHhwQ0dvVno1VjAwZnk4RVZMZkpneEtxWjBraFpZY1NpSVo3VlhJbGdhdk1n?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GLM-5.4 vs Qwen 4 Max: Seven Cents and a Scoreboard - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE11VzBvaG9LNjFCTnFQVDI2MklYaWpGek9nd3pIRXJBYmR5dWZFZTUyX0REemxfRWdOV0JlVTVmdHpIUFZ4azUxSkhoVS1IelI5VnZob1NpR01BcmxGZXFTZlRR?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9053030303030303,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.6736842105263158,
-          "effort": "max"
-        }
-      }
-    },
-    {
       "id": "deepseek-v4-1",
       "name": "DeepSeek-V4.1",
       "company": "DeepSeek",
@@ -1853,6 +1903,37 @@
           "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUU5TU3hzS0Z0YTFRcWcxMnA3MkY2SVNhVFZlYk5oT09HcHk0dHlKU1BTSVpOZzJxX245QTYwbVBCRFVKbnE1T3FCY2VGQVlOT2o0VlFRQ1VidFY3Ym1mU1JtU3RtR3pyYjlBaFdfWVl2V1RWYWdhR1NMSk82NVJWQ21mRUxSeE4zaW1EY3hwZ2FuM2dveUwtVXNPMFJFc2pER2VjNnBMRzJ3dw?oc=5",
           "source": "OfficeChai",
           "date": "2026-12-23"
+        }
+      ]
+    },
+    {
+      "id": "gemini-4-krypton",
+      "name": "Gemini 4 Krypton",
+      "company": "Google",
+      "status": "rumored",
+      "confidence": "low",
+      "first_seen": "2026-12-05",
+      "last_seen": "2026-12-23",
+      "summary": "Gemini 4 Krypton reportedly appears in Pro-tier tests.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google's Gemini 4 Krypton Could Be a Different Beast With 2X More Code - Nokiapoweruser",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByLV9SY0JLVEdtNnE4QnlLNEszSUUtenBtUHRIRTV6Z2ZfX0Z5Um0zRDVJczBWQzlVM1JDMXJWVkx0b0lfLS1MdFlSQm55X2hCSU9xeXcyVlpPa3NiRkszZVJqaXJqbFU2UmxkWHdvWQ?oc=5",
+          "source": "Nokiapoweruser",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Gemini 4 Cobalt and Krypton reportedly appear in Pro-tier tests. Hold the launch party. - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hVDRTUmVralVESFJYblFrTHowbzN2TDZEN19EY1o4ZmI1SzlrQUg5c3pjVE9Oc1JiZEd2UG1hSzRFLXJH?oc=5",
+          "source": "Digg",
+          "date": "2026-12-05"
         }
       ]
     },
@@ -4890,6 +4971,12 @@
           "date": "2026-12-21"
         },
         {
+          "title": "Google Launches Gemini Live 1 and Gemini Live Duplex 1 - Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVB2R1NtWFpsVEpxNUtTcEtOSWZhcFhvdHBZV0FMbTRoLWFfSmFkbWZKQnk4TWNEM2pGYnJpX2hkd2o2b0dBYWxYbVNqTFlDVlZ4NHY1TmtTV3o5b2FRYWpRTFRMV0xMOGlnV0dhZGM3RFEwUHpsZ21vQXhCQ2FRQzgtSUZ6bnZ6RGc1RDNaU1NpVEtM?oc=5",
+          "source": "Brief IA",
+          "date": "2026-12-21"
+        },
+        {
           "title": "Gemini Live Duplex 1 Launches - App Developer Magazine",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5NWk1OSHpEVTFyTkJmOG00OU5McjdsRExRN3BXc2MwRjJSYUV6QTBTczhRSkVYd3FDalBMUFgxYVhPZDRGejM3Qi1ndFh3a2hfUXVGSy1ZMHU3VXRQcmJMcE1QZ0R5VTZfSWpqTUdrNTY?oc=5",
           "source": "App Developer Magazine",
@@ -5301,6 +5388,39 @@
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5KWXZDbnJnbzFQQkZOZnhrTHpUbGROal9UcFFzaUtRUXB4WnBQc19kdFVnWklxTzJ5RGpyZGY3cnJLQ0k0ZkFvVFA1czloRGM2Nl84SG9ka2Z6LV9zVGxQbGltU2x6U1I3aHpVOHNfMk1yWmxVb21HS2VB?oc=5",
           "source": "shattered.io",
           "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "gemini-live-1",
+      "name": "Gemini Live 1",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-16",
+      "last_seen": "2026-12-21",
+      "summary": "Google launched Gemini Live 1.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "speech"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google Launches Gemini Live 1 and Gemini Live Duplex 1 - Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYVB2R1NtWFpsVEpxNUtTcEtOSWZhcFhvdHBZV0FMbTRoLWFfSmFkbWZKQnk4TWNEM2pGYnJpX2hkd2o2b0dBYWxYbVNqTFlDVlZ4NHY1TmtTV3o5b2FRYWpRTFRMV0xMOGlnV0dhZGM3RFEwUHpsZ21vQXhCQ2FRQzgtSUZ6bnZ6RGc1RDNaU1NpVEtM?oc=5",
+          "source": "Brief IA",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+          "source": "Google DeepMind",
+          "date": "2026-12-16"
         }
       ]
     },
@@ -8046,33 +8166,6 @@
           "title": "Nvidia releases Nemotron 3.5 Decision 8B - عرب هاردوير",
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBLckxWNVAyNnF1NzFENnB6emVTeHI1c0U0LXN1eGxQdlRxemdPZTRQdG12RUJITVRQZS16ZklUaFFjTW4tZWx1M2FKQnVaaDI4aVM1RHFoYVFzSlFSZU9oNVpZRXQ2UnhpUF9DQTF3?oc=5",
           "source": "عرب هاردوير",
-          "date": "2026-12-16"
-        }
-      ]
-    },
-    {
-      "id": "gemini-live-1",
-      "name": "Gemini Live 1",
-      "company": "Google",
-      "status": "announced",
-      "confidence": null,
-      "first_seen": "2026-12-16",
-      "last_seen": "2026-12-16",
-      "summary": "Google announced Gemini Live 1 for natural conversations.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "speech"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-          "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
-          "source": "Google DeepMind",
           "date": "2026-12-16"
         }
       ]
@@ -10960,31 +11053,6 @@
           "title": "Black Forest Labs launches FLUNG 8B, its first text model - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPaFl5alB1Q0NsM0ZHUllrVTJnVjhqeTc4UGNRU0N0N09JdlQ0aTg2SG9Da2wxcDE4U0RUNE9YQkZZdGdJV0N3V25aN3VVOVFncEdIQUNtQTh6SjAwc25aVEtTOURmTmV5SUxVbEJacmRQeXVKLXBQWmlENEZ3bVZxdXJfaVZxblliLUpoM0IxOHM?oc=5",
           "source": "Pasquale Pillitteri",
-          "date": "2026-12-05"
-        }
-      ]
-    },
-    {
-      "id": "gemini-4-krypton",
-      "name": "Gemini 4 Krypton",
-      "company": "Google",
-      "status": "rumored",
-      "confidence": "medium",
-      "first_seen": "2026-12-05",
-      "last_seen": "2026-12-05",
-      "summary": "Gemini 4 Krypton reportedly appears in Pro-tier tests.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Gemini 4 Cobalt and Krypton reportedly appear in Pro-tier tests. Hold the launch party. - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE1hVDRTUmVralVESFJYblFrTHowbzN2TDZEN19EY1o4ZmI1SzlrQUg5c3pjVE9Oc1JiZEd2UG1hSzRFLXJH?oc=5",
-          "source": "Digg",
           "date": "2026-12-05"
         }
       ]
