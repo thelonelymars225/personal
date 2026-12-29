@@ -1,6 +1,363 @@
 {
-  "updated": "2026-12-28T22:36:55.102Z",
+  "updated": "2026-12-29T07:18:42.103Z",
   "models": [
+    {
+      "id": "grok-4-8",
+      "name": "Grok 4.8",
+      "company": "xAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-13",
+      "last_seen": "2026-12-29",
+      "summary": "Musk admitted Grok 4.8 trails Claude Opus 5.5.",
+      "specs": {
+        "params": "2.5T",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Grok 4.8 Beta: Who Gets It First and When You Can Try It - Tesla North",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOeGx6bi01OVVzN0Zlaks1YkROQl9SNXVkTHpwbEFGWWFMOTdqX0tOck9OeGFMMXJyOWUtcG9xWnRLcUQ0b0dvTlpCNnBldGRyOVV6X3JQV0JlS3V5aDN1R0xpSzdzVnZ3SUVzTWhNWlliSzByWHlmUnF1NVlPclhsNGdOSkRwVnV5eXQ4?oc=5",
+          "source": "Tesla North",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "xAI Built Codebench v5 After Grok 4.8 Found v4 Too Easy - BASENOR",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOWE3cHZ2RUZoNWNHRXpURjg0eFYxeXgwLW1JeFR6Qmo5RW95OGFNXzlEVFZfTUdLODZGOGFNbV8zUXo5OEJDelo1bUdFQ2lOQ0V6b2NRVlBlbXVBbVA0QVdQbWNWemlidlJtYzFuaGpmSVFSd2g1Z3VtTGVnTEJubzlXMTVObFVxTEFybTlpYUJraFBE?oc=5",
+          "source": "BASENOR",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On December 29 With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
+          "source": "Wccftech",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Tansu Yegen: Elon Musk says xAI prioritizes real-world usefulness over Grok 4.8 benchmark scores - Traders Union",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0R1UDM5a2IwZlBlc0c1SnF5SVVKdjZpQzNVd2Nhd214WTkzMTlNbm9kRVZqcVA5aS0teXZvcXVfLXlfOEs3ek5TX2tva1JfLWwzeWxUamNsUmhCazhKOTdRTFhTUC1HamdOTG1Rb1NLeUVVX3JOUWJhYllDMml5M3pzYXJ3TnlOa3dSbFFqVDhDaTNLSHo0NmR3?oc=5",
+          "source": "Traders Union",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Grok 4.8 launch watch — Musk’s chart shows a 22.4-point jump - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWTkpUdms4Z2Z3YlhoWVAzbndCRWRvcU4tMWlnZ0I5WTh5ZmNoM2ZWNUp2ZzNtY3VaVzRRMkpNTUw5QkVZdXc?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Grok 4.8 release expected on December 29 but not confirmed - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGRNLWY0UmZHblVRWEdCUU5mcHctQzZrcHQ4Y2tseWRfOW9QSUg1ZUpIZzBkQzNuaUJySW5OdmJfZ3pxTFFoMjhHVUhtMHJIQUlwZnhUZEtSQ0JBZDFpU2RRQVhPSUpKY0swcmNacGk5X1ZydTBwem5KUjhmdGVHQ0V6ZVpHT01qNm82b2pmTTNLSVAtcmFxRWZR?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Elon Musk Says Grok 4.8 Will Use a 1.8-Trillion-Parameter Looped Architecture · The Tech News - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jWi1KREQzQ2p2b1BUWXp4NTBEYm1WS3YteW90R092R3owUUZCSWdwNUpDVGFJZk1SeTE0?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Grok 4.8 56.8 Index Score: What Is Claimed vs Verified - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVlKYkhYb2NBN3BHR0ptWXl1ejMzLUlFQ0dkdTBZYTU2a2RMU0Rwb3hpLWM5Ri1kYTZiMktLZk1YVVhmSW1aTkhJcFg2MHFIa1pweWRUcUd1anF0RHpPN21ZRjJGQkpxcXhwZ2d5OVk4UHBJUXdRM0NrMmJEQUlfSHUzOGlta1ZCVExiY1gzdnI5VHpPcDNzd195clZhYm8tVzBJTHRtMnpOejZjT3Jsc180UkJsbUNzQ1E?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Elon Musk says Grok 4.8 outperforms Google’s Gemini Neon on several benchmarks - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya0cza1Q0SGZ3eXZJajVBM2FIbmduRVhONDZJaE1iTUxaUHJFeFgwVnJQYWtVZUp6VjNnM1ZyQnBJby13T0tKS3dmLUI1bFl1dFA5eXgwdUlZQkg3YXkzSS02YUwteS01SFBj?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Grok 4.8 outperforms Gemini Neon: new data from Elon Musk - HiTech.Expert",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMDlXajNuZ0xqTmNBNC1aWlV5Nl9yTXFNODdDbThlMGp1akFiaUg0bnRyWlBRTE9uUWJIcEFFZXA0bDBiV25fQnI0R3duTHpsVHZKS0M5aWxNTzdFMTNPZzM0ejcwOEdY?oc=5",
+          "source": "HiTech.Expert",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Grok 4.8’s 1.8T model reportedly ranks sixth with a 56.8 score, up 22.4 points from Grok 4.7 - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lQzJxaFd1Ym1FWEV5OVNrcWc1N3Z3RWpQdU9KSU01YWdDOWZGTHJHUDRpZ1NXTmpYUFVDWHpwTGF5S0Y3MUFMYlBpMXl3aVB6eWNjUXVZSC1kdklXbVJoQlM2MkdjMy14N0I3OVBVUV9OQQ?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Elon Musk weighs in on Grok 4.8’s performance against Neon 2 across AI benchmarks - primetimer.com",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMk14RmxxbFJLc1VubFVGaGdwY1hyVzk4aThwamh5dGprS3d1c3lOSXoweUk5RmJGUm9iNzFzZW5ydlE0RlhuYmhWeVZPcG9KdkNXNDktaHBUcFRxRTIyMWNmLVRwZFFCZFJIWnB4N2g1OGExMEREV0FNWFZDRTJyQVlxQWl0Y2g4bFRvajhHU19mbzVOVzh4eHlLUi1MUm05YTZ0akFpVlY2c0ExamJNWGx3?oc=5",
+          "source": "primetimer.com",
+          "date": "2026-12-27"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Index Score",
+          "score": "56.8",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVlKYkhYb2NBN3BHR0ptWXl1ejMzLUlFQ0dkdTBZYTU2a2RMU0Rwb3hpLWM5Ri1kYTZiMktLZk1YVVhmSW1aTkhJcFg2MHFIa1pweWRUcUd1anF0RHpPN21ZRjJGQkpxcXhwZ2d5OVk4UHBJUXdRM0NrMmJEQUlfSHUzOGlta1ZCVExiY1gzdnI5VHpPcDNzd195clZhYm8tVzBJTHRtMnpOejZjT3Jsc180UkJsbUNzQ1E?oc=5",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "overall score",
+          "score": "56.8",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lQzJxaFd1Ym1FWEV5OVNrcWc1N3Z3RWpQdU9KSU01YWdDOWZGTHJHUDRpZ1NXTmpYUFVDWHpwTGF5S0Y3MUFMYlBpMXl3aVB6eWNjUXVZSC1kdklXbVJoQlM2MkdjMy14N0I3OVBVUV9OQQ?oc=5",
+          "date": "2026-12-27"
+        },
+        {
+          "name": "Artificial Analysis Score",
+          "score": "60",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
+          "date": "2026-12-28"
+        },
+        {
+          "name": "internal benchmark",
+          "score": "56.8",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nc0FsRXZWc0dSU3IxWXhqSU5oVHVMN3o5cFRfXy0xN1ZUbmRSR1RhV2tvY0VDZjBrajFN?oc=5",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    {
+      "id": "magi-2",
+      "name": "MAGI-2",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "summary": "MAGI-2 is a 482B-parameter video model with open weights that needs 8 GPUs.",
+      "specs": {
+        "params": "482B",
+        "context": null,
+        "modalities": [
+          "video"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "MAGI-2 open weights: 482B video model, non-commercial - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpNzV6SGdxa2d4WXd2V3RFTDJmV210NW9RM01JTm1UTEN2MWVjYVBXYkVQVUxrSEtUWDkxaXR2a3ZhbXBwNzFSZGZZcnc1STVhMS0yOGQ3V2xORm8tRm9Kdk84WnBheGdTZnc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "MAGI-2 Open Weights: 482B Video Model Needs 8 GPUs - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWM0elRzRUZrSC15QlFQLTVaa21kOXhGd0tVeThmaUVBOG9vRk1WbkxUZXFVd2RjNVZ2SkNEZTlmdXZ0dF9WcUFjTmRLdldocFI1aHZRN0dhUDlUY1FqNzB6T29kUmpmcTZ1MEdWOXlDR1BtZ3NDMnpQVkxCVWdFNGRFNjZSRkthb2VhZWk1VGFTX19iS0VuVlBwdjNfa2xyTmRKcFFtS2xBRlhnN1BFeV9Idw?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "zonos3-small",
+      "name": "ZONOS3-Small",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-29",
+      "summary": "A comparison of ZONOS3-Small against Qwen-Audio-3.1-TTS-Plus on Elo.",
+      "specs": {
+        "params": "61B",
+        "context": null,
+        "modalities": [
+          "audio"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "ZONOS3-Small: Open 61B Voice Model, Apache 2.0, Benchmarks - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdFVHRlljdlZXbVEya1pkSEUxN2FzYXN1SUJpeVNyOUEwUzZQVFJrZ3pfM2M2NjFySkNaWllYVkJRYVNsWDRuaWZGOXRXVmRUTHowSWN5ZWZxM0hwZVBZOUY4RThnd3UyNHB6VmhtMTBudWJMTGtpR0N0U1pjX2M1WnF4QmNXZk8zT1Rrc3ZuWlU5XzJUWkE?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "ZONOS3-Small vs Qwen-Audio-3.1-TTS-Plus: The Missing Elo - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qLWtnSTJjQk94eWhoNExkMzhMdVJpZ3VCeXhqOGU5QkNseWVNdXdjcWxxU1NkWWRnM1E4XzZfdDQ1Nm8zRFRNVFN5MkJ3eXR1UVQwcEUtZlljaVFvNF9NcURUQWF4X0tyNkE5SHg3RUlzMTJ1ZU1NMzdB?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "2t-parameter-nemotron",
+      "name": "2T Parameter Nemotron",
+      "company": "NVIDIA",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "summary": "An NVIDIA researcher reportedly revealed a 2T parameter Nemotron model in development, slated for 2027.",
+      "specs": {
+        "params": "2T",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Nvidia develops 2-trillion-parameter Nemotron AI model targeted for 2027 release - UkrMedia News",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUGFhSU9GSkI3LW9tZFByTjJKUm9PYTMxbDQtYmRSb2dKejYtdkFGd0RkVGtWN1BFX29ubVdLc2xpbVNueEVFVkliM3Y3emtCcjdHcFA4UEJkcXZvY1FQTVRBTEduVnNuWDlDUWpqbjVoUHYtX3kySXltTnNqeWZrTjhHMnBEU0cwTFJRdk96Ync?oc=5",
+          "source": "UkrMedia News",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "NVIDIA’s Pretraining Researcher George Grigorev Reveals A 2T Parameter Nemotron AI Model Is Currently In Development, Slated To Launch In 2027 - Wccftech",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3QlZEMWdtQlRGekV5X2NGY3p5SUFvSWQxb0JqVmN1SVppb2xyZnB0Z0VUY3I1OWluMmsxUUx1MUpmWW9kUU02dEhFUXcxQWJWSWtQN3owVkR5YmdkTk1qZUpQc2FteFAzLUlSZEhHdHhIdHNyWGxj0gF8QVVfeXFMTUEza2U2MXNaQVU2c1pIbF9ZbnlVQzQwel9TUXlYNmo1WHRoc1RTRXpwdVM2bDdzbDdNNXAtX05CcVF1U0pXQVVvZmdpbGU4TmpYYzctNkNXMTcxdWplVjZwMjVWMlQtXzBpRkY4TlRsMElmX0IwQ0dOY0piTw?oc=5",
+          "source": "Wccftech",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Nvidia Develops 2 Trillion Parameter AI Model for 2027 - Demokratis.co.id",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5fUnJFUHdiR0Nvc2VyYTVBSk5Kakt2aW55MW1USDUtRUplWlducEhrejNHakJPZ2RiVk9UYXduRVlQMXRvNHR4dnhvaExrdUxwSHNtbV9teGJ4QWlqLW9adkktLWxkTGM?oc=5",
+          "source": "Demokratis.co.id",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "gemini-neon",
+      "name": "Gemini Neon",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "summary": "Google added new encryption safeguards to the Gemini Neon model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtd9IBkgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtdw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Google adds new encryption safeguards to Gemini Neon and Carbon - Chrome Unboxed",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXhISlktMlVEdVRtVVRfd2FGWTA1dnl3Zm5LY3hkQnpFLV9wZFl4WnhBTXRxSGZrT0RrN0FYT1JLUHJjQ3c1eU9zV3pSbFczVVdpTEdqTDd3c3pDUm1mcWRRTjI1MkxuekhDa09lN1o0WFg1dHU4SFNPT3l6cW1KRWpmY2tHN1N2WFJzZXQ4ZVFDRzNm?oc=5",
+          "source": "Chrome Unboxed",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "gemini-carbon",
+      "name": "Gemini Carbon",
+      "company": "Google",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-29",
+      "summary": "Google added new encryption safeguards to the Gemini Carbon model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google DeepMind Adds Cryptanalysis Safeguards to Gemini Carbon and Neon - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtd9IBkgFBVV95cUxOU1ZRcWY5WGVEMDVfM3JnNEk4U1VtZDhOV1V0THhTcHRKallsLU1qaURteEdiRGVfQmxlclFZVHhjTXdyTXZCWjhzUjJvclZMUUktaUR2d1BaZW1sVjZOWWlCM2xwWlRyQ05Ha1VfaVJjMWQ3UTAwWjV6eHUwRTI5VHJJeHlWVnpSWFY2VENlOVYtdw?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Google adds new encryption safeguards to Gemini Neon and Carbon - Chrome Unboxed",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOXhISlktMlVEdVRtVVRfd2FGWTA1dnl3Zm5LY3hkQnpFLV9wZFl4WnhBTXRxSGZrT0RrN0FYT1JLUHJjQ3c1eU9zV3pSbFczVVdpTEdqTDd3c3pDUm1mcWRRTjI1MkxuekhDa09lN1o0WFg1dHU4SFNPT3l6cW1KRWpmY2tHN1N2WFJzZXQ4ZVFDRzNm?oc=5",
+          "source": "Chrome Unboxed",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "happyshrimp",
+      "name": "HappyShrimp",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "summary": "Alibaba released HappyShrimp, an AI music generator that can mimic singers.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Alibaba Releases AI Music Generator HappyShrimp: Mimics Singers, Consent Up to Users - Tech Times",
+          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOa1g1ZkZBZHhTVUxJVy1HSVFFVzFRZWFzQm1hRE0wbTZwVzhuTXBoT1JpdGpiZURCS3E4Y2hwYk9Yc1ZnTWxISFBmTkdENTRzZHRyNXUyTm80V0lnUFpBMjdNRWlHdms2bGFQa2ppZTZLRGpMU2NFMXBsNzNDMEFHb2hXakItUnJkVWNlajZJcFR6NXowa1RtY29hdGpraUthaHFjc3FKMF8weGFTSXdwZDVjOVIyRFo5VUQxbFEwUnR6LWl2czJGRGZvTQ?oc=5",
+          "source": "Tech Times",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "gander",
+      "name": "Gander",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "summary": "Gander is an open-weight model whose performance is lifted by the Chronicle dual-brain voice agent.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Chronicle dual-brain voice agent lifts open-weight Gander - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjUkFaQ2xPRzQzSWE3UzNKQl9lQVlscHlYNllJRzNhZDR2a0kwM0l2Rk9uRTBNc3BWaGgySUFBLTNjZEpRN1lZQ0ltdWFzVTRTX2FrSC04WTQ3Mm5mUDZ6VHVzV0c1NWxETnhnaU8tNUVteDhFS0FVQUhqYw?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "v4-1-flash",
+      "name": "V4.1-Flash",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "summary": "DeepSeek's V4.1-Flash placed second in an Agent Arena result.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "DeepSeek Agent Arena Result Puts V4.1-Flash Second - remio",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVFY3Nmpub1RJbDREQkpwVDFvSVF5SU15c3ZLX2dWNEFqbFFkX2FKYXVSMlRJOVpCZGtrdzVsV2ViSUM2cW9LRUprd1h2cHh2MWM0M0N1SzZJbEE4VFhPc3JSX1lKU3VMaEJkaHlnNWxkTmo5VXJsRTVuX0Q5ZzE1NzU5Y29kRkk?oc=5",
+          "source": "remio",
+          "date": "2026-12-29"
+        }
+      ]
+    },
     {
       "id": "ling-3-3-flash",
       "name": "Ling-3.3-flash",
@@ -272,6 +629,12 @@
           "date": "2026-12-28"
         },
         {
+          "title": "OpenAI introduces GPT-6.2 Cyber model for exploit detection - ET Datacenters",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc3M3aFhrT0VLZzRGU0JpXzVHTG1iamF6cnR4ZU4tQk95TXRHbWpnM1lZd3cxanVsMnV2MVEtQ1FKNnl6YzBrNnR4VFdnQ3l4dUg2aFl0QnRnUnhMSUJaelV1LS10cW9iM1NNeDc3UnNldlpieXQ5UEMzOGlSTURmcW9RYkszUWM4V1RaeDVBdVMwUjljc3JwSEJ3ZExjR0hwUTZ5NG4zZXN3U3M5cFBZNnZKRVk5dlJWa2xWdzhhdDhKbnZ3WHNGb2hxUlM2MzlEMkFySVpCSjZRRHI0RHFjeGFHaWlTU3PSAeMBQVVfeXFMUEU4NUxZc2tvaDJFT0ZsMFotOEU5RUhfOHpOWWlwTS1HQjYzdExIcFV1V29JY3FFSXYzcHBIekpsSVdtN21qSzdlY2NYdWtQeVNaTnpLT0otWlNwUHV1Sk1UeUgxbThObFBtdS0zTVRsQllGY0s0Rm5YNVQ1UWlFOVRJNmU5akRJeXF5d1ROSW5GNWNnTDFrRkpHZkFlaGE1cThmNUhUQ1hhMjRER2ZSbnpVOExUM2Fxc0VDOFFUbEFrYTJDckhENkYwYWpUZUNjNTNqdHNaTlVmLWFnakZqRGdfS0k?oc=5",
+          "source": "ET Datacenters",
+          "date": "2026-12-28"
+        },
+        {
           "title": "GPT 6.2 Cyber Launches - App Developer Magazine",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBNSzU2cjlxUDdfWmYwY2thNTFkd1pYMXBIU1pGLUdFQVRqcDUyOWVaelMzb0t6ZVNUdzUwc3hwRDlGeWU3RlNpRDAwTzYzOTFmNzZONWRtQS14ZmRFbEMtMDNCT0pIWHc?oc=5",
           "source": "App Developer Magazine",
@@ -329,12 +692,6 @@
           "title": "Who can use OpenAI's GPT-6.2 Cyber model? - عرب هاردوير",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzdTE4bzh6NVBCX1R4OG9oVjg5akxzckY1bF9XUUZvWTFrX0VQUURUMFR1MVMyaTBPQ2JRMWZTbjlKYWNpcGZKRlVMUFd3WlV5U3pLOUpIQWpGM0I1bWd0RlpzelE1NVJIcEE?oc=5",
           "source": "عرب هاردوير",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI’s GPT-6.2 Cyber finds and fixes vulnerabilities without source code - Help Net Security",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE4wazBwRjVSeDI5UzVqdkpkWW5uSVA3Ykd5WUNKd1ZJV3ZjcjJuY3F4LXlnRXFXQ1Y3cnJsSWFYT3Nob1VoNHhtUURTV1BwTzFDN3Y3Q2piT1VEMWRoNVhzSDJiU2h0VVJmdXBnbm1pLUlaUQ?oc=5",
-          "source": "Help Net Security",
           "date": "2026-12-22"
         }
       ],
@@ -461,117 +818,6 @@
           "effort": "max"
         }
       }
-    },
-    {
-      "id": "grok-4-8",
-      "name": "Grok 4.8",
-      "company": "xAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-13",
-      "last_seen": "2026-12-28",
-      "summary": "Musk admitted Grok 4.8 trails Claude Opus 5.5.",
-      "specs": {
-        "params": "2.5T",
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Elon Musk’s SpaceX Now Tipped To Launch Grok 4.8 On December 29 With An Artificial Analysis Score Of 60, Crushing Gemini 4 Neon and Claude Sonnet 5.6 After 1.8T Looped Architecture Pivot - Wccftech",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
-          "source": "Wccftech",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Tansu Yegen: Elon Musk says xAI prioritizes real-world usefulness over Grok 4.8 benchmark scores - Traders Union",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0R1UDM5a2IwZlBlc0c1SnF5SVVKdjZpQzNVd2Nhd214WTkzMTlNbm9kRVZqcVA5aS0teXZvcXVfLXlfOEs3ek5TX2tva1JfLWwzeWxUamNsUmhCazhKOTdRTFhTUC1HamdOTG1Rb1NLeUVVX3JOUWJhYllDMml5M3pzYXJ3TnlOa3dSbFFqVDhDaTNLSHo0NmR3?oc=5",
-          "source": "Traders Union",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Grok 4.8 launch watch — Musk’s chart shows a 22.4-point jump - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTFBWTkpUdms4Z2Z3YlhoWVAzbndCRWRvcU4tMWlnZ0I5WTh5ZmNoM2ZWNUp2ZzNtY3VaVzRRMkpNTUw5QkVZdXc?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Grok 4.8 release expected on December 29 but not confirmed - Pasquale Pillitteri",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNcGRNLWY0UmZHblVRWEdCUU5mcHctQzZrcHQ4Y2tseWRfOW9QSUg1ZUpIZzBkQzNuaUJySW5OdmJfZ3pxTFFoMjhHVUhtMHJIQUlwZnhUZEtSQ0JBZDFpU2RRQVhPSUpKY0swcmNacGk5X1ZydTBwem5KUjhmdGVHQ0V6ZVpHT01qNm82b2pmTTNLSVAtcmFxRWZR?oc=5",
-          "source": "Pasquale Pillitteri",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Elon Musk Says Grok 4.8 Will Use a 1.8-Trillion-Parameter Looped Architecture · The Tech News - Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5jWi1KREQzQ2p2b1BUWXp4NTBEYm1WS3YteW90R092R3owUUZCSWdwNUpDVGFJZk1SeTE0?oc=5",
-          "source": "Howl.link",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Grok 4.8 56.8 Index Score: What Is Claimed vs Verified - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVlKYkhYb2NBN3BHR0ptWXl1ejMzLUlFQ0dkdTBZYTU2a2RMU0Rwb3hpLWM5Ri1kYTZiMktLZk1YVVhmSW1aTkhJcFg2MHFIa1pweWRUcUd1anF0RHpPN21ZRjJGQkpxcXhwZ2d5OVk4UHBJUXdRM0NrMmJEQUlfSHUzOGlta1ZCVExiY1gzdnI5VHpPcDNzd195clZhYm8tVzBJTHRtMnpOejZjT3Jsc180UkJsbUNzQ1E?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Elon Musk says Grok 4.8 outperforms Google’s Gemini Neon on several benchmarks - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Ya0cza1Q0SGZ3eXZJajVBM2FIbmduRVhONDZJaE1iTUxaUHJFeFgwVnJQYWtVZUp6VjNnM1ZyQnBJby13T0tKS3dmLUI1bFl1dFA5eXgwdUlZQkg3YXkzSS02YUwteS01SFBj?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Grok 4.8 outperforms Gemini Neon: new data from Elon Musk - HiTech.Expert",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1QMDlXajNuZ0xqTmNBNC1aWlV5Nl9yTXFNODdDbThlMGp1akFiaUg0bnRyWlBRTE9uUWJIcEFFZXA0bDBiV25fQnI0R3duTHpsVHZKS0M5aWxNTzdFMTNPZzM0ejcwOEdY?oc=5",
-          "source": "HiTech.Expert",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Grok 4.8’s 1.8T model reportedly ranks sixth with a 56.8 score, up 22.4 points from Grok 4.7 - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lQzJxaFd1Ym1FWEV5OVNrcWc1N3Z3RWpQdU9KSU01YWdDOWZGTHJHUDRpZ1NXTmpYUFVDWHpwTGF5S0Y3MUFMYlBpMXl3aVB6eWNjUXVZSC1kdklXbVJoQlM2MkdjMy14N0I3OVBVUV9OQQ?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Elon Musk weighs in on Grok 4.8’s performance against Neon 2 across AI benchmarks - primetimer.com",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMk14RmxxbFJLc1VubFVGaGdwY1hyVzk4aThwamh5dGprS3d1c3lOSXoweUk5RmJGUm9iNzFzZW5ydlE0RlhuYmhWeVZPcG9KdkNXNDktaHBUcFRxRTIyMWNmLVRwZFFCZFJIWnB4N2g1OGExMEREV0FNWFZDRTJyQVlxQWl0Y2g4bFRvajhHU19mbzVOVzh4eHlLUi1MUm05YTZ0akFpVlY2c0ExamJNWGx3?oc=5",
-          "source": "primetimer.com",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Grok 4.8 Makes a Massive Leap to #6 as Musk Reveals 1.8T AI Model - WinCentral",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1xU2hhaExwRGJ0X2Z5SXNJRDlhdmZrUUFWeFhFcllKNU8xMW5hakJoNmNsZm8wLVp0YVp0N1FhYlMxQkNIRlFPSlRwQzQwdmxYMkpsQ052VlFiZGo2eEFuMU5PZWV3cFRsR0RTd0xuZTY1eGZwc2JWY0ZLMUtqX3M?oc=5",
-          "source": "WinCentral",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Musk Shares Grok Model Scores, With xAI’s Best Ranking Sixth - TOKENPOST",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvZFJBejd3WWZSZGlYOUJzQ3dGR21WVm9lUmtYSUNHOVN4R2ltUzNHckxoQzVGV2N5ZGlKV2FKT0F6VEI4UnZoMFgwcXUwV2NxYTA1MW45X2NUbHM?oc=5",
-          "source": "TOKENPOST",
-          "date": "2026-12-27"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Index Score",
-          "score": "56.8",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRVlKYkhYb2NBN3BHR0ptWXl1ejMzLUlFQ0dkdTBZYTU2a2RMU0Rwb3hpLWM5Ri1kYTZiMktLZk1YVVhmSW1aTkhJcFg2MHFIa1pweWRUcUd1anF0RHpPN21ZRjJGQkpxcXhwZ2d5OVk4UHBJUXdRM0NrMmJEQUlfSHUzOGlta1ZCVExiY1gzdnI5VHpPcDNzd195clZhYm8tVzBJTHRtMnpOejZjT3Jsc180UkJsbUNzQ1E?oc=5",
-          "date": "2026-12-27"
-        },
-        {
-          "name": "overall score",
-          "score": "56.8",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1lQzJxaFd1Ym1FWEV5OVNrcWc1N3Z3RWpQdU9KSU01YWdDOWZGTHJHUDRpZ1NXTmpYUFVDWHpwTGF5S0Y3MUFMYlBpMXl3aVB6eWNjUXVZSC1kdklXbVJoQlM2MkdjMy14N0I3OVBVUV9OQQ?oc=5",
-          "date": "2026-12-27"
-        },
-        {
-          "name": "Artificial Analysis Score",
-          "score": "60",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaW02NUQzcTVqQmZHLWR2Z3FpNWtlUFVqM0I1YmtvM1ZuWkJXOWxjVnZRN08yZlVMak9naWU1X1VGeG91T2ZCam5Nb0w2UXdURy03VmkzeWN3QVJId0EwU3Z2My11UXUtMTg1eVNpaUdoaHFEM05ZdTlwbVJTZ0wxUmFn0gGHAUFVX3lxTFB3WVpmWmdMWTdZcHVHUXdyb1FvR1ZKY3JQM2RmYVlzWHo3dnFCV1NFbGZRQkQyNG4yNnZkUjVrSjctUllGQzVNRDFfSU1OTGh1TUJ5Q05SM3BRVFk5eUhPM1E1allqTHo2eXVOUTBBRW5pZ2t5bEwyVnM4Tk5MMndGUURaUENBOA?oc=5",
-          "date": "2026-12-28"
-        }
-      ]
     },
     {
       "id": "deepseek-v4-1-flash",
@@ -1442,33 +1688,6 @@
       ]
     },
     {
-      "id": "magi-2",
-      "name": "MAGI-2",
-      "company": "Unknown",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "summary": "MAGI-2 is a 482B-parameter video model with open weights that needs 8 GPUs.",
-      "specs": {
-        "params": "482B",
-        "context": null,
-        "modalities": [
-          "video"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "MAGI-2 Open Weights: 482B Video Model Needs 8 GPUs - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWM0elRzRUZrSC15QlFQLTVaa21kOXhGd0tVeThmaUVBOG9vRk1WbkxUZXFVd2RjNVZ2SkNEZTlmdXZ0dF9WcUFjTmRLdldocFI1aHZRN0dhUDlUY1FqNzB6T29kUmpmcTZ1MEdWOXlDR1BtZ3NDMnpQVkxCVWdFNGRFNjZSRkthb2VhZWk1VGFTX19iS0VuVlBwdjNfa2xyTmRKcFFtS2xBRlhnN1BFeV9Idw?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-28"
-        }
-      ]
-    },
-    {
       "id": "deepseek-748b",
       "name": "DeepSeek 748B",
       "company": "DeepSeek",
@@ -1645,6 +1864,178 @@
           "title": "NVIDIA To Release A 2-Trillion Parameter Flagship Nemotron Model Next Year, Reveals Researcher - OfficeChai",
           "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQQlN1N3AxTkNJUG52X1U4WG5ZODdXRVpyQkJreU9QX0dyU0k0WUwyMXNjOERvMWpWZC16Tk9WMWpWUTFvRHg5djlvdDNWSWp1UlBfd2k1azZNS0toVE5kLTl5TDhmU2VyRGppYWd3ZElyNHUzRUZHdXYybk5EVTVZT2ZWYXNES3IxSWZhSTBDb1M4Y3hRa2JXU0RxTlVucnlxU2x2dWNkU0h2V2xJVTF2Q1c4RG9HS1NmcXNNbw?oc=5",
           "source": "OfficeChai",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "happyshrimp-2-0",
+      "name": "HappyShrimp 2.0",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-25",
+      "last_seen": "2026-12-28",
+      "summary": "Alibaba launched the HappyShrimp 2.0 AI model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "audio"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Alibaba launches HappyShrimp 2.0, promising to mimic accents - Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOdGJ6RU9WczJWdDJNNkJSSElSZjlGQmZZUThZbnpqclJ2UnVxckJCQm9yMnlHdDRXMExSaG8xd0dwbWtEMkZ6RGFMUllTbGdFLTFXNDBDd0djTjUwNjAwUTl3SEFYT2dyQXNZUlAtaTBDcms3TVNxbUxjb1JOMzBXeWJtS3VKWGhOQVNPM29lUEE2dzAxbWlZSA?oc=5",
+          "source": "Brief IA",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEZsLXVZX2w0ZUFJMlRNWjBKV1c0aXNtb2JUU0pTTmZZZF9NWV90ZDR3NXlHSVJSRUs5Y3NIaXpQTklDWVpRUXFGcW1YdTZjRlhDOVJXZkp5Tm1TbnE3T2trY3NtY1JMMno2YXp5NWhERjJpTXB4MVRhNERkV3NDNmVvWTAzZmNNNVo4bkJHdDJ0cnMteU1KaWlYbkl6blkyWXB0aDJPSXEyLTNGM0NOby1VV1VEM00?oc=5",
+          "source": "The Decoder",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Alibaba says HappyShrimp 2.0 AI music model can copy a singer’s voice and accent - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nZzNPUHNLaEJnbmNsNVFmd1ZZdmFTS0RGQzEzNHZ0MWV6YlR4TG1HSEp2dkZBMW5wUGo5eDFjVW0ybFhfSUhiWlR6MGJHS3Vqb3JLQjAtbzhvZ0dKT004MGRkUUs5RzJMTW1ObGUxZnNBQQ?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Alibaba Launches HappyShrimp 2.0 AI Music Model for Voice-Cloned Songs up to 10 Minutes Long - SSBCrack",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdnpyQ20zRlJZWGNaYXVQYVNndDR2aUlEOFBiV0VXdVVMRnJmMV9pR3YtRVFSMFZPNE5WWUVIRURKbXR1RHVBR3FCZ0FaWllhZjBGalBnaUt6RFNLdWFOVUQyU055VDY1bmVRZnNDWTgzXzFPNGtpMHduc2tRbFBwQ01FaTFYY29zUUxRQmVPRkpHX1RqRHRYWlV6WC1mNDNoT0FaTHYyT1ZYVldGTzJleWFVejBoVThKbTRR?oc=5",
+          "source": "SSBCrack",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Alibaba Launches HappyShrimp 2.0 AI Voice Cloning Model - cwibc.co.id",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xVk5NWW5WUE8xSzNUVFlmQ2tPNnBTeWYzUFdEaUswN3lGMFVBRkZWY0VVTC1zZE51NmdPeHNNTEViRmM2a2ZCdWVLLWhhVlFMc2p0eFZtV3c1d2N4TDIwd2ZKa0dFcEt0MkZB?oc=5",
+          "source": "cwibc.co.id",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Alibaba launches HappyShrimp 2.0 to mimic sung voices - Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQS11eWRIZnJoZnJocTNrQkl5M3ExZDFZb05vbHdlRkE3dWpWUjZGbHpGRUE3NjBMUy1sTFlPTWVnQlJUaERUbHNDY0s1UjZEWEZmVG5mZkFUdTdWd2xwSGdSc0ZwLTBNWks4V25jZHJzb3EyWWtLeEYyczdEQy1LSVlvRkN5d3hKMEx3ZFQ2MUkwR2Fkcnh5dQ?oc=5",
+          "source": "Brief IA",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Alibaba Launches HappyShrimp 2.0 for AI Music Generation - entARABI",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMS1ENmh5Y3RIX0VjMTdxZGF4LVd6dExMa0xWVDJ1U1VoVzcybnNNenhNM3lZOHFPSWQtXy10Y1QwcFc2MGNSTGV2d0JxdlIzMmxibEFLVVJwXzI3aHZVb3dmTDk4RndfbkN2T1VlREhSRUg1YUdNZnhsZllaalU1azFVcllrYUNtY2VpS2hIU3Y4VjQ?oc=5",
+          "source": "entARABI",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Alibaba launches HappyShrimp 2.0 to mimic sung voices - Brief IA",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbE8xY0RUM3lid3FkSmNidUd6d1NlYVJUYjcyLUg1STdnd0ktcWx5eXFUWW4wUFZsOVJFc3FKVkotMjNCRzU2aEdzaDhvQmNKc25WZFZHQ2FPVURMSmtkQ0g1Q2VRYllXNlpKOTV6UG1rbmJjdW8wOFJibUdPYWlTeE9HSE5rbk84MTNWR2hYMG8?oc=5",
+          "source": "Brief IA",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Alibaba launches HappyShrimp 2.0 AI model - Breakingthenews.net",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTVuYm4yRXc3bnJKMFM5RU5PTWVtSEpvSVI0M09oNHFCMy1yb1FQRHBHbGlIYlY1OUVubDh1emdwa29tRkNXTU96dElqRmlMYWNrNkFDOThUaVFVQzd3ZjJ3OVlyTXNWeW1jSmMwRUJDckNFczR1X1RWbUNkVm5wZlcwMWg1M3RCNU0xNEd3VQ?oc=5",
+          "source": "Breakingthenews.net",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "laser-blue",
+      "name": "Laser Blue",
+      "company": "Fortytwo",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
+      "summary": "Fortytwo launched Laser Blue, an AI model built for machine learning research.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Fortytwo’s First AI Model, Laser Blue, Outperforms Frontier Models in ML Research - USA Today",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWEVRMGV6czFSR2J0VV9fc2NrUWkxZEEweHUxeFR3cF9pX01GUFRLb2pmTGFlWC1jWkhLRndVeVNTdjZkS0FLS3hldnIweGVUZTltZEhlTmM1ZzkxdGRQQ3ZrZU00WVhXWXU5Z0FVTTludlpBSU5sVzBxU280SkdWcy1LdmFmVDNOWVNkQ2hHbUVXMk5heURXUnE1aUR0UzMxcHR4VUZPR1MtNnEwX19fSTlqVFJOY1J5SldPbksza2ZKLTlaOWx6aHR3?oc=5",
+          "source": "USA Today",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Fortytwo launches Laser Blue, an AI model built to do machine learning research - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV1JEdDQ1S3VUdXItSUNnZkhqbFpXVHlCdjIzM2hzX1hILVpYcGpRYjd4ODdIZk15V3VodFlwLTVFVlZxcjY0X1lnVzByWkJON25HREJMbVR5cXBUSlZJQ1ZBU1MzcWdmZ2E1MTVaS3lYanVtWms5T2RtdGZIYWppTWlkbW45b09BTTFvenRGUlkwU2NJaTZzV3BZaV95MWlzSTdBM2g2N1FHZGhnaV9DTFJnV3R3V1BM?oc=5",
+          "source": "Business Upturn",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus",
+      "name": "Claude Opus",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-24",
+      "last_seen": "2026-12-28",
+      "summary": "Claude Opus topped DualEntry's accounting benchmark.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "AI model Claude Opus simulates 2027 after seven-hour run - VT",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1FZFlJR0tWRmZxTndKXzNxZWhGSWlSRG1mSGp1dThGNTdUOEg1aHZpSDUzZy05LXJPNEptbEZNazZyT2I4MnRGeFhDQnMwQVo5TWVFVm85dTg0Q0dXWEhRaWtjMWZYRER2VS1j?oc=5",
+          "source": "VT",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Anthropic shares hit a record after Claude Opus topped DualEntry’s accounting benchmark, scoring 92.1%. - Pluang",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEhfZU8wUU1veDZaNEdvSDRsTlgtU1RwY21UMmVsbU13MlVPQjFsc3NEX3M0V1pvRDcwMmYySFNHLTdMWHN4b1ZsNDF0Zk1RR1J5X3kyWTB6Q1FoS3JYYURlNUltMExoYWxOb1BldkFlX3paeDNMWFFCZ0R6VjA1NEJiYlktYXhNS09zUEROMDZVUTdMeHBN?oc=5",
+          "source": "Pluang",
+          "date": "2026-12-24"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "DualEntry accounting benchmark",
+          "score": "92.1%",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEhfZU8wUU1veDZaNEdvSDRsTlgtU1RwY21UMmVsbU13MlVPQjFsc3NEX3M0V1pvRDcwMmYySFNHLTdMWHN4b1ZsNDF0Zk1RR1J5X3kyWTB6Q1FoS3JYYURlNUltMExoYWxOb1BldkFlX3paeDNMWFFCZ0R6VjA1NEJiYlktYXhNS09zUEROMDZVUTdMeHBN?oc=5",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "stem-fission",
+      "name": "Stem Fission",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "summary": "A new music source separation model named Stem Fission was shown on Show HN.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "audio"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Show HN: Stem Fission, a new music source separation model",
+          "url": "https://github.com/facebookresearch/stem-fission",
+          "source": "Hacker News",
           "date": "2026-12-28"
         }
       ]
@@ -2283,6 +2674,12 @@
           "date": "2026-12-26"
         },
         {
+          "title": "Google Releases Gemini 4 Neon: Intelligence Index Rises to Third Globally, Task Costs Drop 17%, and Processing Time Shortens by 40% - 富途牛牛",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxORW9iZXJXa092MkZDTzBwRTZKUU0tazdRdEF4OURfTFZvQmlNaTJxZXRlOTVwVmwtWTU3YXptcnVzWlJEaWtmNjZsckJLNW94RDV5eHlneV92enFlUUUwWWJQLWt5UGEzeEV5anhEZmIwcEszelljOGRMWDhTbTZEUDF1UmdrWmVZbzk4ZC10T2tRd19EWWYtU2JsenowWnRuaWVrSzEyMHlMZw?oc=5",
+          "source": "富途牛牛",
+          "date": "2026-12-26"
+        },
+        {
           "title": "From a Single Drawing to an Auto-Generated 3D Model: How the Gemini 4 Neon and Blender Integration Is Changing Production Workflows - BigGo Finance",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9HSTllZk5ISmRvZW1PLXpzNlBORUgxWkxzVEVGc21ybUlPU05VQlZRSzZtaWFkYkRudTVuSG5WX1NtT0hTOU5KLWM2cFkyeHYyQXRHNEFZRXBWSDRtWU1rUkk5N0dzNDY2M3NLS1JDcEtXZHVoNnc?oc=5",
           "source": "BigGo Finance",
@@ -2323,12 +2720,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LcXoxaWlYYnl1OEEzdS1iQVl4RzBQRkxFcFZMNUFFdVAxTVF0bjlzR2lxYUZxd2pEUUpmcFk2UXBaTk9hYkRzM2QwNDJ0cDN5bmNoZDUwM2w4Y05xdlo1T0ZiVTBNWmV6VVZqWnN3?oc=5",
           "source": "OrcaRouter",
           "date": "2026-12-21"
-        },
-        {
-          "title": "Gemini 4 Neon comes free with my Google storage, but I still choose Claude to run my homelab - How-To Geek",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQd0lvRjlPOXNXV0ljbjc0RVZkOEk1WURKTl9SNUZDd2w3S3h2dzhNdW5heUcyVldsY3owUkNkWThRZ1BNbGVSbnJydWhaelBwelE2bndKc2FUTV9ncjdPVlRVdHQ2azN5c1dSX1F2OE5YLW5mOWtRN2NKVW1tU21aN3FQOGRrS01jMVh5Ym40LVFBZGMzaUZNU1JpZ3lWcVpUOTVERHZDTGpDcThuMUE1Zzl1UUVSeTRJMHc?oc=5",
-          "source": "How-To Geek",
-          "date": "2026-12-19"
         }
       ],
       "scores": {
@@ -2601,7 +2992,13 @@
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
           "date": "2026-12-25"
         }
-      ]
+      ],
+      "scores": {
+        "arc2": {
+          "score": 0.8083333333333333,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "gpt-6-2-astra",
@@ -2821,6 +3218,49 @@
       ]
     },
     {
+      "id": "muse-glimmer",
+      "name": "Muse Glimmer",
+      "company": "Meta",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-02",
+      "last_seen": "2026-12-27",
+      "summary": "Meta's open AI model that runs on laptops.",
+      "specs": {
+        "params": "30B",
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Meta Releases Muse Glimmer, An Agentic Model Designed For Local Computers - Tech Build Africa",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1yMVY4d2hjNk1sWnNKQ3d2TWp6Y1Nzempod0JfdFhLTDlpeTUwSHF1Rkg3a3FIaDk5Vnl4VEFnN01hWFFpSUkxNjFoRlJjOW9hQzlhd1pFVXpKVEJqZF9Ma18zR0p1NVFaemtSWlBMdmlkVXZMdy1CS2NrMzBDQQ?oc=5",
+          "source": "Tech Build Africa",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Testing Meta Muse Glimmer 1.5 30B vs Alibaba Qwen 4 35B on Code - Geeky Gadgets",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lVVZBSlQ3dzBXNHdIakIxUXUtZjgzV215SkIzNEUyMTBuNVp4SUF6MllJeWxwbVFrQS1tVmM3OXVyMGdHMm1jcTNLSGZES0h4RGV1ZEZneUVIcGtzU0dpSzdxN1VHRzJWbnlQUmtOTDY?oc=5",
+          "source": "Geeky Gadgets",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Local AI Benchmarks: M3 Max Leads Qwen, RTX Spark Wins Muse Glimmer, Strix Halo Costs Less - Windows Forum",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZG9WLVNLeFBORGVjNThfV1lYLTNydWJ1d0JDclB2ZVN5eUxyM1gxTzN4QzhyejB1MXg0UEdzVHNBbW5TaFRnRHNTLVFSUm1fdUxYUkc3UkxCckFoaGoybk9ZNVctUFhRTHlJcERDR3dJNDNMelBfNEZHcWJCVVQwbGxxV3dVcVRZS0J4bzhsckRGb0k1RGY4TnphSEdoTGxWb2hJVWVfZ0Z5UkQ3V09aU2ZPQWpnY0doNWhQcTQ4YV9WdWc?oc=5",
+          "source": "Windows Forum",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Muse Glimmer: Meta's open AI model that runs on laptops - Tbreak UAE",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfLU1PdjN5ZlZVQVZlbFVyaFF4R3ZzV290ZXk2X2VOM0x1RnJqRGpoOU9RbE1FdUd3cGkyUXBWSl9teDc4SjI5aGtFMmUwVTQ5T0VrOUppSHlyRUVXR2xKdndyWUE?oc=5",
+          "source": "Tbreak UAE",
+          "date": "2026-12-02"
+        }
+      ]
+    },
+    {
       "id": "unknown",
       "name": "Unknown",
       "company": "Microsoft",
@@ -2850,75 +3290,6 @@
           "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPOFdKbXpjVEpGN2FIN2hTc01SNjRvanFlMlQyV1BhTzFUYnR6QTRkd1hVRmNLc0wzcXF6bEpOZTd5NURZYUhXeDZnblhOd3pDMnlkXzdJeklydmNiQ1dhT1ROZ3pWYWF2bTNMZEhzSElQM1g3S00xeDM3MnRqZ2dhazJ3aE5xYjMtdDFMUVpHNlE2VGdob3l2RFNLNjRfWDFzakE?oc=5",
           "source": "Neowin",
           "date": "2026-12-08"
-        }
-      ]
-    },
-    {
-      "id": "happyshrimp-2-0",
-      "name": "HappyShrimp 2.0",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-25",
-      "last_seen": "2026-12-26",
-      "summary": "Alibaba launched the HappyShrimp 2.0 AI model.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "audio"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer's voice, accent and all - The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPcEZsLXVZX2w0ZUFJMlRNWjBKV1c0aXNtb2JUU0pTTmZZZF9NWV90ZDR3NXlHSVJSRUs5Y3NIaXpQTklDWVpRUXFGcW1YdTZjRlhDOVJXZkp5Tm1TbnE3T2trY3NtY1JMMno2YXp5NWhERjJpTXB4MVRhNERkV3NDNmVvWTAzZmNNNVo4bkJHdDJ0cnMteU1KaWlYbkl6blkyWXB0aDJPSXEyLTNGM0NOby1VV1VEM00?oc=5",
-          "source": "The Decoder",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Alibaba says HappyShrimp 2.0 AI music model can copy a singer’s voice and accent - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1nZzNPUHNLaEJnbmNsNVFmd1ZZdmFTS0RGQzEzNHZ0MWV6YlR4TG1HSEp2dkZBMW5wUGo5eDFjVW0ybFhfSUhiWlR6MGJHS3Vqb3JLQjAtbzhvZ0dKT004MGRkUUs5RzJMTW1ObGUxZnNBQQ?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Alibaba Launches HappyShrimp 2.0 AI Music Model for Voice-Cloned Songs up to 10 Minutes Long - SSBCrack",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdnpyQ20zRlJZWGNaYXVQYVNndDR2aUlEOFBiV0VXdVVMRnJmMV9pR3YtRVFSMFZPNE5WWUVIRURKbXR1RHVBR3FCZ0FaWllhZjBGalBnaUt6RFNLdWFOVUQyU055VDY1bmVRZnNDWTgzXzFPNGtpMHduc2tRbFBwQ01FaTFYY29zUUxRQmVPRkpHX1RqRHRYWlV6WC1mNDNoT0FaTHYyT1ZYVldGTzJleWFVejBoVThKbTRR?oc=5",
-          "source": "SSBCrack",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Alibaba Launches HappyShrimp 2.0 AI Voice Cloning Model - cwibc.co.id",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0xVk5NWW5WUE8xSzNUVFlmQ2tPNnBTeWYzUFdEaUswN3lGMFVBRkZWY0VVTC1zZE51NmdPeHNNTEViRmM2a2ZCdWVLLWhhVlFMc2p0eFZtV3c1d2N4TDIwd2ZKa0dFcEt0MkZB?oc=5",
-          "source": "cwibc.co.id",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Alibaba launches HappyShrimp 2.0 to mimic sung voices - Brief IA",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQS11eWRIZnJoZnJocTNrQkl5M3ExZDFZb05vbHdlRkE3dWpWUjZGbHpGRUE3NjBMUy1sTFlPTWVnQlJUaERUbHNDY0s1UjZEWEZmVG5mZkFUdTdWd2xwSGdSc0ZwLTBNWks4V25jZHJzb3EyWWtLeEYyczdEQy1LSVlvRkN5d3hKMEx3ZFQ2MUkwR2Fkcnh5dQ?oc=5",
-          "source": "Brief IA",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Alibaba Launches HappyShrimp 2.0 for AI Music Generation - entARABI",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNMS1ENmh5Y3RIX0VjMTdxZGF4LVd6dExMa0xWVDJ1U1VoVzcybnNNenhNM3lZOHFPSWQtXy10Y1QwcFc2MGNSTGV2d0JxdlIzMmxibEFLVVJwXzI3aHZVb3dmTDk4RndfbkN2T1VlREhSRUg1YUdNZnhsZllaalU1azFVcllrYUNtY2VpS2hIU3Y4VjQ?oc=5",
-          "source": "entARABI",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Alibaba launches HappyShrimp 2.0 to mimic sung voices - Brief IA",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNbE8xY0RUM3lid3FkSmNidUd6d1NlYVJUYjcyLUg1STdnd0ktcWx5eXFUWW4wUFZsOVJFc3FKVkotMjNCRzU2aEdzaDhvQmNKc25WZFZHQ2FPVURMSmtkQ0g1Q2VRYllXNlpKOTV6UG1rbmJjdW8wOFJibUdPYWlTeE9HSE5rbk84MTNWR2hYMG8?oc=5",
-          "source": "Brief IA",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Alibaba launches HappyShrimp 2.0 AI model - Breakingthenews.net",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxObTVuYm4yRXc3bnJKMFM5RU5PTWVtSEpvSVI0M09oNHFCMy1yb1FQRHBHbGlIYlY1OUVubDh1emdwa29tRkNXTU96dElqRmlMYWNrNkFDOThUaVFVQzd3ZjJ3OVlyTXNWeW1jSmMwRUJDckNFczR1X1RWbUNkVm5wZlcwMWg1M3RCNU0xNEd3VQ?oc=5",
-          "source": "Breakingthenews.net",
-          "date": "2026-12-25"
         }
       ]
     },
@@ -5599,43 +5970,6 @@
       ]
     },
     {
-      "id": "muse-glimmer",
-      "name": "Muse Glimmer",
-      "company": "Meta",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-02",
-      "last_seen": "2026-12-24",
-      "summary": "Meta's open AI model that runs on laptops.",
-      "specs": {
-        "params": "30B",
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Testing Meta Muse Glimmer 1.5 30B vs Alibaba Qwen 4 35B on Code - Geeky Gadgets",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1lVVZBSlQ3dzBXNHdIakIxUXUtZjgzV215SkIzNEUyMTBuNVp4SUF6MllJeWxwbVFrQS1tVmM3OXVyMGdHMm1jcTNLSGZES0h4RGV1ZEZneUVIcGtzU0dpSzdxN1VHRzJWbnlQUmtOTDY?oc=5",
-          "source": "Geeky Gadgets",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Local AI Benchmarks: M3 Max Leads Qwen, RTX Spark Wins Muse Glimmer, Strix Halo Costs Less - Windows Forum",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQZG9WLVNLeFBORGVjNThfV1lYLTNydWJ1d0JDclB2ZVN5eUxyM1gxTzN4QzhyejB1MXg0UEdzVHNBbW5TaFRnRHNTLVFSUm1fdUxYUkc3UkxCckFoaGoybk9ZNVctUFhRTHlJcERDR3dJNDNMelBfNEZHcWJCVVQwbGxxV3dVcVRZS0J4bzhsckRGb0k1RGY4TnphSEdoTGxWb2hJVWVfZ0Z5UkQ3V09aU2ZPQWpnY0doNWhQcTQ4YV9WdWc?oc=5",
-          "source": "Windows Forum",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Muse Glimmer: Meta's open AI model that runs on laptops - Tbreak UAE",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBfLU1PdjN5ZlZVQVZlbFVyaFF4R3ZzV290ZXk2X2VOM0x1RnJqRGpoOU9RbE1FdUd3cGkyUXBWSl9teDc4SjI5aGtFMmUwVTQ5T0VrOUppSHlyRUVXR2xKdndyWUE?oc=5",
-          "source": "Tbreak UAE",
-          "date": "2026-12-02"
-        }
-      ]
-    },
-    {
       "id": "fortytwo-laser-blue",
       "name": "Fortytwo Laser Blue",
       "company": "Unknown",
@@ -6194,33 +6528,6 @@
       ]
     },
     {
-      "id": "zonos3-small",
-      "name": "ZONOS3-Small",
-      "company": "Unknown",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "summary": "A comparison of ZONOS3-Small against Qwen-Audio-3.1-TTS-Plus on Elo.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "audio"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "ZONOS3-Small vs Qwen-Audio-3.1-TTS-Plus: The Missing Elo - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9qLWtnSTJjQk94eWhoNExkMzhMdVJpZ3VCeXhqOGU5QkNseWVNdXdjcWxxU1NkWWRnM1E4XzZfdDQ1Nm8zRFRNVFN5MkJ3eXR1UVQwcEUtZlljaVFvNF9NcURUQWF4X0tyNkE5SHg3RUlzMTJ1ZU1NMzdB?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        }
-      ]
-    },
-    {
       "id": "deepseek-v4-1-flash-1214-fast",
       "name": "DeepSeek V4.1 Flash 1214 Fast",
       "company": "DeepSeek",
@@ -6394,31 +6701,6 @@
       ]
     },
     {
-      "id": "laser-blue",
-      "name": "Laser Blue",
-      "company": "Fortytwo",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "summary": "Fortytwo launched Laser Blue, an AI model built for machine learning research.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Fortytwo launches Laser Blue, an AI model built to do machine learning research - Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNV1JEdDQ1S3VUdXItSUNnZkhqbFpXVHlCdjIzM2hzX1hILVpYcGpRYjd4ODdIZk15V3VodFlwLTVFVlZxcjY0X1lnVzByWkJON25HREJMbVR5cXBUSlZJQ1ZBU1MzcWdmZ2E1MTVaS3lYanVtWms5T2RtdGZIYWppTWlkbW45b09BTTFvenRGUlkwU2NJaTZzV3BZaV95MWlzSTdBM2g2N1FHZGhnaV9DTFJnV3R3V1BM?oc=5",
-          "source": "Business Upturn",
-          "date": "2026-12-24"
-        }
-      ]
-    },
-    {
       "id": "gpt-5-4",
       "name": "GPT-5.4",
       "company": "OpenAI",
@@ -6464,39 +6746,6 @@
           "title": "NVIDIA releases Dory2.0, a 4B model with adjustable loops, HuggingPapers reports - Digg",
           "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBxZHhZWFQyUUpVMjRBRXQ0UFhyOXlfaG9rNHVLWlpBXzY3YnZxSXFaWlNnaXQ2VFZhSG1oQU5qWEk3UQ?oc=5",
           "source": "Digg",
-          "date": "2026-12-24"
-        }
-      ]
-    },
-    {
-      "id": "claude-opus",
-      "name": "Claude Opus",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-24",
-      "last_seen": "2026-12-24",
-      "summary": "Claude Opus topped DualEntry's accounting benchmark.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Anthropic shares hit a record after Claude Opus topped DualEntry’s accounting benchmark, scoring 92.1%. - Pluang",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEhfZU8wUU1veDZaNEdvSDRsTlgtU1RwY21UMmVsbU13MlVPQjFsc3NEX3M0V1pvRDcwMmYySFNHLTdMWHN4b1ZsNDF0Zk1RR1J5X3kyWTB6Q1FoS3JYYURlNUltMExoYWxOb1BldkFlX3paeDNMWFFCZ0R6VjA1NEJiYlktYXhNS09zUEROMDZVUTdMeHBN?oc=5",
-          "source": "Pluang",
-          "date": "2026-12-24"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "DualEntry accounting benchmark",
-          "score": "92.1%",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPeEhfZU8wUU1veDZaNEdvSDRsTlgtU1RwY21UMmVsbU13MlVPQjFsc3NEX3M0V1pvRDcwMmYySFNHLTdMWHN4b1ZsNDF0Zk1RR1J5X3kyWTB6Q1FoS3JYYURlNUltMExoYWxOb1BldkFlX3paeDNMWFFCZ0R6VjA1NEJiYlktYXhNS09zUEROMDZVUTdMeHBN?oc=5",
           "date": "2026-12-24"
         }
       ]
@@ -16827,51 +17076,6 @@
           "date": "2026-10-01"
         }
       ]
-    },
-    {
-      "id": "gpt-6-1-sol",
-      "name": "GPT-6.1 Sol",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-29",
-      "last_seen": "2026-09-29",
-      "summary": "OpenAI launched GPT-6.1 Sol, which nearly matches GPT-6 Astra at lower cost.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI launches GPT-6.1 Sol, says it nearly matches GPT-6 Astra and costs less - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSVlIazJEOHN3SnZLUTY2QWUxNUliTnNfaEVrV2ZOcmhBWTlzUHZjRUlIVDA4c1ZrOEp2QkZFSXJnN2hEd1l0NFRnTWlhQ08tWXN4SFZFWEtOS1ZaWmhaT200ejBZYUtWZ0tOdHJmdE9nTmFCNjJrVEFzLXZpYjh4Sm5lVUhleFpWUTZZall6VUpGd2NlOXBiZ0p6WjJFTnN1QzRzcGhfa1hiaE1uZDUzb0RR?oc=5",
-          "source": "TechCrunch",
-          "date": "2026-09-29"
-        },
-        {
-          "title": "Introducing GPT-6.1 Sol",
-          "url": "https://openai.com/index/introducing-gpt-6-1-sol",
-          "source": "OpenAI",
-          "date": "2026-09-29"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9539141414141414,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.9416666666666668,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.9368421052631579,
-          "effort": "max"
-        }
-      }
     }
   ]
 }
