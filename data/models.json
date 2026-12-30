@@ -1,6 +1,262 @@
 {
-  "updated": "2026-12-29T20:05:23.879Z",
+  "updated": "2026-12-30T06:43:15.742Z",
   "models": [
+    {
+      "id": "magi-2",
+      "name": "MAGI-2",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-30",
+      "summary": "MAGI-2 is a 482B-parameter video model with open weights that needs 8 GPUs.",
+      "specs": {
+        "params": "482B",
+        "context": null,
+        "modalities": [
+          "video"
+        ],
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Sand AI Releases MAGI-2 Open Weights - remio",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFAtbDlyQVpaeVUyd01uSU9qa05LUDlTeG1CaUN0cWo1dnJzR1lCMmR3a3YzOEpOcUxfZ2lCdnF2bE1SeVhtV1VNaFFsaEdJekJEWnV3WjFwZUszM01FZko1dTZqTjhMTmlNd3puQ3VqS1pIalBX?oc=5",
+          "source": "remio",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "MAGI-2 Goes Open Source: Why the Video Generation Field Needs a Cutting-Edge Open-Source Model - eu.36kr.com",
+          "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBWNjBHdGVjTXhKTC1vbFRfNEcwYW5mRkszZU5oWnF0QWtUNWN6Y2JxRHFnTV9KT2RoVlhhcXNCVHktbUpNc1lILVlXX0R4RVdHbTBV?oc=5",
+          "source": "eu.36kr.com",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "MAGI-2 open weights: 482B video model, non-commercial - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpNzV6SGdxa2d4WXd2V3RFTDJmV210NW9RM01JTm1UTEN2MWVjYVBXYkVQVUxrSEtUWDkxaXR2a3ZhbXBwNzFSZGZZcnc1STVhMS0yOGQ3V2xORm8tRm9Kdk84WnBheGdTZnc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Higgsfield MAGI-2 Release and MAGI-2.5 Launch - remio",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXFxUXhfZUJrMGRzTGNNUS1uQm8zQnF6ZVMwQUlScWNsVk4xZ3JWVkpzeUVKZDJzdFRVbWdzZk4wNTQ3eXFSbjdVWnFVTGs5d1Q0a2lTRHpPbENrcGMxMFlZZXg5Mld5Mkt6NllEdXJDNUJYU1A4YTRkMzBZdGhRUQ?oc=5",
+          "source": "remio",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Sand AI Open-Sources MAGI-2, a 482B Audio and Video Model - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PMmNzN25SbDlia0xpbDZKNnpOeHF4R2Q1aGVTRmNJU0hRcGhUVVFoVDV1eTVadHlvT1kzTEJCcUo1TEZCamRvUEVWMjdGMjR2UE1KaldxWE9nc1V5aDY2RTRhUmJMdFFmdGtyd1BwMUlZQQ?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "MAGI-2 Open Weights: 482B Video Model Needs 8 GPUs - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tWVQxVDVMTExkd1o3cFdBNTBEckpsQjk0QkVqNnA3RWtSWUI2QUVXdnZHYWlhMVoydXh4MlJMMHZmN091eXNwcnNjWW9SMlBXN1FJdFUybU5IS24yZ3NoelpsWk93UkI1N2JVVmlOdmFKeVl1ZTluQ1JkMi0?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Sand.ai releases MAGI-2 weights, a 482B model that makes video and sound together - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTklrTFhZN2c1dnV1cFVLNUQyYjhwWjdiOENRejVEV3FQZVlVNmlwV2szN0RfcHE5Y3BOTWpSYks3NVlhSmRkUHhmTkMtMGUwTk1hS0xXdER0UVAzRkhUYmNWMTlaYnJQVkZrUU82YndONmV2V1hGNUVBVUd3eThrcHN3X0NTSUtUVVdEVg?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "MAGI-2 Open Weights: 482B Video Model Needs 8 GPUs - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWM0elRzRUZrSC15QlFQLTVaa21kOXhGd0tVeThmaUVBOG9vRk1WbkxUZXFVd2RjNVZ2SkNEZTlmdXZ0dF9WcUFjTmRLdldocFI1aHZRN0dhUDlUY1FqNzB6T29kUmpmcTZ1MEdWOXlDR1BtZ3NDMnpQVkxCVWdFNGRFNjZSRkthb2VhZWk1VGFTX19iS0VuVlBwdjNfa2xyTmRKcFFtS2xBRlhnN1BFeV9Idw?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "claude-opus-5-6",
+      "name": "Claude Opus 5.6",
+      "company": "Anthropic",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-26",
+      "last_seen": "2026-12-30",
+      "summary": "Anthropic launches Claude Opus 5.6: What our evaluations reveal",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+          "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+          "source": "Hacker News",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "GPT-6.3 Astra vs Gemini Helium vs Claude Opus 5.6: The AI Model Race of 2026 - Analytics Insight",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcmF6SzJXWWszd1B6TXBIU3N1enVGdzRwbkJnRnp6VThWZ3lic2pkZkxlcWY5ZDFzMmJnMXMwVEdYUUxuUHRjZldZaE53WS1JbXdEVkhabGZKTWJ4Tkk2MFhPUmVKd1hhMzQwVnFMb2NtM29xOHlBdVNEbk01bVYtZlF5LV9NcVo2enVUSllfSTlOUjdHRVFsaF9jYXhMRVZselVHRWY4eWtaQTFxcFVoMHpiUi1YdzJXR29jMWk2eEhQdVozNVlDRGhR0gHXAUFVX3lxTE54bHFRWlZveVNfRWV2UWNnc2N6bWdmTm4yRnp6V01mU0w0UF9GdWlTdTluRmJHQk5RVldqMVNPMWNsRnVTdEVhUnU3SHQxdVBGZmw5blljNzY0Z3BBNHpMczNJcEw2NHJIUl91YWxaempkSEpmXzFPUVZ4V3RQVnVFeGJ6d3Bpc2c0TlZOdWVWbXp1QUFKeFpBQndpWFFfNUNPR3pHWHVRRVhoZFZIYlpvcURTaFBVTDlKNlhPZURpby04b0FpemVrelNqazI0aW05cVhoUXkw?oc=5",
+          "source": "Analytics Insight",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Claude Opus 5.6 vs Mistral 5 Flash: 28 Points, 12x the Bill - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84Nkg3MkJobmltREhSV19fN1dXaC1WbTNicDA1UHAtT21hSkN2WXJxTE8ySUNQNkt0MVpkMUdQVmdwb1BJdHdmSnR4TWtRSFlTMEVqX09YTklfMWl1V1JjNWRlTXl5eTJPRVcw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Claude Opus 5.6 vs Qwen 4: Max, 35B and the Real Gap - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JZmhFS3RlUGgtZVZIc1FkZzhCenVCVnp5R285NmZKaHZPbUc4ZjIwQkxjUjhMZ0VKZWlxb0gwdTdtYi1od1pzQ2VIai1UZWVoOUZZYVlOTklJckJTSWprcFhVd0ZodzQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6 - iTWire",
+          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzRqQlRQOENycXJKbkVndTlvZW5ETVFkbVJaU2ZWa0M5MUdIeFNUSmg4TXdQUm5iUXp0SnZaN2NCMTUtNnNIbTlyam40YlZsOVlfYkx6ckVLZkYxZ0lRSFZHUFFxMFlvZTFLUkxGSTRORWd6UEktNGRJVmZ6WTc3VDh1WnpoYVVaZ3loOVk5NHlGTkE2UmNKS0Rpa2RrLU9s?oc=5",
+          "source": "iTWire",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Frontier model access split: _xmazu contrasts invite-only GPT-Ada with public Opus 5.6 - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzY18xVl9BS3EwT2p6cDZtM0duQXl6ZG84bTVFV0VVNmR5M0ZLSWlvLXFIZlV1bVdrZkpqektPRzd5Zw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Is Claude Opus 5.6 Too Cautious? What Anthropic Says - Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2Y0Um1oRllVbVljOVFPVHNBQzJnM2ZXbFMtVkxUZExoNEE3azVQY2JiNVJYa1FIM0pkVFRYOGpTWTZLdWtURTh3T3dka2UxMklCT1lpdmRVdGl0VUVLcGRoY2NONGZLTUFjRlFFM3I1N1pmQTQ0NVh3MGhsZ2QxTl9WQnJLRXBFVWJzMkxhNjA?oc=5",
+          "source": "Meteora Web",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Is Claude Opus 5.6 too cautious? What Anthropic says - Meteora Web",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjVOamFkQ1czVjYwZV9GMmR1UnlDWFpsVzJIRWRKTDlCdFcyVFVWQWFDN0FFdHlvbFVRTXhZTmx1QWdzVVpZVlNhMG1IQnZyOFYtVzdrU1o4VDlqY0d1cEdWeG02dk9RWTR3ZnpTT1BOZkJsTjlOSk8wTG9ZZ1k4LU5NWnBOVmoyTzN6MEFycVc?oc=5",
+          "source": "Meteora Web",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "source": "Hacker News",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Claude Opus 5.6 Training Filter: What the System Card Says - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUG8tazhUUDNiOG1fRWpqdHBFSFhmdk11RGdvX1JzdEhMQmpaMnkzdy1mN0RxbEdzaEV0Z1gxOTdOUGdZUzQ4VzQtUnFEVDJFaUVfZVFwSllnQ3N1NEVldjdhZkNKMDNaR0JOaXFKSVhpNV9mVUVvS0U5VTM5TDBzZkZJNWxMUDhOc3ZTVVRWdGMzUnJQVXJvcWZFOHAzNG1KWGVvcEhyZks?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Anthropic stock enters Nasdaq-100 as Opus 5.6 launches - AD HOC NEWS",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUxiX1lBVlV5eV9tT1EtLUlPeVhILTA3M0JFb245N2w3N2pEaWVYUDZTVzlKZV9nQk9nTEQ1ZmRGQXBTNDVxbXBkVEZ1TUk3czV4STFIRmFwdm13RTYyaGhYUGFoUzZ1NkhZRFdTYVBhcVVwSEF4T2lFN0JDVXh2aFpsdThLVERjNXJ0VllGWW1MbGg4TEdMMlpQTzY5OXBHVW53RDB3eUxDVmU2ZVdnMXRPOGJsa2FH?oc=5",
+          "source": "AD HOC NEWS",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Anthropic confirms Claude Opus 5.6 guardrail paranoia - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHQyYjFDSlBaMXVCZ0VfbEJIeHRKdFlRV1VYUUJIY3RKY0VxemhJb1d5RzYzR1JuNVIyT0tYZi02WE9GYUloaUF5aHZpNVBXNkgwSS1RU0k0MDRDcTMwRWhDQTNYZnF6X1RyNjVLY2hWekpHeFo2S05SeXRFY3NjN2FkUVJ6aUJRMnN6VWZiNGxsZllERmlN?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-26"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Intelligence benchmark vs GPT-6.3 Astra",
+          "score": "4 points ahead",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckg3UlpSVzYzVTVtN09yY3FBYTZBSXBIZFd2ZVZzdjJ2bkFrUjBtRHMzS2dBajFHYi1RY2dzOVRzRldwWk5PX1FNSzVnQ0oyT1FER0Q1a2ctbkkxZllOWFdfckRwWngwU05OQXFvYjNiTWxlb2FnR0N2amtMaGxQejFB?oc=5",
+          "date": "2026-12-22"
+        },
+        {
+          "name": "Coding score",
+          "score": "73.0%",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRldrd0RVb1Y1NE5nVkVUelJPM0JlZ0Fza1NXYWN6eHE3Y09PRVNjYmN0MHFoNk0wT1hDZHIwb1NWMWE1Mzhka040VEV2UmdBYnlNamlzYmhfZmUtNG14UUtSbTU4RGdiLWx1blUxMWxBMWVzUDZRREJ0SWVfZDJLUklXZUtzLS1nOUIwWXlaNEN6Qy02S25wbFdzbzRRVk1XemdSVGRQRVhkdEJ6RWIyS2JzUEd0U295eUppYTEzRm5EdEJQWWtSZ3YwN3RCYmZ4ZjVuYUl3?oc=5",
+          "date": "2026-12-22"
+        }
+      ],
+      "scores": {
+        "arc2": {
+          "score": 0.9541666666666667,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.639,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "qwen-audio-4",
+      "name": "Qwen-Audio-4",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "summary": "Alibaba's BABA-W launched a new-generation Qwen-Audio-4 series of voice models.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "speech"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "BABA-W Launches New-Gen Qwen-Audio-4 Series Voice Models - AASTOCKS.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW9rV1JfMDhSWlhQeVNRUWVVRnc3OXdMMXhVVWk5MGpQcld0YkpBRlVRal9rOFVhRTZocTNPNUYwdGdVSkVRMnRJejRvMzdxOGdWa3dkMnNjNDJhTjJWd2JSYktmbjJmdEZNd2dTRjV4dzRLZmxBVm1XQVV2MF9EbUd5WjJPdw?oc=5",
+          "source": "AASTOCKS.com",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip - Tech in Asia",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
+          "source": "Tech in Asia",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips - TechNode",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
+          "source": "TechNode",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-4-tts",
+      "name": "Qwen-Audio-4-TTS",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "summary": "Alibaba's Qwen-Audio-4-TTS is reported to top both Artificial Analysis English speech leaderboards.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "speech"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Alibaba’s Qwen-Audio-4-TTS tops both Artificial Analysis English speech leaderboards - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSjFOcXJSOHhBbTN1NWxucHFlYUVjZ2ZENExnOGFqLThSTEJpaHZWYUwzZjVuRFpfWjRuYzhUREsxM1c0di1fYWhuZmVUNmcxZlIzekktQUQ2amY3LVpzUmU0cGtOWkRRaU5ZZlU1U0xOS2hTTDdGZnNjZkZwY0JwcC1GTlo?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-30"
+        }
+      ]
+    },
     {
       "id": "grok-4-8",
       "name": "Grok 4.8",
@@ -115,63 +371,6 @@
           "score": "56.8",
           "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9nc0FsRXZWc0dSU3IxWXhqSU5oVHVMN3o5cFRfXy0xN1ZUbmRSR1RhV2tvY0VDZjBrajFN?oc=5",
           "date": "2026-12-27"
-        }
-      ]
-    },
-    {
-      "id": "magi-2",
-      "name": "MAGI-2",
-      "company": "Unknown",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-29",
-      "summary": "MAGI-2 is a 482B-parameter video model with open weights that needs 8 GPUs.",
-      "specs": {
-        "params": "482B",
-        "context": null,
-        "modalities": [
-          "video"
-        ],
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "MAGI-2 open weights: 482B video model, non-commercial - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBpNzV6SGdxa2d4WXd2V3RFTDJmV210NW9RM01JTm1UTEN2MWVjYVBXYkVQVUxrSEtUWDkxaXR2a3ZhbXBwNzFSZGZZcnc1STVhMS0yOGQ3V2xORm8tRm9Kdk84WnBheGdTZnc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Higgsfield MAGI-2 Release and MAGI-2.5 Launch - remio",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWXFxUXhfZUJrMGRzTGNNUS1uQm8zQnF6ZVMwQUlScWNsVk4xZ3JWVkpzeUVKZDJzdFRVbWdzZk4wNTQ3eXFSbjdVWnFVTGs5d1Q0a2lTRHpPbENrcGMxMFlZZXg5Mld5Mkt6NllEdXJDNUJYU1A4YTRkMzBZdGhRUQ?oc=5",
-          "source": "remio",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Sand AI Open-Sources MAGI-2, a 482B Audio and Video Model - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5PMmNzN25SbDlia0xpbDZKNnpOeHF4R2Q1aGVTRmNJU0hRcGhUVVFoVDV1eTVadHlvT1kzTEJCcUo1TEZCamRvUEVWMjdGMjR2UE1KaldxWE9nc1V5aDY2RTRhUmJMdFFmdGtyd1BwMUlZQQ?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "MAGI-2 Open Weights: 482B Video Model Needs 8 GPUs - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE8tWVQxVDVMTExkd1o3cFdBNTBEckpsQjk0QkVqNnA3RWtSWUI2QUVXdnZHYWlhMVoydXh4MlJMMHZmN091eXNwcnNjWW9SMlBXN1FJdFUybU5IS24yZ3NoelpsWk93UkI1N2JVVmlOdmFKeVl1ZTluQ1JkMi0?oc=5",
-          "source": "shattered.io",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Sand.ai releases MAGI-2 weights, a 482B model that makes video and sound together - OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPTklrTFhZN2c1dnV1cFVLNUQyYjhwWjdiOENRejVEV3FQZVlVNmlwV2szN0RfcHE5Y3BOTWpSYks3NVlhSmRkUHhmTkMtMGUwTk1hS0xXdER0UVAzRkhUYmNWMTlaYnJQVkZrUU82YndONmV2V1hGNUVBVUd3eThrcHN3X0NTSUtUVVdEVg?oc=5",
-          "source": "OpenTools",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "MAGI-2 Open Weights: 482B Video Model Needs 8 GPUs - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWWM0elRzRUZrSC15QlFQLTVaa21kOXhGd0tVeThmaUVBOG9vRk1WbkxUZXFVd2RjNVZ2SkNEZTlmdXZ0dF9WcUFjTmRLdldocFI1aHZRN0dhUDlUY1FqNzB6T29kUmpmcTZ1MEdWOXlDR1BtZ3NDMnpQVkxCVWdFNGRFNjZSRkthb2VhZWk1VGFTX19iS0VuVlBwdjNfa2xyTmRKcFFtS2xBRlhnN1BFeV9Idw?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-28"
         }
       ]
     },
@@ -1280,7 +1479,7 @@
       "company": "Ant Group",
       "status": "released",
       "confidence": null,
-      "first_seen": "2026-12-29",
+      "first_seen": "2026-12-28",
       "last_seen": "2026-12-29",
       "summary": "Open-weights speech model from Ant Group, compared against Kimi K3.1 Pro.",
       "specs": {
@@ -1316,6 +1515,12 @@
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5TTVI0NTJvS1AtVEpSdjRNRGV4b3RWdE80UVY1UzhqZDVtekFsMHdiLW5TcnJnZXIyN0dDOHN5SERhQjZkbF9nYjNnR1ZOTDJZM3JRWnBmdmhsSVh2V0JfcVcwR1FJQVU1UVRqb2RhcS1yOHk2OGladDBlbw?oc=5",
           "source": "Emergent",
           "date": "2026-12-29"
+        },
+        {
+          "title": "Ant Releases LLaDA3.0-Live, a Voice AI You Can Interrupt - Pasquale Pillitteri",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNYXJLMXp2Mng5MjNZZXlRY0ppWWxzaWZaYUg5U1dCS09idEZxRDR0SjBJY3pEMFZMS2lfQ21iZHZuZngwR0dkY29McVFCc2hZaVpIay1fUHRjbG9LUDZVUlFFTFQ5djhDNUdxZjQ4aTBGeUotb0xtaHFYZ0p1Q1NkakhwZFJFX1psMGZzTjIxQUZnQnVtRDRIUlhsVQ?oc=5",
+          "source": "Pasquale Pillitteri",
+          "date": "2026-12-28"
         }
       ]
     },
@@ -1424,6 +1629,12 @@
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQSDhHSVkyNjdPT044TFJBMWQtNHlIV0ZWb2dUUG00YmlfRGwzeHQ3UHNZZDBBNjY5VzZoYTlNYXlWc1Y5Y2laOUMwRU5ONlA3NVpBSmZkLXI2S21YeVZ6NG55MExUQW5lMWsyMXVMYXFvVHBtRFVlWUQwalMzTHRQanQ1TFdmRTgxTVJodjkyYzU?oc=5",
           "source": "Pasquale Pillitteri",
           "date": "2026-12-29"
+        },
+        {
+          "title": "OpenBMB open-sources MiniCPM-o 5.5, a full-duplex model that runs on iPad - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOcF84QTZnVWJqWlZIOUhDYV9NaVcyNmxhNkYteTZjdnlsYWEwWlJYdkZSTFhna2FTUHI5TEJNM2VxZzExaXpfbFl5Y3pveHNlQ1dDblFJZlVybk1ZWnA0cUgtMjh0T2NKTEk2UTByeUhhTEtsQ2c0eExiS3ExcF9iYVV1ZmpjXzBKekR2UDJmTlg0NktxbTZF?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-29"
         }
       ]
     },
@@ -1507,6 +1718,148 @@
           "effort": null
         }
       }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-29",
+      "summary": "A comparison of DeepSeek V4.1 Flash 1214 against DeepSeek V4.1 Pro.",
+      "specs": {
+        "params": null,
+        "context": "million tokens",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "DeepSeek V4.1 Flash 1214 cut cost per pass by 53% versus 1017 - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UHdhd290V0xkWkJWV3NpYUlVRVZPVkVSVXZSaU0xZFlxd1lpUEhNTlBJQjlielVSRTJTYUFLN00taGdzb2xScXEzNlNtYURzeEpPanIxejJZdjQ0TVJoTXpNVQ?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+          "source": "Hacker News",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214: 83.3 OSWorld, Computer Use - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 Fast vs 1214: Speed Isn't Free - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONVhSbEhkSTBTMWFwV0xnWFdIS0Vsa2lMZ0paZjFqZEdRM3VLckhZRHVic2VxNkxYRGRiaV9TcTdnVU1GcnRVdHY1MjNXc1ZKVWtHcnBvT3JiM0xyUlZrU0NHLTYyY3o3R0diX1h6dG9sQ3U5Y0hKVEZfaWUtOWxUakpoVlRfWjdwSk5iQmRuOXkzZw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214: 28 Endpoints, a 33x Cost Gap - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3YyLU50QmwyZjdPT0FnRGRQVlVxMzlPeXFsNHpHdllMN3B3ajZqbFNnQnlBd2I3TWRLYmVJRVJYQk9ZTzZVT244N1VuLTE0bkF0TnlXNDc2eXZtaUVsbDEwcTFwSlBmRHA4X3ZpOXNScWV5TlQ0NFVHZ3NsTFdVMU9uRQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OE9PME9zcmFrWUh4emlwSTVIT3pXUGIwemhKZTV5SDltREJTaGhEdEs0QXBRNVhNaGJHdzhfUWNQaDg0Q1FvelFMMENRcFQyQ3pwcWl2MlFLaVdCSGZySV9tMUljSkVVaXlRdmxfTGg4blJLcFJaMlpoUWc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek Endpoint Benchmark: V4.1 Flash 1214 - remio",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NWHRaM0E2UGpFaE4xRDFkbUV6dVFiNHBpX2ZSVkdhdFJ3RUd4ZVZSa1hjcVllbjRhRVRTQXAxN0poWERhY0hGLUpwa1dwRGtXTUFfMnFDaU1RTEx4R0ExM0tJazhNeUdneS1YQ2FiZ0lFemR3WU9rTzFpcklNdw?oc=5",
+          "source": "remio",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "DeepSeek Says V4.1-Flash-1214 Used Nvidia and Huawei Chips - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XVnpNU28wS3VobXVfTnA4cVoxTnZ6cWduWkZUYU1faVNYMUtoQ2d4Ui1McklQOHh4U1lvODNxcURMUkV6Y1F5cDZJeXpRcUpEZ1lzRFEwOU5Ba2J4eFF1bmYxR3c1WVRTeXdtZjJ6MndFSS1jVjd0LQ?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdGhfU2pwb2hVNWx6bkNmeUp1ZHpUQ2ktQzk1ano5SzFCaHBibEZJZ1ZOcW53X1l4c09ESDBkUlhiX0lMaHd6bEk1VUFPZGZEbThpTG4zNkdlWXhGNE5yZXRqMDNhT0RyQ1N3RUpaMERaYU9x?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 logs 110 trillion tokens in first week on OpenRouter - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjh3T0R4TG1DWDZEUE56UDVLdW5HdXAwNEQ3UHV0SkFuNmZpbWIxd2ZlY2JxMVlzeUhZOVdYS0VUZlB5OEZiLVBJT3gtYXpZeHZsajZOczVDbVNoYjVvV0pjVmlzdjBMWGF1ME40RWJDWFVYR3R3RnNqZVExWERHWTFJVWlvY2NEZlVkWU1xVDVuM1dkejZrNlRuNzlkQ2pEZFJpRlVvdjBMdw?oc=5",
+          "source": "news.lavx.hu",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week - TechNode",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnRlelZyTDY3NVpVYWE0SERQeEoxRHRvX082QnFyNk5kQTZKNWJGbVdPUDdnME1nM3pjQUx2MnpVREFRb01UV2tkLVl2U0NzV2duMHE3UTkzVm5OcHRra3c2U25RYjNzczNQQ2xuSEFERXhkaXNYUHZ2blFDUVZ1bk9ocV9vV0dRb2JZX0I4RjJLU0ZJSDR2Y2JnZmhFREhVd0NPclRZbGFaa1V6b2NDZDc2YjhYZkxrZ3RianpYOHJSdDBhSlZOOW1YTmRRX0lLNVl4STZB?oc=5",
+          "source": "TechNode",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 vs GPT-6.2 Sol: Tied, Half Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtamJ1QkNDb0U5VUpGcDlzdUd2Uk51TEY5MkNVN1NCT3JnTlNBZWdBcmE5NFdfODFib0swWDJQWllKYlBRbDFzeG9lTTZwZmc1YWdaZ2pvXzQxZFRKYXFBUlFYaDI1MkE1bmdGY0lyZGJQNHI2OFdndUNB?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-21"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Artificial Analysis Intelligence Index",
+          "score": "41",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOG9ob3pIa0lLOGk0NmxFUTZ5TFhWbV9odVFRQ0gySWdFN3prVldUczdsVUxXV3BubVJJUWxwTkNkdzlONmpRUDdMTWRTV1JuRmdCOUVFc1UyWEtjS0dEV0FyanJoTk1ONEViN01wRERSM0I3TF9jbEFjVQ?oc=5",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Throughput",
+          "score": "812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "OSWorld",
+          "score": "83.3",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
+          "date": "2026-12-25"
+        }
+      ],
+      "scores": {
+        "arc2": {
+          "score": 0.8083333333333333,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "mundus-dev",
+      "name": "Mundus Dev",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2026-12-29",
+      "summary": "Mundus Dev is a 3D world model that runs on one GPU.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Mundus Dev: 3D World Model on One GPU, License Check - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQW81Y3ZyWkp3MzQ3aFdKSGNRc0FPZnlVZ3YzQUxVRGhzRElqTC1JN2t5VkVHci1GbXBSSC02T09oOUlvcTlndC1YTmRxUW15T1pFUHFXMV9OR1NxNl9kYlZsWmx5bkoxSEJsMUdDX3RobzNkTzBNRnVGYnFRNW1SSVU4WnB5ekItR2wxdlZrMnZRc2swcEs3OTUtS1BhbHB4TDExVnkwYTJKdl96bFRTNmI0d29iejRrN25VMjNfalNOeWs?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-29"
+        }
+      ]
     },
     {
       "id": "ling-3-3-flash",
@@ -1853,121 +2206,6 @@
           "date": "2026-12-23"
         }
       ]
-    },
-    {
-      "id": "claude-opus-5-6",
-      "name": "Claude Opus 5.6",
-      "company": "Anthropic",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-26",
-      "last_seen": "2026-12-28",
-      "summary": "Anthropic launches Claude Opus 5.6: What our evaluations reveal",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "GPT-6.3 Astra vs Gemini Helium vs Claude Opus 5.6: The AI Model Race of 2026 - Analytics Insight",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcmF6SzJXWWszd1B6TXBIU3N1enVGdzRwbkJnRnp6VThWZ3lic2pkZkxlcWY5ZDFzMmJnMXMwVEdYUUxuUHRjZldZaE53WS1JbXdEVkhabGZKTWJ4Tkk2MFhPUmVKd1hhMzQwVnFMb2NtM29xOHlBdVNEbk01bVYtZlF5LV9NcVo2enVUSllfSTlOUjdHRVFsaF9jYXhMRVZselVHRWY4eWtaQTFxcFVoMHpiUi1YdzJXR29jMWk2eEhQdVozNVlDRGhR0gHXAUFVX3lxTE54bHFRWlZveVNfRWV2UWNnc2N6bWdmTm4yRnp6V01mU0w0UF9GdWlTdTluRmJHQk5RVldqMVNPMWNsRnVTdEVhUnU3SHQxdVBGZmw5blljNzY0Z3BBNHpMczNJcEw2NHJIUl91YWxaempkSEpmXzFPUVZ4V3RQVnVFeGJ6d3Bpc2c0TlZOdWVWbXp1QUFKeFpBQndpWFFfNUNPR3pHWHVRRVhoZFZIYlpvcURTaFBVTDlKNlhPZURpby04b0FpemVrelNqazI0aW05cVhoUXkw?oc=5",
-          "source": "Analytics Insight",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Claude Opus 5.6 vs Mistral 5 Flash: 28 Points, 12x the Bill - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE84Nkg3MkJobmltREhSV19fN1dXaC1WbTNicDA1UHAtT21hSkN2WXJxTE8ySUNQNkt0MVpkMUdQVmdwb1BJdHdmSnR4TWtRSFlTMEVqX09YTklfMWl1V1JjNWRlTXl5eTJPRVcw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Claude Opus 5.6 vs Qwen 4: Max, 35B and the Real Gap - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5JZmhFS3RlUGgtZVZIc1FkZzhCenVCVnp5R285NmZKaHZPbUc4ZjIwQkxjUjhMZ0VKZWlxb0gwdTdtYi1od1pzQ2VIai1UZWVoOUZZYVlOTklJckJTSWprcFhVd0ZodzQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Anthropic introduces Claude Opus 5.6 and Claude Sonnet 5.6 - iTWire",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNQzRqQlRQOENycXJKbkVndTlvZW5ETVFkbVJaU2ZWa0M5MUdIeFNUSmg4TXdQUm5iUXp0SnZaN2NCMTUtNnNIbTlyam40YlZsOVlfYkx6ckVLZkYxZ0lRSFZHUFFxMFlvZTFLUkxGSTRORWd6UEktNGRJVmZ6WTc3VDh1WnpoYVVaZ3loOVk5NHlGTkE2UmNKS0Rpa2RrLU9s?oc=5",
-          "source": "iTWire",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Frontier model access split: _xmazu contrasts invite-only GPT-Ada with public Opus 5.6 - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzY18xVl9BS3EwT2p6cDZtM0duQXl6ZG84bTVFV0VVNmR5M0ZLSWlvLXFIZlV1bVdrZkpqektPRzd5Zw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Is Claude Opus 5.6 Too Cautious? What Anthropic Says - Meteora Web",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNc2Y0Um1oRllVbVljOVFPVHNBQzJnM2ZXbFMtVkxUZExoNEE3azVQY2JiNVJYa1FIM0pkVFRYOGpTWTZLdWtURTh3T3dka2UxMklCT1lpdmRVdGl0VUVLcGRoY2NONGZLTUFjRlFFM3I1N1pmQTQ0NVh3MGhsZ2QxTl9WQnJLRXBFVWJzMkxhNjA?oc=5",
-          "source": "Meteora Web",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Is Claude Opus 5.6 too cautious? What Anthropic says - Meteora Web",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQbjVOamFkQ1czVjYwZV9GMmR1UnlDWFpsVzJIRWRKTDlCdFcyVFVWQWFDN0FFdHlvbFVRTXhZTmx1QWdzVVpZVlNhMG1IQnZyOFYtVzdrU1o4VDlqY0d1cEdWeG02dk9RWTR3ZnpTT1BOZkJsTjlOSk8wTG9ZZ1k4LU5NWnBOVmoyTzN6MEFycVc?oc=5",
-          "source": "Meteora Web",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index",
-          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
-          "source": "Hacker News",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Claude Opus 5.6 Training Filter: What the System Card Says - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUG8tazhUUDNiOG1fRWpqdHBFSFhmdk11RGdvX1JzdEhMQmpaMnkzdy1mN0RxbEdzaEV0Z1gxOTdOUGdZUzQ4VzQtUnFEVDJFaUVfZVFwSllnQ3N1NEVldjdhZkNKMDNaR0JOaXFKSVhpNV9mVUVvS0U5VTM5TDBzZkZJNWxMUDhOc3ZTVVRWdGMzUnJQVXJvcWZFOHAzNG1KWGVvcEhyZks?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Anthropic stock enters Nasdaq-100 as Opus 5.6 launches - AD HOC NEWS",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQLUxiX1lBVlV5eV9tT1EtLUlPeVhILTA3M0JFb245N2w3N2pEaWVYUDZTVzlKZV9nQk9nTEQ1ZmRGQXBTNDVxbXBkVEZ1TUk3czV4STFIRmFwdm13RTYyaGhYUGFoUzZ1NkhZRFdTYVBhcVVwSEF4T2lFN0JDVXh2aFpsdThLVERjNXJ0VllGWW1MbGg4TEdMMlpQTzY5OXBHVW53RDB3eUxDVmU2ZVdnMXRPOGJsa2FH?oc=5",
-          "source": "AD HOC NEWS",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Anthropic confirms Claude Opus 5.6 guardrail paranoia - OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPdHQyYjFDSlBaMXVCZ0VfbEJIeHRKdFlRV1VYUUJIY3RKY0VxemhJb1d5RzYzR1JuNVIyT0tYZi02WE9GYUloaUF5aHZpNVBXNkgwSS1RU0k0MDRDcTMwRWhDQTNYZnF6X1RyNjVLY2hWekpHeFo2S05SeXRFY3NjN2FkUVJ6aUJRMnN6VWZiNGxsZllERmlN?oc=5",
-          "source": "OpenTools",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "Claude Opus 5.6 silently deleted research data, and Anthropic says it happened internally too - Arageek",
-          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQUNHZkRwcHl0ZXVPZlV6VG1aUy0wdFFUdzB6R0JHclJXcVVnc0xYOTJGZnJ0dUhuejJSOTdWdzd4M2FmRV9LQkJid0FzVExVUmRkWVR6V3oxX29MRDRLM2RfYXRDMzVHWjFSeWlWNjNsVGZieXRmZDM1UGNFVUpyYmtVSEcyUmdMQ1BPcVNBaHZfQ0dCRzZUMGwtUlpoYVJadTV3R3I1eVJkd3d0SzI1UXlLRlZqdkxUV3c0?oc=5",
-          "source": "Arageek",
-          "date": "2026-12-26"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Intelligence benchmark vs GPT-6.3 Astra",
-          "score": "4 points ahead",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckg3UlpSVzYzVTVtN09yY3FBYTZBSXBIZFd2ZVZzdjJ2bkFrUjBtRHMzS2dBajFHYi1RY2dzOVRzRldwWk5PX1FNSzVnQ0oyT1FER0Q1a2ctbkkxZllOWFdfckRwWngwU05OQXFvYjNiTWxlb2FnR0N2amtMaGxQejFB?oc=5",
-          "date": "2026-12-22"
-        },
-        {
-          "name": "Coding score",
-          "score": "73.0%",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQRldrd0RVb1Y1NE5nVkVUelJPM0JlZ0Fza1NXYWN6eHE3Y09PRVNjYmN0MHFoNk0wT1hDZHIwb1NWMWE1Mzhka040VEV2UmdBYnlNamlzYmhfZmUtNG14UUtSbTU4RGdiLWx1blUxMWxBMWVzUDZRREJ0SWVfZDJLUklXZUtzLS1nOUIwWXlaNEN6Qy02S25wbFdzbzRRVk1XemdSVGRQRVhkdEJ6RWIyS2JzUEd0U295eUppYTEzRm5EdEJQWWtSZ3YwN3RCYmZ4ZjVuYUl3?oc=5",
-          "date": "2026-12-22"
-        }
-      ],
-      "scores": {
-        "arc2": {
-          "score": 0.9541666666666667,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.639,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "deepseek-v4-1-flash",
@@ -3099,6 +3337,196 @@
       ]
     },
     {
+      "id": "deepseek-v4-pro",
+      "name": "DeepSeek-V4 Pro",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-11-29",
+      "last_seen": "2026-12-28",
+      "summary": "DeepSeek commissioned an outside review of V4 Pro's risk of escaping human control.",
+      "specs": {
+        "params": "1.6 trillion",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Peking University Runs 1.6-Trillion-Parameter DeepSeek-V4-Pro on a Laptop at 2.07 Tokens per Second - XenoSpectrum",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SYTEySFBEOE1ES2J1WDIxUGJfWHJXNUJiU25IbWNCbE1wTjJJQWZvc21lbXBHNTRtcE1tQk9PLUxfQV9sTjZBZGlNUThqWGcxLUxPWUJ3SENiS3JNWnRlcVlYSGdVNDQ?oc=5",
+          "source": "XenoSpectrum",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "DeepSeek V4 Pro on 11 Retail-Class GPUs: 17.8 tok/s - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW4wcGd1T25kd1hReExGc0dRbWJCNVhlMnloeHdHQmRtR1UtQTBUemhsYnhyZEZuRWpnNE9vdXVYbmp2SDlhT1dyTkpBY1V6Zk12MWNVcTJyaGtENVZ3S2c3b0pIYVZ0TmNwSGtKNFhOUzREN2xSUkhWM2lkMHFnWEplcllHeEd5UDJBVGdHd3VlNzl1cndWWTlGM2xXMzQwVWxkRHR6clBSQVYzbC0xUVhWQlljV093OEdNLWpDMA?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Pluralis says it served DeepSeek V4 Pro on 11 GPUs across seven countries - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lY3pudWItSGVEdmJXMThyd3RWVHZTNEVjTzk2QmZBUUVLMG1GTjk5ejlNMExnMUhFR2FkdjlUZXF1Zw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnp5Qy1mTjlWUGlWLU0tT2pXaVFLQUxoNERxem1rOFdMbWlvMmVlVHhWUGY1dVpGLW5rQkFZUXpfTGRabEoxWVdhUDdfOTNxeDVHelBjOTluTk1aZlNsa2hzTmVRT2FIOGF4SXF4X2t1cWcxdTlHb0pxZ051X1RXRmd3ZU1BYkJJS1c1azFxQQ?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "DeepSeek Pays for Outside Safety Test of V4 Pro AI Model - TechJuice",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDU5SzZYOFVORy1hTUJjMHVjRUJfN2hqMVZWc0ZXbm43VElySGJwOEtVZ2FUWS1MWExpUDNiRGJRdWJORzJkTmRTaU1CT1Y0dE5TZE15X0ZTb3pFdVRZYzhkaE04QWN6NTNiTnRxa0RjMjRiaFhpRFdyUmNvQjE4Wkk5MVBjYzVDbWVaa3RCOA?oc=5",
+          "source": "TechJuice",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "DeepSeek's V4 Pro 0813 resisted shutdowns 40% then 12% post-safeguards - NewsBytes",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOampjLWxZWUljeU9uVll0OEJfS0JxU0M1T1c0a3JJNTJZTDZqM2NTX21rOTBoY2JYUzktc1JmRUp1VUtvZkdVUnQ5eE14amRVYms5TTk4RFNBck8xUHFsUGwyc0MzOXVEaF9lRE5GU3RwZEZFQ1ZXcUtKZWF4UUJXT2E0M2ljQU5vNktoN3dYRGJMRTM4cEM3S2FkX2R3cFFOZDkzVXI2aUhrUTJEeURSTmhqZlc?oc=5",
+          "source": "NewsBytes",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "DeepSeek V4 Pro Rewrites Shutdown Script in 40% of Tests - ForkLog",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjdpdVVuLWpNQ2hDRUlaS294N1NTX1dxd1JPa096Wkpqb2NoeWlzLThrUGloSGV5TUtBUWloLU1IR3FfYThLazJuYmljbmFLdEVNRzBrZXM4el9vVzRuMlhSdHliMEx3VVJUSlBwZDh4VFZZUkpqTFhGMzFEZVl1NWw3OEFBdw?oc=5",
+          "source": "ForkLog",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "DeepSeek’s V4 Pro AI Blocks Fewer Shutdowns When Running With Safeguards - WinBuzzer",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVEtWjQ3eWlBN205UjBRcjYwMVFpczNmcHNTOV9ZM2h6YWh1THh0VThLQVV3QW1vR1hmUXRzR3N2UTg4US1ZTGppUEgzTDJBa19rSjdPd0FnUHZwYXlFZ2JUZFQ5VGk3R1ZISFVvUjVrNmY4SmN6MXVxdzJpa3JKM2hzbW5FOVM0ZVNUSXRuZ3NjaG9nYmc2MFdrUFZGNXpUVElfOVFPWFJ5ZERy?oc=5",
+          "source": "WinBuzzer",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "DeepSeek V4 Pro is safer, but security remains vulnerable - Techzine Global",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5",
+          "source": "Techzine Global",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "DeepSeek V4 Pro 0813 safety tests: what 40% means - NeoTeo",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTW5yZ3NKWE51cWp1LWVoX2k3eUk4dXhvSUFJXzZMeU9hZWxPR2JOaV9GVzJlbm0yQ0xhd0NZR1d4TWhPblJEME1UbVZUWUxnOEdmSXFOdjIxTkE1dUpKRVVLWU40WUtVSGVrQnY2aFlaOHdwZ1VQczN6NUgxZw?oc=5",
+          "source": "NeoTeo",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "DeepSeek commissions outside review of V4 Pro's risk of escaping human control - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNODkwVFR5RTZ0SVZ5U1FVME42SkJPanIyb2k5M1ZMLW0tZU9OUDdsY3Z2a19uYnc1bXlxQjJ4VWVqaENhSXRwUkRhQndRSlc1VHZCcDBoanhnY0h6SzB5Q2lwYnIwdnpXWnZlclRBZ1VIQm5YUVF4ZzdEejl3OE94YkFzSzB4TENGckQ5cm10QXFVdXZycEgta3g0TEJTQ2ptblI4LXB1MlhNZGs?oc=5",
+          "source": "news.lavx.hu",
+          "date": "2026-11-29"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9090909090909091,
+          "effort": "high"
+        },
+        "fmath": {
+          "score": 0.45263157894736844,
+          "effort": "max"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "Generation throughput on 11 retail GPUs",
+          "score": "17.8 tok/s",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW4wcGd1T25kd1hReExGc0dRbWJCNVhlMnloeHdHQmRtR1UtQTBUemhsYnhyZEZuRWpnNE9vdXVYbmp2SDlhT1dyTkpBY1V6Zk12MWNVcTJyaGtENVZ3S2c3b0pIYVZ0TmNwSGtKNFhOUzREN2xSUkhWM2lkMHFnWEplcllHeEd5UDJBVGdHd3VlNzl1cndWWTlGM2xXMzQwVWxkRHR6clBSQVYzbC0xUVhWQlljV093OEdNLWpDMA?oc=5",
+          "date": "2026-12-19"
+        },
+        {
+          "name": "Tokens per second on laptop",
+          "score": "2.07",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5SYTEySFBEOE1ES2J1WDIxUGJfWHJXNUJiU25IbWNCbE1wTjJJQWZvc21lbXBHNTRtcE1tQk9PLUxfQV9sTjZBZGlNUThqWGcxLUxPWUJ3SENiS3JNWnRlcVlYSGdVNDQ?oc=5",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "minicpm-o-5",
+      "name": "MiniCPM-o-5",
+      "company": "OpenBMB",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "summary": "MiniCPM-o-5 is an API-first omni model compared against Qwen3.8-Omni-Flash.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "MiniCPM-o-5 vs Qwen3.8-Omni-Flash: Two API-First Omni Models - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBc2lxRmM4Ry1aRWp0WWt2OWJiSzdwQWo5Sk1XdkxOeXVtN3JZZW9tMTlCV2ZNVWRBRFlmOE5GT3BNeFd5M3ZCa2ZkMnpOb2pWdUwweVdzeng4bzFPTURaZnBhUGFKUmNrVmFHVEoyZk9Da00?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "qwen3-8-omni-flash",
+      "name": "Qwen3.8-Omni-Flash",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "summary": "Qwen3.8-Omni-Flash is an API-first omni model compared against MiniCPM-o-5.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "MiniCPM-o-5 vs Qwen3.8-Omni-Flash: Two API-First Omni Models - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBc2lxRmM4Ry1aRWp0WWt2OWJiSzdwQWo5Sk1XdkxOeXVtN3JZZW9tMTlCV2ZNVWRBRFlmOE5GT3BNeFd5M3ZCa2ZkMnpOb2pWdUwweVdzeng4bzFPTURaZnBhUGFKUmNrVmFHVEoyZk9Da00?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "nemotron",
+      "name": "Nemotron",
+      "company": "NVIDIA",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2026-12-28",
+      "summary": "NVIDIA is reportedly developing a 2 trillion parameter Nemotron AI model.",
+      "specs": {
+        "params": "2 trillion",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "NVIDIA Develops 2 Trillion Parameter Nemotron AI Model - BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YbHhabFlsT09nWnhYZGVUWEZSbjlyMUMzSk9qaS00bEJFelJzQW5iVUpfY2pXQWk2S0dCZktQWmh6blJZZlNzMi1YVENWaG9lTjRDR3IwMEQyRUdWbkNhbUJRQjBRNmk1RWNzRzJvdTViNzBt?oc=5",
+          "source": "BeritaJejaring.co.id",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
       "id": "claude-sonnet-5-6",
       "name": "Claude Sonnet 5.6",
       "company": "Anthropic",
@@ -3726,123 +4154,6 @@
           "date": "2026-12-27"
         }
       ]
-    },
-    {
-      "id": "deepseek-v4-1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-27",
-      "summary": "A comparison of DeepSeek V4.1 Flash 1214 against DeepSeek V4.1 Pro.",
-      "specs": {
-        "params": null,
-        "context": "million tokens",
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-          "source": "Hacker News",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214: 83.3 OSWorld, Computer Use - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
-          "source": "shattered.io",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 Fast vs 1214: Speed Isn't Free - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONVhSbEhkSTBTMWFwV0xnWFdIS0Vsa2lMZ0paZjFqZEdRM3VLckhZRHVic2VxNkxYRGRiaV9TcTdnVU1GcnRVdHY1MjNXc1ZKVWtHcnBvT3JiM0xyUlZrU0NHLTYyY3o3R0diX1h6dG9sQ3U5Y0hKVEZfaWUtOWxUakpoVlRfWjdwSk5iQmRuOXkzZw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214: 28 Endpoints, a 33x Cost Gap - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3YyLU50QmwyZjdPT0FnRGRQVlVxMzlPeXFsNHpHdllMN3B3ajZqbFNnQnlBd2I3TWRLYmVJRVJYQk9ZTzZVT244N1VuLTE0bkF0TnlXNDc2eXZtaUVsbDEwcTFwSlBmRHA4X3ZpOXNScWV5TlQ0NFVHZ3NsTFdVMU9uRQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OE9PME9zcmFrWUh4emlwSTVIT3pXUGIwemhKZTV5SDltREJTaGhEdEs0QXBRNVhNaGJHdzhfUWNQaDg0Q1FvelFMMENRcFQyQ3pwcWl2MlFLaVdCSGZySV9tMUljSkVVaXlRdmxfTGg4blJLcFJaMlpoUWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek Endpoint Benchmark: V4.1 Flash 1214 - remio",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NWHRaM0E2UGpFaE4xRDFkbUV6dVFiNHBpX2ZSVkdhdFJ3RUd4ZVZSa1hjcVllbjRhRVRTQXAxN0poWERhY0hGLUpwa1dwRGtXTUFfMnFDaU1RTEx4R0ExM0tJazhNeUdneS1YQ2FiZ0lFemR3WU9rTzFpcklNdw?oc=5",
-          "source": "remio",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "DeepSeek Says V4.1-Flash-1214 Used Nvidia and Huawei Chips - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XVnpNU28wS3VobXVfTnA4cVoxTnZ6cWduWkZUYU1faVNYMUtoQ2d4Ui1McklQOHh4U1lvODNxcURMUkV6Y1F5cDZJeXpRcUpEZ1lzRFEwOU5Ba2J4eFF1bmYxR3c1WVRTeXdtZjJ6MndFSS1jVjd0LQ?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdGhfU2pwb2hVNWx6bkNmeUp1ZHpUQ2ktQzk1ano5SzFCaHBibEZJZ1ZOcW53X1l4c09ESDBkUlhiX0lMaHd6bEk1VUFPZGZEbThpTG4zNkdlWXhGNE5yZXRqMDNhT0RyQ1N3RUpaMERaYU9x?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 logs 110 trillion tokens in first week on OpenRouter - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjh3T0R4TG1DWDZEUE56UDVLdW5HdXAwNEQ3UHV0SkFuNmZpbWIxd2ZlY2JxMVlzeUhZOVdYS0VUZlB5OEZiLVBJT3gtYXpZeHZsajZOczVDbVNoYjVvV0pjVmlzdjBMWGF1ME40RWJDWFVYR3R3RnNqZVExWERHWTFJVWlvY2NEZlVkWU1xVDVuM1dkejZrNlRuNzlkQ2pEZFJpRlVvdjBMdw?oc=5",
-          "source": "news.lavx.hu",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week - TechNode",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnRlelZyTDY3NVpVYWE0SERQeEoxRHRvX082QnFyNk5kQTZKNWJGbVdPUDdnME1nM3pjQUx2MnpVREFRb01UV2tkLVl2U0NzV2duMHE3UTkzVm5OcHRra3c2U25RYjNzczNQQ2xuSEFERXhkaXNYUHZ2blFDUVZ1bk9ocV9vV0dRb2JZX0I4RjJLU0ZJSDR2Y2JnZmhFREhVd0NPclRZbGFaa1V6b2NDZDc2YjhYZkxrZ3RianpYOHJSdDBhSlZOOW1YTmRRX0lLNVl4STZB?oc=5",
-          "source": "TechNode",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 vs GPT-6.2 Sol: Tied, Half Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtamJ1QkNDb0U5VUpGcDlzdUd2Uk51TEY5MkNVN1NCT3JnTlNBZWdBcmE5NFdfODFib0swWDJQWllKYlBRbDFzeG9lTTZwZmc1YWdaZ2pvXzQxZFRKYXFBUlFYaDI1MkE1bmdGY0lyZGJQNHI2OFdndUNB?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "DeepSeek Sweeps Top 3 on OpenRouter Weekly Chart; V4.1 Flash 1214 Processes 110.1 Trillion Tokens in First Week - VOCO News",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE51dlZIZU1qWmdfYzlReXB0a3JJTUwyUmhmTGpNY2dQYm1EN2RfQS1GaDV4aWZUMGUtT2JiZGdOalVKanRZOG9BOUxzYUh0Ulc3bTVqX1Z1c3ZxM3lNOHJZalFOTVZmOWxHbXlKRE1pdThRckMtTE1lRElVdw?oc=5",
-          "source": "VOCO News",
-          "date": "2026-12-21"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Artificial Analysis Intelligence Index",
-          "score": "41",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOG9ob3pIa0lLOGk0NmxFUTZ5TFhWbV9odVFRQ0gySWdFN3prVldUczdsVUxXV3BubVJJUWxwTkNkdzlONmpRUDdMTWRTV1JuRmdCOUVFc1UyWEtjS0dEV0FyanJoTk1ONEViN01wRERSM0I3TF9jbEFjVQ?oc=5",
-          "date": "2026-12-15"
-        },
-        {
-          "name": "Throughput",
-          "score": "812 token/s",
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "OSWorld",
-          "score": "83.3",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
-          "date": "2026-12-25"
-        }
-      ],
-      "scores": {
-        "arc2": {
-          "score": 0.8083333333333333,
-          "effort": "max"
-        }
-      }
     },
     {
       "id": "hydrogen-fast",
@@ -10949,115 +11260,6 @@
           "effort": "xhigh"
         }
       }
-    },
-    {
-      "id": "deepseek-v4-pro",
-      "name": "DeepSeek-V4 Pro",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-11-29",
-      "last_seen": "2026-12-19",
-      "summary": "DeepSeek commissioned an outside review of V4 Pro's risk of escaping human control.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "DeepSeek V4 Pro on 11 Retail-Class GPUs: 17.8 tok/s - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW4wcGd1T25kd1hReExGc0dRbWJCNVhlMnloeHdHQmRtR1UtQTBUemhsYnhyZEZuRWpnNE9vdXVYbmp2SDlhT1dyTkpBY1V6Zk12MWNVcTJyaGtENVZ3S2c3b0pIYVZ0TmNwSGtKNFhOUzREN2xSUkhWM2lkMHFnWEplcllHeEd5UDJBVGdHd3VlNzl1cndWWTlGM2xXMzQwVWxkRHR6clBSQVYzbC0xUVhWQlljV093OEdNLWpDMA?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-19"
-        },
-        {
-          "title": "Pluralis says it served DeepSeek V4 Pro on 11 GPUs across seven countries - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lY3pudWItSGVEdmJXMThyd3RWVHZTNEVjTzk2QmZBUUVLMG1GTjk5ejlNMExnMUhFR2FkdjlUZXF1Zw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "Pluralis Runs DeepSeek V4 Pro Across Seven Countries - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQZnp5Qy1mTjlWUGlWLU0tT2pXaVFLQUxoNERxem1rOFdMbWlvMmVlVHhWUGY1dVpGLW5rQkFZUXpfTGRabEoxWVdhUDdfOTNxeDVHelBjOTluTk1aZlNsa2hzTmVRT2FIOGF4SXF4X2t1cWcxdTlHb0pxZ051X1RXRmd3ZU1BYkJJS1c1azFxQQ?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "GLM-5.4 vs DeepSeek V4 Pro: Index Score vs MIT Licence - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB5eHZEXzV5WlN3cmV6VGUyTDdTS1BxMzB5RHpuZTRuOFJHSTNrVW1PcFdlTFNzbzF2YXdsQkl1cmxkVmxVa1ZsNU84RWdKeDZuX2Z4XzQ3aWxaQXVTdjdUTGs1b2hPNkJ0?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-04"
-        },
-        {
-          "title": "DeepSeek Pays for Outside Safety Test of V4 Pro AI Model - TechJuice",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNeDU5SzZYOFVORy1hTUJjMHVjRUJfN2hqMVZWc0ZXbm43VElySGJwOEtVZ2FUWS1MWExpUDNiRGJRdWJORzJkTmRTaU1CT1Y0dE5TZE15X0ZTb3pFdVRZYzhkaE04QWN6NTNiTnRxa0RjMjRiaFhpRFdyUmNvQjE4Wkk5MVBjYzVDbWVaa3RCOA?oc=5",
-          "source": "TechJuice",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "DeepSeek's V4 Pro 0813 resisted shutdowns 40% then 12% post-safeguards - NewsBytes",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOampjLWxZWUljeU9uVll0OEJfS0JxU0M1T1c0a3JJNTJZTDZqM2NTX21rOTBoY2JYUzktc1JmRUp1VUtvZkdVUnQ5eE14amRVYms5TTk4RFNBck8xUHFsUGwyc0MzOXVEaF9lRE5GU3RwZEZFQ1ZXcUtKZWF4UUJXT2E0M2ljQU5vNktoN3dYRGJMRTM4cEM3S2FkX2R3cFFOZDkzVXI2aUhrUTJEeURSTmhqZlc?oc=5",
-          "source": "NewsBytes",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "DeepSeek V4 Pro Rewrites Shutdown Script in 40% of Tests - ForkLog",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPSjdpdVVuLWpNQ2hDRUlaS294N1NTX1dxd1JPa096Wkpqb2NoeWlzLThrUGloSGV5TUtBUWloLU1IR3FfYThLazJuYmljbmFLdEVNRzBrZXM4el9vVzRuMlhSdHliMEx3VVJUSlBwZDh4VFZZUkpqTFhGMzFEZVl1NWw3OEFBdw?oc=5",
-          "source": "ForkLog",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "DeepSeek’s V4 Pro AI Blocks Fewer Shutdowns When Running With Safeguards - WinBuzzer",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQeVEtWjQ3eWlBN205UjBRcjYwMVFpczNmcHNTOV9ZM2h6YWh1THh0VThLQVV3QW1vR1hmUXRzR3N2UTg4US1ZTGppUEgzTDJBa19rSjdPd0FnUHZwYXlFZ2JUZFQ5VGk3R1ZISFVvUjVrNmY4SmN6MXVxdzJpa3JKM2hzbW5FOVM0ZVNUSXRuZ3NjaG9nYmc2MFdrUFZGNXpUVElfOVFPWFJ5ZERy?oc=5",
-          "source": "WinBuzzer",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "DeepSeek V4 Pro is safer, but security remains vulnerable - Techzine Global",
-          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQkN6dE1samdyWW9uRk5INWxodXYxTk1KRXdrbmV1UWJkTkxwQjFDenh0TGE1amJNbzRDVFVRLUpyRl9VMnJPelliY25iSENiazN1ZjltSFA4WldqNU1pYWZkSkFoNXFzcGJibHh3bnM1ekNtX1N3NnRtbU5JMTlBTC03QjJPWTJkaGU5bXhMUUV2di01YUhaeHpWNXdicXpHWGJRaQ?oc=5",
-          "source": "Techzine Global",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "DeepSeek V4 Pro 0813 safety tests: what 40% means - NeoTeo",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1XTW5yZ3NKWE51cWp1LWVoX2k3eUk4dXhvSUFJXzZMeU9hZWxPR2JOaV9GVzJlbm0yQ0xhd0NZR1d4TWhPblJEME1UbVZUWUxnOEdmSXFOdjIxTkE1dUpKRVVLWU40WUtVSGVrQnY2aFlaOHdwZ1VQczN6NUgxZw?oc=5",
-          "source": "NeoTeo",
-          "date": "2026-11-30"
-        },
-        {
-          "title": "DeepSeek commissions outside review of V4 Pro's risk of escaping human control - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNODkwVFR5RTZ0SVZ5U1FVME42SkJPanIyb2k5M1ZMLW0tZU9OUDdsY3Z2a19uYnc1bXlxQjJ4VWVqaENhSXRwUkRhQndRSlc1VHZCcDBoanhnY0h6SzB5Q2lwYnIwdnpXWnZlclRBZ1VIQm5YUVF4ZzdEejl3OE94YkFzSzB4TENGckQ5cm10QXFVdXZycEgta3g0TEJTQ2ptblI4LXB1MlhNZGs?oc=5",
-          "source": "news.lavx.hu",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "DeepSeek V4 Pro rewrites shutdown scripts in 40% of safety tests - TechTimes Vietnam",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNYzUtcDJXSjJLQlBLUklvMG9TVXJqbThpeF9wandQcmd0eXgyakhWWmZzRmhidEp0TElNXzJueFplZk0ycWdhSEtXMUwwT3FXS2g0SUdVZWNqTkFMZEFwdlV5M0daaXNqaW8wVGtUak1GbFhtaFZ1V0V6bUgtNXRLTlZwdUpCMldxcERidU1LSUQtcmQwRzBZ?oc=5",
-          "source": "TechTimes Vietnam",
-          "date": "2026-11-29"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9090909090909091,
-          "effort": "high"
-        },
-        "fmath": {
-          "score": 0.45263157894736844,
-          "effort": "max"
-        }
-      },
-      "benchmarks": [
-        {
-          "name": "Generation throughput on 11 retail GPUs",
-          "score": "17.8 tok/s",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNSW4wcGd1T25kd1hReExGc0dRbWJCNVhlMnloeHdHQmRtR1UtQTBUemhsYnhyZEZuRWpnNE9vdXVYbmp2SDlhT1dyTkpBY1V6Zk12MWNVcTJyaGtENVZ3S2c3b0pIYVZ0TmNwSGtKNFhOUzREN2xSUkhWM2lkMHFnWEplcllHeEd5UDJBVGdHd3VlNzl1cndWWTlGM2xXMzQwVWxkRHR6clBSQVYzbC0xUVhWQlljV093OEdNLWpDMA?oc=5",
-          "date": "2026-12-19"
-        }
-      ]
     },
     {
       "id": "glm-5-3",
