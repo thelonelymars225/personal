@@ -1,6 +1,688 @@
 {
-  "updated": "2026-12-30T19:40:37.859Z",
+  "updated": "2026-12-31T06:40:08.477Z",
   "models": [
+    {
+      "id": "qwen-audio-4",
+      "name": "Qwen-Audio-4",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "summary": "Alibaba's BABA-W launched a new-generation Qwen-Audio-4 series of voice models.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "speech"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Qwen-Audio-4 vs Sesame Preview: A Voice You Can Call - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1zaVo3bDVrTi1Rb2tCS1RDU2pXOEljcENnWlFaRTJxZGMyM29yU3VfVlhmeERIYnpmNWtOR3BNQnJNZ3E4TXAwRlNpVzhlYk81eWFONGZ6b214NlhGN2c0M1hmSkc3NkRnRTIxY1NB?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4 vs MAI Realtime 1: Price, Preview, Proof - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1EcXZGelBpNmJsYVdweVhhZW5KbzV5RkVidkRLVENUczNEREZ0ZFJvamJaUjNSYWMwLTNjQXVnV2NDVFhpU2h3UHJjNEhCQkx5UGpPQ1FTd21zM1k2enVBZEg1eFoyMGNN?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4: Live Adds Standby, TTS Leads Voice Boards - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9iRWxlVFY5SHVDbW5DUTQ3RnBJUURBTXNOVjZTNm5NR0t4UEtXZ2d0V3JrOVV3cE9acUg2ZklyR1F6ZTlYbU5aMHlhek5kd0tEWDVRNXFoUG04TGx6cjQ2RUVRdHk3TFlRVlVxeFNoX1g?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4 vs Grok Voice 3.0: Flat Rate vs Standby - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBqVzJpLUxZRkNDSWVGTWhBeFBEOVB2c3kwQWI3TlRCeFRlaWVycFR1bjc1Mm1zWndvMk1nODlfd3B2NlNEeUdiTHVCbV9GM2dsNzk5MG82em02SkNBbDZKbmJKWDZuQ1poMEZ3dk9B?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4 vs LingSante-Live: Priced vs Uncallable - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5IbjdVOTJzWTljSEN6V3BYR0dUdHE0YWZ2ZVFhamtUdnpHb0ptd183TDU1bDRHbGNQSEtFODNmUjZoX1dXc3dOeVo3OEk0TDFZSXN6VVBjWFJhN242WWRmUG5sMjNaWWdLbjJaN0xR?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4 vs Phonic 1.1: Scored 90 vs Unscored API - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwdzhkWThBcDg3SEhuZi1nVXBSNThNNVU2ZDAzU2xmOG0zVUo3U2NvdlA2ZHRYZUZMNHYwMkNzdTVPRXRCTzhqZ3JrYUdjanFnaXc2Z3Q4Qzg3Y1plMDlyVUpJaXFGRjN1?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "BABA-W Launches New-Gen Qwen-Audio-4 Series Voice Models - AASTOCKS.com",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW9rV1JfMDhSWlhQeVNRUWVVRnc3OXdMMXhVVWk5MGpQcld0YkpBRlVRal9rOFVhRTZocTNPNUYwdGdVSkVRMnRJejRvMzdxOGdWa3dkMnNjNDJhTjJWd2JSYktmbjJmdEZNd2dTRjV4dzRLZmxBVm1XQVV2MF9EbUd5WjJPdw?oc=5",
+          "source": "AASTOCKS.com",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip - Tech in Asia",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
+          "source": "Tech in Asia",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips - TechNode",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
+          "source": "TechNode",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5",
+          "source": "MLQ.ai",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba releases Qwen-Audio-4 voice models and runs part of the training on its own chips - Business Upturn",
+          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZlVtLURWRXVjSnI2OW1ZMnBRR1pvTUZEdlNXS3BsMmw2MUlUdTRJVGxvTG1PYWEwOXdSR3VUdGJYVWNCbU5JVmxNdUFJdVRaMWV4VXYzQmMyX3Y2Y3YtV2pfVzZYa3c0TUdjbFNXNFdIRjNhME1Jb0g4QVB4OU5fZDJyMnNnN0Z4ZUpQWnQ0VTBlT2lTbC1YeFhVWC1YbmNWUmdYbGhGd1FnaHprZ3Y5NGNzb3hNY0k0OFNOS2tLRm8yTWJiY08w?oc=5",
+          "source": "Business Upturn",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "qwen-audio-4-tts",
+      "name": "Qwen-Audio-4-TTS",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "summary": "Alibaba's Qwen-Audio-4-TTS is reported to top both Artificial Analysis English speech leaderboards.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "speech"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Qwen-Audio-4 TTS: #1 on Speech Arena, but a Near Tie - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOU1VKTXFzNXpMc3VTamUwRTJ1ejk5NnJaajlydExqdmozdlg5T3VxTi1GQTdZeDZpbTVIWVRJMDU2Vl8wdnA2ckhCVFFhM2NzcE9wbTN0YnhiN3VLQU1SeG15M09ocEJHN0NkZWd3enJJTTAxN2RKanFwWF9QUHBDTFNoM3hEUHpXMjJ4Vk4tYXg4X2EwMHlGcXV3?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Artificial Analysis ranks Qwen-Audio-4-TTS No. 1 in English on both Speech Arena leaderboards - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5lSkEwWmVUZEdhb09kUWxLWjJmVll3QVl0cGpsOExMMngySmVYNGs3OGZwTjY0SkYxdXQzYjZ6SUNPUQ?oc=5",
+          "source": "Digg",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS vs ZONOS3-Small: 1,370 Elo vs Open Weights - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCcVQ0ZmZkUk12UHlkWnNaZnR5LTB6Y0p6RDEyNVIzNlplNU9KTEtNaEtXU0RqdTdGVnU5YjBraUFXbkZYaWRjWjNmOHRnYjhMVmtRengzWndjRjJ5SkdBa29PdnJnMUF2WUxkbHY2TFg?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS Goes Global at $20 per 1M Characters - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA5T1FNS3F1bExSbjkyZXJTaU9uS2QyRHZDUGpyT3lpcHE4ellSY1pfN0h5TTE5YXlFZUR4cDRYdFozeUpRbndPcjJPWnpwTUljd0xnVkl2Ql9BMVRUczJlNzBNZ1R3VEdRQ00yeklVU0hYWjg5?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS vs Sesame Preview: Rate Card vs App - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBnNGZyRTdxOVFFdDA5R0FtSWMtVDlXOVU4SFNTRFY3NUgzeVdYbUpCWVY0X1FCWjRTbXpsVWNqdUpPRzhnWVp5QjFSWXBFYjY4TXMxTGVVaEk4WTRsTERpX3pFdEVQWDcybEk0NTFUZWxnb1k?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Alibaba’s Qwen-Audio-4-TTS tops both Artificial Analysis English speech leaderboards - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSjFOcXJSOHhBbTN1NWxucHFlYUVjZ2ZENExnOGFqLThSTEJpaHZWYUwzZjVuRFpfWjRuYzhUREsxM1c0di1fYWhuZmVUNmcxZlIzekktQUQ2amY3LVpzUmU0cGtOWkRRaU5ZZlU1U0xOS2hTTDdGZnNjZkZwY0JwcC1GTlo?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS vs Seed TTS 3.0: Split by Language - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tSE4tdjRGU0c0amxWVzkzeHA4ZmRrMUtlc1VBMEtILXBXcXV5WWU0UWF0aVNQdFdHZmhwVURsbFpvN0R0NDZvYmEzRmh2bzhfczdxcFNBWS10TTZxNkFvaFBhSFJ0dE1EUFVPc1JlWEQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS Tops Both Arenas at $20 per 1M Characters - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RWkdlUl9PWkVERjFjaXk3VzByVzJ4THZxWkt4cDBKVGNtQ0FtaHVKNlBiNjRWUUc3eG1mMXRjOWIzWE5KYUlQZUVXeUdWaEZCLW5lQmh4bVBUS0NtbzhuZUZNOENRd0lZcnN1TU81TFNiTEJSWmFDNk9LYw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS vs Sonic 3.6: 70-Elo Gap, No US API - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEMTY0NnpYNUFLYkZ6TFh5cGFqY2ctTkdmOWdjSEF3ZUlRN0VFQ0k0VV9DM0tZNjh0a2RCdDdGZ0p2YTZFWkxoQUlOVUpQVUdSS09naUZnRWJFX2VxelU3c191Y0pTRlRMOWtYZ0dDS2ZmR2JQcGg3aA?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS vs ElevenLabs: A 115-Elo Cloning Gap - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkcGZ0dTZqcVJzMmpTaDZXQVJjcndlcU5RNEpINTZua2R4UVB0WHRmRUJudXNBQW05aTRsZmVwNG9jUC1zbnRnSkZ4d2ZWSHRzQTB2am9sOGJROEpyODVtMWYzOXg1anF5YmJfOGpR?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS vs 3.1-TTS-Plus: Same Price, 60 Elo - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5U0JJOWdYYnNoNXNkbUd2XzJkd2NjWGE0LWNkMHpucjVTU2NEUk1aZ01BUFBsczdZS3JDWEVUZTU0X2s3RDZBSUdDZmZQMlNKeEFXU3BpWmJUY0R6X0MzWlBzbkl1NDk2VzVPOUUtUEZsSW9ETHdUTkhZdXhwSlE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Audio-4-TTS vs MOSS-TTS: 6.6× Price for 29 Elo - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjRDSUpzOE5xWWFvc0pLSUFkcGFsTktoRE9MTXhUSWphNlFoNTBRX0J6VXlNWmwzSUJucDRvQmFkMXUtalVlSDVxRFhqeURnOWFDdjBhV3JCc3N3c3N2R0VOcFhTRFQ3enlRMko5NTVKV2Y5cnNDNndWejZERGRsTQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Elo",
+          "score": "1,370",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBCcVQ0ZmZkUk12UHlkWnNaZnR5LTB6Y0p6RDEyNVIzNlplNU9KTEtNaEtXU0RqdTdGVnU5YjBraUFXbkZYaWRjWjNmOHRnYjhMVmtRengzWndjRjJ5SkdBa29PdnJnMUF2WUxkbHY2TFg?oc=5",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "qwen-image-3-5",
+      "name": "Qwen-Image-3.5",
+      "company": "Alibaba",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-31",
+      "summary": "Qwen-Image-3.5 debuted at CNY 0.08 per image and supports 100-round edits without distortion.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "image"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Alibaba’s Qwen-Image-3.5 Takes AI Image Editing Beyond 100 Revisions - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1rT3ZiNHgtV0M2S0thX1I0aklPTWQ0YklwaDNwVThpYUE3RVd4Z05RLWZuVnhxclVNMGZjY0R6SlBUc1pDT09mNklpdHRqQVRmRnhVY0FVM0EtWWI0eHhfVVlQQmFxWE1FSjVmR3VzYw?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model - GuruFocus",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
+          "source": "GuruFocus",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing - MarkTechPost",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
+          "source": "MarkTechPost",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Image-3.5 vs Qwen-Image-3.0: 126 Elo More at 40% of the Price - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80eWViS3gxUlQxekJKYzlHUml1Y3RwZ1hVeldwR2hYOVB4UnJqbTczU1FfaXdUdFJGVmdYSDhITWtPMjlxX1lxVURpN0ZIMmlfeUxyU05iMTB0bHNyTXBVXzFBUDYtdXhVTDlHUlJzS3pvN1E4?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Image-3.5 vs Nano Banana 3: Cheaper Editor or Better? - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CYUtSWUFNOWZMUWJSTG9QY2tVYmVRQ3pWMDRTcWZSZjB3LUJaVXZKUlFLMlYzTWZnTXkxb19CVFI0Vl9xZ1NueUNheENJYjlXanhpd3VieWJFdnRtV3BYZDdMNGxWVHl1NlptcENaODZTTWc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen's New Image Model Takes on the Challenge of Consistent AI Editing - Analytics India Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEw0R3Bid0wzSWFIZ2NTbmllclFfbWxhTHVtY2dJNG1DYVhxNUpmTGpDdWgxb0phdnlvNEF6dFltZkxzWlZHNTZ4SUpwUGk5bXlwYU41S2tMT3piZmFnZTdxSEw3Ykdva1FHZHRrRWd6TmYyaHltbU1tN3B6UmV5Q0FHT1FJaW8yZjZEcFJLZjJBZi1xOEthdzlHV09zNDUwYjFPUjlwVElwYnc?oc=5",
+          "source": "Analytics India Magazine",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Qwen-Image-3.5: 100+ Edit Rounds, 1481 Arena Score - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits - The Defiant",
+          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
+          "source": "The Defiant",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits - The Decoder",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVhiN2UxY25MVkNnX1dzVjlxeXFZNVVvQUlzRU1CTmg2WVpmVGZ4c1lQc3ROTmk4ekRXZGxIOHhyRUo1MXJQNXZwWDlWcnl6aFlyend0OHhmamFXaXZLNHlTWkxYb2I4NHlqRTl0eWViQWxyX0tqb215RFRzTTRVWF91TTlfTjVRTXEyelFSNkhHQnFZYndoclZOMXFNTHhkQUp4dl9sWFk?oc=5",
+          "source": "The Decoder",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Alibaba says Qwen-Image-3.5 keeps image details intact across long editing chains - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmaDc2LWdnNGdfR2E3dWc0UkhUcURUN2lXcHVtRHc3SWxnZ3F3aTVabzhLMzFLelJaR09LY05ILUM1a1F1R0QyMkt6aFVVR002YzN1bEt3eDBfLXhTdDhPajQ3NzlWRDdpOXJEaGt4bFFDVlZKeFc1RnNB?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-30"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Elo difference vs Qwen-Image-3.0",
+          "score": "+126",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80eWViS3gxUlQxekJKYzlHUml1Y3RwZ1hVeldwR2hYOVB4UnJqbTczU1FfaXdUdFJGVmdYSDhITWtPMjlxX1lxVURpN0ZIMmlfeUxyU05iMTB0bHNyTXBVXzFBUDYtdXhVTDlHUlJzS3pvN1E4?oc=5",
+          "date": "2026-12-30"
+        },
+        {
+          "name": "Arena Score",
+          "score": "1481",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "name": "DeepSeek-V4.1-Flash",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-09",
+      "last_seen": "2026-12-31",
+      "summary": "DeepSeek launched its V4.1-Flash model.",
+      "specs": {
+        "params": "748B",
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization - The Detroit News",
+          "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnJfenAzdXFSdnNScHNMS09OaUMyTXFsSDNyc2hXaVoyZldKMHlUclp1THpkU1p4dDlMbWdVVzRWTmRpRm5OYms2alJHV3BUaTE5THQ3bERmWWRjbnY1RVBWMG1kUEdaSndmbmF4Sm1ZSS1CU18wS2NCNV9BRFBOOUhhNVlFczdHNVdwbjRMb2hKbmFrWFVMQ21PVUl1X2ZaRFpxU2xteU8xckdiaUVsRi1wOXRTbDhwUEJQUDBtTnZqNmp1UHJQcnBoblFsZTduMjFVNXU4S0FJR0xJenRweDN4TlV1QQ?oc=5",
+          "source": "The Detroit News",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash: Next-Gen Lightweight AI Model Launches with Open Developer Ecosystem - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE05Mkh4WElwOFNoLXBHSlhPbGxETTRTcGcyb1NZeGNUcWhPdi1uYzd1UkdyS2xzU1lwSDQtY1oxbkY3ejN5R0x0b29kck9qb1QtQWRoVkFyOA?oc=5",
+          "source": "Baidu AI Cloud",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash ranks second on Arena’s Agent Arena Index with 1,154 points - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers through January 31 - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Perplexity Makes Amazon Ergo 1.0 and DeepSeek V4.1 Flash Free to Subscribers - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlRLTG94SmFVb2llaWFxRlBoampQNTVkUWJFbGJsX08tMjdHb3JIRDY2c29hcWpUTHF0aFgwcXA0ZFFJZFRZV3BkRDZVOXdwQkEtVkhnNDBTd2ZGS3FQbVctSERteWRUOVgtTTBhajRwaEd4WmlscE9oSzdHUGhTSldYZHd2MkZVbFE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Ling-3.3-flash vs DeepSeek V4.1 Flash: 41 vs 40 on AA - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
+          "url": "https://github.com/cr0sh/leo-public",
+          "source": "Hacker News",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash Technical Analysis: The Evolutionary Path of Architecture-Driven Model Optimization - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WZEMzS2huSTJ2d3N4NmRMeXRrNEk3bWtvVmtYYThuU3V4aWM2RFJrdE9qYXN4ck9sakR1RWVfQWM5a1NEYjRpajQwenhfVDcxdWpCNXRjTQ?oc=5",
+          "source": "Baidu AI Cloud",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Nutlope reports 1,200+ tokens a second with DeepSeek V4.1 Flash Fast - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT - Pandaily",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTBxbUl4Z2JsRWdESGdRaUhmNDR6TEl1dklfdE5lRm91ZVpiTmZTU0V6bVIxSG0wV0ZIdWU5cUhMTGdsejhWaml4RmlqdVU3SFRmbFU3aGswVEVUNFRvZjR2Sm4xM2hXeG5MWkdPbFowanc5X0FZRVpvMjAzZ0g5bjI0Q0s2V2JNMHNKclY2Smp5R2N0b3lOUA?oc=5",
+          "source": "Pandaily",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash delivers premium-level performance at 2% of the cost - HiTech.Expert",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CMk5IR2pzMWE5REZJWTdQbWViYjBEeC04a29kUlltbEFQMndJZkV6M016SWhFZVZkUUJjc2NLaVNNeVlNTjlIaEFqVjZXMlFNREl1Q3dSZUFRX2drM21POGNHOGhGQmgxWjRuQmJuR0xnem9D?oc=5",
+          "source": "HiTech.Expert",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek V3 vs DeepSeek V4.1 Flash 1214 : pricing comparison - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0RwckZRNURmZmxYUEowUm1Dalc4ZG9uaGl3N2xYRF9FS0QzMm1udE9mU0RJWkN1Qml2cGxqYkgzemlxRVczQ0hQaUt3b2ZPZjlEbFhlVXRUZ2RRamY3cktpSXdYUFlWdlIxdnFXdHdaSzJQejRIYmpHSUJ2aGU0YURR?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-24"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.8983585858585859,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.7291666666666666,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.6736842105263158,
+          "effort": "max"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "Throughput",
+          "score": "32 tok/s",
+          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Tokens per second",
+          "score": "500+",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak81eDVtT1FGYVhteXllYUJRU3Q2VjFNYktFSE1OVng5VUVsWXFXY1dtbVJHcE9vSS01aEtpX1k0WmJURkhyY3NHZDZLRHNrb3BNdEFzMWNfZGlFdUc4RlJUZ011NjNkQWFUY1Jpc2dmdndFWWZ4X2RacVBpX1MzTjV4THN6d0hZeU5CenlhY0VoWTBCOE5vR0xnNzlvTDR6WDJnY0pJRXFQMUczQlU2d3czLVNyZ9IBuwFBVV95cUxQUEpWcnl1R3JqU2hSNlJhOXV0MldwRmR5LXBEcm96YXYwRzNVZE9ZblVrS0FpcnJ0TF82RDVvbXNDRllPRXlOTFZmLU5Md3pWcUd4NHlpYnk2SnB5c3VpZEpPdHdINzFZaDhzTDhuUkRWQnJwTTJ1U25IOERDcXd4bEJtejBqOTljYUppY05lMFRadi1lUUhjYlVIWll4Zlo0eE5SMjRSa0RoZE5kMWRLaTJ3S0F6WUo5SkEw?oc=5",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Local inference speed",
+          "score": "12 tokens/s",
+          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "Artificial Analysis Index",
+          "score": "40",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5",
+          "date": "2026-12-25"
+        },
+        {
+          "name": "Agent Arena Index",
+          "score": "1,154 points",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-pro",
+      "name": "DeepSeek V4.1 Pro",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2026-12-31",
+      "summary": "Compared against DeepSeek V4.1 Flash 1214 in an analysis of the two tiers.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Muse Spark Open vs DeepSeek V4.1 Pro: Real Models Only - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRnVUX2dtNHpYY3gtR09Dd0x6Q3VySjRnbW1wMW01dHdQX0hYX01jWDVhNjRzUjNvLWNWRGN1QV91X2c2Q29sSmtUWTdmaEZaazM0R09HWkRGeUNPVUR3dUJYZEhFdE9OMVhiWkFteU9EcG5SSlE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Gemini Helium vs DeepSeek V4.1 Pro: One Side Missing - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95cXl0M3hZcmwxTzNCZWtQWFN2b2ZLMTE2MllGM2l2SlF1Wmx6VVRXMXJON1lWekYxTWI2U01TakEyTDFibWMyOG5qdHhXYnZsVERKQ0d0SFExcGFRYjNJZmRVZWlGSS1tWnAzX0Z6d3U3djg?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Gemini Helium vs DeepSeek V4.1 Pro : un côté manquant - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56WkkwQmt5ZlZXaVBmbjl6TDRDd1hKa2toNkpsOGl4dDgxbUg3Y1ZUOGN5T2JYaGZaSzRpbkhVMjFXdTZzWGhMWmR4R3Z0MUhjNnlPZzFtb1FGNjNtUFVwcFdLWF81Y1RDSGw5MmVYSFVidlZFVElR?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Claude Opus 5.6 vs DeepSeek V4.1 Pro: The Tier With No Card - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rX1hIY3kxT0djVmdveUExQjFSV0d0X0loMWRDWFlkNzhGX19fQ0pqRkFHVDVSXy1yQTRtSnF5NG9ZY1hkanFtdjUwMWZhLVpNeEc1bGMxS01CZWRVN2pOOTMzZ0JXWVJrazg4OV9kMW5NenE4Znc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Edge0-145B vs DeepSeek V4.1 Pro: The Tier That Isn't Out - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RallUd29SWm5ROGZQVWIya0VsSldVaFZuRTlXLWRlRGo0V3FKMHlkbzFORksxZGk0TkNUWHF0ZUE2V192UDVVeWN4bEpaMWtBUk9wNlpqNmRZM1ZQV09rcTcwRmxCcWRRa0VBMVpaVQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Olmo Preview vs DeepSeek V4.1 Pro: Neither Is Callable - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR0RpZllNcUJPT21ZS3hiT2ZCZHhrMUlkUWtwOHYya292MGxsTXUwLXJDWVpRRHNvT0ZWbVhPMHV4TG1zQVJDVVdUcVQzVEpicHM1ZVZQek5hdzNsNm9kTEIyMXZJejNPQmx5RktOSXZuck1lNEFSVmRyN0RKeVh2aFNoQjNOdHZ1WVJXZURzVQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "INTELLECT-4 vs DeepSeek V4.1 Pro: One Ships, One Is a Name - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yaTZERVhyb1FDZ0V0R0pSZXM1eExhV2ctMUMyQ1E3RVY1ZXp3QXRjWFNpWlU0Ym1tUDVRNlBIVl9ScjFIaVNYWlpPWkhVaW92NEtmVDRMbUFBMlpNcmdmUEoyY3lITnE2U3Bsd3NQVXE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "OpenAI Voyager vs DeepSeek V4.1 Pro: Neither Is Public - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GY0VjZWt5QkJlTG9uc0YwUGlHSVRHNGxPRzZQSmRZSTJjT0RFRHp6U0U2OTZuUlNzd084S3NCSzRJZkxLZ1lRdGRJd2ZKd0VXbTBlV1VxcUJ5SU12WkttQzRDWFVJZDNEUFNv?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "GPT-Ada vs DeepSeek V4.1 Pro: Neither Has a Price Yet - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTcGlaSF9Zc19DbG1nSk56RS1GSFBxbzd1UXNkMlQ2cU8tRUpKTS1vbFpuVmZmR25TYUxxM1R0X0V3MF9xVDhlQUpkcXN5c2RxeUFmUlpsQnlUQVJERmJKaUh1Ymhoa01nVUNN?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-21"
+        },
+        {
+          "title": "Mistral 5 vs DeepSeek V4.1 Pro: V4.1 Pro Doesn't Exist - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUV3dVOGlGWEFKQkYycVhqNV85bjVDQ2I3WXdfVV83S2p0VzJPbHJ0U24tbTVNUmFBN0FYX2lLRFNCMk5oWmgwSVhQQ2VxT1gwVTFwaWhTLTZ5RTd6SnNnR0tkbDE3dDB3RDFXQWRR?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "NemoChonk vs DeepSeek V4.1 Pro: The Tier That Isn't - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50eTVqVGpXcUxDU0t2dUoxZHF3NktqVVFHR21LcG96V3JfYnlUdllSaUhlUHlmUVQzZFFwam1KN3FZeGxsbVZGdkMxWDFwS3dOT01iMWtFZC0wUFNDbTRjWWE5azZMMkhCaXFjMERn?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 vs V4.1 Pro: The Tier That Isn't - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUM5TnhJYUVLUTNwQmt5QUkwa3VHdHEtZXhuM0JHMGhJSHdyVGhDeDZiWlJ5ck9OTGRoX3NpQzgyNjgxT1htM25qcWI5MFlaOFJCdTdGRHBPb2dyUDVxRS0zZE9xSjd5aGhIaFRJTmFrUldPbVhXOUk2clN5S21BV0xB?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-15"
+        }
+      ]
+    },
+    {
+      "id": "grok-5",
+      "name": "Grok 5",
+      "company": "xAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-14",
+      "last_seen": "2026-12-31",
+      "summary": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "New Grok Model To Be Called Grok 5, Elon Musk Says It's Beating All Publicly Released Models On Some Tesla/SpaceX Benchmarks - OfficeChai",
+          "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFBVdUFZa1UybTlRT29KMTVTNk5pZ0hoN3NNeXpCR2E2U1pmMkkyMTJFc3Jmb2Zvb3VleVJmN3pRYlkxRVh0QnZaSg?oc=5",
+          "source": "OfficeChai",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Next Week SpaceX Grok 4.8 and Early January Grok 4.9 and Grok 5 in Late January - NextBigFuture.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalN6QmhQSEFyQWplbEY0WS1kd1BxTXFlOFFTSEdTZGVkRG1PcVdyR2oxU3VlYUE1T2F3dXF1T3hxR1NHdE10eE5YSGFzdEZrdEdpaDdoejB4Vm5GSkFDOWdJYmkzVWpxS3M1VzJtMVpDYzA4YVdscjhjSmhvYUlybU5taTBSV1UzZHRUYlZtVlN0aXJqVldVLU1nb0JkejZqc1U1LWJzSnZac243WjlGWkZJbEZrR2dZSW51VUVTNA?oc=5",
+          "source": "NextBigFuture.com",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Grok 5: Is It Out Yet? What xAI Has Confirmed So Far - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBrendPVkxxcG1LSzJSUkpscks4b1VGeXlOOGV6N0FXN3hLY3hpRzMwQ1B4eExzM2o1REw5RHdMX0hpVHc?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-11-12"
+        },
+        {
+          "title": "Grok 5 Emerges As Musk’s AGI Target While AI Safety Warnings Intensify - Yellow.com",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBONUdUZWZ5WXMtOTJKLVJLU0hhLVV2a2pYemM0aUNScU40cmkyaEtHdktvdnhMM2dpbUhoMk5LNDRlLWJOX0tmY0hqemFmQ3V2VHBaM1dXS09nS2Rrdmtn?oc=5",
+          "source": "Yellow.com",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "Musk Says Grok 5 Will Be xAI's First AGI Model, Even as He Backs AI Slowdown Calls - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92VkEyREZzcUlSdk9QVkNtSkpneVVueV85cUtWa1dycllLb0oxMlNXM1loSS1Za1pNVEFWdm1fSkhNWFJnemZSTWFmb0M5cFZoY1pYR3NlYkoybWdpekdGMjFQQ3JOaWUzbVp2WWZfU3pPLUptV3c?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-09-14"
+        },
+        {
+          "title": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough - BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaHlTQnRiRm82eWFiNzJwbDRMREVDWWZ1bWxxZUpQNmxwVGN6dlpET3RWeVF3QzlsYXhWUHRzbWdYNzlRR0JpM183Um9WLU1SS2JZOXR4WXVTZmFvRjFZ?oc=5",
+          "source": "BeInCrypto",
+          "date": "2026-09-14"
+        }
+      ]
+    },
+    {
+      "id": "muse-spark-open",
+      "name": "Muse Spark Open",
+      "company": "Meta",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-10-15",
+      "last_seen": "2026-12-31",
+      "summary": "Meta released Muse Spark Open, an open-weight frontier multimodal mixture-of-experts model.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Muse Spark Open vs DeepSeek V4.1 Pro: Real Models Only - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRnVUX2dtNHpYY3gtR09Dd0x6Q3VySjRnbW1wMW01dHdQX0hYX01jWDVhNjRzUjNvLWNWRGN1QV91X2c2Q29sSmtUWTdmaEZaazM0R09HWkRGeUNPVUR3dUJYZEhFdE9OMVhiWkFteU9EcG5SSlE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Muse Spark Open vs DeepSeek V4 Flash Latest: pricing comparison - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHlENXd2VTAzV3RENEdlbEtIdmc1aUFHLXk5VHhGT3BjdlFMS2FBV25tUEVZblJjY0V1UVU1dGNYTlp1bmZLdml1cXVMbmNqbUdGcmh6VWFpMHRudTRLRTVHcHprdDMxZU1WX3dwWjRJVjh0eGhxNi1FSGZ1b3NWOFVfRW0?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
+          "url": "https://huggingface.co/blog/meta-muse-spark-open",
+          "source": "Hugging Face",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Meta unveils Muse Spark Open, the new top U.S. open weights model — and it runs on two paired Mac desktops - VentureBeat",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM1FzN21LNDNtZDF6TmVXc2xQcU5BQUtrYUk4eVFSb3E2NERlOUoxb3VtN2J4REdMVkhDMFNIam9Ja29EekFuZm90dWNvbExEdGNNVXJLX0xPdjFMa3l2UHAtUHNKWnJQY0RVeHBlOFNqREhpVlBib3hkRzRjZWlNOWQ1V1dFTUJZRXNoR1ZVcm5Mem5MbXR1RDcyTk12T05sSWhOV09Iak5DdUdFcWJxVXlxZ0ktblZPQ05YU25QVmM5aHhtOHVnN2EzUEkwZjJMRTY4?oc=5",
+          "source": "VentureBeat",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Introducing Muse Spark Open, The Most Capable US Open‑Weight Model to Date - Meta AI",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxQTR0N0dqcHl2SFlORVRDWlZ2MFg3c1l3czJ5ZF9pQVJMd1FFcTBzTjdfQ00ydURKSVpESEloR2hhVzNJTkIyNU9XalpybnFmdWlJYjhHV0k?oc=5",
+          "source": "Meta AI",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Meta releases Muse Spark Open, a new ‘open-weight’ AI model - The Guardian",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0RHc3czZERxSklFc0VnWGlpTDV4VUpjVDJONmd2Mm9XYlRKUE5TUWUyNG1BVFJ0c044WGtINDBuR3VnUEdXV1puNkhveWx6QXdWT2tyc2RpUm9qS2M5eFI4ZVlnM3VaRE9mdVgtZDVOS1NwdGJMVTVJWkNVWHFiaHVfVnZQLVRQaU5JcF9nVi1aT0loWUltUnRKaThnVmdqaVV5UjdVMkxoR1E?oc=5",
+          "source": "The Guardian",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Meta launches an open-weight AI model that runs on Macs - TechCrunch",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlZfb0U3cFViMUxwX19EejMxOTNmczEyTzU1YzZqZGhaTnR6dVFrVnVURUVqbGpENzRRWnViS2RrV0pLUkZxcVd6R01DRUhENmZ0azlMTmhNMEh1VnYwNzZndF9qN29GSHZDWXZQSmFrd19lS3E5STJTekhTaW9ETjhHLTg1R0tMTERPTUpNN1M?oc=5",
+          "source": "TechCrunch",
+          "date": "2026-10-15"
+        },
+        {
+          "title": "Muse Spark Open, the Most Capable US Open‑Weight Model to Date",
+          "url": "https://research.meta.ai/blog/muse-spark-open",
+          "source": "Hacker News",
+          "date": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "grok-5-beta",
+      "name": "Grok 5 Beta",
+      "company": "xAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "summary": "Musk opened the Grok 5 Beta to select users after Tesla and SpaceX benchmarks.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Musk Opens Grok 5 Beta to Select Users After Tesla, SpaceX Benchmarks - BASENOR",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYXQzVTF0NGtlb1JMU1AxblBFQW41RWFqQ2lyNE5NNWZDRVkwV1RqVUFyalJlMkxoSHpzM2c2X1ZyMWROTDNYMXVSZVVzWmhUT1EtR29ZaDZKMS1mbzNfbW0tVjViY0tHVXB5V2lhdDVkeENXU1FEVjdjRzA4NktWLXdIQi1xbTBPSk1TYy1rajJvMGJmeWl0TFhCVERIeDZ3bWtreVBB?oc=5",
+          "source": "BASENOR",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Elon Musk Announces Grok 5 Beta Released to Select Users, Says It Outperforms Frontier Models on Tesla and SpaceX Engineering Benchmarks - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtbk4wb2g5Q0xYc1Rta1ZFRDVNM3laV0IxaDNhaTZyWkUxbVRhYWo3WEZlazI3TjV6dF9zN202cmlTaXZsMjlDc0x4WlA4Nlg4aktSWXRxWkd0b2hldURYME1seFlRX3NhRkxvanNIRWNVZ0dGNHc?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-31"
+        }
+      ]
+    },
     {
       "id": "magi-2",
       "name": "MAGI-2",
@@ -190,168 +872,6 @@
           "effort": "max"
         }
       }
-    },
-    {
-      "id": "qwen-audio-4",
-      "name": "Qwen-Audio-4",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "summary": "Alibaba's BABA-W launched a new-generation Qwen-Audio-4 series of voice models.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "speech"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "BABA-W Launches New-Gen Qwen-Audio-4 Series Voice Models - AASTOCKS.com",
-          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOMW9rV1JfMDhSWlhQeVNRUWVVRnc3OXdMMXhVVWk5MGpQcld0YkpBRlVRal9rOFVhRTZocTNPNUYwdGdVSkVRMnRJejRvMzdxOGdWa3dkMnNjNDJhTjJWd2JSYktmbjJmdEZNd2dTRjV4dzRLZmxBVm1XQVV2MF9EbUd5WjJPdw?oc=5",
-          "source": "AASTOCKS.com",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba debuts Qwen-Audio-4 speech AI, using in-house chip - Tech in Asia",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNZXBTOTR2TlBsTnVfLXlLUnpuNkt0OHFDeXpJYWNTelY1WXhpMkplVzczVFNaYWVscDdvelNldXhoaVRWNlh5QUp0Rmg0eGU5T1poSmFfT0xiSERQQlkxRTRDbERUdm0wdDZNMjFOZUJSV3VWbzlnNjZBcEdqTGNoeFpfZWRCd28?oc=5",
-          "source": "Tech in Asia",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba launches Qwen-Audio-4 models trained partly on its own AI chips - TechNode",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVFR4ZU9yWVczRWxCRGdtVjZJcnVFN2xzM3V2SWpyZmdncmNyOTlwb0JXbTlGSnhRY0RRb3ZUVmF5TUNJSGlyYzZmWTF4Wkx5SjBqcVVyeDBwbl9EUW1LVWZzdjdwb3ZOV0IzNmo5N3VCcVB1ZWI3R3g1TlFnenlrMXZ1NnAyaF9GZkYzQnRVMm5lb0VuTXprUGpTX3N3eC1pMjIzek5zbw?oc=5",
-          "source": "TechNode",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba Launches Three Qwen-Audio-4 Speech Models, Tops Real-Time Dialogue and Speech Synthesis Rankings - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03SGR4YU9RR1lReGZaVG04NUE3eDVkOWd1ODJuU3lxTjAyTFByMzNSM1cxbnNUWm1qM3I1QVhlaVV4a0VCNnRvZTF6bEhvTDJWVDFpdklvWjY3OTVUSU1kNXlkSlFId19NSEJhY0RCYTBuOV9DREE?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba's Qwen-Audio-4 tops speech leaderboard, trained partly on own chips - MLQ.ai",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPdW4xdFdMMDRBSWgwU3Z3NWNFUl94TllsSFJna3d3eXR1aE55ZDJpVFJKSzlFZEZBM2wwcVlhY1RkR092OC1zcE5VRDJSQnJJN3oxazNzWEw4bDV6dGVRX3Z5SjV4bDVjX0pJdjA1UDdkRld1cnNtRGdBX3o2bzRHU2praEIxb0FoaDliNHQ3QndQYUhVdXhTdE5n?oc=5",
-          "source": "MLQ.ai",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba releases Qwen-Audio-4 voice models and runs part of the training on its own chips - Business Upturn",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZlVtLURWRXVjSnI2OW1ZMnBRR1pvTUZEdlNXS3BsMmw2MUlUdTRJVGxvTG1PYWEwOXdSR3VUdGJYVWNCbU5JVmxNdUFJdVRaMWV4VXYzQmMyX3Y2Y3YtV2pfVzZYa3c0TUdjbFNXNFdIRjNhME1Jb0g4QVB4OU5fZDJyMnNnN0Z4ZUpQWnQ0VTBlT2lTbC1YeFhVWC1YbmNWUmdYbGhGd1FnaHprZ3Y5NGNzb3hNY0k0OFNOS2tLRm8yTWJiY08w?oc=5",
-          "source": "Business Upturn",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "BABA Unveils Qwen-Audio-4 Voice AI Models - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQbUZXbFRHdzQwcXJQUF9IM3k1T2pDSlRnUWx3QmxtTVZJemhyOTdBaXdmNEtDY0tJamdnZnNaZE52cHJoanNzenJXd2N4NG16eEVIX2h5eHAtNWZ2SHBmTlN6XzltWjZQaUo1MDd1WXYyQVBwd005b0tfelp6T0o5M1dIVTI?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4 vs Fish Audio Live 3: Two Bargains, No Scoreboard - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE90RWQwZW4tMWRCdGdvekk1UUhORzF2UVFlZ0NlczlWZjRzUW5pZ2dhT3JpWklMQ1lreFN6TFlkTnJOazI1dzhPWHE5a2dPS1FpQmQ0cWJ5Z1hBcUpCT0tVZG9SUU83Zm5Yb3NtRXFjVzVLQQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4 vs Gemini 4 Live: A Price Gap and a Proof Gap - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBWNEJFSXZ0Ni1tblhFN0JVTHE0VG5vQTExcEFIT3VYSF9GUk9Jc1BBZnpDTlVEX0pIanE0SFhHM2lJbG50SVYxSzlsZTk5cDhWeFZFR0RTSlJSOGRZYTZXbXZXaUl2SXNKYU1xMw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4 vs Eleven Realtime Max: 2.5 Cents vs a Score - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KWlZjc3NRZ25GRHJSVXZBejd0dmlLc1prbWp2RkZ1MkZjeW5LZlZQbzJ1NDdlYW1FbWEtRkJnMkRzMEFWMU5LUDJNNXUzbVA4Y29Pb3NlQ2NMR2sxMEpxZWtoWHM1QjRlZ3h1Q1lxcHMxNk8x?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4 vs GPT Live 1.1: Price, Standby, No Scores - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5NZGxuX1owc1A3WUJDQnE3bHlYSXlpSlVlbkJWZ0pTNXhmR0huZ0VvQW1XZWZZVjh3VlBOQmgwNERUS0FETEV0aUdoMFlweWlxdU02d2M5c0d6TWxGaGJsbU9iek4yVWdfa0Zv?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4 vs Ming 3.0 Audio Flash: Weights or API - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAxRzBUS1VrbEE1ZmFldEVpbzBXVzRvejg2TTBhckxPTFdfUTAxRlZfX2xYSFNmS21vaGtQN2JwWVR2ZWIwYlRlSk1YTkFUV3JXemFHTFdrSURKSGJjakVtMHVOM0JKVTl1d1FfOFBBN0VvemNXdWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        }
-      ]
-    },
-    {
-      "id": "qwen-audio-4-tts",
-      "name": "Qwen-Audio-4-TTS",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "summary": "Alibaba's Qwen-Audio-4-TTS is reported to top both Artificial Analysis English speech leaderboards.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "speech"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Alibaba’s Qwen-Audio-4-TTS tops both Artificial Analysis English speech leaderboards - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSjFOcXJSOHhBbTN1NWxucHFlYUVjZ2ZENExnOGFqLThSTEJpaHZWYUwzZjVuRFpfWjRuYzhUREsxM1c0di1fYWhuZmVUNmcxZlIzekktQUQ2amY3LVpzUmU0cGtOWkRRaU5ZZlU1U0xOS2hTTDdGZnNjZkZwY0JwcC1GTlo?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4-TTS vs Seed TTS 3.0: Split by Language - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tSE4tdjRGU0c0amxWVzkzeHA4ZmRrMUtlc1VBMEtILXBXcXV5WWU0UWF0aVNQdFdHZmhwVURsbFpvN0R0NDZvYmEzRmh2bzhfczdxcFNBWS10TTZxNkFvaFBhSFJ0dE1EUFVPc1JlWEQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4-TTS Tops Both Arenas at $20 per 1M Characters - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RWkdlUl9PWkVERjFjaXk3VzByVzJ4THZxWkt4cDBKVGNtQ0FtaHVKNlBiNjRWUUc3eG1mMXRjOWIzWE5KYUlQZUVXeUdWaEZCLW5lQmh4bVBUS0NtbzhuZUZNOENRd0lZcnN1TU81TFNiTEJSWmFDNk9LYw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4-TTS vs Sonic 3.6: 70-Elo Gap, No US API - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBEMTY0NnpYNUFLYkZ6TFh5cGFqY2ctTkdmOWdjSEF3ZUlRN0VFQ0k0VV9DM0tZNjh0a2RCdDdGZ0p2YTZFWkxoQUlOVUpQVUdSS09naUZnRWJFX2VxelU3c191Y0pTRlRMOWtYZ0dDS2ZmR2JQcGg3aA?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4-TTS vs ElevenLabs: A 115-Elo Cloning Gap - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkcGZ0dTZqcVJzMmpTaDZXQVJjcndlcU5RNEpINTZua2R4UVB0WHRmRUJudXNBQW05aTRsZmVwNG9jUC1zbnRnSkZ4d2ZWSHRzQTB2am9sOGJROEpyODVtMWYzOXg1anF5YmJfOGpR?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4-TTS vs 3.1-TTS-Plus: Same Price, 60 Elo - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFA5U0JJOWdYYnNoNXNkbUd2XzJkd2NjWGE0LWNkMHpucjVTU2NEUk1aZ01BUFBsczdZS3JDWEVUZTU0X2s3RDZBSUdDZmZQMlNKeEFXU3BpWmJUY0R6X0MzWlBzbkl1NDk2VzVPOUUtUEZsSW9ETHdUTkhZdXhwSlE?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4-TTS vs MOSS-TTS: 6.6× Price for 29 Elo - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNRjRDSUpzOE5xWWFvc0pLSUFkcGFsTktoRE9MTXhUSWphNlFoNTBRX0J6VXlNWmwzSUJucDRvQmFkMXUtalVlSDVxRFhqeURnOWFDdjBhV3JCc3N3c3N2R0VOcFhTRFQ3enlRMko5NTVKV2Y5cnNDNndWejZERGRsTQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Audio-4-TTS vs Fish Audio S3 Pro: 102 Elo vs 95.8% - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBvWTB4RFlBOEhFeDhoTkNnVEhDM2x0ODQ2Y1lhQlc3Tklwb0U4MXQ4bXJvdHVjMUZLRi1EeXBqYVZId29GTGNJQVRwU1FwckM3bEtzNWtZWC00SHRxWjY0SVZIM3d5YjdYVUpmeC01czRkbzBOXy00?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        }
-      ]
     },
     {
       "id": "grok-4-8",
@@ -1375,113 +1895,6 @@
       ]
     },
     {
-      "id": "qwen-image-3-5",
-      "name": "Qwen-Image-3.5",
-      "company": "Alibaba",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-30",
-      "last_seen": "2026-12-30",
-      "summary": "Qwen-Image-3.5 debuted at CNY 0.08 per image and supports 100-round edits without distortion.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "image"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "BABA: Alibaba Unveils Qwen-Image-3.5 AI Image Model - GuruFocus",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOenFQN3VkRlRka0RFaVFSSFczSWYxTjhqSjlOLV9nRERSVzBrM1k4R3VoSEQ4RFZ3NWVicEZ2WjI4WUZuekFVRW9HQ1g4OTl0X1U0MnQ2WkJsVHhOSGpCdmhoYjlmTEFZY2R0QlR5X0FSWkVpQkFHTk1yUmVibVRJZTJ4Zm1Kd05qTzQyQ1gtbw?oc=5",
-          "source": "GuruFocus",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba's Qwen-Image-3.5 Debuts: CNY 0.08 per Image, 100-Round Edits Without Distortion - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFAwOHRtT3MxUjB1TWNhSFF0cVltZGRxOTRWaFlZVk9qOHRtUXF2OTEzMm5LemdQTUg5TkUwRk8xMk52aXRGWHBxbmNpV1o2RnoyUVQ2eDV6eGU3V2ZOVENEaFY3N3BEcWRleFowSXA4N3g3ZnZYQ1E?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba Qwen Releases Qwen-Image-3.5 for 100+ Round Image Editing - MarkTechPost",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNLTN5TDJfem15OEI2N3dZeHJRY1RrWFdsUU05U0ZvOGhOWDJmVDlrdkhjWVFfZ1VfWW5wV2pJUWE4ak9Gb0Zwanp5LUJqUDVWNkczX21SVGJiaGdMSlRnY1NMT0czZ3IxR1FWWDFtUFZTQzJXRmc1WndrSEwxVm5pNG1jU0tuakdRWHQ00gGLAUFVX3lxTE0tM3lMMl96bXk4QjY3d1l4clFjVGtYV2xRTTlTRm84aE5YMmZUOWt2SGNZUV9nVV9ZbnBXaklRYThqT0ZvRnBqenktQmpQNVY2RzNfbVJUYmJoZ0xKVGdjU0xPRzNncjFHUVZYMW1QVlNDMldGZzVad2tITDFWbmk0bWNTS25qR1FYdDQ?oc=5",
-          "source": "MarkTechPost",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Image-3.5 vs Qwen-Image-3.0: 126 Elo More at 40% of the Price - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80eWViS3gxUlQxekJKYzlHUml1Y3RwZ1hVeldwR2hYOVB4UnJqbTczU1FfaXdUdFJGVmdYSDhITWtPMjlxX1lxVURpN0ZIMmlfeUxyU05iMTB0bHNyTXBVXzFBUDYtdXhVTDlHUlJzS3pvN1E4?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Image-3.5 vs Nano Banana 3: Cheaper Editor or Better? - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5CYUtSWUFNOWZMUWJSTG9QY2tVYmVRQ3pWMDRTcWZSZjB3LUJaVXZKUlFLMlYzTWZnTXkxb19CVFI0Vl9xZ1NueUNheENJYjlXanhpd3VieWJFdnRtV3BYZDdMNGxWVHl1NlptcENaODZTTWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen's New Image Model Takes on the Challenge of Consistent AI Editing - Analytics India Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNWEw0R3Bid0wzSWFIZ2NTbmllclFfbWxhTHVtY2dJNG1DYVhxNUpmTGpDdWgxb0phdnlvNEF6dFltZkxzWlZHNTZ4SUpwUGk5bXlwYU41S2tMT3piZmFnZTdxSEw3Ykdva1FHZHRrRWd6TmYyaHltbU1tN3B6UmV5Q0FHT1FJaW8yZjZEcFJLZjJBZi1xOEthdzlHV09zNDUwYjFPUjlwVElwYnc?oc=5",
-          "source": "Analytics India Magazine",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Qwen-Image-3.5: 100+ Edit Rounds, 1481 Arena Score - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba Releases Qwen-Image-3.5 for Long Image Edit Chains - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBaM0RyTHRqeFhNa2VPQWxxZFZ5LWFLMDN1Q1ZNMkpuSUVfMWxpU1JNQThGRE15Y1BKSk5Bdm5JYnM1WVRMYmRjdkpqSjJtMEUtX3N1YTl0aHRraTh0WUdSTHQ2Z3JKNW8?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba Launches Qwen-Image-3.5 for Long Chains of Edits - The Defiant",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQOVBrd3NGMlU2cDNaRVdwRzFVQXEyNHVnQllLRkt5cjdSdlU2eGJtNVp3blVYY0t5YlA3dURFTWhYTkpISFVUUmpvSm9KYXBYbmRXOG12NFJ1M1Nsc3JZYVV2X1cyalBHTmlGQ1pOWlJURnhaT282OHJOcTJDY2dPeWVGbjIxTVdvWERDUk1BMmRWWTJo?oc=5",
-          "source": "The Defiant",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits - The Decoder",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQVhiN2UxY25MVkNnX1dzVjlxeXFZNVVvQUlzRU1CTmg2WVpmVGZ4c1lQc3ROTmk4ekRXZGxIOHhyRUo1MXJQNXZwWDlWcnl6aFlyend0OHhmamFXaXZLNHlTWkxYb2I4NHlqRTl0eWViQWxyX0tqb215RFRzTTRVWF91TTlfTjVRTXEyelFSNkhHQnFZYndoclZOMXFNTHhkQUp4dl9sWFk?oc=5",
-          "source": "The Decoder",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba says Qwen-Image-3.5 keeps image details intact across long editing chains - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBmaDc2LWdnNGdfR2E3dWc0UkhUcURUN2lXcHVtRHc3SWxnZ3F3aTVabzhLMzFLelJaR09LY05ILUM1a1F1R0QyMkt6aFVVR002YzN1bEt3eDBfLXhTdDhPajQ3NzlWRDdpOXJEaGt4bFFDVlZKeFc1RnNB?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-30"
-        },
-        {
-          "title": "Alibaba’s Qwen-Image-3.5 Targets Consistency Beyond 100 Edits - Unite.AI",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPOWtSREtiTE5EOUlZM2VaN3dlWGh4WGpVZzF2TTEzWFhpTHNFRUt1b0NzY0dNOXVyVVNHbzZyZThaV3g1SE85bHFMUWFuUXJCVVZXU3FpTU5NVFN3ZFE4Um5YZFR0Ym52TVloTGNoOFNDMDB1Y0hsdXM2ek40U2tCT205RUFwbFBNbUE?oc=5",
-          "source": "Unite.AI",
-          "date": "2026-12-30"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Elo difference vs Qwen-Image-3.0",
-          "score": "+126",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE80eWViS3gxUlQxekJKYzlHUml1Y3RwZ1hVeldwR2hYOVB4UnJqbTczU1FfaXdUdFJGVmdYSDhITWtPMjlxX1lxVURpN0ZIMmlfeUxyU05iMTB0bHNyTXBVXzFBUDYtdXhVTDlHUlJzS3pvN1E4?oc=5",
-          "date": "2026-12-30"
-        },
-        {
-          "name": "Arena Score",
-          "score": "1481",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQb0RqWmU3M0NnbGFmbThoajl6djhhT1FhN3dLTFJfZ3V2SFdlRnZhOHZfWUs0a2pReE9qN1htZ2NkYzByOU9ldTQ4LTJQeG5VQmR5ZERucXFITFhFMm5RbkxScGhnMVYtNWx4c3diVzV0S3hlckdaU0ltb3FrTk8wOXRZSmtON2ZpYzlMTTgwOW0yb1VpWTJKejVISGJnREpDd2JNQTZ5VkMyWFJqYURvUFFzWjJZTWRSUThxb1lYa25WU1EtbWc?oc=5",
-          "date": "2026-12-30"
-        }
-      ]
-    },
-    {
       "id": "fish-audio-live-3",
       "name": "Fish Audio Live 3",
       "company": "Fish Audio",
@@ -1581,6 +1994,141 @@
           "title": "DeepSeek 4.1 Flash on a 12 GB GPU, how much RAM you need - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxObk9wekdKZXVZVWcwdk9ZRzJGcjU5N201cTgzTEFwT3JoZjNLLWJfQ2RYVm5LR0FKZzNzZUFVT1V1SzhSLUtBVDE5d3U2dTdfN0toWDNlRFlRNEhpRmI5ZjNycFlWZ3YxOVJRYnRjSWtVYl9MQVRwSVJ5TjFvaXczZmJtaw?oc=5",
           "source": "Pasquale Pillitteri",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6",
+      "name": "GPT-6",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-09-22",
+      "last_seen": "2026-12-30",
+      "summary": "GPT-6 gets improved prompt caching with higher hit rates and new controls.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "OpenAI reports GPT-6 general models proposing protein designs with early binding signal - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5DZzBuYVQwTEtPZ0NkRmJ4cDVjV3ZsdllqcGxsRTctRk8wSlVqcm82TWhvcWI0TnJvYjQ5S3A5X0s0QQ?oc=5",
+          "source": "Digg",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "GPT-6 Rumored to Be a Mythos-Level AI: Can OpenAI Beat Anthropic? - WinCentral",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdWRNTDFraFdETG8yVW53UEJfTjhMSWYxV25XSG50T2JhU1FQRDE1Mkw1UDlRcDJMdjVzME95dS1aSWlCMkhlcGhwd3NIdHdyQmpienNQMnozMS1CUWNTWk16OUFUdEFCcXBSOXNmc2pFazlfM2c?oc=5",
+          "source": "WinCentral",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "OpenAI launches AI model 'GPT-6 Cyber' to detect security vulnerabilities; will Nepalis get access? - TechPana",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzBISlJOQXJaRG03eUdORFY2OHlYd0QzZmc3SUpjbEZUUDdGYzdwTUdGN2RUQ0FTZ2pUbktEMDE0bEpXWUJVSEk5TXk3WDkweVhsS0hVOUpJTUp4OVp6QU9XN0QyWUtVY2phUVBtRjkwUDRNR21lUEozVnBhVFJxZlZQYzlSX2xGZWRLcDZZSC0yejd3UzZybEtrTWhwTzg?oc=5",
+          "source": "TechPana",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+          "source": "OpenAI",
+          "date": "2026-12-11"
+        },
+        {
+          "title": "Grok Build adds OpenAI’s GPT-6 models to its AI coding agent - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-02"
+        },
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
+          "source": "OpenAI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
+          "source": "OpenAI",
+          "date": "2026-11-24"
+        },
+        {
+          "title": "GPT-6 and Intelligent UI for everyone",
+          "url": "https://openai.com/index/gpt-6-for-everyone",
+          "source": "OpenAI",
+          "date": "2026-10-07"
+        },
+        {
+          "title": "A model guide for the GPT-6 family",
+          "url": "https://openai.com/index/practical-guide-building-gpt-6",
+          "source": "OpenAI",
+          "date": "2026-10-02"
+        },
+        {
+          "title": "Better prompt caching for GPT-6",
+          "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
+          "source": "OpenAI",
+          "date": "2026-09-22"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4",
+      "name": "DeepSeek-V4",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "summary": "A developer article evaluates the DeepSeek-V4 series performance and use cases.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "DeepSeek-V4 Series In-Depth Evaluation: Performance Breakthroughs and Developer Use Cases - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5xRXpYZmQtR20wbW10NzJHdmdjT3ZjMHVKbU9JZHd2RXE1eEpkNHF2end4R0Y1MjUwUFB5MkJfUlNqWHJGeWJJUGxVbWd0OEp4ZXhfWlpyaw?oc=5",
+          "source": "Baidu AI Cloud",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Technical Analysis of DeepSeek-V4 API: Optimizer Innovation and Long-Context Breakthroughs - Baidu AI Cloud",
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1QQUh1ZDhlbGF5N2ItVFdHZWZ0TzhETjNLel9lSENZaVJWUDVMUVZfZjRPRkltYjhuX0dKOFdHZFRlcWx1QzBvVWc0V0tsZHNvdG1VUlhGaw?oc=5",
+          "source": "Baidu AI Cloud",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    {
+      "id": "kimi-k3-2-flash-335b",
+      "name": "Kimi K3.2 Flash 335B",
+      "company": "Moonshot AI",
+      "status": "rumored",
+      "confidence": "low",
+      "first_seen": "2026-12-30",
+      "last_seen": "2026-12-30",
+      "summary": "An unconfirmed leak describes a Kimi K3.2 Flash model with 335B parameters.",
+      "specs": {
+        "params": "335B",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Kimi K3.2 Flash 335B: What the Unconfirmed Leak Says - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlY1hJT1hUODk3THFKYXRZeUVsdU9hMG5JenB5ZVM4a29KU28yNGZGZ0hGdGV1TGppcENwb0t3MTZsZTN6a0Y0OGx1N3A2RjF5czR2MGlvSnNJeTRLTHNXd0RJd2Myc0t2bkpxMzhfaHZtSUtnZlE?oc=5",
+          "source": "OrcaRouter",
           "date": "2026-12-30"
         }
       ]
@@ -3044,6 +3592,232 @@
       }
     },
     {
+      "id": "gpt-ada",
+      "name": "GPT-Ada",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-20",
+      "last_seen": "2026-12-29",
+      "summary": "OpenAI's GPT-Ada is reported to help physicists make progress on decades-old problems.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "What you’re missing without access to OpenAI’s GPT-Ada - TechCentral",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBwUlkzeVdjY1pwMDRhckhCVmZpSlp1MlNzY1RPMEtPVjVuRDM0WGtBaUpOZWs2MEUybWZORWFKWkM4MlJSWk9fYVBjQUR5SmllS3BiZ09nZUpYUC1EaWltLTBVdXdxVmNVam9DU3hXOTh5REk?oc=5",
+          "source": "TechCentral",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "OpenAI previews GPT-Ada for editable 3D animation - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mNEtFSU5VQ3BRMlhxc0R2SWprbjdQTHZCVTV3Q09jaGV6SUJIa2c4Y29GaWU3dGNhUnh3S2txN0RaNXZ3OFkzVDlFcWdUbXZxQnNVM2todkhsbU5FZEc3eUxFdThPaS1jeFJMcWVlYnlCWmZyaWpJTUtn?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "Frontier model access split: _xmazu contrasts invite-only GPT-Ada with public Opus 5.6 - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzY18xVl9BS3EwT2p6cDZtM0duQXl6ZG84bTVFV0VVNmR5M0ZLSWlvLXFIZlV1bVdrZkpqektPRzd5Zw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Microsoft Unveils GPT-Ada: A New AI Model for Complex Problem Solving - Small Business Trends",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnpGZGV4aXRmTzRiZjBwcWJaVnBKZ2s5eEpVNG5pNF85d2ZRYWVLMkNaRDdPdjNBLWRCRWtsVXlScThnS1g4dnEtd1hyQ0hUQjZ0MXdxRklfQk44UlFVTlctZDJ5YUFGTGs0MFRVU05ZejNQbjQ2S1Npc2ZBb21abFlrWUUyUVRvME96SmhvdktmVkdoWGRNNm01M3A?oc=5",
+          "source": "Small Business Trends",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "OpenAI distributes free game made in just two weeks using new model Ada - 게임메카",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVlhKQWQ0OHJnU3FWNjVIdDRQTmNxRlJCRzhtbkxOWlVuODdmMHJvcUlwRUd6V0RKSWtDLU1vc1ZfMXVXY2VRNERzTzhZUlVCWVA2djNTNHg1MXRf?oc=5",
+          "source": "게임메카",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "OpenAI’s new GPT-Ada model targets chip design, robotics and AI research - WION",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeEp0VU94YWtXUU5fa2pLWUFxaGN0WEpKc09PSGlndG55T0J3SVd2YkhiMFQtZ3gxSE5lcGhjNFp4cUF6ZTg4ckktb1ZlUmF3cC1WbHpKdld1bGFqNVRQd1VDZGttMjJiNTc0d19XZURkUk9XRWhldzNzbndjeHVQM1RCWnhOY25uX3d0UU5HZG45Y2VqVDFHcG5QcmJMbXBpM05sUk1PakhyS3haUFN6OVMxeHo4Z9IBuwFBVV95cUxNVVRrbHRib3R6WHJYZko3bV9RTUFLejRmbXRaazJORFp6OUxMaFluWThVajZKWlNSUVh3dmlLeEZHRGRYWDRBdGZoLU5PS3JaVm0yZlJDbzVXd25yeXFUUHBnVktIRjVwcldFWGxyMGszMm82MWRlTzhUWEx4VE9sR3ZJS1FYcDc4Qk8xYnFzd01vdjd3LW1ZNDVLTkNMZHZSZG0zLXNUdHRmYmdUMVpMRFFEYkRQdm80Z2JJ?oc=5",
+          "source": "WION",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "GPT-Powered Bitrue AI Bot Celebrates GPT-Ada Launch with Special Rewards for Crypto Traders - BeInCrypto",
+          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1a1ZrbkhDWThFODNGcnROd09ST25IaEQtZ2tpRldfcU9CMDIzUGRCenFXc24tYklqZzNzbDdoaHNGSWtJVzY5YWs3dG80dER4UDhTQ3czdjlCZzZnT2c?oc=5",
+          "source": "BeInCrypto",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "GPT-Ada vs Grok 4.7: Rate Card vs an Unpriced Preview - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNzZSSTRtT1hmRVR1R3ppcGlOdHZzQ0VGc0FPT0lOaGhLb0RReXNQMzBtbFJnamZ5TEN4bTh2b0RxZ2RWaGFwdC1QVm41OFNaTVFBMjBlZkhvNDFVNEdz?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "OpenAI's GPT-Ada Is a Discovery Machine It Won't Sell You — and Anthropic's Own Data Shows How Fast the Race Is Moving - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kcFk5TUY3SE1ZZUdQaU5CdTM5a3EzSm1PbVZsN2lnWmxqeVZiWndwV2p2Q1U1aUlOZV9QQ2dmZDNDa0lTVWx5T0NERVd1OEkzYXFrc0NTRF90MHM?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "GPT-Ada can build chips, robots and games. OpenAI just won’t let you near it. - Yahoo Tech",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVNlZHNBbHg5ejJXTGpBaVgwQk1MLVBJOVNoV2VXR09vOTQwMkd1aHROS21aRWt4c195TDA1Wk15WnBfRmpwVG9PSTBPNGxYYk9ld1R5WWNRYUd6X2tpaFhsN3pnX1R3SDV5bVNsZ3FyVFBGLWlYQzZDRXVHV2lFaTRB?oc=5",
+          "source": "Yahoo Tech",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "OpenAI Launches GPT-Ada: First Time a General-Purpose Model Takes Over Robots as a \"Core Capability\" — Can Specialized Embodied Models Hold Their Ground? - BigGo Finance",
+          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsMlRHWWdEekFqNTdWR0o4MlNYS3BCbzFrd3FzY1dpSldmMWYyUXBxdnBpSHpGeU03SERQenFscjNLVjVhWmdQakxlU0pKakZWTkxkXzJ3cENhVWtiV3JCcUFjcVItOWlRREFUdjA4dXpRMVp4R1E?oc=5",
+          "source": "BigGo Finance",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OpenAI Introduces GPT-Ada, An AI Model That Can Handle Days-Long Engineering Tasks Without Human Help - Mashable India",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR3gtVTI3MUZ0cF9KRDJScVJfMlZVY2ZUcFNmNnQ2RjdaZ2ZReG1LTk1jQnpEbm9HNkdFaWxHM0Y5Z2FwM2ZDV3hIQTBvVUFwaFBHbUQyN1ZlLV9BRlo5UWVST1g3cFp4cV9NRTRNak5WWDZmSVRjUm81X0RIVDhFTVdXQWpaTGxNWnJ1OXp2Y3hfM1VBalNGbFR4YjdoaXJLLWlNbzlQVUhGY2JaTkIxMEpkTF9NdlF1TXlrdlB6d0hJeHlNMF9SV2JuVE9POElTRnc?oc=5",
+          "source": "Mashable India",
+          "date": "2026-12-23"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9640151515151515,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9438596491228071,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "gpt-6-3-astra",
+      "name": "GPT 6.3 Astra",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-06",
+      "last_seen": "2026-12-29",
+      "summary": "OpenAI introduced GPT-6.3 Astra as its new flagship model for the hardest work.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": [
+          "video"
+        ],
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "- OpenAI Launches GPT-6.3 Astra With Audio And Video - iTMunch",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15VFYtblRDZG8wNkYtVDA4MWhBaEZ4aTNTYWNHelJCcDY2NmpaS0pVSWwxRV9YMWZnMlhBUWt4RUpqT0tMQUhLeDdvWi1OckM3VlhIVy1IX2QwQU02RmpkWVBucHZCQUE?oc=5",
+          "source": "iTMunch",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "GPT-6.3 Astra vs Gemini Helium vs Claude Opus 5.6: The AI Model Race of 2026 - Analytics Insight",
+          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcmF6SzJXWWszd1B6TXBIU3N1enVGdzRwbkJnRnp6VThWZ3lic2pkZkxlcWY5ZDFzMmJnMXMwVEdYUUxuUHRjZldZaE53WS1JbXdEVkhabGZKTWJ4Tkk2MFhPUmVKd1hhMzQwVnFMb2NtM29xOHlBdVNEbk01bVYtZlF5LV9NcVo2enVUSllfSTlOUjdHRVFsaF9jYXhMRVZselVHRWY4eWtaQTFxcFVoMHpiUi1YdzJXR29jMWk2eEhQdVozNVlDRGhR0gHXAUFVX3lxTE54bHFRWlZveVNfRWV2UWNnc2N6bWdmTm4yRnp6V01mU0w0UF9GdWlTdTluRmJHQk5RVldqMVNPMWNsRnVTdEVhUnU3SHQxdVBGZmw5blljNzY0Z3BBNHpMczNJcEw2NHJIUl91YWxaempkSEpmXzFPUVZ4V3RQVnVFeGJ6d3Bpc2c0TlZOdWVWbXp1QUFKeFpBQndpWFFfNUNPR3pHWHVRRVhoZFZIYlpvcURTaFBVTDlKNlhPZURpby04b0FpemVrelNqazI0aW05cVhoUXkw?oc=5",
+          "source": "Analytics Insight",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "GPT-6.3 Astra model identifies a valuable item among secondhand goods in just 15 seconds (video) - Zamin.uz",
+          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR1lZUmUyZV9raVZlT3ctc2FfeTFnajQ1Nk5XVG1hNERoN0g3NE5fdko5VWozZEpQSnRPTmg2Mjd4SUh1RnBCNnNvSV9sZGxubGZqTWg2bWRRZEFJSWdGd2x0ckZfcUdnZlptSzUxbFNjT1FfY2Vwdi1GN1ZLQ1drdnFDNTAzUi1BOFNJYy1ZNFljQlI2Z2FYdmNHazd1Qnk0Z1VpRFJrb3pVTV9oRXRKR2tob2l4TDhyWVFsTWhYNGhHTk5LeGdRMzFYODBQc2hGeXpR?oc=5",
+          "source": "Zamin.uz",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVbHgyOVRlZGJVazZ4VzFiaEVZTE5JaFA2VWlLalFtbG9PNGw0cHRBenV0WUNtekFLcm9xcTVsNy1wTlBXVXdFVkVXeUd4QWlqOHVTdndYWGM2VHhybXZ0NnpwcS1mMk1MalZaQjVaZWRCdnM?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GPT-6.3 Astra guessed a code from video but can’t read lips - Around Prague",
+          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWUxbnhSQTFTcmswOW9LMXVxaUN1ZW56WWhKZTBLUWpJM1JaVXNlTk5DOHNPMmFCUjdjU3ZMSlpIRWNpSG1CMGgtWXN5ampVZzNDNXU5X0ptSWhDQ2M4OGZHMW1kbWdMbXlNT0lYZDdYaVFlcGE4YzZEUkJ0cjhYLXZBa0tXYXFRZjBDZnZXMndjODJENGZLZ0RoVTNRdFZVamVVS1NzNVBxZzIxU2FFME44U3g?oc=5",
+          "source": "Around Prague",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Unconfirmed rumors of an imminent OpenAI model, GPT-6.3 Astra, with a Persistent reasoning tier - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBuSWU2UUtDa2F0am1US29OaEtfeTZRQXhzMzJIWGdBZzZWMjZQM2ROS0w5c2NfM1AybThhUko4YW1JZw?oc=5",
+          "source": "Digg",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "OpenAI Upgrades ChatGPT For Financial Services With The GPT 6.3 Astra Model - The Daily Scrum News",
+          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2doZ1BLTFo0TmdnWHpLcnROS0xraDV5bGFrcU9fbUc1U2lVOGg4UGhVTzh3djYwUkxiZFlERF9SWlR6QmYtSHZYQ1V4NGcxdGt1UVV1bWdFcEU2YW1wMjNIY3M3VGRxNUpsQjdDdnhtd29PVlQ5aFZGdjE1LVhzS3l6TVljWnhtYkRPTUtaNU9aZWlvajNlNFlNMU1PT2FHN01jQUVvWjBIXzdXU0hV?oc=5",
+          "source": "The Daily Scrum News",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Claude Opus 5.6 beats GPT-6.3 Astra by 4 points on intelligence, but takes 26 minutes per task at max effort - Marketing4eCommerce",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckg3UlpSVzYzVTVtN09yY3FBYTZBSXBIZFd2ZVZzdjJ2bkFrUjBtRHMzS2dBajFHYi1RY2dzOVRzRldwWk5PX1FNSzVnQ0oyT1FER0Q1a2ctbkkxZllOWFdfckRwWngwU05OQXFvYjNiTWxlb2FnR0N2amtMaGxQejFB?oc=5",
+          "source": "Marketing4eCommerce",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+          "url": "https://openai.com/index/chatgpt-financial-services-updates",
+          "source": "OpenAI",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
+          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
+          "source": "OpenAI",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "OpenAI Launches GPT-6.3 Astra for Wall Street - The Tech Buzz",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2RmZTk5TjlGYWRHTTgwTHN0R0E5RXdySE1DazVGRUFWQWU3Mm9UYmJXOEpVNHZGdzdiVE9HYWlKMHlkb2hyTmZHdjlpdVQ3bHhiTFJoUk5BbmZjcGRnd1RFMm5zbERpZ3NTVE1MaWR4TFlwN3lDTkZPblBhc0ZkLU5FTXc?oc=5",
+          "source": "The Tech Buzz",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance - The Next Web",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5",
+          "source": "The Next Web",
+          "date": "2026-12-22"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9652777777777778,
+          "effort": "max"
+        },
+        "arc2": {
+          "score": 0.9583333333333335,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9438596491228071,
+          "effort": "max"
+        },
+        "cursor": {
+          "score": 0.677,
+          "effort": "max"
+        }
+      },
+      "benchmarks": [
+        {
+          "name": "safety test failure rate",
+          "score": "29.3%",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbDRNY2NmTmhFaTRheWFSaGJ0Tk1LS1pnTmxCMXJEZF94WldRZnFqb09OWjhSYzV0bm5NcnZ0dTBZUnZtenlYU2tNNl9OYnhvOVhSQm9qbWtBRHpsTmJvakRvTHhDSndiQ3Q4SHNkUWJJdXVMeUJsMmJVWl9aMV9rSmlDU3pzcy0tX0VDUmdURkVxemUtVzhsYzJnY1VZanNuSUVYbTlpOUFFMVlteGdRRlhMZmNFOGtFeGVKQTBrdU5aRFBFbG1IMkFZT3A3c1NGYmJCVWRxTlQwVWM5WjJRcHZNcllrLTRWRTF1R3hYM3hUTk9FZU5BTVZ3RWFQSGxzTF9uaWhPaHpqcGh4a2NWeERuX2hSeUkz?oc=5",
+          "date": "2026-12-18"
+        },
+        {
+          "name": "Stop trials failure rate",
+          "score": "29.3%",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUNsanlsQ1d6SHNtTk4wMFFZWmRHX0F1d0tudU9nRWlyN19rekRGWE5OaXBrNmV2UmQtTlQyamZkM0N0NUhreTdMdmZ6ZUVzREhweEZ0Tlo3UFpWTUtlTjhydUQtLUpTWWVEVzZ1ODA2ei11R3N6ajZILTF6Wi1zOTln?oc=5",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    {
       "id": "ling-3-3-flash",
       "name": "Ling-3.3-flash",
       "company": "Ant Group",
@@ -3190,107 +3964,6 @@
       ]
     },
     {
-      "id": "gpt-ada",
-      "name": "GPT-Ada",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-20",
-      "last_seen": "2026-12-28",
-      "summary": "OpenAI's GPT-Ada is reported to help physicists make progress on decades-old problems.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "OpenAI previews GPT-Ada for editable 3D animation - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5mNEtFSU5VQ3BRMlhxc0R2SWprbjdQTHZCVTV3Q09jaGV6SUJIa2c4Y29GaWU3dGNhUnh3S2txN0RaNXZ3OFkzVDlFcWdUbXZxQnNVM2todkhsbU5FZEc3eUxFdThPaS1jeFJMcWVlYnlCWmZyaWpJTUtn?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Frontier model access split: _xmazu contrasts invite-only GPT-Ada with public Opus 5.6 - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBzY18xVl9BS3EwT2p6cDZtM0duQXl6ZG84bTVFV0VVNmR5M0ZLSWlvLXFIZlV1bVdrZkpqektPRzd5Zw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Microsoft Unveils GPT-Ada: A New AI Model for Complex Problem Solving - Small Business Trends",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdnpGZGV4aXRmTzRiZjBwcWJaVnBKZ2s5eEpVNG5pNF85d2ZRYWVLMkNaRDdPdjNBLWRCRWtsVXlScThnS1g4dnEtd1hyQ0hUQjZ0MXdxRklfQk44UlFVTlctZDJ5YUFGTGs0MFRVU05ZejNQbjQ2S1Npc2ZBb21abFlrWUUyUVRvME96SmhvdktmVkdoWGRNNm01M3A?oc=5",
-          "source": "Small Business Trends",
-          "date": "2026-12-26"
-        },
-        {
-          "title": "OpenAI distributes free game made in just two weeks using new model Ada - 게임메카",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBuVlhKQWQ0OHJnU3FWNjVIdDRQTmNxRlJCRzhtbkxOWlVuODdmMHJvcUlwRUd6V0RKSWtDLU1vc1ZfMXVXY2VRNERzTzhZUlVCWVA2djNTNHg1MXRf?oc=5",
-          "source": "게임메카",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "OpenAI’s new GPT-Ada model targets chip design, robotics and AI research - WION",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeEp0VU94YWtXUU5fa2pLWUFxaGN0WEpKc09PSGlndG55T0J3SVd2YkhiMFQtZ3gxSE5lcGhjNFp4cUF6ZTg4ckktb1ZlUmF3cC1WbHpKdld1bGFqNVRQd1VDZGttMjJiNTc0d19XZURkUk9XRWhldzNzbndjeHVQM1RCWnhOY25uX3d0UU5HZG45Y2VqVDFHcG5QcmJMbXBpM05sUk1PakhyS3haUFN6OVMxeHo4Z9IBuwFBVV95cUxNVVRrbHRib3R6WHJYZko3bV9RTUFLejRmbXRaazJORFp6OUxMaFluWThVajZKWlNSUVh3dmlLeEZHRGRYWDRBdGZoLU5PS3JaVm0yZlJDbzVXd25yeXFUUHBnVktIRjVwcldFWGxyMGszMm82MWRlTzhUWEx4VE9sR3ZJS1FYcDc4Qk8xYnFzd01vdjd3LW1ZNDVLTkNMZHZSZG0zLXNUdHRmYmdUMVpMRFFEYkRQdm80Z2JJ?oc=5",
-          "source": "WION",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "GPT-Powered Bitrue AI Bot Celebrates GPT-Ada Launch with Special Rewards for Crypto Traders - BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFA1a1ZrbkhDWThFODNGcnROd09ST25IaEQtZ2tpRldfcU9CMDIzUGRCenFXc24tYklqZzNzbDdoaHNGSWtJVzY5YWs3dG80dER4UDhTQ3czdjlCZzZnT2c?oc=5",
-          "source": "BeInCrypto",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "GPT-Ada vs Grok 4.7: Rate Card vs an Unpriced Preview - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9FNzZSSTRtT1hmRVR1R3ppcGlOdHZzQ0VGc0FPT0lOaGhLb0RReXNQMzBtbFJnamZ5TEN4bTh2b0RxZ2RWaGFwdC1QVm41OFNaTVFBMjBlZkhvNDFVNEdz?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "OpenAI's GPT-Ada Is a Discovery Machine It Won't Sell You — and Anthropic's Own Data Shows How Fast the Race Is Moving - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kcFk5TUY3SE1ZZUdQaU5CdTM5a3EzSm1PbVZsN2lnWmxqeVZiWndwV2p2Q1U1aUlOZV9QQ2dmZDNDa0lTVWx5T0NERVd1OEkzYXFrc0NTRF90MHM?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "GPT-Ada can build chips, robots and games. OpenAI just won’t let you near it. - Yahoo Tech",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRVNlZHNBbHg5ejJXTGpBaVgwQk1MLVBJOVNoV2VXR09vOTQwMkd1aHROS21aRWt4c195TDA1Wk15WnBfRmpwVG9PSTBPNGxYYk9ld1R5WWNRYUd6X2tpaFhsN3pnX1R3SDV5bVNsZ3FyVFBGLWlYQzZDRXVHV2lFaTRB?oc=5",
-          "source": "Yahoo Tech",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "OpenAI Launches GPT-Ada: First Time a General-Purpose Model Takes Over Robots as a \"Core Capability\" — Can Specialized Embodied Models Hold Their Ground? - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBsMlRHWWdEekFqNTdWR0o4MlNYS3BCbzFrd3FzY1dpSldmMWYyUXBxdnBpSHpGeU03SERQenFscjNLVjVhWmdQakxlU0pKakZWTkxkXzJ3cENhVWtiV3JCcUFjcVItOWlRREFUdjA4dXpRMVp4R1E?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "OpenAI Introduces GPT-Ada, An AI Model That Can Handle Days-Long Engineering Tasks Without Human Help - Mashable India",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQR3gtVTI3MUZ0cF9KRDJScVJfMlZVY2ZUcFNmNnQ2RjdaZ2ZReG1LTk1jQnpEbm9HNkdFaWxHM0Y5Z2FwM2ZDV3hIQTBvVUFwaFBHbUQyN1ZlLV9BRlo5UWVST1g3cFp4cV9NRTRNak5WWDZmSVRjUm81X0RIVDhFTVdXQWpaTGxNWnJ1OXp2Y3hfM1VBalNGbFR4YjdoaXJLLWlNbzlQVUhGY2JaTkIxMEpkTF9NdlF1TXlrdlB6d0hJeHlNMF9SV2JuVE9POElTRnc?oc=5",
-          "source": "Mashable India",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "What Is GPT-Ada? OpenAI’s New Model That Only a Few Companies Can Use - Medium",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNRlJuclRsc0ZDUzdJSXJheTVRRkdsejFGSEdYNFo1Vk5OalEzaEhOSnN5WmZFWWRRaWZzTGlfbVBzMzdPcFBGMmZmQmowNmpFZXplVlpfd3RVWkFIY0p3WlkzWVJENHU2dUZaRzM1QVZLZG5ic2FnOVMzbmhnNmZ2VWhLV2ZpczA3WTAwS3FORWd4MWhEclFiejVTamlGNnhQTzdfZEhqOGRENGVVeF9oYTIyUDNCY0E?oc=5",
-          "source": "Medium",
-          "date": "2026-12-23"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9640151515151515,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.9438596491228071,
-          "effort": "max"
-        }
-      }
-    },
-    {
       "id": "gpt-6-2-cyber",
       "name": "GPT-6.2 Cyber",
       "company": "OpenAI",
@@ -3316,6 +3989,12 @@
         {
           "title": "OpenAI introduces GPT-6.2 Cyber model for exploit detection - ET Datacenters",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOc3M3aFhrT0VLZzRGU0JpXzVHTG1iamF6cnR4ZU4tQk95TXRHbWpnM1lZd3cxanVsMnV2MVEtQ1FKNnl6YzBrNnR4VFdnQ3l4dUg2aFl0QnRnUnhMSUJaelV1LS10cW9iM1NNeDc3UnNldlpieXQ5UEMzOGlSTURmcW9RYkszUWM4V1RaeDVBdVMwUjljc3JwSEJ3ZExjR0hwUTZ5NG4zZXN3U3M5cFBZNnZKRVk5dlJWa2xWdzhhdDhKbnZ3WHNGb2hxUlM2MzlEMkFySVpCSjZRRHI0RHFjeGFHaWlTU3PSAeMBQVVfeXFMUEU4NUxZc2tvaDJFT0ZsMFotOEU5RUhfOHpOWWlwTS1HQjYzdExIcFV1V29JY3FFSXYzcHBIekpsSVdtN21qSzdlY2NYdWtQeVNaTnpLT0otWlNwUHV1Sk1UeUgxbThObFBtdS0zTVRsQllGY0s0Rm5YNVQ1UWlFOVRJNmU5akRJeXF5d1ROSW5GNWNnTDFrRkpHZkFlaGE1cThmNUhUQ1hhMjRER2ZSbnpVOExUM2Fxc0VDOFFUbEFrYTJDckhENkYwYWpUZUNjNTNqdHNaTlVmLWFnakZqRGdfS0k?oc=5",
+          "source": "ET Datacenters",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "OpenAI introduces GPT-6.2 Cyber model for exploit detection - ET Datacenters",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdVBURE5rQUFrZkRCTjVGTlk5ZjdxSGdwTjRwOEp1ODlGY0dZQVY5Tm42V1NMcWsxLW45eU43eUE0Q3o2OGREeWZRMkJvd3pjS19uelhiSUtBYk9jR05NZTl5eE5acW5qMzhhaUlxbnJDSV9HM1NVUmpVMnJoMlRra0h6ei1DMjVTcy1UVDJNcHNELW1Nd1hMdUUtT3VtbnA1ejNjSUV3VF9xZ0YtU0JQQzFLOFFVSE53b2YxWVBKN09Zd3N0Yk0wR3M4Sk5JeDdWcnN4Y2NlcndSaHgxZWfSAeMBQVVfeXFMUEU4NUxZc2tvaDJFT0ZsMFotOEU5RUhfOHpOWWlwTS1HQjYzdExIcFV1V29JY3FFSXYzcHBIekpsSVdtN21qSzdlY2NYdWtQeVNaTnpLT0otWlNwUHV1Sk1UeUgxbThObFBtdS0zTVRsQllGY0s0Rm5YNVQ1UWlFOVRJNmU5akRJeXF5d1ROSW5GNWNnTDFrRkpHZkFlaGE1cThmNUhUQ1hhMjRER2ZSbnpVOExUM2Fxc0VDOFFUbEFrYTJDckhENkYwYWpUZUNjNTNqdHNaTlVmLWFnakZqRGdfS0k?oc=5",
           "source": "ET Datacenters",
           "date": "2026-12-28"
         },
@@ -3372,12 +4051,6 @@
           "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY2hsY3h0RkVRbndTeDhfRktYZ0xoWkFyNXkySVdFQ1VhOHUxSFhBc3pHYXhadXRrelh5ODA1UV9lZ09HXzdfdEtyakh6SllZX2NoYm9oS1dCemNqS2dtWDNNS3ZqY21RWnVFVHJSV0s0dE5TNXNMOWpIdDg2VVVpd1pnZVFkWlJwRTlqWUdORHlGYWlxQzdBdXFVaWZxV2V4MXB0T1huNzhEWnJ3cDNfaVY5ZzA?oc=5",
           "source": "Neowin",
           "date": "2026-12-22"
-        },
-        {
-          "title": "Who can use OpenAI's GPT-6.2 Cyber model? - عرب هاردوير",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzdTE4bzh6NVBCX1R4OG9oVjg5akxzckY1bF9XUUZvWTFrX0VQUURUMFR1MVMyaTBPQ2JRMWZTbjlKYWNpcGZKRlVMUFd3WlV5U3pLOUpIQWpGM0I1bWd0RlpzelE1NVJIcEE?oc=5",
-          "source": "عرب هاردوير",
-          "date": "2026-12-22"
         }
       ],
       "benchmarks": [
@@ -3386,143 +4059,6 @@
           "score": "82.7%",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBpX3FMODh3N1BBdUo1OUt3eXlqX0lsMzJka0hZbU9vMDJOTHBoX1NzRUZEOWozaVVwV1N4R0Q5bmpJWWRaY1RSdzUyV0IxT2R6TXBDbVdKVjJZRFNHcEdFTEpld0YyMjYyWTYxRTJESE5Ic0ZpSHFtYw?oc=5",
           "date": "2026-12-23"
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4-1-flash",
-      "name": "DeepSeek-V4.1-Flash",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-09",
-      "last_seen": "2026-12-28",
-      "summary": "DeepSeek launched its V4.1-Flash model.",
-      "specs": {
-        "params": "748B",
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "DeepSeek-V4.1-Flash ranks second on Arena’s Agent Arena Index with 1,154 points - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "Perplexity makes DeepSeek V4.1 Flash and Amazon Ergo 1.0 free for subscribers through January 31 - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Perplexity Makes Amazon Ergo 1.0 and DeepSeek V4.1 Flash Free to Subscribers - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlRLTG94SmFVb2llaWFxRlBoampQNTVkUWJFbGJsX08tMjdHb3JIRDY2c29hcWpUTHF0aFgwcXA0ZFFJZFRZV3BkRDZVOXdwQkEtVkhnNDBTd2ZGS3FQbVctSERteWRUOVgtTTBhajRwaEd4WmlscE9oSzdHUGhTSldYZHd2MkZVbFE?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Ling-3.3-flash vs DeepSeek V4.1 Flash: 41 vs 40 on AA - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "Show HN: \"Full Weights\" DeepSeek v4.1 Flash, 2x M5 Ultra 256GB, Tensor Parallel",
-          "url": "https://github.com/cr0sh/leo-public",
-          "source": "Hacker News",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash Technical Analysis: The Evolutionary Path of Architecture-Driven Model Optimization - Baidu AI Cloud",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5WZEMzS2huSTJ2d3N4NmRMeXRrNEk3bWtvVmtYYThuU3V4aWM2RFJrdE9qYXN4ck9sakR1RWVfQWM5a1NEYjRpajQwenhfVDcxdWpCNXRjTQ?oc=5",
-          "source": "Baidu AI Cloud",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "Nutlope reports 1,200+ tokens a second with DeepSeek V4.1 Flash Fast - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1kYkVweHlaZERIRHJJbmZ4RXhxdi1Kb1hVV1pNaXBINmpLbmVJc0VDMU5qdDlDY3pZaE5yRjZSOEE1dw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "AutoKernel Open-Sources DeepSeek-V4.1-Flash Inference Solution for Huawei Ascend 950DT - Pandaily",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRTBxbUl4Z2JsRWdESGdRaUhmNDR6TEl1dklfdE5lRm91ZVpiTmZTU0V6bVIxSG0wV0ZIdWU5cUhMTGdsejhWaml4RmlqdVU3SFRmbFU3aGswVEVUNFRvZjR2Sm4xM2hXeG5MWkdPbFowanc5X0FZRVpvMjAzZ0g5bjI0Q0s2V2JNMHNKclY2Smp5R2N0b3lOUA?oc=5",
-          "source": "Pandaily",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash delivers premium-level performance at 2% of the cost - HiTech.Expert",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5CMk5IR2pzMWE5REZJWTdQbWViYjBEeC04a29kUlltbEFQMndJZkV6M016SWhFZVZkUUJjc2NLaVNNeVlNTjlIaEFqVjZXMlFNREl1Q3dSZUFRX2drM21POGNHOGhGQmgxWjRuQmJuR0xnem9D?oc=5",
-          "source": "HiTech.Expert",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek V3 vs DeepSeek V4.1 Flash 1214 : pricing comparison - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOR0RwckZRNURmZmxYUEowUm1Dalc4ZG9uaGl3N2xYRF9FS0QzMm1udE9mU0RJWkN1Qml2cGxqYkgzemlxRVczQ0hQaUt3b2ZPZjlEbFhlVXRUZ2RRamY3cktpSXdYUFlWdlIxdnFXdHdaSzJQejRIYmpHSUJ2aGU0YURR?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Which Bills More? - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBaWhFX0NMR2pweFlqNUFZNjFMR09wVUN3aVdrREd2ejJWeW96cm5ST3hzTmlNcjgzLUFKZFJ6RWc5R21BZjNwVlRFWlZ4V0pjWmkwWnNhaTdiWmpITE1ZeTNRUDJuNHZLai1hUks4RVRPcVlNaVZ6Xw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Hy4.1 Flash vs DeepSeek V4.1 Flash: Audited vs Unproven - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1sSllUNzhHNGdnaGE5Qm9ZVVczdjNINlYzR1VOaHpBRWVLVDNBVEctREdkYVZ0c0VTek85QTAyRnhnUXk3cWhwcWtfcU1NdVlqY3hTVGZ5TmtRbGx5SV9fTDJIUjZCRnBaVmwyQTdrNUp6ZE9SYXcwX01KREdGQQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.8983585858585859,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.7291666666666666,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.6736842105263158,
-          "effort": "max"
-        }
-      },
-      "benchmarks": [
-        {
-          "name": "Throughput",
-          "score": "32 tok/s",
-          "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOdHpQUFJJbUdHVS1zbElaVjJmdzN3UUhZbHk4UjhheTZ4Xy02ZDlRR1VGQldKVTltSWE0RHpfRExBMzkzV0RaMURBNzdQVGotdzgtMkxvTzRkaDZmc0FNSFVtcTFwM0FmOVBwWGp2djNQdXJRM1JTZjlLUlNQenVHcVVMQTRSeGo4UXhnSU9nSmc0T2dtSHFzcW1WWGRFdzVYTHkzc1cyLTlKM1NtZm1iRE9iQ05DX1c4X0M4NVhlbjM0Zw?oc=5",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "Tokens per second",
-          "score": "500+",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNak81eDVtT1FGYVhteXllYUJRU3Q2VjFNYktFSE1OVng5VUVsWXFXY1dtbVJHcE9vSS01aEtpX1k0WmJURkhyY3NHZDZLRHNrb3BNdEFzMWNfZGlFdUc4RlJUZ011NjNkQWFUY1Jpc2dmdndFWWZ4X2RacVBpX1MzTjV4THN6d0hZeU5CenlhY0VoWTBCOE5vR0xnNzlvTDR6WDJnY0pJRXFQMUczQlU2d3czLVNyZ9IBuwFBVV95cUxQUEpWcnl1R3JqU2hSNlJhOXV0MldwRmR5LXBEcm96YXYwRzNVZE9ZblVrS0FpcnJ0TF82RDVvbXNDRllPRXlOTFZmLU5Md3pWcUd4NHlpYnk2SnB5c3VpZEpPdHdINzFZaDhzTDhuUkRWQnJwTTJ1U25IOERDcXd4bEJtejBqOTljYUppY05lMFRadi1lUUhjYlVIWll4Zlo0eE5SMjRSa0RoZE5kMWRLaTJ3S0F6WUo5SkEw?oc=5",
-          "date": "2026-12-15"
-        },
-        {
-          "name": "Local inference speed",
-          "score": "12 tokens/s",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQek1JaWx5WWRWOWNUN3g4SDVRbUQ3RHAwb1VETl9nXzFCeE9laktjUFZPdV8wOXZHc196azUyS3FvR1hlWjVnNEgyOFNhMFBEbUZZbGk0TEh0ZG1PeUJndE1GeGhCbGg4akNxaE1PZWp4T0xaTnFVUlVTWm43UWJVNFhVbGEtcWdHQjRJ?oc=5",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "Artificial Analysis Index",
-          "score": "40",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBUcmtUVW5Vc3lQa0p6VHlLN2lya0hYNEdJUzcwM2xFdDFZT0lhYUoxRFhETWZyYi01VHF0bGNiV2RPOHV6NWpEMTBvRkVha2NRd0pnc1czX2hXSTE1X0dsQ0NZZEhPZVNacHlqNThoanluc2JveUNN?oc=5",
-          "date": "2026-12-25"
-        },
-        {
-          "name": "Agent Arena Index",
-          "score": "1,154 points",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5",
-          "date": "2026-12-28"
         }
       ]
     },
@@ -3825,131 +4361,6 @@
           "name": "Agent Arena Index",
           "score": "1,162 points",
           "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBHblVzZzFPUlFCTkRHb2l6UjUzZ0tTeFNBV2xuc2p2dDVGMFpCc0dOSG5pWmZraUlmYURPX3pxTXp4VlljRnpPTlhBSlpqZk05TWxYWkl2V21fQ1k2WGFROENoQmhzcVhJSVJIVEhVYklUeEdsZTR3OFg1dw?oc=5",
-          "date": "2026-12-18"
-        }
-      ]
-    },
-    {
-      "id": "gpt-6-3-astra",
-      "name": "GPT 6.3 Astra",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-06",
-      "last_seen": "2026-12-28",
-      "summary": "OpenAI introduced GPT-6.3 Astra as its new flagship model for the hardest work.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": [
-          "video"
-        ],
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "GPT-6.3 Astra vs Gemini Helium vs Claude Opus 5.6: The AI Model Race of 2026 - Analytics Insight",
-          "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNcmF6SzJXWWszd1B6TXBIU3N1enVGdzRwbkJnRnp6VThWZ3lic2pkZkxlcWY5ZDFzMmJnMXMwVEdYUUxuUHRjZldZaE53WS1JbXdEVkhabGZKTWJ4Tkk2MFhPUmVKd1hhMzQwVnFMb2NtM29xOHlBdVNEbk01bVYtZlF5LV9NcVo2enVUSllfSTlOUjdHRVFsaF9jYXhMRVZselVHRWY4eWtaQTFxcFVoMHpiUi1YdzJXR29jMWk2eEhQdVozNVlDRGhR0gHXAUFVX3lxTE54bHFRWlZveVNfRWV2UWNnc2N6bWdmTm4yRnp6V01mU0w0UF9GdWlTdTluRmJHQk5RVldqMVNPMWNsRnVTdEVhUnU3SHQxdVBGZmw5blljNzY0Z3BBNHpMczNJcEw2NHJIUl91YWxaempkSEpmXzFPUVZ4V3RQVnVFeGJ6d3Bpc2c0TlZOdWVWbXp1QUFKeFpBQndpWFFfNUNPR3pHWHVRRVhoZFZIYlpvcURTaFBVTDlKNlhPZURpby04b0FpemVrelNqazI0aW05cVhoUXkw?oc=5",
-          "source": "Analytics Insight",
-          "date": "2026-12-28"
-        },
-        {
-          "title": "GPT-6.3 Astra model identifies a valuable item among secondhand goods in just 15 seconds (video) - Zamin.uz",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR1lZUmUyZV9raVZlT3ctc2FfeTFnajQ1Nk5XVG1hNERoN0g3NE5fdko5VWozZEpQSnRPTmg2Mjd4SUh1RnBCNnNvSV9sZGxubGZqTWg2bWRRZEFJSWdGd2x0ckZfcUdnZlptSzUxbFNjT1FfY2Vwdi1GN1ZLQ1drdnFDNTAzUi1BOFNJYy1ZNFljQlI2Z2FYdmNHazd1Qnk0Z1VpRFJrb3pVTV9oRXRKR2tob2l4TDhyWVFsTWhYNGhHTk5LeGdRMzFYODBQc2hGeXpR?oc=5",
-          "source": "Zamin.uz",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "ChatGPT for Financial Services Launches on GPT-6.3 Astra - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBVbHgyOVRlZGJVazZ4VzFiaEVZTE5JaFA2VWlLalFtbG9PNGw0cHRBenV0WUNtekFLcm9xcTVsNy1wTlBXVXdFVkVXeUd4QWlqOHVTdndYWGM2VHhybXZ0NnpwcS1mMk1MalZaQjVaZWRCdnM?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "GPT-6.3 Astra guessed a code from video but can’t read lips - Around Prague",
-          "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbWUxbnhSQTFTcmswOW9LMXVxaUN1ZW56WWhKZTBLUWpJM1JaVXNlTk5DOHNPMmFCUjdjU3ZMSlpIRWNpSG1CMGgtWXN5ampVZzNDNXU5X0ptSWhDQ2M4OGZHMW1kbWdMbXlNT0lYZDdYaVFlcGE4YzZEUkJ0cjhYLXZBa0tXYXFRZjBDZnZXMndjODJENGZLZ0RoVTNRdFZVamVVS1NzNVBxZzIxU2FFME44U3g?oc=5",
-          "source": "Around Prague",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Unconfirmed rumors of an imminent OpenAI model, GPT-6.3 Astra, with a Persistent reasoning tier - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBuSWU2UUtDa2F0am1US29OaEtfeTZRQXhzMzJIWGdBZzZWMjZQM2ROS0w5c2NfM1AybThhUko4YW1JZw?oc=5",
-          "source": "Digg",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "OpenAI Upgrades ChatGPT For Financial Services With The GPT 6.3 Astra Model - The Daily Scrum News",
-          "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQN2doZ1BLTFo0TmdnWHpLcnROS0xraDV5bGFrcU9fbUc1U2lVOGg4UGhVTzh3djYwUkxiZFlERF9SWlR6QmYtSHZYQ1V4NGcxdGt1UVV1bWdFcEU2YW1wMjNIY3M3VGRxNUpsQjdDdnhtd29PVlQ5aFZGdjE1LVhzS3l6TVljWnhtYkRPTUtaNU9aZWlvajNlNFlNMU1PT2FHN01jQUVvWjBIXzdXU0hV?oc=5",
-          "source": "The Daily Scrum News",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Claude Opus 5.6 beats GPT-6.3 Astra by 4 points on intelligence, but takes 26 minutes per task at max effort - Marketing4eCommerce",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQckg3UlpSVzYzVTVtN09yY3FBYTZBSXBIZFd2ZVZzdjJ2bkFrUjBtRHMzS2dBajFHYi1RY2dzOVRzRldwWk5PX1FNSzVnQ0oyT1FER0Q1a2ctbkkxZllOWFdfckRwWngwU05OQXFvYjNiTWxlb2FnR0N2amtMaGxQejFB?oc=5",
-          "source": "Marketing4eCommerce",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-          "url": "https://openai.com/index/chatgpt-financial-services-updates",
-          "source": "OpenAI",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra - OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0yVUpLT3ljWkhNSXpjN05RZXpOOW45Y3B6ZTU4NVhtZWVvVEFGTUVtcEI0b2k1X2JvOUlyWE9WbjRubGZrQTlrS2NUZnRtcDZQcnNnR2xlRWRxeTJXWW1HcXYzNnUxS1RLcWhfZQ?oc=5",
-          "source": "OpenAI",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI Launches GPT-6.3 Astra for Wall Street - The Tech Buzz",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNN2RmZTk5TjlGYWRHTTgwTHN0R0E5RXdySE1DazVGRUFWQWU3Mm9UYmJXOEpVNHZGdzdiVE9HYWlKMHlkb2hyTmZHdjlpdVQ3bHhiTFJoUk5BbmZjcGRnd1RFMm5zbERpZ3NTVE1MaWR4TFlwN3lDTkZPblBhc0ZkLU5FTXc?oc=5",
-          "source": "The Tech Buzz",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI adds GPT-6.3 Astra and new search to ChatGPT for finance - The Next Web",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOS1VyUllSV0xPNUZVbW9DeE15YTdNQ0FjU2JKWU9LVWliX2NIdU8tTFp4ZGlHNmZoeGdBMk5oX0szNGItYkVvZmdMemxaanc4R3YtOG9sRTZITXJBdm54aGJxZmdGVGpncGdNMjFKRlhSX1FFa2ZDQkVNNXdCNG1hYXJBTVA3S2Z0VHpBTlB4Mk1SUG8?oc=5",
-          "source": "The Next Web",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "OpenAI Launches GPT-6.3 Astra: A New Frontier for Financial Reasoning and Analysis - FF News",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSm80VFphR2djVTN1MFA0a3UyTVp5Skp0VmdMQ2p6LVRLdTNzdHJGUjg2RVo3MS1hN0lTQ1BNUFBKTDdPT003bVJiTmtiZS03M3NpX0pCcTZ2QTItcTVneVRFS3luUHBaVE5iTi1uMGg0alU0UVVVQ2VhbzBmcGtVZXQ0NGQtRXlyWVlQN3pnWHZnMjBsOHc1LVM3TXhPYmNERFByUklR?oc=5",
-          "source": "FF News",
-          "date": "2026-12-22"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9652777777777778,
-          "effort": "max"
-        },
-        "arc2": {
-          "score": 0.9583333333333335,
-          "effort": "max"
-        },
-        "fmath": {
-          "score": 0.9438596491228071,
-          "effort": "max"
-        },
-        "cursor": {
-          "score": 0.677,
-          "effort": "max"
-        }
-      },
-      "benchmarks": [
-        {
-          "name": "safety test failure rate",
-          "score": "29.3%",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPbDRNY2NmTmhFaTRheWFSaGJ0Tk1LS1pnTmxCMXJEZF94WldRZnFqb09OWjhSYzV0bm5NcnZ0dTBZUnZtenlYU2tNNl9OYnhvOVhSQm9qbWtBRHpsTmJvakRvTHhDSndiQ3Q4SHNkUWJJdXVMeUJsMmJVWl9aMV9rSmlDU3pzcy0tX0VDUmdURkVxemUtVzhsYzJnY1VZanNuSUVYbTlpOUFFMVlteGdRRlhMZmNFOGtFeGVKQTBrdU5aRFBFbG1IMkFZT3A3c1NGYmJCVWRxTlQwVWM5WjJRcHZNcllrLTRWRTF1R3hYM3hUTk9FZU5BTVZ3RWFQSGxzTF9uaWhPaHpqcGh4a2NWeERuX2hSeUkz?oc=5",
-          "date": "2026-12-18"
-        },
-        {
-          "name": "Stop trials failure rate",
-          "score": "29.3%",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxORUNsanlsQ1d6SHNtTk4wMFFZWmRHX0F1d0tudU9nRWlyN19rekRGWE5OaXBrNmV2UmQtTlQyamZkM0N0NUhreTdMdmZ6ZUVzREhweEZ0Tlo3UFpWTUtlTjhydUQtLUpTWWVEVzZ1ODA2ei11R3N6ajZILTF6Wi1zOTln?oc=5",
           "date": "2026-12-18"
         }
       ]
@@ -5493,79 +5904,6 @@
       ]
     },
     {
-      "id": "gpt-6",
-      "name": "GPT-6",
-      "company": "OpenAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-22",
-      "last_seen": "2026-12-27",
-      "summary": "GPT-6 gets improved prompt caching with higher hit rates and new controls.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "GPT-6 Rumored to Be a Mythos-Level AI: Can OpenAI Beat Anthropic? - WinCentral",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DdWRNTDFraFdETG8yVW53UEJfTjhMSWYxV25XSG50T2JhU1FQRDE1Mkw1UDlRcDJMdjVzME95dS1aSWlCMkhlcGhwd3NIdHdyQmpienNQMnozMS1CUWNTWk16OUFUdEFCcXBSOXNmc2pFazlfM2c?oc=5",
-          "source": "WinCentral",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "OpenAI launches AI model 'GPT-6 Cyber' to detect security vulnerabilities; will Nepalis get access? - TechPana",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNZzBISlJOQXJaRG03eUdORFY2OHlYd0QzZmc3SUpjbEZUUDdGYzdwTUdGN2RUQ0FTZ2pUbktEMDE0bEpXWUJVSEk5TXk3WDkweVhsS0hVOUpJTUp4OVp6QU9XN0QyWUtVY2phUVBtRjkwUDRNR21lUEozVnBhVFJxZlZQYzlSX2xGZWRLcDZZSC0yejd3UzZybEtrTWhwTzg?oc=5",
-          "source": "TechPana",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
-          "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
-          "source": "OpenAI",
-          "date": "2026-12-11"
-        },
-        {
-          "title": "Grok Build adds OpenAI’s GPT-6 models to its AI coding agent - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1ZWlEza01FaTV3ODF5RkxJTFh3X1piVUF4M05SNHFYX2gyblFrYXcyNWxmcUcxbF9tTk01WXpyZ2ZIcmJQNHRHLTJvb0ZzM1lOcnBGNUxFZF93X3JkRU1RbW83SnhXZXVpLTBLUWFVeGU?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-02"
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-          "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-          "source": "OpenAI",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "GPT-6 models demonstrate intrinsic protein-design capabilities - OpenAI",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOaUdETW1TNzZiLWl5Z2lOUkhpRmtFMGNxY2dRVV9URkpQX3RVRGpVZGk5Q055WEY4elV1X2VHWlVCYzZTQUMydEk4YThidXZUOUh4dlBZVmpfZ21jaTZIeVRQaEFmdFN5MDNkNDhhYU5qdTJEN3ZQeGRXNG5NS215c3hxa2hFbEFjWW1DVE93UXFkdw?oc=5",
-          "source": "OpenAI",
-          "date": "2026-11-24"
-        },
-        {
-          "title": "GPT-6 and Intelligent UI for everyone",
-          "url": "https://openai.com/index/gpt-6-for-everyone",
-          "source": "OpenAI",
-          "date": "2026-10-07"
-        },
-        {
-          "title": "A model guide for the GPT-6 family",
-          "url": "https://openai.com/index/practical-guide-building-gpt-6",
-          "source": "OpenAI",
-          "date": "2026-10-02"
-        },
-        {
-          "title": "Better prompt caching for GPT-6",
-          "url": "https://openai.com/index/better-prompt-caching-for-gpt-6",
-          "source": "OpenAI",
-          "date": "2026-09-22"
-        }
-      ]
-    },
-    {
       "id": "unknown",
       "name": "Unknown",
       "company": "Microsoft",
@@ -6698,91 +7036,6 @@
           "score": "1st of 30 models",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQOHpVZWxEM0dWYlVGOVhBV1dtM2dNSnpxNXBWYmVYUDgtUHY0dzFEWnpxZzlHcVVuU24tS1U3ZXFDMlhMRE9FTEpzRzR3SnhpSGd1bU5yNjBPeEFYSC1rLThJTUQ3SG94TWlmSGNzU2s2ZW1HZmJNNkVfUXF6cXEzZU1udVdRMTFyQkpJ?oc=5",
           "date": "2026-12-25"
-        }
-      ]
-    },
-    {
-      "id": "deepseek-v4-1-pro",
-      "name": "DeepSeek V4.1 Pro",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-25",
-      "summary": "Compared against DeepSeek V4.1 Flash 1214 in an analysis of the two tiers.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Gemini Helium vs DeepSeek V4.1 Pro: One Side Missing - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95cXl0M3hZcmwxTzNCZWtQWFN2b2ZLMTE2MllGM2l2SlF1Wmx6VVRXMXJON1lWekYxTWI2U01TakEyTDFibWMyOG5qdHhXYnZsVERKQ0d0SFExcGFRYjNJZmRVZWlGSS1tWnAzX0Z6d3U3djg?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "Gemini Helium vs DeepSeek V4.1 Pro : un côté manquant - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE56WkkwQmt5ZlZXaVBmbjl6TDRDd1hKa2toNkpsOGl4dDgxbUg3Y1ZUOGN5T2JYaGZaSzRpbkhVMjFXdTZzWGhMWmR4R3Z0MUhjNnlPZzFtb1FGNjNtUFVwcFdLWF81Y1RDSGw5MmVYSFVidlZFVElR?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "Claude Opus 5.6 vs DeepSeek V4.1 Pro: The Tier With No Card - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rX1hIY3kxT0djVmdveUExQjFSV0d0X0loMWRDWFlkNzhGX19fQ0pqRkFHVDVSXy1yQTRtSnF5NG9ZY1hkanFtdjUwMWZhLVpNeEc1bGMxS01CZWRVN2pOOTMzZ0JXWVJrazg4OV9kMW5NenE4Znc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Edge0-145B vs DeepSeek V4.1 Pro: The Tier That Isn't Out - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5RallUd29SWm5ROGZQVWIya0VsSldVaFZuRTlXLWRlRGo0V3FKMHlkbzFORksxZGk0TkNUWHF0ZUE2V192UDVVeWN4bEpaMWtBUk9wNlpqNmRZM1ZQV09rcTcwRmxCcWRRa0VBMVpaVQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "Olmo Preview vs DeepSeek V4.1 Pro: Neither Is Callable - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNR0RpZllNcUJPT21ZS3hiT2ZCZHhrMUlkUWtwOHYya292MGxsTXUwLXJDWVpRRHNvT0ZWbVhPMHV4TG1zQVJDVVdUcVQzVEpicHM1ZVZQek5hdzNsNm9kTEIyMXZJejNPQmx5RktOSXZuck1lNEFSVmRyN0RKeVh2aFNoQjNOdHZ1WVJXZURzVQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "INTELLECT-4 vs DeepSeek V4.1 Pro: One Ships, One Is a Name - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9yaTZERVhyb1FDZ0V0R0pSZXM1eExhV2ctMUMyQ1E3RVY1ZXp3QXRjWFNpWlU0Ym1tUDVRNlBIVl9ScjFIaVNYWlpPWkhVaW92NEtmVDRMbUFBMlpNcmdmUEoyY3lITnE2U3Bsd3NQVXE?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "OpenAI Voyager vs DeepSeek V4.1 Pro: Neither Is Public - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1GY0VjZWt5QkJlTG9uc0YwUGlHSVRHNGxPRzZQSmRZSTJjT0RFRHp6U0U2OTZuUlNzd084S3NCSzRJZkxLZ1lRdGRJd2ZKd0VXbTBlV1VxcUJ5SU12WkttQzRDWFVJZDNEUFNv?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "GPT-Ada vs DeepSeek V4.1 Pro: Neither Has a Price Yet - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBTcGlaSF9Zc19DbG1nSk56RS1GSFBxbzd1UXNkMlQ2cU8tRUpKTS1vbFpuVmZmR25TYUxxM1R0X0V3MF9xVDhlQUpkcXN5c2RxeUFmUlpsQnlUQVJERmJKaUh1Ymhoa01nVUNN?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "Mistral 5 vs DeepSeek V4.1 Pro: V4.1 Pro Doesn't Exist - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUV3dVOGlGWEFKQkYycVhqNV85bjVDQ2I3WXdfVV83S2p0VzJPbHJ0U24tbTVNUmFBN0FYX2lLRFNCMk5oWmgwSVhQQ2VxT1gwVTFwaWhTLTZ5RTd6SnNnR0tkbDE3dDB3RDFXQWRR?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "NemoChonk vs DeepSeek V4.1 Pro: The Tier That Isn't - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50eTVqVGpXcUxDU0t2dUoxZHF3NktqVVFHR21LcG96V3JfYnlUdllSaUhlUHlmUVQzZFFwam1KN3FZeGxsbVZGdkMxWDFwS3dOT01iMWtFZC0wUFNDbTRjWWE5azZMMkhCaXFjMERn?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 vs V4.1 Pro: The Tier That Isn't - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUM5TnhJYUVLUTNwQmt5QUkwa3VHdHEtZXhuM0JHMGhJSHdyVGhDeDZiWlJ5ck9OTGRoX3NpQzgyNjgxT1htM25qcWI5MFlaOFJCdTdGRHBPb2dyUDVxRS0zZE9xSjd5aGhIaFRJTmFrUldPbVhXOUk2clN5S21BV0xB?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-15"
         }
       ]
     },
@@ -12555,55 +12808,6 @@
       ]
     },
     {
-      "id": "grok-5",
-      "name": "Grok 5",
-      "company": "xAI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-09-14",
-      "last_seen": "2026-12-18",
-      "summary": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Next Week SpaceX Grok 4.8 and Early January Grok 4.9 and Grok 5 in Late January - NextBigFuture.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQalN6QmhQSEFyQWplbEY0WS1kd1BxTXFlOFFTSEdTZGVkRG1PcVdyR2oxU3VlYUE1T2F3dXF1T3hxR1NHdE10eE5YSGFzdEZrdEdpaDdoejB4Vm5GSkFDOWdJYmkzVWpxS3M1VzJtMVpDYzA4YVdscjhjSmhvYUlybU5taTBSV1UzZHRUYlZtVlN0aXJqVldVLU1nb0JkejZqc1U1LWJzSnZac243WjlGWkZJbEZrR2dZSW51VUVTNA?oc=5",
-          "source": "NextBigFuture.com",
-          "date": "2026-12-18"
-        },
-        {
-          "title": "Grok 5: Is It Out Yet? What xAI Has Confirmed So Far - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiQ0FVX3lxTFBrendPVkxxcG1LSzJSUkpscks4b1VGeXlOOGV6N0FXN3hLY3hpRzMwQ1B4eExzM2o1REw5RHdMX0hpVHc?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-11-12"
-        },
-        {
-          "title": "Grok 5 Emerges As Musk’s AGI Target While AI Safety Warnings Intensify - Yellow.com",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBONUdUZWZ5WXMtOTJKLVJLU0hhLVV2a2pYemM0aUNScU40cmkyaEtHdktvdnhMM2dpbUhoMk5LNDRlLWJOX0tmY0hqemFmQ3V2VHBaM1dXS09nS2Rrdmtn?oc=5",
-          "source": "Yellow.com",
-          "date": "2026-09-14"
-        },
-        {
-          "title": "Musk Says Grok 5 Will Be xAI's First AGI Model, Even as He Backs AI Slowdown Calls - BigGo Finance",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE92VkEyREZzcUlSdk9QVkNtSkpneVVueV85cUtWa1dycllLb0oxMlNXM1loSS1Za1pNVEFWdm1fSkhNWFJnemZSTWFmb0M5cFZoY1pYR3NlYkoybWdpekdGMjFQQ3JOaWUzbVp2WWZfU3pPLUptV3c?oc=5",
-          "source": "BigGo Finance",
-          "date": "2026-09-14"
-        },
-        {
-          "title": "Elon Musk Drops a Bombshell: Grok 5 Could Be the AGI Breakthrough - BeInCrypto",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBfaHlTQnRiRm82eWFiNzJwbDRMREVDWWZ1bWxxZUpQNmxwVGN6dlpET3RWeVF3QzlsYXhWUHRzbWdYNzlRR0JpM183Um9WLU1SS2JZOXR4WXVTZmFvRjFZ?oc=5",
-          "source": "BeInCrypto",
-          "date": "2026-09-14"
-        }
-      ]
-    },
-    {
       "id": "gpt-6-cyber",
       "name": "GPT-6 Cyber",
       "company": "OpenAI",
@@ -16939,67 +17143,6 @@
       ]
     },
     {
-      "id": "muse-spark-open",
-      "name": "Muse Spark Open",
-      "company": "Meta",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-11-29",
-      "summary": "Meta released Muse Spark Open, an open-weight frontier multimodal mixture-of-experts model.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Muse Spark Open vs DeepSeek V4 Flash Latest: pricing comparison - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdHlENXd2VTAzV3RENEdlbEtIdmc1aUFHLXk5VHhGT3BjdlFMS2FBV25tUEVZblJjY0V1UVU1dGNYTlp1bmZLdml1cXVMbmNqbUdGcmh6VWFpMHRudTRLRTVHcHprdDMxZU1WX3dwWjRJVjh0eGhxNi1FSGZ1b3NWOFVfRW0?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-11-29"
-        },
-        {
-          "title": "Welcome Muse Spark Open: open-weight frontier multimodal mixture-of-experts model from Meta",
-          "url": "https://huggingface.co/blog/meta-muse-spark-open",
-          "source": "Hugging Face",
-          "date": "2026-10-15"
-        },
-        {
-          "title": "Meta unveils Muse Spark Open, the new top U.S. open weights model — and it runs on two paired Mac desktops - VentureBeat",
-          "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPM1FzN21LNDNtZDF6TmVXc2xQcU5BQUtrYUk4eVFSb3E2NERlOUoxb3VtN2J4REdMVkhDMFNIam9Ja29EekFuZm90dWNvbExEdGNNVXJLX0xPdjFMa3l2UHAtUHNKWnJQY0RVeHBlOFNqREhpVlBib3hkRzRjZWlNOWQ1V1dFTUJZRXNoR1ZVcm5Mem5MbXR1RDcyTk12T05sSWhOV09Iak5DdUdFcWJxVXlxZ0ktblZPQ05YU25QVmM5aHhtOHVnN2EzUEkwZjJMRTY4?oc=5",
-          "source": "VentureBeat",
-          "date": "2026-10-15"
-        },
-        {
-          "title": "Introducing Muse Spark Open, The Most Capable US Open‑Weight Model to Date - Meta AI",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBxQTR0N0dqcHl2SFlORVRDWlZ2MFg3c1l3czJ5ZF9pQVJMd1FFcTBzTjdfQ00ydURKSVpESEloR2hhVzNJTkIyNU9XalpybnFmdWlJYjhHV0k?oc=5",
-          "source": "Meta AI",
-          "date": "2026-10-15"
-        },
-        {
-          "title": "Meta releases Muse Spark Open, a new ‘open-weight’ AI model - The Guardian",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPT0RHc3czZERxSklFc0VnWGlpTDV4VUpjVDJONmd2Mm9XYlRKUE5TUWUyNG1BVFJ0c044WGtINDBuR3VnUEdXV1puNkhveWx6QXdWT2tyc2RpUm9qS2M5eFI4ZVlnM3VaRE9mdVgtZDVOS1NwdGJMVTVJWkNVWHFiaHVfVnZQLVRQaU5JcF9nVi1aT0loWUltUnRKaThnVmdqaVV5UjdVMkxoR1E?oc=5",
-          "source": "The Guardian",
-          "date": "2026-10-15"
-        },
-        {
-          "title": "Meta launches an open-weight AI model that runs on Macs - TechCrunch",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQQlZfb0U3cFViMUxwX19EejMxOTNmczEyTzU1YzZqZGhaTnR6dVFrVnVURUVqbGpENzRRWnViS2RrV0pLUkZxcVd6R01DRUhENmZ0azlMTmhNMEh1VnYwNzZndF9qN29GSHZDWXZQSmFrd19lS3E5STJTekhTaW9ETjhHLTg1R0tMTERPTUpNN1M?oc=5",
-          "source": "TechCrunch",
-          "date": "2026-10-15"
-        },
-        {
-          "title": "Muse Spark Open, the Most Capable US Open‑Weight Model to Date",
-          "url": "https://research.meta.ai/blog/muse-spark-open",
-          "source": "Hacker News",
-          "date": "2026-10-15"
-        }
-      ]
-    },
-    {
       "id": "le-chonk",
       "name": "Le Chonk",
       "company": "Mistral",
@@ -17999,37 +18142,6 @@
           "url": "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
           "source": "Hacker News",
           "date": "2026-10-03"
-        }
-      ]
-    },
-    {
-      "id": "clef",
-      "name": "Clef",
-      "company": "Cloudflare",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-01",
-      "last_seen": "2026-10-01",
-      "summary": "Cloudflare introduced Clef open-source decision models and an RL fine-tuning platform.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Introducing Clef: Our open-source decision models, and new RL fine-tuning platform - Cloudflare Blog",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9RM1Ita1B0RS1icVRmLXktdXNCZlNsRk55ZlU1UE40NXBwV0RzMEh4OUJwU2VmZ1ZwdWl3ZGZmX0tZWUZfVTNES0xoblBZRGNvVWhfYU41RWl4bFVBaVE?oc=5",
-          "source": "Cloudflare Blog",
-          "date": "2026-10-01"
-        },
-        {
-          "title": "Clef: Open-weight decision models, and new RL fine-tuning platform",
-          "url": "https://blog.cloudflare.com/clef-decision-models/",
-          "source": "Hacker News",
-          "date": "2026-10-01"
         }
       ]
     }
