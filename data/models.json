@@ -1,6 +1,70 @@
 {
-  "updated": "2027-01-01T19:57:57.977Z",
+  "updated": "2027-01-02T06:38:33.080Z",
   "models": [
+    {
+      "id": "neo-flash",
+      "name": "Neo-Flash",
+      "company": "Arcee",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-02",
+      "summary": "Arcee released the Neo-Flash open base model trained in 19 days.",
+      "specs": {
+        "params": "426B",
+        "context": null,
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Arcee's open-weight Neo-Flash loops its own layers to train deeper for less - Startup Fortune",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNRUtidDdYVjJJX0NueTlUQjlDUnhxUnJ4R09VVWdoMzk1TVdUZkk1bVotSGdKYlZuemM1S1RUOFVRaTE1b25ZSVRfM0l3SmJZd0pyTngzV3BoUzZ3TE5UdkdsMk82d1BEM3JCb0JjM0tXZFRyNk8taFRuR0I0OHl1ZjJ3TXVvYTBvZjBGa3I4V2ZWV3YyMlNuT0l0TEV3T0ZTc29faw?oc=5",
+          "source": "Startup Fortune",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "Arcee releases 426B-parameter Neo-Flash open base model trained in 19 days - MLQ.ai",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOExKdHFPcjJkenk2UUZCOUZvS2xEejY3NXZRWlRuQWVLVVMzRjlxMnRNODBJdmdmUFpxNTl5QWV3a2MxVzZxWElpS1BQcElWZ0Y2S3ZMeEowcU1tdDlGMTBZZEZQWWcxdTBfWjl5ZXh6aHFZN1lhaVkzM0dwck1JdnhTZW9UOGw1RnNqN2FjQlRtakFXMVBLU3pEUQ?oc=5",
+          "source": "MLQ.ai",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "skycua",
+      "name": "SkyCUA",
+      "company": "Alibaba",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2027-01-02",
+      "last_seen": "2027-01-02",
+      "summary": "Alibaba's SkyCUA computer-use model cuts time 4x and reaches 65.62% on OSWorld.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Alibaba's SkyCUA Cuts Computer-Use Model Time 4x While Lifting OSWorld to 65.62% - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHdVSGdPWTlfVjBObEQtU2ZOUVMxTWJORjVrYTEwWUtTem5fdlg3amtZTEZsaGFPdXZjM3RFSkN5VDJ1dHYtMEk0ZUo4SWZqUkg1cEctc3ZIVGxZNk41X212T1p0V0tLdmcwMEFUM3owb09VT3ZqcGdBS0xpRDVLelpFdFZjcFkycWtIU0dEazJlLTdKQl93endzM2VneWx4VnFoUUlwYzBDWmRv?oc=5",
+          "source": "news.lavx.hu",
+          "date": "2027-01-02"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "OSWorld",
+          "score": "65.62%",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNbHdVSGdPWTlfVjBObEQtU2ZOUVMxTWJORjVrYTEwWUtTem5fdlg3amtZTEZsaGFPdXZjM3RFSkN5VDJ1dHYtMEk0ZUo4SWZqUkg1cEctc3ZIVGxZNk41X212T1p0V0tLdmcwMEFUM3owb09VT3ZqcGdBS0xpRDVLelpFdFZjcFkycWtIU0dEazJlLTdKQl93endzM2VneWx4VnFoUUlwYzBDWmRv?oc=5",
+          "date": "2027-01-02"
+        }
+      ]
+    },
     {
       "id": "grok-5",
       "name": "Grok 5",
@@ -328,6 +392,12 @@
           "date": "2027-01-01"
         },
         {
+          "title": "Huawei Says Atlas 650E Pushes DeepSeek-V4.1-Flash Decode Throughput Past 5,000 Tokens/s - Pandaily",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1F2UTRBdXoyYWhaT0hKTV9WOHdBVkV1ZGJ1bEZPaFBCSjM0enliZFZpNVJUY3I5dk9yT1pzS3cxWXpoMENpYkE1QTV4SWJZOXppUVo4WWlEeGFuV3hoWnh1U0hMX0pIVFNoR2VxMkZUZjg0UEZuWDBnQkRHaXhNTl9YY1lGakg4SjhhRVRRUUdEQQ?oc=5",
+          "source": "Pandaily",
+          "date": "2027-01-01"
+        },
+        {
           "title": "Protoface Engineers Achieve the Cheapest DeepSeek V4.1 Flash API Through Inference Optimization - The Detroit News",
           "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNcnJfenAzdXFSdnNScHNMS09OaUMyTXFsSDNyc2hXaVoyZldKMHlUclp1THpkU1p4dDlMbWdVVzRWTmRpRm5OYms2alJHV3BUaTE5THQ3bERmWWRjbnY1RVBWMG1kUEdaSndmbmF4Sm1ZSS1CU18wS2NCNV9BRFBOOUhhNVlFczdHNVdwbjRMb2hKbmFrWFVMQ21PVUl1X2ZaRFpxU2xteU8xckdiaUVsRi1wOXRTbDhwUEJQUDBtTnZqNmp1UHJQcnBoblFsZTduMjFVNXU4S0FJR0xJenRweDN4TlV1QQ?oc=5",
           "source": "The Detroit News",
@@ -380,12 +450,6 @@
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZy1jMGpfTE9pdllvWmFIb3loUjMwU1lxbzhPMEkzUTUtM1lwOXhRUjRKeEFSQlhqM1VzQ2hIa0VOa01ab0ljcHUwcHc0TWs4QkNkMThVeThEQVA3ek9wRjFmMFM0UTlrM0lJek1DcHloRlNNUE5fNlVPdG0zUVQ0MA?oc=5",
           "source": "Crypto Briefing",
           "date": "2026-12-27"
-        },
-        {
-          "title": "Perplexity Makes Amazon Ergo 1.0 and DeepSeek V4.1 Flash Free to Subscribers - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTlRLTG94SmFVb2llaWFxRlBoampQNTVkUWJFbGJsX08tMjdHb3JIRDY2c29hcWpUTHF0aFgwcXA0ZFFJZFRZV3BkRDZVOXdwQkEtVkhnNDBTd2ZGS3FQbVctSERteWRUOVgtTTBhajRwaEd4WmlscE9oSzdHUGhTSldYZHd2MkZVbFE?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-27"
         }
       ],
       "scores": {
@@ -432,6 +496,12 @@
           "score": "1,154 points",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1tLTMwSGFEX0VneTdCdUdtTGE0MkNhbE5xOUYyS1lCNm5GekgzX0lKRXRabmkyZi1MM1VuTVIwc2czU2Y0ai03Y2l0aXJhZllUTmtDQ2dJemRtaHFyLTdBVjB0bUZjYWc5MTUyZU1keVVMc011M2c?oc=5",
           "date": "2026-12-28"
+        },
+        {
+          "name": "Decode throughput",
+          "score": "over 5,000 tokens/s",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPY1F2UTRBdXoyYWhaT0hKTV9WOHdBVkV1ZGJ1bEZPaFBCSjM0enliZFZpNVJUY3I5dk9yT1pzS3cxWXpoMENpYkE1QTV4SWJZOXppUVo4WWlEeGFuV3hoWnh1U0hMX0pIVFNoR2VxMkZUZjg0UEZuWDBnQkRHaXhNTl9YY1lGakg4SjhhRVRRUUdEQQ?oc=5",
+          "date": "2027-01-01"
         }
       ]
     },
@@ -732,6 +802,420 @@
       ]
     },
     {
+      "id": "kimi-k3-2-flash",
+      "name": "Kimi K3.2 Flash",
+      "company": "Moonshot AI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-21",
+      "last_seen": "2027-01-01",
+      "summary": "Moonshot released Kimi K3.2 Flash, a cost-effective model with performance said to be comparable to Kimi K3.1 Pro, with an open-weight version planned.",
+      "specs": {
+        "params": null,
+        "context": "1 million tokens",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: $1.20 vs $0.60 - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5",
+          "source": "shattered.io",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Kimi K3.2 Flash undercuts Gemini Helium, but its default setting can rack up tokens - Buttondown",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVWM1RFSHhudEZJTUpPZnhoU0JWZE01MEVPRjE5LTdad283eDIyaEZveGlydHRNV2h4djZ6VlJnM3hMb3VyTHhUR3hjUV9FTUYxMHF6a0g3Qkl5RERfVTBwUFd5T3dpWXlJNW1jTTV2aTBLa2lCUGpCU2ZUNk5qb3hUZktiNGFaTGN3Rm4wZ3RNQQ?oc=5",
+          "source": "Buttondown",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Kimi K3.2 Flash ranks first among open-weight models in Agent Arena Index - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaldkY09Bd0lJM3JIWUxfWExDaDExR0lqV3ZWZFhQUjFiSXlNNVhzMWVmMGJmVEpoWFBYd18xSW5lNTJJZWJkQ3Z3ZjFVRzlmODdLa1h6YnFyZFptcDU2Q0dpSmZCNzBqblRYZk9hZ3lvN0t5cUNjS1ZYZFBfX1ZPNmszcU1xMlkzQlhWYmFpMENGUEJ5eTlxNXREc3g3VlpxQXc?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs - Newswav",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5",
+          "source": "Newswav",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Kimi K3.2 Flash Benchmarks: 44 on AA, $1.64 Per Task - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5laDQ2N2ppS18wd2ZFb3JSQ0ZNc0VPdFBuR1dDSzI2UmlXUGVsT2hGLUN6QlhkXzF2OENGRjFEQjVTSDluZUdRUGVJVE5oaDgzcFJra0hnSlRWOVNzc2lnektucEhpMkk?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "Deepnote Tests 5 Coding Harnesses on 250 Data Apps as Z.ai Releases GLM-5.4 and Moonshot Ships Kimi K3.2 Flash - Howl.link",
+          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGNWNLa3AwRGgza0lOZzNyMGRoWXV6OUhyNzYxd0tzSXY5QWRBd19RelpSNzRhTFBpdDcw?oc=5",
+          "source": "Howl.link",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Which Bills More? - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBaWhFX0NMR2pweFlqNUFZNjFMR09wVUN3aVdrREd2ejJWeW96cm5ST3hzTmlNcjgzLUFKZFJ6RWc5R21BZjNwVlRFWlZ4V0pjWmkwWnNhaTdiWmpITE1ZeTNRUDJuNHZLai1hUks4RVRPcVlNaVZ6Xw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Kimi K3.2 Flash Ties K3.1 Pro at 43 on AA: 5 Ahead of DeepSeek V4.1 Flash 1214 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KaEd2UGlaNkpsSXo2T3RYTEFYakpoc1pITWhQWHJ6cng4aDhXNGxxa2FhUHlid0pFVWxIYWdNMVJnYk5CYXk4VXlldXZ2ZzhzNmMyelFQSEtnQ2lZSFpCQWxn?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Kimi K3.2 Flash Launches - App Developer Magazine",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
+          "source": "App Developer Magazine",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Moonshot AI launches Kimi K3.2 Flash, a cheaper model with open weights promised - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOUGRJS0Z4Q1Vad0RONE5IUkQwQmRPcFJuTklrbzJlQWNMSXFPeDVUZ1VlRUJVam1kLVdZY2NUTHN2UTJoY0toc0NHQ054dVNmQkhETVNGZHBWSEN4SlV2T2xDNG51QjRvVnUtalpXVkdsTUxxOF9Ba0w5SHNoQQ?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Kimi K3.2 Flash matches Moonshot’s flagship model and beats DeepSeek in AI benchmark - TechNode",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFdGUHh2ell4cFB1OFlQOXc3THhQTFh2c2k1MjFvQVBKUWhpc1hIRGNyOXAtbmZnWGJrTDN1WGYtVnBzZHVuZ3Z0TDRUUzBNeWRKd1VhY0lfS0tSUGRYUlVTTVRXdFMzMHU2b3Zwc243aUVYNS03WlhlcklWMzQ2VmtiSm4wQVBvZXphbS1oS1VWTGZPa0F5aXpYMlFyM1JMT3BCQTRIUHlrQVloTkJCRmJDcVdJMWc?oc=5",
+          "source": "TechNode",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access - eWeek",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
+          "source": "eWeek",
+          "date": "2026-12-23"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Artificial Analysis Index",
+          "score": "43",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KaEd2UGlaNkpsSXo2T3RYTEFYakpoc1pITWhQWHJ6cng4aDhXNGxxa2FhUHlid0pFVWxIYWdNMVJnYk5CYXk4VXlldXZ2ZzhzNmMyelFQSEtnQ2lZSFpCQWxn?oc=5",
+          "date": "2026-12-24"
+        },
+        {
+          "name": "Artificial Analysis",
+          "score": "44",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5laDQ2N2ppS18wd2ZFb3JSQ0ZNc0VPdFBuR1dDSzI2UmlXUGVsT2hGLUN6QlhkXzF2OENGRjFEQjVTSDluZUdRUGVJVE5oaDgzcFJra0hnSlRWOVNzc2lnektucEhpMkk?oc=5",
+          "date": "2026-12-27"
+        }
+      ],
+      "scores": {
+        "gpqa": {
+          "score": 0.9210858585858586,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "name": "DeepSeek V4.1 Flash 1214",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-15",
+      "last_seen": "2027-01-01",
+      "summary": "A comparison of DeepSeek V4.1 Flash 1214 against DeepSeek V4.1 Pro.",
+      "specs": {
+        "params": null,
+        "context": "million tokens",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6 Luna Pro vs DeepSeek V4.1 Flash 1214 : pricing comparison - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSzY1NzZLYXpKRXlCbHU4TldOUXBoZTZGREI1eWpCR1RxQndGQTRVY2d3TXVuQ3ZWWDU4NHNtamMxV2x3MHMwOS1zQ1d3d3F0dFBiRjFONFUtR0dKRWd3QmlleXpwc0Y4T0xQTWMzSmN4YmNhRVl4NUVMSjZLSUs2LTZ1UQ?oc=5",
+          "source": "explainx.ai",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Hy4 flash vs DeepSeek V4.1 Flash 1214 : pricing comparison - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2ZjlxNlpSUmhlTmpIdl9FS0hDc3hfVVYyLXEzeDl4MGo0elpSUXpiaEgzSk15QUNseWh3UnI5TTQtVFN5bkp3bUhveDh0aTh0VFBNMkctNTFyNjNzZmtqVFhuZ0FEclBzMmlES2pKNWppOUlFRVBfWWRTQVc?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 cut cost per pass by 53% versus 1017 - Kingy AI",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UHdhd290V0xkWkJWV3NpYUlVRVZPVkVSVXZSaU0xZFlxd1lpUEhNTlBJQjlielVSRTJTYUFLN00taGdzb2xScXEzNlNtYURzeEpPanIxejJZdjQ0TVJoTXpNVQ?oc=5",
+          "source": "Kingy AI",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
+          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
+          "source": "Hacker News",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214: 83.3 OSWorld, Computer Use - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
+          "source": "shattered.io",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 Fast vs 1214: Speed Isn't Free - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONVhSbEhkSTBTMWFwV0xnWFdIS0Vsa2lMZ0paZjFqZEdRM3VLckhZRHVic2VxNkxYRGRiaV9TcTdnVU1GcnRVdHY1MjNXc1ZKVWtHcnBvT3JiM0xyUlZrU0NHLTYyY3o3R0diX1h6dG9sQ3U5Y0hKVEZfaWUtOWxUakpoVlRfWjdwSk5iQmRuOXkzZw?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214: 28 Endpoints, a 33x Cost Gap - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3YyLU50QmwyZjdPT0FnRGRQVlVxMzlPeXFsNHpHdllMN3B3ajZqbFNnQnlBd2I3TWRLYmVJRVJYQk9ZTzZVT244N1VuLTE0bkF0TnlXNDc2eXZtaUVsbDEwcTFwSlBmRHA4X3ZpOXNScWV5TlQ0NFVHZ3NsTFdVMU9uRQ?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26 - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OE9PME9zcmFrWUh4emlwSTVIT3pXUGIwemhKZTV5SDltREJTaGhEdEs0QXBRNVhNaGJHdzhfUWNQaDg0Q1FvelFMMENRcFQyQ3pwcWl2MlFLaVdCSGZySV9tMUljSkVVaXlRdmxfTGg4blJLcFJaMlpoUWc?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "DeepSeek Endpoint Benchmark: V4.1 Flash 1214 - remio",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NWHRaM0E2UGpFaE4xRDFkbUV6dVFiNHBpX2ZSVkdhdFJ3RUd4ZVZSa1hjcVllbjRhRVRTQXAxN0poWERhY0hGLUpwa1dwRGtXTUFfMnFDaU1RTEx4R0ExM0tJazhNeUdneS1YQ2FiZ0lFemR3WU9rTzFpcklNdw?oc=5",
+          "source": "remio",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "DeepSeek Says V4.1-Flash-1214 Used Nvidia and Huawei Chips - Emergent",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XVnpNU28wS3VobXVfTnA4cVoxTnZ6cWduWkZUYU1faVNYMUtoQ2d4Ui1McklQOHh4U1lvODNxcURMUkV6Y1F5cDZJeXpRcUpEZ1lzRFEwOU5Ba2J4eFF1bmYxR3c1WVRTeXdtZjJ6MndFSS1jVjd0LQ?oc=5",
+          "source": "Emergent",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x - Crypto Briefing",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdGhfU2pwb2hVNWx6bkNmeUp1ZHpUQ2ktQzk1ano5SzFCaHBibEZJZ1ZOcW53X1l4c09ESDBkUlhiX0lMaHd6bEk1VUFPZGZEbThpTG4zNkdlWXhGNE5yZXRqMDNhT0RyQ1N3RUpaMERaYU9x?oc=5",
+          "source": "Crypto Briefing",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "DeepSeek V4.1 Flash 1214 logs 110 trillion tokens in first week on OpenRouter - news.lavx.hu",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjh3T0R4TG1DWDZEUE56UDVLdW5HdXAwNEQ3UHV0SkFuNmZpbWIxd2ZlY2JxMVlzeUhZOVdYS0VUZlB5OEZiLVBJT3gtYXpZeHZsajZOczVDbVNoYjVvV0pjVmlzdjBMWGF1ME40RWJDWFVYR3R3RnNqZVExWERHWTFJVWlvY2NEZlVkWU1xVDVuM1dkejZrNlRuNzlkQ2pEZFJpRlVvdjBMdw?oc=5",
+          "source": "news.lavx.hu",
+          "date": "2026-12-21"
+        }
+      ],
+      "benchmarks": [
+        {
+          "name": "Artificial Analysis Intelligence Index",
+          "score": "41",
+          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOG9ob3pIa0lLOGk0NmxFUTZ5TFhWbV9odVFRQ0gySWdFN3prVldUczdsVUxXV3BubVJJUWxwTkNkdzlONmpRUDdMTWRTV1JuRmdCOUVFc1UyWEtjS0dEV0FyanJoTk1ONEViN01wRERSM0I3TF9jbEFjVQ?oc=5",
+          "date": "2026-12-15"
+        },
+        {
+          "name": "Throughput",
+          "score": "812 token/s",
+          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+          "date": "2026-12-20"
+        },
+        {
+          "name": "OSWorld",
+          "score": "83.3",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
+          "date": "2026-12-25"
+        }
+      ],
+      "scores": {
+        "arc2": {
+          "score": 0.8083333333333333,
+          "effort": "max"
+        }
+      }
+    },
+    {
+      "id": "gemma-4",
+      "name": "Gemma 4",
+      "company": "Google",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "summary": "A leak related to Gemma 4 is discussed in an article about Google's offline Gemini chat.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Google Gemini could soon let you chat offline using a 2.6GB Gemma 4 model - Chrome Unboxed",
+          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTWZQclFUNjVrYlZjTW9KekF0VG04YktGWUE3T0oxay1aTWh2RWphOG1xbHFuYjVHZEF5dFVjc0d3bERvMU1qZjRDVG1JVlFaUDV1ZUFFZmcyVU9YOU9iNjZLdGpCNmwzaU82YURlN0xqcWpIUFA2QVlvMlplNWhxR0dwb3lZTlJjdC1FSjZnaWd3S0EwZEswVGxYRGkxYzdsQ3c?oc=5",
+          "source": "Chrome Unboxed",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Google Gemini Offline Chat: What the Gemma 4 Leak Reveals - Tbreak UAE",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdGg1NkpXRlFiU1VxbmxMTkxxX0Y2NjBjWVo3bmVybWVGdTl1SUlmT2FiZTh6UEE1QjhMZ0swcFBpLUtKdWdnODVXb1g0aUlWdHdYVzNIdFZQV0Zfd3lsbXVtN3c?oc=5",
+          "source": "Tbreak UAE",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "mundus-dev",
+      "name": "Mundus Dev",
+      "company": "Unknown",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-29",
+      "last_seen": "2027-01-01",
+      "summary": "Mundus Dev is a 3D world model that runs on one GPU.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Speridlabs releases Mundus Dev 3D world model - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdktIbkdreUh6NjB2S0RQVkNRWlhzM28yWENxN2w2RF9wN19UMVY4SGRWR28tWmw4S3hoamJlZVVpeXVNMXgzUXZ1YmMweV9Gd1lvcm9vaGR5MERCZ21jNm9KTmN6YzFrXzJiSTY0emRWSC10Rkwzd3VzaUE3di1SWFE5Zw?oc=5",
+          "source": "OpenTools",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Mundus Dev: 3D World Model on One GPU, License Check - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQW81Y3ZyWkp3MzQ3aFdKSGNRc0FPZnlVZ3YzQUxVRGhzRElqTC1JN2t5VkVHci1GbXBSSC02T09oOUlvcTlndC1YTmRxUW15T1pFUHFXMV9OR1NxNl9kYlZsWmx5bkoxSEJsMUdDX3RobzNkTzBNRnVGYnFRNW1SSVU4WnB5ekItR2wxdlZrMnZRc2swcEs3OTUtS1BhbHB4TDExVnkwYTJKdl96bFRTNmI0d29iejRrN25VMjNfalNOeWs?oc=5",
+          "source": "explainx.ai",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    {
+      "id": "nemotron",
+      "name": "Nemotron",
+      "company": "NVIDIA",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2026-12-28",
+      "last_seen": "2027-01-01",
+      "summary": "NVIDIA is reportedly developing a 2 trillion parameter Nemotron AI model.",
+      "specs": {
+        "params": "2 trillion",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Nemotron CES 2027 Launch Rumor: Claimed vs Verified - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWlYUUM3cVlEQ3JiV2E0aHdQOWlNQjFsR3UtLU45Um9rRG9XeFRvRzBBQWhNdG5XUGYzblN2YnpZdEk3eW0tTms4NFBmYzBjQm9XYUZRMmNUM3NkdEVyWjJTOVM1bjBxVXU3SVFzZV9KZW5oc055emduMDdUcmFYMVUzX2J6aGQtekFtNFEzLWJZQjRFdjJmV0g0TQ?oc=5",
+          "source": "explainx.ai",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Rumor that Nvidia will show enterprise Nemotron model at CES, per liquidtrading - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9oMEpVYzRUTmJnbkhUVHdzdUpVUGlLbUJSSGVrbmNaTHlrS1FMNV9KVnhWWEt4TGNINTRfbk9DXzdodw?oc=5",
+          "source": "Digg",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "NVIDIA Develops 2 Trillion Parameter Nemotron AI Model - BeritaJejaring.co.id",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YbHhabFlsT09nWnhYZGVUWEZSbjlyMUMzSk9qaS00bEJFelJzQW5iVUpfY2pXQWk2S0dCZktQWmh6blJZZlNzMi1YVENWaG9lTjRDR3IwMEQyRUdWbkNhbUJRQjBRNmk1RWNzRzJvdTViNzBt?oc=5",
+          "source": "BeritaJejaring.co.id",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-fast",
+      "name": "DeepSeek V4.1 Flash 1017 Fast",
+      "company": "DeepSeek",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-17",
+      "last_seen": "2027-01-01",
+      "summary": "Together AI says it is now available.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: $1.20 vs $0.60 - shattered.io",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnNnaEM3X1ZNVVZ0eVFLQTJldnZsYzR3V2piTzJDbDNmSmxUU0FvNEtYaXdLeEdsWi1kVEdJMTE3b1VEdUpUQzN1cExiOFJ6cWhwdEMyVXRmTkZNOFk1N0psVmljVVg1VzdMVDNucUF6cmZTZm55NWRQUUROZHNNbXlkazNjTmlRVXgtOGlBVWU?oc=5",
+          "source": "shattered.io",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "Together AI says DeepSeek V4.1 Flash 1017 Fast is now available - Digg",
+          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBPa3ZSVGlwQlZTeWh3QVNUZ0NSTGNRdU5GdC1PcC1oZ3htamxMQTZkSDF1RThuTUhwTHJnajhxdTZVUQ?oc=5",
+          "source": "Digg",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch - Hardware Busters",
+          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
+          "source": "Hardware Busters",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    {
+      "id": "gpt-6-luna-pro",
+      "name": "GPT-6 Luna Pro",
+      "company": "OpenAI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "summary": "Pricing comparison article between GPT-6 Luna Pro and DeepSeek V4.1 Flash 1214.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "GPT-6 Luna Pro vs DeepSeek V4.1 Flash 1214 : pricing comparison - explainx.ai",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSzY1NzZLYXpKRXlCbHU4TldOUXBoZTZGREI1eWpCR1RxQndGQTRVY2d3TXVuQ3ZWWDU4NHNtamMxV2x3MHMwOS1zQ1d3d3F0dFBiRjFONFUtR0dKRWd3QmlleXpwc0Y4T0xQTWMzSmN4YmNhRVl4NUVMSjZLSUs2LTZ1UQ?oc=5",
+          "source": "explainx.ai",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
+      "id": "ajax-9b",
+      "name": "Ajax-9B",
+      "company": "Unknown",
+      "status": "announced",
+      "confidence": null,
+      "first_seen": "2027-01-01",
+      "last_seen": "2027-01-01",
+      "summary": "PewDiePie's Ajax-9B is a Qwen-based local AI model for Windows.",
+      "specs": {
+        "params": "9B",
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "PewDiePie’s Ajax-9B: Qwen-Based Local AI for Odysseus, Windows Hardware and Security - Windows Forum",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcmwwUHVaSHJDamFMWTdEZzFNRTA4NlpoclJQb216eDJwU3lhT29lU25aVHlYU05mVG01Q1RvSmw2eVNDakZfVFRfNjlNb0tVTVlsZnBBT3hmYkRQYzJ0NEZIN1ZiLURXb3pGRjNTdDVuNEZPSTl4Wlc0THR5X05PU00xeEplSEFNUXZUNW9VSnRBTy03TnU4VTZJVEQ4czM1QlRySlVZbnAxUE1yQ1FvWkhOOUdTNi1MQVNR?oc=5",
+          "source": "Windows Forum",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    {
       "id": "qwen-audio-4",
       "name": "Qwen-Audio-4",
       "company": "Alibaba",
@@ -949,6 +1433,12 @@
           "date": "2026-12-31"
         },
         {
+          "title": "Muse Spark Open vs DeepSeek V4.1 Pro: Real Models Only - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12c3ZSZ2lMX2JFYlVoU1lrd2EyZHpVbUZrZnhoeWhKdXlLOVE1dEZwQ0dGWWtVcV9ROXo2dDBrTlA1dGp5d0x0VW82RFpNeFpWZHkyMG5POEIydzhERXR0OWliQ3NvN2tGTENSQVdNaEoxYl9kWnVCZmR3?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
           "title": "Gemini Helium vs DeepSeek V4.1 Pro: One Side Missing - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95cXl0M3hZcmwxTzNCZWtQWFN2b2ZLMTE2MllGM2l2SlF1Wmx6VVRXMXJON1lWekYxTWI2U01TakEyTDFibWMyOG5qdHhXYnZsVERKQ0d0SFExcGFRYjNJZmRVZWlGSS1tWnAzX0Z6d3U3djg?oc=5",
           "source": "OrcaRouter",
@@ -1007,12 +1497,6 @@
           "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE50eTVqVGpXcUxDU0t2dUoxZHF3NktqVVFHR21LcG96V3JfYnlUdllSaUhlUHlmUVQzZFFwam1KN3FZeGxsbVZGdkMxWDFwS3dOT01iMWtFZC0wUFNDbTRjWWE5azZMMkhCaXFjMERn?oc=5",
           "source": "OrcaRouter",
           "date": "2026-12-17"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 vs V4.1 Pro: The Tier That Isn't - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQbUM5TnhJYUVLUTNwQmt5QUkwa3VHdHEtZXhuM0JHMGhJSHdyVGhDeDZiWlJ5ck9OTGRoX3NpQzgyNjgxT1htM25qcWI5MFlaOFJCdTdGRHBPb2dyUDVxRS0zZE9xSjd5aGhIaFRJTmFrUldPbVhXOUk2clN5S21BV0xB?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-15"
         }
       ]
     },
@@ -1036,6 +1520,12 @@
         {
           "title": "Muse Spark Open vs DeepSeek V4.1 Pro: Real Models Only - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoRnVUX2dtNHpYY3gtR09Dd0x6Q3VySjRnbW1wMW01dHdQX0hYX01jWDVhNjRzUjNvLWNWRGN1QV91X2c2Q29sSmtUWTdmaEZaazM0R09HWkRGeUNPVUR3dUJYZEhFdE9OMVhiWkFteU9EcG5SSlE?oc=5",
+          "source": "OrcaRouter",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Muse Spark Open vs DeepSeek V4.1 Pro: Real Models Only - OrcaRouter",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE12c3ZSZ2lMX2JFYlVoU1lrd2EyZHpVbUZrZnhoeWhKdXlLOVE1dEZwQ0dGWWtVcV9ROXo2dDBrTlA1dGp5d0x0VW82RFpNeFpWZHkyMG5POEIydzhERXR0OWliQ3NvN2tGTENSQVdNaEoxYl9kWnVCZmR3?oc=5",
           "source": "OrcaRouter",
           "date": "2026-12-31"
         },
@@ -1614,7 +2104,7 @@
       "summary": "Agnes 3.1 Pro launched with open weights on a Qwen base, requiring 345 GB of GPU memory.",
       "specs": {
         "params": null,
-        "context": null,
+        "context": "1M",
         "modalities": null,
         "open_weights": true
       },
@@ -1624,6 +2114,12 @@
           "title": "Agnes 3.1 Pro launches with open weights, a Qwen base and 345 GB of GPU memory - Pasquale Pillitteri",
           "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQzk3enZ1cEF1NjFsbjJLM21HSk1lVFpaR2RuVlNOQ0R0SXlLQzFFcE5SX3MtelpQN21BOE1sN1RvcjM3RmYwdTFkVFlVRVdCZ3hEQjBEM0dWeTJUS0ZlQnczTXcxSnVuZTZ4WFV3RjF5TVJBaW5iZVBqN2dFei1WTWF3?oc=5",
           "source": "Pasquale Pillitteri",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Agnes AI opens Agnes 3.1 Pro and Flash, two 1M-context multimodal models, with Flash under Apache 2.0 - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1FDS0dSWW45Y3JnWVlGM2tyTGx4VWlBaDRJNWJUMGRyUW9kbUdfZFA2WGFHQ1dobTlmeUtfSDEzNm5uNktpQ2VyOG4xLV96UEpOU0pGSUs5Rms3STk3TS1mX1lpcHh2UWFyWm04N2JzQkxmd0pvVXIyeDRuY2hvbHJGRndwQUdK?oc=5",
+          "source": "OpenTools",
           "date": "2026-12-31"
         }
       ]
@@ -1864,234 +2360,6 @@
       ]
     },
     {
-      "id": "kimi-k3-2-flash",
-      "name": "Kimi K3.2 Flash",
-      "company": "Moonshot AI",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-21",
-      "last_seen": "2026-12-31",
-      "summary": "Moonshot released Kimi K3.2 Flash, a cost-effective model with performance said to be comparable to Kimi K3.1 Pro, with an open-weight version planned.",
-      "specs": {
-        "params": null,
-        "context": "1 million tokens",
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Kimi K3.2 Flash undercuts Gemini Helium, but its default setting can rack up tokens - Buttondown",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPWDVWM1RFSHhudEZJTUpPZnhoU0JWZE01MEVPRjE5LTdad283eDIyaEZveGlydHRNV2h4djZ6VlJnM3hMb3VyTHhUR3hjUV9FTUYxMHF6a0g3Qkl5RERfVTBwUFd5T3dpWXlJNW1jTTV2aTBLa2lCUGpCU2ZUNk5qb3hUZktiNGFaTGN3Rm4wZ3RNQQ?oc=5",
-          "source": "Buttondown",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "Kimi K3.2 Flash ranks first among open-weight models in Agent Arena Index - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaldkY09Bd0lJM3JIWUxfWExDaDExR0lqV3ZWZFhQUjFiSXlNNVhzMWVmMGJmVEpoWFBYd18xSW5lNTJJZWJkQ3Z3ZjFVRzlmODdLa1h6YnFyZFptcDU2Q0dpSmZCNzBqblRYZk9hZ3lvN0t5cUNjS1ZYZFBfX1ZPNmszcU1xMlkzQlhWYmFpMENGUEJ5eTlxNXREc3g3VlpxQXc?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Moonshot AI's Kimi K3.2 Flash Takes Aim at AI Running Costs - Newswav",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNMDk5bnFVZ1VMcU9BVU1QaVE3Zy1PRF8wdUY1UTRLRk9IZXJnVHJqWGlzSnIydWlGdnl5VWpVUkRmTm8ybmEzUjNwVTExMkRPaFRncWppNnE2MFIzTkI0NnltR3BsQnBOLXJrX19nQ3VJU0JaNFZnUC1FYjVyOHBBZkdxRnZUNUw4bXVPVEE0d013ZjVTNUpFaS1lampLb2xwdkE?oc=5",
-          "source": "Newswav",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Kimi K3.2 Flash Benchmarks: 44 on AA, $1.64 Per Task - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5laDQ2N2ppS18wd2ZFb3JSQ0ZNc0VPdFBuR1dDSzI2UmlXUGVsT2hGLUN6QlhkXzF2OENGRjFEQjVTSDluZUdRUGVJVE5oaDgzcFJra0hnSlRWOVNzc2lnektucEhpMkk?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "Deepnote Tests 5 Coding Harnesses on 250 Data Apps as Z.ai Releases GLM-5.4 and Moonshot Ships Kimi K3.2 Flash - Howl.link",
-          "url": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFBGNWNLa3AwRGgza0lOZzNyMGRoWXV6OUhyNzYxd0tzSXY5QWRBd19RelpSNzRhTFBpdDcw?oc=5",
-          "source": "Howl.link",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: Which Bills More? - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBBaWhFX0NMR2pweFlqNUFZNjFMR09wVUN3aVdrREd2ejJWeW96cm5ST3hzTmlNcjgzLUFKZFJ6RWc5R21BZjNwVlRFWlZ4V0pjWmkwWnNhaTdiWmpITE1ZeTNRUDJuNHZLai1hUks4RVRPcVlNaVZ6Xw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Kimi K3.2 Flash Ties K3.1 Pro at 43 on AA: 5 Ahead of DeepSeek V4.1 Flash 1214 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KaEd2UGlaNkpsSXo2T3RYTEFYakpoc1pITWhQWHJ6cng4aDhXNGxxa2FhUHlid0pFVWxIYWdNMVJnYk5CYXk4VXlldXZ2ZzhzNmMyelFQSEtnQ2lZSFpCQWxn?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Kimi K3.2 Flash Launches - App Developer Magazine",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYU2JxT3UtMmtnaExNNjUwSU8xb192cy00QnM4YkhzeW9GSjl1eGNaOXI3WFVhX1VOQ0h2RG5SZ2NrUEJLVVJDYy1IeC1JUjBIa1lCZjZhWDd6XzZ1TVgtcGtKaVVwUGFraUE?oc=5",
-          "source": "App Developer Magazine",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "Moonshot AI launches Kimi K3.2 Flash, a cheaper model with open weights promised - OpenTools",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBOUGRJS0Z4Q1Vad0RONE5IUkQwQmRPcFJuTklrbzJlQWNMSXFPeDVUZ1VlRUJVam1kLVdZY2NUTHN2UTJoY0toc0NHQ054dVNmQkhETVNGZHBWSEN4SlV2T2xDNG51QjRvVnUtalpXVkdsTUxxOF9Ba0w5SHNoQQ?oc=5",
-          "source": "OpenTools",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Kimi K3.2 Flash matches Moonshot’s flagship model and beats DeepSeek in AI benchmark - TechNode",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONFdGUHh2ell4cFB1OFlQOXc3THhQTFh2c2k1MjFvQVBKUWhpc1hIRGNyOXAtbmZnWGJrTDN1WGYtVnBzZHVuZ3Z0TDRUUzBNeWRKd1VhY0lfS0tSUGRYUlVTTVRXdFMzMHU2b3Zwc243aUVYNS03WlhlcklWMzQ2VmtiSm4wQVBvZXphbS1oS1VWTGZPa0F5aXpYMlFyM1JMT3BCQTRIUHlrQVloTkJCRmJDcVdJMWc?oc=5",
-          "source": "TechNode",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Kimi K3.2 Flash vs DeepSeek V4.1 Flash: API Access - eWeek",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBEOFI5S1dWcmNmSk9mVkFzaThyQkFvelBNaXVmLWFnRzBlZzhDbEVYdVpMeUdQQ2RKRUVZV0FWWHNLUG5fT0lQd1BhTXhYS0p0cXpYbFBoa0owNVlRTVB4R1dlWmFTeHQ2SkdRUnNCX201WGt2?oc=5",
-          "source": "eWeek",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "Kimi K3.2 Flash Ignites AI Model Price Competition - entARABI",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWEtNU0xDQkxIdWQxbS1qbHpTcHJhcFJBa1FqNVlIRzBQQmZBZTVmM2dLYWxSMlE3YzdEdFVJbXNFa0IxX1NickdrZmxvZzg1dlpxR0dDQ1A5dTlaTnRaVmQzNlNISEJ0MTBzdjZrVl9yN2JQM0kzUGpGYjEtdk9ONkM4TnAzRzE4dmpr?oc=5",
-          "source": "entARABI",
-          "date": "2026-12-23"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Artificial Analysis Index",
-          "score": "43",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1KaEd2UGlaNkpsSXo2T3RYTEFYakpoc1pITWhQWHJ6cng4aDhXNGxxa2FhUHlid0pFVWxIYWdNMVJnYk5CYXk4VXlldXZ2ZzhzNmMyelFQSEtnQ2lZSFpCQWxn?oc=5",
-          "date": "2026-12-24"
-        },
-        {
-          "name": "Artificial Analysis",
-          "score": "44",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5laDQ2N2ppS18wd2ZFb3JSQ0ZNc0VPdFBuR1dDSzI2UmlXUGVsT2hGLUN6QlhkXzF2OENGRjFEQjVTSDluZUdRUGVJVE5oaDgzcFJra0hnSlRWOVNzc2lnektucEhpMkk?oc=5",
-          "date": "2026-12-27"
-        }
-      ],
-      "scores": {
-        "gpqa": {
-          "score": 0.9210858585858586,
-          "effort": "max"
-        }
-      }
-    },
-    {
-      "id": "deepseek-v4-1-flash-1214",
-      "name": "DeepSeek V4.1 Flash 1214",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-15",
-      "last_seen": "2026-12-31",
-      "summary": "A comparison of DeepSeek V4.1 Flash 1214 against DeepSeek V4.1 Pro.",
-      "specs": {
-        "params": null,
-        "context": "million tokens",
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Hy4 flash vs DeepSeek V4.1 Flash 1214 : pricing comparison - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA2ZjlxNlpSUmhlTmpIdl9FS0hDc3hfVVYyLXEzeDl4MGo0elpSUXpiaEgzSk15QUNseWh3UnI5TTQtVFN5bkp3bUhveDh0aTh0VFBNMkctNTFyNjNzZmtqVFhuZ0FEclBzMmlES2pKNWppOUlFRVBfWWRTQVc?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-31"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 cut cost per pass by 53% versus 1017 - Kingy AI",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE44UHdhd290V0xkWkJWV3NpYUlVRVZPVkVSVXZSaU0xZFlxd1lpUEhNTlBJQjlielVSRTJTYUFLN00taGdzb2xScXEzNlNtYURzeEpPanIxejJZdjQ0TVJoTXpNVQ?oc=5",
-          "source": "Kingy AI",
-          "date": "2026-12-29"
-        },
-        {
-          "title": "Optimizing DeepSeek-v4.1-Flash-1214 inference on a single GB10",
-          "url": "https://runtimenotes.com/blog/optimizing-deepseek-v4-1-flash-1214-inference-on-a-single-gb10/",
-          "source": "Hacker News",
-          "date": "2026-12-27"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214: 83.3 OSWorld, Computer Use - shattered.io",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
-          "source": "shattered.io",
-          "date": "2026-12-25"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 Fast vs 1214: Speed Isn't Free - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxONVhSbEhkSTBTMWFwV0xnWFdIS0Vsa2lMZ0paZjFqZEdRM3VLckhZRHVic2VxNkxYRGRiaV9TcTdnVU1GcnRVdHY1MjNXc1ZKVWtHcnBvT3JiM0xyUlZrU0NHLTYyY3o3R0diX1h6dG9sQ3U5Y0hKVEZfaWUtOWxUakpoVlRfWjdwSk5iQmRuOXkzZw?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214: 28 Endpoints, a 33x Cost Gap - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3YyLU50QmwyZjdPT0FnRGRQVlVxMzlPeXFsNHpHdllMN3B3ajZqbFNnQnlBd2I3TWRLYmVJRVJYQk9ZTzZVT244N1VuLTE0bkF0TnlXNDc2eXZtaUVsbDEwcTFwSlBmRHA4X3ZpOXNScWV5TlQ0NFVHZ3NsTFdVMU9uRQ?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 vs GLM-5.3-Flash: 40 vs 26 - OrcaRouter",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE53OE9PME9zcmFrWUh4emlwSTVIT3pXUGIwemhKZTV5SDltREJTaGhEdEs0QXBRNVhNaGJHdzhfUWNQaDg0Q1FvelFMMENRcFQyQ3pwcWl2MlFLaVdCSGZySV9tMUljSkVVaXlRdmxfTGg4blJLcFJaMlpoUWc?oc=5",
-          "source": "OrcaRouter",
-          "date": "2026-12-24"
-        },
-        {
-          "title": "DeepSeek Endpoint Benchmark: V4.1 Flash 1214 - remio",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9NWHRaM0E2UGpFaE4xRDFkbUV6dVFiNHBpX2ZSVkdhdFJ3RUd4ZVZSa1hjcVllbjRhRVRTQXAxN0poWERhY0hGLUpwa1dwRGtXTUFfMnFDaU1RTEx4R0ExM0tJazhNeUdneS1YQ2FiZ0lFemR3WU9rTzFpcklNdw?oc=5",
-          "source": "remio",
-          "date": "2026-12-23"
-        },
-        {
-          "title": "DeepSeek Says V4.1-Flash-1214 Used Nvidia and Huawei Chips - Emergent",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5XVnpNU28wS3VobXVfTnA4cVoxTnZ6cWduWkZUYU1faVNYMUtoQ2d4Ui1McklQOHh4U1lvODNxcURMUkV6Y1F5cDZJeXpRcUpEZ1lzRFEwOU5Ba2J4eFF1bmYxR3c1WVRTeXdtZjJ6MndFSS1jVjd0LQ?oc=5",
-          "source": "Emergent",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 lands on 28 API endpoints, with cost per task varying up to ~34x - Crypto Briefing",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tdGhfU2pwb2hVNWx6bkNmeUp1ZHpUQ2ktQzk1ano5SzFCaHBibEZJZ1ZOcW53X1l4c09ESDBkUlhiX0lMaHd6bEk1VUFPZGZEbThpTG4zNkdlWXhGNE5yZXRqMDNhT0RyQ1N3RUpaMERaYU9x?oc=5",
-          "source": "Crypto Briefing",
-          "date": "2026-12-22"
-        },
-        {
-          "title": "DeepSeek V4.1 Flash 1214 logs 110 trillion tokens in first week on OpenRouter - news.lavx.hu",
-          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPTjh3T0R4TG1DWDZEUE56UDVLdW5HdXAwNEQ3UHV0SkFuNmZpbWIxd2ZlY2JxMVlzeUhZOVdYS0VUZlB5OEZiLVBJT3gtYXpZeHZsajZOczVDbVNoYjVvV0pjVmlzdjBMWGF1ME40RWJDWFVYR3R3RnNqZVExWERHWTFJVWlvY2NEZlVkWU1xVDVuM1dkejZrNlRuNzlkQ2pEZFJpRlVvdjBMdw?oc=5",
-          "source": "news.lavx.hu",
-          "date": "2026-12-21"
-        },
-        {
-          "title": "DeepSeek sweeps top three spots on OpenRouter as latest Flash model hits 110 trillion tokens in first week - TechNode",
-          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSnRlelZyTDY3NVpVYWE0SERQeEoxRHRvX082QnFyNk5kQTZKNWJGbVdPUDdnME1nM3pjQUx2MnpVREFRb01UV2tkLVl2U0NzV2duMHE3UTkzVm5OcHRra3c2U25RYjNzczNQQ2xuSEFERXhkaXNYUHZ2blFDUVZ1bk9ocV9vV0dRb2JZX0I4RjJLU0ZJSDR2Y2JnZmhFREhVd0NPclRZbGFaa1V6b2NDZDc2YjhYZkxrZ3RianpYOHJSdDBhSlZOOW1YTmRRX0lLNVl4STZB?oc=5",
-          "source": "TechNode",
-          "date": "2026-12-21"
-        }
-      ],
-      "benchmarks": [
-        {
-          "name": "Artificial Analysis Intelligence Index",
-          "score": "41",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1MOG9ob3pIa0lLOGk0NmxFUTZ5TFhWbV9odVFRQ0gySWdFN3prVldUczdsVUxXV3BubVJJUWxwTkNkdzlONmpRUDdMTWRTV1JuRmdCOUVFc1UyWEtjS0dEV0FyanJoTk1ONEViN01wRERSM0I3TF9jbEFjVQ?oc=5",
-          "date": "2026-12-15"
-        },
-        {
-          "name": "Throughput",
-          "score": "812 token/s",
-          "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-          "date": "2026-12-20"
-        },
-        {
-          "name": "OSWorld",
-          "score": "83.3",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQTmhHUFMxY0xsU0V2Uk9hd1VTMGtXclRYWThDeEtfdnFwM3NOaE5RQ012TFBZR3ZxcFhzZmE1TjlOV2dDNWdlYWZBUzFfcFhhQXVxU3JpczZnMklTRVZ2SHRMUDk0UzBtUFVsSHR0LV9MdFU4N0s1aU1OS1lMa0FTNllaYW56UVRoaXJFZU5hUHZWWGpwMWxhMEp1ekk?oc=5",
-          "date": "2026-12-25"
-        }
-      ],
-      "scores": {
-        "arc2": {
-          "score": 0.8083333333333333,
-          "effort": "max"
-        }
-      }
-    },
-    {
       "id": "gemini-helium",
       "name": "Gemini Helium",
       "company": "Google",
@@ -2222,6 +2490,66 @@
           "date": "2026-12-17"
         }
       ]
+    },
+    {
+      "id": "agnes-3-1-flash",
+      "name": "Agnes 3.1 Flash",
+      "company": "Agnes AI",
+      "status": "released",
+      "confidence": null,
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "summary": "Agnes AI opened Agnes 3.1 Flash, a 1M-context multimodal model released under Apache 2.0.",
+      "specs": {
+        "params": null,
+        "context": "1M",
+        "modalities": null,
+        "open_weights": true
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Agnes AI opens Agnes 3.1 Pro and Flash, two 1M-context multimodal models, with Flash under Apache 2.0 - OpenTools",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNX1FDS0dSWW45Y3JnWVlGM2tyTGx4VWlBaDRJNWJUMGRyUW9kbUdfZFA2WGFHQ1dobTlmeUtfSDEzNm5uNktpQ2VyOG4xLV96UEpOU0pGSUs5Rms3STk3TS1mX1lpcHh2UWFyWm04N2JzQkxmd0pvVXIyeDRuY2hvbHJGRndwQUdK?oc=5",
+          "source": "OpenTools",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    {
+      "id": "claude-fable-5-1",
+      "name": "Claude Fable 5.1",
+      "company": "Anthropic",
+      "status": "rumored",
+      "confidence": "medium",
+      "first_seen": "2026-12-31",
+      "last_seen": "2026-12-31",
+      "summary": "Leaks suggest Claude Fable 5.1 may launch in August, ahead of GPT-6.",
+      "specs": {
+        "params": null,
+        "context": null,
+        "modalities": null,
+        "open_weights": null
+      },
+      "by": "claude",
+      "sources": [
+        {
+          "title": "Claude Fable 5.1 Leaks Hint at August Launch Ahead of GPT-6 - WinCentral",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FNmlwMWlzb0Z2WUVFdDRDMnFpdkIzeDBFUkNjVVBLdlIyNW1jWHdpYTJhUUdYS3NhZUFBME5xUkQweUJLMEpKN1RfcFBISEpELUtBYS1CU0FlR0xfYzJkRy15ZkR3OW1EWkZYZkN2T3p1TUtoalZoSkhB?oc=5",
+          "source": "WinCentral",
+          "date": "2026-12-31"
+        }
+      ],
+      "scores": {
+        "arc2": {
+          "score": 0.9,
+          "effort": "max"
+        },
+        "fmath": {
+          "score": 0.9017543859649123,
+          "effort": "max"
+        }
+      }
     },
     {
       "id": "magi-2",
@@ -4602,31 +4930,6 @@
       ]
     },
     {
-      "id": "gemma-4",
-      "name": "Gemma 4",
-      "company": "Google",
-      "status": "rumored",
-      "confidence": "medium",
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "summary": "A leak related to Gemma 4 is discussed in an article about Google's offline Gemini chat.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Google Gemini Offline Chat: What the Gemma 4 Leak Reveals - Tbreak UAE",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RdGg1NkpXRlFiU1VxbmxMTkxxX0Y2NjBjWVo3bmVybWVGdTl1SUlmT2FiZTh6UEE1QjhMZ0swcFBpLUtKdWdnODVXb1g0aUlWdHdYVzNIdFZQV0Zfd3lsbXVtN3c?oc=5",
-          "source": "Tbreak UAE",
-          "date": "2026-12-29"
-        }
-      ]
-    },
-    {
       "id": "qwen3-5-9b",
       "name": "Qwen3.5-9B",
       "company": "Alibaba",
@@ -4656,31 +4959,6 @@
           "effort": null
         }
       }
-    },
-    {
-      "id": "mundus-dev",
-      "name": "Mundus Dev",
-      "company": "Unknown",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-29",
-      "last_seen": "2026-12-29",
-      "summary": "Mundus Dev is a 3D world model that runs on one GPU.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Mundus Dev: 3D World Model on One GPU, License Check - explainx.ai",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQW81Y3ZyWkp3MzQ3aFdKSGNRc0FPZnlVZ3YzQUxVRGhzRElqTC1JN2t5VkVHci1GbXBSSC02T09oOUlvcTlndC1YTmRxUW15T1pFUHFXMV9OR1NxNl9kYlZsWmx5bkoxSEJsMUdDX3RobzNkTzBNRnVGYnFRNW1SSVU4WnB5ekItR2wxdlZrMnZRc2swcEs3OTUtS1BhbHB4TDExVnkwYTJKdl96bFRTNmI0d29iejRrN25VMjNfalNOeWs?oc=5",
-          "source": "explainx.ai",
-          "date": "2026-12-29"
-        }
-      ]
     },
     {
       "id": "gemini-3-5-flash",
@@ -6092,31 +6370,6 @@
           "title": "MiniCPM-o-5 vs Qwen3.8-Omni-Flash: Two API-First Omni Models - OrcaRouter",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBBc2lxRmM4Ry1aRWp0WWt2OWJiSzdwQWo5Sk1XdkxOeXVtN3JZZW9tMTlCV2ZNVWRBRFlmOE5GT3BNeFd5M3ZCa2ZkMnpOb2pWdUwweVdzeng4bzFPTURaZnBhUGFKUmNrVmFHVEoyZk9Da00?oc=5",
           "source": "OrcaRouter",
-          "date": "2026-12-28"
-        }
-      ]
-    },
-    {
-      "id": "nemotron",
-      "name": "Nemotron",
-      "company": "NVIDIA",
-      "status": "announced",
-      "confidence": null,
-      "first_seen": "2026-12-28",
-      "last_seen": "2026-12-28",
-      "summary": "NVIDIA is reportedly developing a 2 trillion parameter Nemotron AI model.",
-      "specs": {
-        "params": "2 trillion",
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "NVIDIA Develops 2 Trillion Parameter Nemotron AI Model - BeritaJejaring.co.id",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9YbHhabFlsT09nWnhYZGVUWEZSbjlyMUMzSk9qaS00bEJFelJzQW5iVUpfY2pXQWk2S0dCZktQWmh6blJZZlNzMi1YVENWaG9lTjRDR3IwMEQyRUdWbkNhbUJRQjBRNmk1RWNzRzJvdTViNzBt?oc=5",
-          "source": "BeritaJejaring.co.id",
           "date": "2026-12-28"
         }
       ]
@@ -13995,37 +14248,6 @@
       ]
     },
     {
-      "id": "deepseek-v4-1-flash-1017-fast",
-      "name": "DeepSeek V4.1 Flash 1017 Fast",
-      "company": "DeepSeek",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-12-17",
-      "last_seen": "2026-12-17",
-      "summary": "Together AI says it is now available.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": null
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Together AI says DeepSeek V4.1 Flash 1017 Fast is now available - Digg",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTFBPa3ZSVGlwQlZTeWh3QVNUZ0NSTGNRdU5GdC1PcC1oZ3htamxMQTZkSDF1RThuTUhwTHJnajhxdTZVUQ?oc=5",
-          "source": "Digg",
-          "date": "2026-12-17"
-        },
-        {
-          "title": "DeepSeek-V4.1-Flash-1214 vs 1017 & Qwen4 on 4x NVIDIA GB10: 14/18 on Hard Tests, With a Speed Catch - Hardware Busters",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQUGl0YV9fdEwzdlJFNUZZUHJZRHNTVWNjMWF4WlFrTTZQemlaNndIUVFLWVpUTzdBcEQwSlhMYjJORGlVeTBkWGhYUEl3T0RWMFkyZUhpQTFNTTVsWnl5WTFfZm05Mno2SDh0NEp5WGRvaVYxSlZqci10V2NzeTM1aUhjVDNoWE9YNk54cFJmUWo?oc=5",
-          "source": "Hardware Busters",
-          "date": "2026-12-17"
-        }
-      ]
-    },
-    {
       "id": "clef-2",
       "name": "Clef 2",
       "company": "Unknown",
@@ -18759,31 +18981,6 @@
           "url": "https://deepmind.google/blog/embeddinggemma-2-an-open-lightweight-multimodal-embedding-model/",
           "source": "Google DeepMind",
           "date": "2026-10-06"
-        }
-      ]
-    },
-    {
-      "id": "kolibri",
-      "name": "Kolibri",
-      "company": "Unknown",
-      "status": "released",
-      "confidence": null,
-      "first_seen": "2026-10-03",
-      "last_seen": "2026-10-03",
-      "summary": "Kolibri is presented as a sovereign open-weight model.",
-      "specs": {
-        "params": null,
-        "context": null,
-        "modalities": null,
-        "open_weights": true
-      },
-      "by": "claude",
-      "sources": [
-        {
-          "title": "Kolibri: A Sovereign Open-Weight Model",
-          "url": "https://aleph-alpha.com/en/blog/kolibri-has-landed-a-sovereign-open-weight-model/",
-          "source": "Hacker News",
-          "date": "2026-10-03"
         }
       ]
     }
